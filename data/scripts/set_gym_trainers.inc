@@ -286,18 +286,104 @@ ViridianCity_Gym_SetGymTrainers_hns::
 @ Gym leaders hand out a Mega Stone themed to their GYM along with the badge.
 @ Caller sets VAR_0x8004 to the stone's item id. If the bag has no room the stone is skipped, so
 @ the badge flow that follows is never interrupted.
+@ Before the MEGA RING the badge only holds an unidentified STRANGE STONE (the stone's own 'received' flag stays unset, so
+@ the stone is issued for real by Common_EventScript_RevealStrangeStones once Mom hands over the ring).
 Common_EventScript_GiveGymMegaStone::
+	checkitem ITEM_MEGA_RING
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_GiveStrangeStone
 	checkitemspace VAR_0x8004
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_GiveGymMegaStone_NoRoom
-	msgbox Common_Text_GymMegaStone, MSGBOX_DEFAULT
+	bufferitemname STR_VAR_1, VAR_0x8004
+	msgbox Common_Text_GymMegaStoneFound, MSGBOX_DEFAULT
 	call Common_EventScript_MarkMegaStoneReceived
 	giveitem VAR_0x8004
-	msgbox Common_Text_GymMegaStoneAfter, MSGBOX_DEFAULT
+	return
+
+Common_EventScript_GiveStrangeStone::
+	checkitemspace ITEM_STRANGE_STONE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_GiveStrangeStone_NoRoom
+	goto_if_set FLAG_STRANGE_STONE_SEEN, Common_EventScript_GiveStrangeStone_Again
+	setflag FLAG_STRANGE_STONE_SEEN
+	msgbox Common_Text_StrangeStoneFirst, MSGBOX_DEFAULT
+	giveitem ITEM_STRANGE_STONE
+	return
+
+Common_EventScript_GiveStrangeStone_Again::
+	msgbox Common_Text_StrangeStoneAgain, MSGBOX_DEFAULT
+	giveitem ITEM_STRANGE_STONE
+	return
+
+Common_EventScript_GiveStrangeStone_NoRoom::
+	return
+
+@ Called when the player receives the MEGA RING: every STRANGE STONE turns into the stone its badge was holding.
+Common_EventScript_RevealStrangeStones::
+	checkitem ITEM_STRANGE_STONE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_RevealStrangeStones_End
+	msgbox Common_Text_StrangeStonesGlow, MSGBOX_DEFAULT
+	closemessage
+Common_EventScript_RevealStrangeStones_Remove::
+	removeitem ITEM_STRANGE_STONE, 1
+	checkitem ITEM_STRANGE_STONE
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_RevealStrangeStones_Remove
+	setvar VAR_TEMP_4, 0
+	setvar VAR_TEMP_5, 0
+	call NewBarkTown_Lab_MegaAssistant_PIDGEOTITE
+	call NewBarkTown_Lab_MegaAssistant_SCIZORITE
+	call NewBarkTown_Lab_MegaAssistant_KANGASKHANITE
+	call NewBarkTown_Lab_MegaAssistant_GENGARITE
+	call NewBarkTown_Lab_MegaAssistant_LUCARIONITE
+	call NewBarkTown_Lab_MegaAssistant_STEELIXITE
+	call NewBarkTown_Lab_MegaAssistant_ABOMASITE
+	call NewBarkTown_Lab_MegaAssistant_AERODACTYLITE
+	call NewBarkTown_Lab_MegaAssistant_BLASTOISINITE
+	call NewBarkTown_Lab_MegaAssistant_AMPHAROSITE
+	call NewBarkTown_Lab_MegaAssistant_VENUSAURITE
+	call NewBarkTown_Lab_MegaAssistant_ALAKAZITE
+	call NewBarkTown_Lab_MegaAssistant_BEEDRILLITE
+	call NewBarkTown_Lab_MegaAssistant_CHARIZARDITE_Y
+	call NewBarkTown_Lab_MegaAssistant_GARCHOMPITE
+	call NewBarkTown_Lab_MegaAssistant_TYRANITARITE
+	call NewBarkTown_Lab_MegaAssistant_MEDICHAMITE
+	call NewBarkTown_Lab_MegaAssistant_MANECTITE
+	call NewBarkTown_Lab_MegaAssistant_CAMERUPTITE
+	call NewBarkTown_Lab_MegaAssistant_AUDINITE
+	call NewBarkTown_Lab_MegaAssistant_ALTARIANITE
+	call NewBarkTown_Lab_MegaAssistant_GARDEVOIRITE
+	call NewBarkTown_Lab_MegaAssistant_SWAMPERTITE
+	msgbox Common_Text_StrangeStonesRevealed, MSGBOX_DEFAULT
+Common_EventScript_RevealStrangeStones_End::
 	return
 
 Common_EventScript_GiveGymMegaStone_NoRoom::
 	msgbox Common_Text_GymMegaStoneNoRoom, MSGBOX_DEFAULT
 	return
+
+Common_Text_StrangeStoneFirst:
+	.string "{PLAYER} noticed something odd.\p"
+	.string "There is a strange, shiny rock\n"
+	.string "encrusted in the BADGE!\p"
+	.string "It came loose in {PLAYER}'s hand.\n"
+	.string "It hums faintly, as if it is\l"
+	.string "waiting for something.$"
+
+Common_Text_StrangeStoneAgain:
+	.string "There is another strange, shiny\n"
+	.string "rock encrusted in this BADGE!$"
+
+Common_Text_GymMegaStoneFound:
+	.string "{PLAYER} found the {STR_VAR_1}\n"
+	.string "encrusted in the BADGE!$"
+
+Common_Text_StrangeStonesGlow:
+	.string "The STRANGE STONES in {PLAYER}'s BAG\n"
+	.string "began to glow!\p"
+	.string "Now that the MEGA RING is here,\n"
+	.string "they are taking shape...$"
+
+Common_Text_StrangeStonesRevealed:
+	.string "The STRANGE STONES have revealed\n"
+	.string "their true form: MEGA STONES!$"
 
 Common_Text_GymMegaStone:
 	.string "One more thing, {PLAYER}.\p"

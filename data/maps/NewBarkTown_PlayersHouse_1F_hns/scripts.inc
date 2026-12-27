@@ -372,6 +372,7 @@ NewBarkTown_PlayersHouse_1F_EventScript_MomMegaRingCheck::
 	giveitem ITEM_MEGA_RING
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox NewBarkTown_PlayersHouse_1F_Text_MomMegaRing3, MSGBOX_DEFAULT
+	call Common_EventScript_RevealStrangeStones
 	closemessage
 	fadedefaultbgm
 	release

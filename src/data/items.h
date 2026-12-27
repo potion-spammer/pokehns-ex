@@ -13991,6 +13991,21 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_MegaRing,
     },
 
+    [ITEM_STRANGE_STONE] =
+    {
+        .name = ITEM_NAME("STRANGE STONE"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "A strange, shiny rock\n"
+            "found in a BADGE. It\n"
+            "hums faintly."),
+        .pocket = POCKET_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .iconPic = gItemIcon_Everstone,
+        .iconPalette = gItemIconPalette_Everstone,
+    },
+
     [ITEM_Z_POWER_RING] =
     {
         .name = ITEM_NAME("Z-POWER RING"),
