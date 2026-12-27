@@ -343,3 +343,35 @@ PartnerJohto_Text_VermilionNo:
 	.string "{PARTNER}: Oh. That's okay.\p"
 	.string "Still call me, alright? I'll be\n"
 	.string "hoping.$"
+
+@ ---- INDIGO PLATEAU (before the first JOHTO LEAGUE run): a supportive POKeGEAR call ----
+PartnerJohto_EventScript_PlateauCall::
+	lock
+	call PartnerJohto_SetGfx
+	setspeaker PartnerJohto_Text_PlateauName
+	pokenavcall PartnerJohto_Text_PlateauCall
+	waitmessage
+	delay 30
+	setvar VAR_TEMP_1, 2
+	setflag FLAG_PARTNER_PLATEAU_CALL_DONE
+	release
+	end
+
+PartnerJohto_Text_PlateauName:
+	.string "{PARTNER}$"
+
+PartnerJohto_Text_PlateauCall:
+	.string "{PLAYER}! It's {PARTNER}.\p"
+	.string "I saw you made it to the INDIGO\n"
+	.string "PLATEAU. Of course you did.\p"
+	.string "I'm in KANTO, training for my own\n"
+	.string "LEAGUE. Funny, we're climbing the\l"
+	.string "same mountain from opposite sides.\p"
+	.string "Don't let the ELITE FOUR rattle you.\n"
+	.string "And don't hold anything back for\l"
+	.string "my sake. I'd never forgive you.\p"
+	.string "Whatever happens in there, call me\n"
+	.string "after. Win or lose, I want to hear\l"
+	.string "every bit of it.\p"
+	.string "I'll be waiting at the other end.\n"
+	.string "Go get them, {PLAYER}!$"
