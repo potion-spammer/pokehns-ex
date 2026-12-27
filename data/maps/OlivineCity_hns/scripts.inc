@@ -6,6 +6,7 @@ OlivineCity_hns_MapScripts::
 
 OlivineCity_MapScript_OnTransition::
 	call PartnerJohto_UpdateOlivine
+	call OlivineCity_EventScript_CheckPartnerLighthouse
 	callnative SetTimeBasedEncounters
 	goto_if_ge VAR_OLIVINE_CITY_STATE, 5, OlivineCity_MapScript_ClearWeather
 	end
@@ -17,7 +18,52 @@ OlivineCity_MapScript_ClearWeather::
 OlivineCity_OnFrame::
 	map_script_2 VAR_SAFARI_ZONE_GATE_STATE, 1, OlivineCity_EventScript_BaobaCall
 	map_script_2 VAR_TRIGGER_ELM_ROCKET_CALL, 1, Mahoganytown_EventScript_RocketTrigger
+	map_script_2 VAR_TEMP_2, 1, OlivineCity_EventScript_PartnerLighthouseMeet
 	.2byte 0
+
+@ After the lighthouse AMPHAROS is healed, the partner (already met at the GYM door) meets the player right outside the
+@ lighthouse door. The lighthouse blocks DIG/TELEPORT and FLY does not work indoors, so the player always comes out
+@ onto the tile below the door (39, 50). Any other arrival skips the scene; the partner then waits by the sea instead.
+OlivineCity_EventScript_CheckPartnerLighthouse::
+	goto_if_set FLAG_PARTNER_SCENE_OLIVINE_DONE, OlivineCity_EventScript_CheckPartnerLighthouseEnd
+	goto_if_unset FLAG_PARTNER_MET, OlivineCity_EventScript_CheckPartnerLighthouseEnd
+	goto_if_unset FLAG_AMPHAROS_HEALED, OlivineCity_EventScript_CheckPartnerLighthouseEnd
+	setvar VAR_TEMP_2, 1
+OlivineCity_EventScript_CheckPartnerLighthouseEnd::
+	return
+
+OlivineCity_EventScript_PartnerLighthouseMeet::
+	lockall
+	setvar VAR_TEMP_2, 2
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 39, OlivineCity_EventScript_PartnerLighthouseSkip
+	goto_if_ne VAR_0x8005, 50, OlivineCity_EventScript_PartnerLighthouseSkip
+	setspeaker PartnerJohto_Text_PlateauName
+	pokenavcall PartnerJohto_Text_LighthouseCall
+	waitmessage
+	delay 20
+	call PartnerJohto_SetGfx
+	setobjectxyperm LOCALID_PARTNER_OLIVINE_GATE, 39, 52
+	clearflag FLAG_HIDE_PARTNER_OLIVINE_GATE
+	addobject LOCALID_PARTNER_OLIVINE_GATE
+	applymovement LOCALID_PARTNER_OLIVINE_GATE, Common_Movement_WalkUp1
+	waitmovement 0
+	msgbox PartnerJohto_Text_OlivineThanks, MSGBOX_DEFAULT
+	msgbox PartnerJohto_Text_Olivine, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_PARTNER_SCENE_OLIVINE_DONE
+	setflag FLAG_HIDE_PARTNER_OLIVINE
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_HIDE_PARTNER_OLIVINE_GATE
+	removeobject LOCALID_PARTNER_OLIVINE_GATE
+	removeobject LOCALID_PARTNER_OLIVINE
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
+
+OlivineCity_EventScript_PartnerLighthouseSkip::
+	releaseall
+	end
 
 OlivineCity_EventScript_BaobaCall::
 	lock

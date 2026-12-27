@@ -246,6 +246,13 @@ PartnerJohto_Text_GateMeetAfter:
 	.string "I'll keep the GYM door warm. Good\n"
 	.string "luck out there!$"
 
+PartnerJohto_Text_LighthouseCall:
+	.string "{PLAYER}? It's {PARTNER}.\p"
+	.string "JASMINE just called me. She could\n"
+	.string "barely get the words out.\p"
+	.string "I'm right outside the LIGHTHOUSE.\n"
+	.string "Don't go anywhere!$"
+
 PartnerJohto_Text_OlivineThanks:
 	.string "{PARTNER}: {PLAYER}! You went all the way\n"
 	.string "to CIANWOOD for the medicine, just\l"
