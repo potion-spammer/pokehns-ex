@@ -95,7 +95,10 @@
     F(U_TURN) \
     F(SUBSTITUTE) \
     F(FLASH_CANNON) \
-    F(TRICK_ROOM)
+    F(TRICK_ROOM) \
+    F(FIRE_PUNCH) \
+    F(ICE_PUNCH) \
+    F(THUNDER_PUNCH)
 
 #define FOREACH_HM(F) \
     F(CUT) \

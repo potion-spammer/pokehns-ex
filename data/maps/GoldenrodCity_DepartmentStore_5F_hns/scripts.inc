@@ -116,6 +116,9 @@ GoldenrodDeptStore5_Pokemart:
 	.2byte ITEM_TM_THUNDER
 	.2byte ITEM_TM_FIRE_BLAST
 	.2byte ITEM_TM_FOCUS_BLAST
+	.2byte ITEM_TM_FIRE_PUNCH
+	.2byte ITEM_TM_ICE_PUNCH
+	.2byte ITEM_TM_THUNDER_PUNCH
 	pokemartlistend
 
 
