@@ -90,8 +90,99 @@ OlivineCity_EventScript_SilverTrigger::
 	setflag FLAG_HIDE_OLIVINE_SILVER
 	removeobject LOCALID_OLIVINE_SILVER
 	fadedefaultbgm
+	call OlivineCity_EventScript_PartnerGateMeeting
 	release
 	end
+
+@ The partner steps out of the GYM right after the rival leaves: they are covering the door for JASMINE, tell the player
+@ about the sick AMPHAROS, and swap POKeGEAR numbers. They go back inside afterwards. (Same path the rival used.)
+OlivineCity_EventScript_PartnerGateMeeting::
+	goto_if_set FLAG_PARTNER_MET, OlivineCity_EventScript_PartnerGateDone
+	call PartnerJohto_SetGfx
+	clearflag FLAG_HIDE_PARTNER_OLIVINE_GATE
+	addobject LOCALID_PARTNER_OLIVINE_GATE
+	opendoor 11, 27
+	delay 20
+	closedoor 11, 27
+	call_if_eq VAR_TEMP_1, 28, OlivineCity_EventScript_PartnerWalkToPlayer1
+	call_if_eq VAR_TEMP_1, 29, OlivineCity_EventScript_PartnerWalkToPlayer2
+	call_if_eq VAR_TEMP_1, 30, OlivineCity_EventScript_PartnerWalkToPlayer3
+	playse SE_PIN
+	applymovement LOCALID_PARTNER_OLIVINE_GATE, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox PartnerJohto_Text_GateMeet, MSGBOX_DEFAULT
+	closemessage
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox PartnerJohto_Text_Registered, MSGBOX_DEFAULT
+	waitfanfare
+	closemessage
+	setflag FLAG_PARTNER_MET
+	setflag FLAG_ENABLE_MOM_MATCH_CALL
+	msgbox PartnerJohto_Text_GateMeetAfter, MSGBOX_DEFAULT
+	closemessage
+	call_if_eq VAR_TEMP_1, 28, OlivineCity_EventScript_PartnerWalkBack1
+	call_if_eq VAR_TEMP_1, 29, OlivineCity_EventScript_PartnerWalkBack2
+	call_if_eq VAR_TEMP_1, 30, OlivineCity_EventScript_PartnerWalkBack3
+	opendoor 11, 27
+	applymovement LOCALID_PARTNER_OLIVINE_GATE, Common_Movement_WalkUp1
+	waitmovement 0
+	closedoor 11, 27
+	setflag FLAG_HIDE_PARTNER_OLIVINE_GATE
+	removeobject LOCALID_PARTNER_OLIVINE_GATE
+OlivineCity_EventScript_PartnerGateDone::
+	return
+
+OlivineCity_EventScript_PartnerWalkToPlayer1::
+	applymovement LOCALID_PARTNER_OLIVINE_GATE, OlivineCity_Movement_SilverWalkToPlayer1
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_PartnerWalkToPlayer2::
+	applymovement LOCALID_PARTNER_OLIVINE_GATE, OlivineCity_Movement_SilverWalkToPlayer2
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_PartnerWalkToPlayer3::
+	applymovement LOCALID_PARTNER_OLIVINE_GATE, OlivineCity_Movement_SilverWalkToPlayer3
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_PartnerWalkBack1::
+	applymovement LOCALID_PARTNER_OLIVINE_GATE, OlivineCity_Movement_PartnerWalkBack1
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_PartnerWalkBack2::
+	applymovement LOCALID_PARTNER_OLIVINE_GATE, OlivineCity_Movement_PartnerWalkBack2
+	waitmovement 0
+	return
+
+OlivineCity_EventScript_PartnerWalkBack3::
+	applymovement LOCALID_PARTNER_OLIVINE_GATE, OlivineCity_Movement_PartnerWalkBack3
+	waitmovement 0
+	return
+
+@ The exact reverse of the walk to the player, ending on the tile just below the GYM door.
+OlivineCity_Movement_PartnerWalkBack1:
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+OlivineCity_Movement_PartnerWalkBack2:
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	step_end
+
+OlivineCity_Movement_PartnerWalkBack3:
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	step_end
 
 OlivineCity_EventScript_SilverWalkToPlayer1::
 	applymovement LOCALID_OLIVINE_SILVER OlivineCity_Movement_SilverWalkToPlayer1
@@ -162,18 +253,14 @@ OlivineCity_Text_SilverEncounter:
 	.string "I don't bother with wimps\n"
 	.string "like you.\p"
 	.string "Speaking of weaklings, the\n"
-	.string "city's GYM LEADER isn't here,\l"
-	.string "and is supposedly taking care\l"
-	.string "of a sick POKéMON at the\l"
-	.string "LIGHTHOUSE.\p"
+	.string "city's GYM LEADER isn't here.\l"
+	.string "Something about a sick POKéMON.\p"
 	.string "Humph! Boo-hoo!\n"
 	.string "Just let sick POKéMON go!\p"
 	.string "A POKéMON that can't battle\n"
 	.string "is worthless!\p"
-	.string "Why don't you go train at the\n"
-	.string "LIGHTHOUSE?\p"
-	.string "Who knows? It may make you a\n"
-	.string "bit of a better Trainer!$"
+	.string "Out of my way. I've got no use\n"
+	.string "for an empty GYM.$"
 
 OlivineCity_EventScript_Sailor1::
 	lock

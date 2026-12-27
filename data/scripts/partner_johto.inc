@@ -19,6 +19,7 @@ PartnerJohto_SetGfxMale::
 
 PartnerJohto_UpdateOlivine::
 	call PartnerJohto_SetGfx
+	setflag FLAG_HIDE_PARTNER_OLIVINE_GATE
 	goto_if_set FLAG_PARTNER_SCENE_OLIVINE_DONE, PartnerJohto_HideOlivine
 	goto_if_unset FLAG_AMPHAROS_HEALED, PartnerJohto_HideOlivine
 	clearflag FLAG_HIDE_PARTNER_OLIVINE
@@ -96,6 +97,8 @@ PartnerJohto_BufferStarterWater::
 PartnerJohto_EventScript_Olivine::
 	lock
 	faceplayer
+	goto_if_set FLAG_PARTNER_MET, PartnerJohto_Olivine_AlreadyMet
+	@ Fallback (saves that already passed the GYM-door meeting): the original full first meeting.
 	msgbox PartnerJohto_Text_FirstMeet, MSGBOX_DEFAULT
 	closemessage
 	playfanfare MUS_REGISTER_MATCH_CALL
@@ -104,6 +107,11 @@ PartnerJohto_EventScript_Olivine::
 	closemessage
 	setflag FLAG_PARTNER_MET
 	setflag FLAG_ENABLE_MOM_MATCH_CALL
+	goto PartnerJohto_Olivine_Sea
+
+PartnerJohto_Olivine_AlreadyMet::
+	msgbox PartnerJohto_Text_OlivineThanks, MSGBOX_DEFAULT
+PartnerJohto_Olivine_Sea::
 	msgbox PartnerJohto_Text_Olivine, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_PARTNER_SCENE_OLIVINE_DONE
@@ -210,14 +218,49 @@ PartnerJohto_Text_FirstMeet:
 	.string "I'll be around JOHTO for a while.\n"
 	.string "Let's swap POKéGEAR numbers.$"
 
+PartnerJohto_Text_GateMeet:
+	.string "{PARTNER}: Oh! Are you here for the\n"
+	.string "GYM? Sorry, you'd be waiting a long\l"
+	.string "time. JASMINE isn't here.\p"
+	.string "Her AMPHAROS, the one that lights\n"
+	.string "the LIGHTHOUSE, is very sick. She's\l"
+	.string "been up there with it day and night.\p"
+	.string "I'm covering the GYM for her. We've\n"
+	.string "been friends online for years, and\l"
+	.string "this trip is the first time we've\l"
+	.string "met in person. Don't tell her I\l"
+	.string "lost to her at least twice.\p"
+	.string "I'm {PARTNER}, from PETALBURG CITY\n"
+	.string "in HOENN. My dad is NORMAN, the GYM\l"
+	.string "LEADER there. OLIVINE's port is the\l"
+	.string "only way in until the MAGNET TRAIN\l"
+	.string "is repaired, so we came by ferry.\p"
+	.string "Listen, the only medicine that will\n"
+	.string "help is made in CIANWOOD CITY,\l"
+	.string "across the sea. Could you go there?\p"
+	.string "Let's swap POKéGEAR numbers so I\n"
+	.string "can reach you.$"
+
+PartnerJohto_Text_GateMeetAfter:
+	.string "{PARTNER}: Thank you, {PLAYER}. Truly.\p"
+	.string "I'll keep the GYM door warm. Good\n"
+	.string "luck out there!$"
+
+PartnerJohto_Text_OlivineThanks:
+	.string "{PARTNER}: {PLAYER}! You went all the way\n"
+	.string "to CIANWOOD for the medicine, just\l"
+	.string "because I asked.\p"
+	.string "JASMINE called me. The AMPHAROS is\n"
+	.string "back on its feet.$"
+
 PartnerJohto_Text_Registered:
 	.string "Registered {PARTNER} in the\n"
 	.string "POKéGEAR.$"
 
 PartnerJohto_Text_Olivine:
-	.string "{PARTNER}: JASMINE says the AMPHAROS\n"
-	.string "is shining again. She was so happy\l"
-	.string "she nearly cried.\p"
+	.string "{PARTNER}: The AMPHAROS is shining\n"
+	.string "again. JASMINE was so happy she\l"
+	.string "nearly cried.\p"
 	.string "So was I, a little.\p"
 	.string "Come on. Look at the sea with me\n"
 	.string "for a minute.\p"

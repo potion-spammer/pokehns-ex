@@ -1526,6 +1526,7 @@
 // state 0 = both flags clear, state 1 = BIT0, state 2 = BIT1. The first KANTO LEAGUE run is always the partner.
 #define FLAG_CHAMPION_ROTATION_BIT0                 (HOENN_FLAGS_START + 783)
 #define FLAG_CHAMPION_ROTATION_BIT1                 (HOENN_FLAGS_START + 784)
+#define FLAG_HIDE_PARTNER_OLIVINE_GATE              (HOENN_FLAGS_START + 785)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
 #define FLAG_MET_WAILMER_TRAINER                    (HOENN_FLAGS_START + 99)
 #define FLAG_EVIL_LEADER_PLEASE_STOP                (HOENN_FLAGS_START + 100)
