@@ -21,8 +21,14 @@ Route110_SeasideCyclingRoadNorthEntrance_EventScript_Clerk::
 Route110_SeasideCyclingRoadNorthEntrance_EventScript_BikeCheck::
 	lockall
 	specialvar VAR_RESULT, GetPlayerAvatarBike
-	call_if_eq VAR_RESULT, 2, Route110_SeasideCyclingRoadNorthEntrance_EventScript_OnMachBike
 	goto_if_eq VAR_RESULT, 0, Route110_SeasideCyclingRoadNorthEntrance_EventScript_NoBike
+	checkitem ITEM_MACH_BIKE
+	goto_if_eq VAR_RESULT, TRUE, Route110_SeasideCyclingRoadNorthEntrance_EventScript_BikeInspected
+	checkitem ITEM_ACRO_BIKE
+	goto_if_eq VAR_RESULT, FALSE, Route110_SeasideCyclingRoadNorthEntrance_EventScript_NeedsInspection
+Route110_SeasideCyclingRoadNorthEntrance_EventScript_BikeInspected::
+	specialvar VAR_RESULT, GetPlayerAvatarBike
+	call_if_eq VAR_RESULT, 2, Route110_SeasideCyclingRoadNorthEntrance_EventScript_OnMachBike
 	setflag FLAG_SYS_CYCLING_ROAD
 	setvar VAR_TEMP_1, 1
 	releaseall
@@ -34,6 +40,14 @@ Route110_SeasideCyclingRoadNorthEntrance_EventScript_OnMachBike::
 
 Route110_SeasideCyclingRoadNorthEntrance_EventScript_NoBike::
 	msgbox Route110_SeasideCyclingRoadNorthEntrance_Text_TooDangerousToWalk, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, Route110_SeasideCyclingRoadNorthEntrance_Movement_PushPlayerBackFromCounter
+	waitmovement 0
+	releaseall
+	end
+
+Route110_SeasideCyclingRoadNorthEntrance_EventScript_NeedsInspection::
+	msgbox Route110_SeasideCyclingRoadNorthEntrance_Text_NeedsInspection, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_PLAYER, Route110_SeasideCyclingRoadNorthEntrance_Movement_PushPlayerBackFromCounter
 	waitmovement 0
@@ -63,3 +77,8 @@ Route110_SeasideCyclingRoadNorthEntrance_Text_TooDangerousToWalk:
 	.string "ROAD. It's too dangerous.\p"
 	.string "Please come back with a BIKE.$"
 
+Route110_SeasideCyclingRoadNorthEntrance_Text_NeedsInspection:
+	.string "I see you have a BIKE, but you must get\n"
+	.string "it inspected before riding it on this\l"
+	.string "CYCLING ROAD.\p"
+	.string "Try the BIKE SHOP in MAUVILLE CITY.$"
