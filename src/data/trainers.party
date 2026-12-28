@@ -413,10 +413,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_1 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -2155,10 +2155,10 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_2 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -9363,11 +9363,11 @@ Level: 18
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MOSSDEEP ===
-Name: TABITHA
-Class: Magma Admin
-Pic: Magma Admin
-Gender: Male
-Music: Magma
+Name: ARIANA
+Class: Rocket Admin Hns
+Pic: Ariana Hns
+Gender: Female
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -10762,10 +10762,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_3 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt F
+Class: Team Rocket Hns
+Pic: Rocket Grunt F Hns
 Gender: Female
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -10779,10 +10779,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_4 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -10792,10 +10792,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_5 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -10805,10 +10805,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_6 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -10818,10 +10818,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_SPACE_CENTER_7 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13527,11 +13527,11 @@ Level: 33
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_MAXIE_MOSSDEEP ===
-Name: MAXIE
-Class: Magma Leader
-Pic: Magma Leader Maxie
+Name: ARCHER
+Class: Rocket Admin Hns
+Pic: Archer Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Basic Trainer
 

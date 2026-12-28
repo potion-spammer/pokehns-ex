@@ -4,6 +4,7 @@ MossdeepCity_SpaceCenter_2F_MapScripts::
 	.byte 0
 
 MossdeepCity_SpaceCenter_2F_OnTransition:
+	setflag FLAG_HIDE_SPACE_CENTER_GIOVANNI
 	call_if_eq VAR_MOSSDEEP_CITY_STATE, 2, MossdeepCity_SpaceCenter_2F_EventScript_MoveCivilians
 	call_if_eq VAR_MOSSDEEP_SPACE_CENTER_STATE, 2, MossdeepCity_SpaceCenter_2F_EventScript_MoveDefeatedGrunts
 	end
@@ -267,6 +268,7 @@ MossdeepCity_SpaceCenter_2F_EventScript_DefeatedMaxieTabitha::
 	delay 20
 	msgbox MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp, MSGBOX_DEFAULT
 	closemessage
+	call MossdeepCity_SpaceCenter_2F_EventScript_GiovanniReveal
 	setvar VAR_MOSSDEEP_CITY_STATE, 3
 	fadedefaultbgm
 	fadescreen FADE_TO_BLACK
@@ -279,6 +281,8 @@ MossdeepCity_SpaceCenter_2F_EventScript_DefeatedMaxieTabitha::
 	removeobject LOCALID_SPACE_CENTER_GRUNT_5
 	removeobject LOCALID_SPACE_CENTER_TABITHA
 	removeobject LOCALID_SPACE_CENTER_MAXIE
+	setflag FLAG_HIDE_SPACE_CENTER_GIOVANNI
+	removeobject LOCALID_SPACE_CENTER_GIOVANNI
 	setobjectxy LOCALID_SPACE_CENTER_2F_SCIENTIST, 5, 6
 	turnobject LOCALID_SPACE_CENTER_2F_SCIENTIST, DIR_SOUTH
 	setobjectxy LOCALID_SPACE_CENTER_2F_GENTLEMAN, 11, 8
@@ -348,8 +352,9 @@ MossdeepCity_SpaceCenter_2F_Text_MossdeepIdealForRockets:
 	.string "rockets.$"
 
 MossdeepCity_SpaceCenter_2F_Text_WhyWouldMagmaStealRocketFuel:
-	.string "Why would TEAM MAGMA want to steal\n"
-	.string "our rocket fuel in the first place?$"
+	.string "Why would those TEAM ROCKET people\n"
+	.string "steal rocket fuel?\p"
+	.string "Nothing good ever comes of that.$"
 
 MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut:
 	.string "If only I was a little younger, I would\n"
@@ -358,18 +363,16 @@ MossdeepCity_SpaceCenter_2F_Text_WouldveLikedToBeAstronaut:
 	.string "I can and will try!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MagmaCantGetAwayWithThis:
-	.string "If TEAM MAGMA takes the rocket fuel,\n"
-	.string "I won't be able to go to space!\p"
-	.string "They can't be allowed to get away\n"
-	.string "with such an outrage!$"
+	.string "TEAM ROCKET can't get away with\n"
+	.string "this!$"
 
 MossdeepCity_SpaceCenter_2F_Text_WishOrdinaryPeopleCouldGoIntoSpace:
 	.string "I wish ordinary people could go into\n"
 	.string "space one day…$"
 
 MossdeepCity_SpaceCenter_2F_Text_DoesMagmaWantToGoToSpace:
-	.string "TEAM MAGMA…\n"
-	.string "Do they want to go to space, too?$"
+	.string "Does TEAM ROCKET want to go\n"
+	.string "into space too?$"
 
 MossdeepCity_SpaceCenter_2F_Text_YoureOutnumberedTakeUsOn:
 	.string "What's wrong with you?\p"
@@ -386,7 +389,7 @@ MossdeepCity_SpaceCenter_2F_Text_Grunt5Intro:
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt5Defeat:
 	.string "I lost!\n"
-	.string "But!$"
+	.string "But the BOSS is watching!$"
 
 MossdeepCity_SpaceCenter_2F_Text_Grunt6Intro:
 	.string "It's too soon to be relieved!\n"
@@ -419,29 +422,29 @@ MossdeepCity_SpaceCenter_2F_Text_Grunt5PostBattle:
 MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
 	.string "Hehehe!\p"
 	.string "We come all the way here to get some\n"
-	.string "fuel, and we're interfered with again!\p"
-	.string "If you're going to mess with us too,\n"
-	.string "we'll take care of you at the same time!$"
+	.string "fuel, and a kid interferes again!\p"
+	.string "If you're going to mess with us,\n"
+	.string "we'll take care of you right now!$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieDontInterfere:
-	.string "MAXIE: Clear out of the way!\n"
+	.string "ARCHER: Clear out of the way!\n"
 	.string "Don't you dare interfere!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenWhyStealRocketFuel:
-	.string "STEVEN: TEAM MAGMA…\p"
+	.string "STEVEN: TEAM ROCKET…\p"
 	.string "What's the point of stealing rocket\n"
 	.string "fuel?$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieUseFuelToEruptVolcano:
-	.string "MAXIE: Fufufu… Since you're so\n"
+	.string "ARCHER: Fufufu… Since you're so\n"
 	.string "curious, you deserve an explanation.\p"
-	.string "We're going to jettison the entire\n"
-	.string "load into MT. CHIMNEY!\p"
-	.string "With GROUDON gone, we have no need\n"
-	.string "for that slag heap of a mountain!\p"
-	.string "So we'll use the fuel's power to make\n"
-	.string "the volcano erupt!\p"
-	.string "It will be savage!$"
+	.string "We need enough power to throw a\n"
+	.string "signal into space. A very loud one.\p"
+	.string "Something out there is listening.\n"
+	.string "And when it hears us, it will obey.\p"
+	.string "Do you understand? The BOSS will\n"
+	.string "have more than a few legends\l"
+	.string "to his name when we're done!$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenAreYouReadyToBattle:
 	.string "STEVEN: {PLAYER}{KUN}!\n"
@@ -454,32 +457,23 @@ MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly:
 	.string "Get ready quickly!$"
 
 MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand:
-	.string "All I want…\n"
-	.string "I just want to expand the land mass…$"
+	.string "ARCHER: Foolish brats…\n"
+	.string "You have no idea what you're facing.$"
 
 MossdeepCity_SpaceCenter_Text_TabithaDefeat:
-	.string "I'm with our leader…$"
+	.string "ARIANA: I'm with our leader…$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
-	.string "MAXIE: We failed to make the volcano\n"
-	.string "erupt…\p"
-	.string "We failed to control GROUDON after\n"
-	.string "we had awoken it…\p"
-	.string "Is our goal to expand the land\n"
-	.string "misguided?\p"
-	.string "… … … … … …\n"
-	.string "… … … … … …\p"
-	.string "If…\n"
-	.string "If we, TEAM MAGMA, are wrong…\l"
-	.string "… … … … … …\p"
-	.string "Then might TEAM AQUA's goal to expand\n"
-	.string "the sea also be equally misguided?$"
+	.string "ARCHER: Impossible…\p"
+	.string "We lost to two kids?\p"
+	.string "The signal is ready. The fuel was only\n"
+	.string "the first step. We don't need it now.\p"
+	.string "ARIANA: He's right. The BOSS already\n"
+	.string "has what he needs.$"
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeWillGiveUp:
-	.string "MAXIE: All right…\n"
-	.string "We will give up on the fuel…\p"
-	.string "There appear to be more important\n"
-	.string "matters that I must examine…$"
+	.string "ARCHER: You can keep your fuel.\p"
+	.string "You won't keep what's coming.$"
 
 MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
 	.string "STEVEN: Whew, that was too tense.\n"
@@ -490,3 +484,40 @@ MossdeepCity_SpaceCenter_2F_Text_StevenThankYouComeSeeMeAtHome:
 	.string "after this.\p"
 	.string "Oh, yes, I don't live in RUSTBORO CITY.\n"
 	.string "I live right here on this island.$"
+
+@ The first sight of GIOVANNI: after ARCHER and ARIANA fall, the BOSS steps out.
+MossdeepCity_SpaceCenter_2F_EventScript_GiovanniReveal::
+	fadescreen FADE_TO_BLACK
+	clearflag FLAG_HIDE_SPACE_CENTER_GIOVANNI
+	addobject LOCALID_SPACE_CENTER_GIOVANNI
+	fadescreen FADE_FROM_BLACK
+	applymovement LOCALID_SPACE_CENTER_MAXIE, Common_Movement_FaceRight
+	applymovement LOCALID_SPACE_CENTER_TABITHA, Common_Movement_FaceRight
+	playse SE_PIN
+	applymovement LOCALID_SPACE_CENTER_GIOVANNI, Common_Movement_ExclamationMark
+	waitmovement 0
+	msgbox MossdeepCity_SpaceCenter_2F_Text_GiovanniReveal1, MSGBOX_DEFAULT
+	closemessage
+	msgbox MossdeepCity_SpaceCenter_2F_Text_GiovanniReveal2, MSGBOX_DEFAULT
+	closemessage
+	return
+
+MossdeepCity_SpaceCenter_2F_Text_GiovanniReveal1:
+	.string "???: Enough.\p"
+	.string "ARCHER. ARIANA. You did what I asked.\n"
+	.string "The signal is away.\p"
+	.string "STEVEN: …GIOVANNI.\n"
+	.string "I should have known.\p"
+	.string "GIOVANNI: I know your face, child.\n"
+	.string "Trainers like you appear wherever\l"
+	.string "my plans are about to bear fruit.$"
+
+MossdeepCity_SpaceCenter_2F_Text_GiovanniReveal2:
+	.string "GIOVANNI: Listen carefully.\p"
+	.string "MEWTWO's mind and DEOXYS's signal\n"
+	.string "can command the two titans that\l"
+	.string "AQUA and MAGMA dreamed of.\p"
+	.string "GROUDON and KYOGRE will answer to me.\n"
+	.string "The land and the sea, in one hand.\p"
+	.string "Come find me when you dare.\n"
+	.string "I will be waiting.$"
