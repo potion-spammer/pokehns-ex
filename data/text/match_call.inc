@@ -3088,3 +3088,20 @@ MatchCall_Text_PartnerHns4::
 	.string "really happy.\p"
 	.string "Let's celebrate somewhere quiet,\n"
 	.string "just the two of us.$"
+
+MatchCall_Text_PartnerHnsRumor1::
+	.string "{PARTNER}: Hey, {PLAYER}. Two BADGES\n"
+	.string "already, nice!\p"
+	.string "Dad says TEAM AQUA and TEAM MAGMA\n"
+	.string "have been spotted again.\p"
+	.string "I thought we were done with them.\n"
+	.string "Please be careful out there.$"
+
+MatchCall_Text_PartnerHnsRumor2::
+	.string "{PARTNER}: {PLAYER}, strange news.\p"
+	.string "People say the old AQUA and MAGMA\n"
+	.string "hideouts have lights on at night.\p"
+	.string "And the grunts… they don't act like\n"
+	.string "they're taking orders from ARCHIE or\l"
+	.string "MAXIE anymore.\p"
+	.string "Something's off. Watch your back.$"

@@ -1749,6 +1749,8 @@ extern const u8 MatchCall_Text_PartnerHns1[];
 extern const u8 MatchCall_Text_PartnerHns2[];
 extern const u8 MatchCall_Text_PartnerHns3[];
 extern const u8 MatchCall_Text_PartnerHns4[];
+extern const u8 MatchCall_Text_PartnerHnsRumor1[];
+extern const u8 MatchCall_Text_PartnerHnsRumor2[];
 extern const u8 MatchCall_Text_Baoba1[];
 extern const u8 MatchCall_Text_Baoba2[];
 extern const u8 MatchCall_HNS_Joey_General1[];

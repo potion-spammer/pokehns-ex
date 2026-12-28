@@ -342,22 +342,23 @@ PetalburgWoods_Text_YouHaveToHelpMe:
 PetalburgWoods_Text_NoOneCrossesTeamAqua:
 	.string "Hunh? What do you think you're doing?\n"
 	.string "What, you're going to protect him?\p"
-	.string "No one who crosses TEAM AQUA\n"
-	.string "gets any mercy, not even a kid!\p"
-	.string "Come on and battle me!$"
+	.string "TEAM AQUA is back, kid! After what\n"
+	.string "{PARTNER} did to us, the boss swore\l"
+	.string "we'd never lie low again.\p"
+	.string "No one who crosses TEAM AQUA gets any\n"
+	.string "mercy! Come on and battle me!$"
 
 PetalburgWoods_Text_YoureKiddingMe:
 	.string "You're kidding me! You're tough!$"
 
 PetalburgWoods_Text_YouveGotSomeNerve:
-	.string "Grrr… You've got some nerve\n"
-	.string "meddling with TEAM AQUA!\l"
-	.string "Come on and battle me again!\p"
-	.string "I wish I could say that, but I'm out of\n"
-	.string "POKéMON…\p"
+	.string "Grrr… You battle just like {PARTNER}.\n"
+	.string "I hate that!\p"
+	.string "But I'm out of POKéMON…\p"
 	.string "And, hey, we of TEAM AQUA are also\n"
 	.string "after something in RUSTBORO.\p"
-	.string "I'll let you go today!$"
+	.string "The boss wants it back. I'll let you\n"
+	.string "go today!$"
 
 PetalburgWoods_Text_ThatWasAwfullyClose:
 	.string "Whew…\n"
