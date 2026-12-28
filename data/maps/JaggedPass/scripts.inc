@@ -229,7 +229,9 @@ JaggedPass_Text_GruntIntro:
 JaggedPass_Text_GruntDefeat:
 	.string "Urrrgh…\p"
 	.string "I should've ducked into our HIDEOUT\n"
-	.string "right away…$"
+	.string "right away…\p"
+	.string "Wait. Not that I'd be safe there.\n"
+	.string "Things are weird there lately…$"
 
 JaggedPass_Text_GoWhereverYouWant:
 	.string "Okay, oh-kay!\n"

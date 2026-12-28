@@ -432,7 +432,9 @@ MtPyre_Summit_Text_Grunt1Defeat:
 
 MtPyre_Summit_Text_Grunt1PostBattle:
 	.string "Yeah, so you are strong…\n"
-	.string "But there're a lot of us!$"
+	.string "But there're a lot of us!\p"
+	.string "And more are coming. Somebody's\n"
+	.string "paying us to keep this up!$"
 
 MtPyre_Summit_Text_Grunt2Intro:
 	.string "Hah!\n"
@@ -464,7 +466,9 @@ MtPyre_Summit_Text_Grunt3PostBattle:
 	.string "Heh, it doesn't matter!\n"
 	.string "We bought ourselves some time!\p"
 	.string "The BOSS should have snatched what\n"
-	.string "he was after!$"
+	.string "he was after!\p"
+	.string "Besides, we've got a new backer with\n"
+	.string "deep pockets. Things are looking up!$"
 
 MtPyre_Summit_Text_Grunt4Intro:
 	.string "Oh, I know!\n"
@@ -479,7 +483,10 @@ MtPyre_Summit_Text_Grunt4Defeat:
 
 MtPyre_Summit_Text_Grunt4PostBattle:
 	.string "We have a great combination going\n"
-	.string "with us members and our leader.$"
+	.string "with us members and our leader.\p"
+	.string "…Okay, maybe a stranger in a black\n"
+	.string "uniform showed up with a lot of cash.\p"
+	.string "But we're still in charge here!$"
 
 MtPyre_Summit_Text_ArchieWeGotTheOrbLetsGo:
 	.string "ARCHIE: TEAM MAGMA's MAXIE got ahead\n"

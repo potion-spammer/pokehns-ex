@@ -627,7 +627,9 @@ MtChimney_Text_Grunt2PostBattle:
 	.string "Our BOSS says, “It will make everyone\n"
 	.string "happy.”\p"
 	.string "But why does everyone keep getting\n"
-	.string "in our way?$"
+	.string "in our way?\p"
+	.string "And who are those quiet guys in black\n"
+	.string "hanging around our HIDEOUT?$"
 
 MtChimney_Text_Grunt1Intro:
 	.string "If there were more land, I'd be able\n"
@@ -639,7 +641,9 @@ MtChimney_Text_Grunt1Defeat:
 
 MtChimney_Text_Grunt1PostBattle:
 	.string "A kid like you, you ought to be\n"
-	.string "splashing about in the waves!$"
+	.string "splashing about in the waves!\p"
+	.string "Our funding doubled overnight. I don't\n"
+	.string "ask where from. I just build my house.$"
 
 MtChimney_Text_TeamAquaAlwaysMessingWithPlans:
 	.string "That annoying TEAM AQUA…\n"

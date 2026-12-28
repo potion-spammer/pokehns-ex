@@ -266,7 +266,9 @@ Route119_WeatherInstitute_2F_Text_ShellyPostBattle:
 	.string "It's bad enough to have TEAM MAGMA\n"
 	.string "blunder about, but now there's you!\p"
 	.string "What makes you want to sniff around\n"
-	.string "in our business, anyway?$"
+	.string "in our business, anyway?\p"
+	.string "We're only the first act. Someone else\n"
+	.string "is writing this play.$"
 
 Route119_WeatherInstitute_2F_Text_TeamMagmaJustPassedBy:
 	.string "We have a situation here!\p"
