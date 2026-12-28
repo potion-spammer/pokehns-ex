@@ -19,6 +19,7 @@
 #include "strings.h"
 #include "string_util.h"
 #include "trainer_card.h"
+#include "caps.h"
 #include "gpu_regs.h"
 #include "international_string_util.h"
 #include "pokedex.h"
@@ -607,6 +608,8 @@ static bool8 LoadCardGfx(void)
     case 3:
 #if IS_HNS
         DecompressDataWithHeaderWram(sHnsTrainerCardBadgesCombined_Gfx, sData->badgeTiles);
+        if (IsInHoennMap())
+            DecompressDataWithHeaderWram(sHoennTrainerCardBadges_Gfx, sData->badgeTiles);
 #else
         if (sData->cardType != CARD_TYPE_FRLG)
             DecompressDataWithHeaderWram(sHoennTrainerCardBadges_Gfx, sData->badgeTiles);
@@ -919,6 +922,14 @@ static void SetDataFromTrainerCard(void)
         if (FlagGet(badgeFlag))
             sData->badgeCount[i]++;
     }
+#if IS_HNS
+    // In Hoenn the front row of the card shows the Hoenn badges.
+    if (IsInHoennMap())
+    {
+        for (i = 0; i < NUM_BADGES_FRONT; i++)
+            sData->badgeCount[i] = FlagGet(FLAG_BADGE_HOENN_START + i) ? 1 : 0;
+    }
+#endif
 }
 
 static void InitGpuRegs(void)
@@ -1552,7 +1563,7 @@ static u8 SetCardBgsAndPals(void)
         if (sData->cardType == CARD_TYPE_HNS)
         {
             LoadPalette(sHnsTrainerCardPals[sData->trainerCard.stars], BG_PLTT_ID(0), 3 * PLTT_SIZE_4BPP);
-            LoadPalette(sHnsTrainerCardBadges_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
+            LoadPalette(IsInHoennMap() ? sHoennTrainerCardBadges_Pal : sHnsTrainerCardBadges_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
             LoadPalette(sKantoTrainerCardBadges_Pal, BG_PLTT_ID(6), PLTT_SIZE_4BPP);
             if (sData->trainerCard.gender != MALE)
                 LoadPalette(sHnsTrainerCardFemaleBg_Pal, BG_PLTT_ID(1), PLTT_SIZE_4BPP);
