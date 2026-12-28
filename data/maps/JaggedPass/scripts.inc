@@ -19,6 +19,7 @@ JaggedPass_EventScript_SetReadyToOpenHideout::
 	return
 
 JaggedPass_OnTransition:
+	call JaggedPass_EventScript_SetMaxieVisibility
 	call_if_eq VAR_JAGGED_PASS_ASH_WEATHER, 1, JaggedPass_EventScript_SetWeatherAsh
 	end
 
@@ -266,3 +267,48 @@ JaggedPass_Text_AutumnPostBattle:
 	.string "What is that odd rock protrusion\n"
 	.string "a little up the hill from here?$"
 
+
+JaggedPass_EventScript_SetMaxieVisibility::
+	setflag FLAG_HIDE_MAXIE_DISPLACED
+	goto_if_unset FLAG_GROUDON_AWAKENED_MAGMA_HIDEOUT, JaggedPass_EventScript_Nop
+	clearflag FLAG_HIDE_MAXIE_DISPLACED
+JaggedPass_EventScript_Nop::
+	return
+
+JaggedPass_EventScript_MaxieDisplaced::
+	lock
+	faceplayer
+	goto_if_set FLAG_MET_MAXIE_DISPLACED, JaggedPass_EventScript_MaxieAgain
+	setflag FLAG_MET_MAXIE_DISPLACED
+	msgbox JaggedPass_Text_MaxieDisplaced1, MSGBOX_DEFAULT
+	release
+	end
+
+JaggedPass_EventScript_MaxieAgain::
+	msgbox JaggedPass_Text_MaxieDisplaced2, MSGBOX_DEFAULT
+	release
+	end
+
+JaggedPass_Text_MaxieDisplaced1:
+	.string "MAXIE: …You.\p"
+	.string "I won't fight you today. I haven't got\n"
+	.string "a hideout left to defend.\p"
+	.string "I left TEAM MAGMA's base to chase the\n"
+	.string "meteorite. Men in black uniforms\l"
+	.string "moved in the moment I turned my back.\p"
+	.string "They took the RED ORB's hiding place.\n"
+	.string "They woke GROUDON. And then it was\l"
+	.string "gone. Gone!\p"
+	.string "I only wanted more land. More room for\n"
+	.string "people and POKéMON to live.\p"
+	.string "These men want something else.\n"
+	.string "Something bigger.$"
+
+JaggedPass_Text_MaxieDisplaced2:
+	.string "MAXIE: ARCHIE is probably standing\n"
+	.string "outside his own HIDEOUT right now,\l"
+	.string "locked out just like me.\p"
+	.string "How funny. Years of fighting, and\n"
+	.string "now we have the same enemy.\p"
+	.string "If you see him, tell him the land and\n"
+	.string "sea can wait. This can't.$"

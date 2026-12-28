@@ -9,6 +9,7 @@ LilycoveCity_OnTransition:
 	setflag FLAG_HIDE_LILYCOVE_CONTEST_HALL_REPORTER
 	call_if_set FLAG_SYS_WEATHER_CTRL, Common_EventScript_SetAbnormalWeather
 	call Common_EventScript_SetupRivalGfxId
+	call LilycoveCity_EventScript_SetArchieVisibility
 	end
 
 LilycoveCity_OnLoad:
@@ -756,3 +757,46 @@ LilycoveCity_Text_HoneymoonVowToSeeRarePokemon:
 	.string "POKéMON as soon as we arrived.\p"
 	.string "I mean, we are totally happy!$"
 
+
+LilycoveCity_EventScript_SetArchieVisibility::
+	setflag FLAG_HIDE_ARCHIE_DISPLACED
+	goto_if_unset FLAG_TEAM_AQUA_ESCAPED_IN_SUBMARINE, LilycoveCity_EventScript_Nop
+	clearflag FLAG_HIDE_ARCHIE_DISPLACED
+LilycoveCity_EventScript_Nop::
+	return
+
+LilycoveCity_EventScript_ArchieDisplaced::
+	lock
+	faceplayer
+	goto_if_set FLAG_MET_ARCHIE_DISPLACED, LilycoveCity_EventScript_ArchieAgain
+	setflag FLAG_MET_ARCHIE_DISPLACED
+	msgbox LilycoveCity_Text_ArchieDisplaced1, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_EventScript_ArchieAgain::
+	msgbox LilycoveCity_Text_ArchieDisplaced2, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_Text_ArchieDisplaced1:
+	.string "ARCHIE: Ahoy, kid. You're the one who\n"
+	.string "cleaned out my old HIDEOUT, aren't ye?\p"
+	.string "Hmph. Don't look so smug. I'd have\n"
+	.string "done it myself if I could.\p"
+	.string "While I was at sea, strangers in black\n"
+	.string "uniforms walked in and took my base.\l"
+	.string "Even borrowed my submarine!\p"
+	.string "I wanted the sea to grow, so POKéMON\n"
+	.string "could live free of the land's greed.\p"
+	.string "These fellows don't care about the sea\n"
+	.string "or the land. They only want a prize.$"
+
+LilycoveCity_Text_ArchieDisplaced2:
+	.string "ARCHIE: I hear MAXIE's in the same\n"
+	.string "boat, so to speak. Locked out.\p"
+	.string "Ha! After all those years of rivalry…\p"
+	.string "If it comes to it, I'll swallow my\n"
+	.string "pride and sail beside him.\p"
+	.string "Whoever those men are, they've\n"
+	.string "got us both worried.$"
