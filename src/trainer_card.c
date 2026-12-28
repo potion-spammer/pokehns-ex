@@ -19,7 +19,6 @@
 #include "strings.h"
 #include "string_util.h"
 #include "trainer_card.h"
-#include "caps.h"
 #include "gpu_regs.h"
 #include "international_string_util.h"
 #include "pokedex.h"
@@ -58,6 +57,8 @@ struct TrainerCardData
     u8 timeColonBlinkTimer;
     bool8 timeColonInvisible;
     bool8 onBack;
+    u8 hoennPage; // HnS: the front shown is the Hoenn-badge page
+    u8 hoennBadgeCount[8];
     bool8 allowDMACopy;
     bool8 hasPokedex;
     bool8 hasHofResult;
@@ -91,6 +92,7 @@ struct TrainerCardData
     u16 backTilemap[600];
     u16 bgTilemap[600];
     u8 badgeTiles[0x80 * NUM_BADGES];
+    u8 hoennBadgeTiles[0x400];
     u8 stickerTiles[0x200];
     u8 cardTiles[0x2300];
     u16 cardTilemapBuffer[0x1000];
@@ -538,6 +540,17 @@ static void Task_TrainerCard(u8 taskId)
            {
                sData->mainState = STATE_WAIT_LINK_PARTNER;
            }
+#if IS_HNS
+           else if (!gReceivedRemoteLinkPlayers && sData->cardType == CARD_TYPE_HNS)
+           {
+               // A on the back turns to the other front page: Johto <-> Hoenn badges.
+               sData->hoennPage ^= 1;
+               DestroyTrainerCardMonIcons();
+               FlipTrainerCard();
+               sData->mainState = STATE_WAIT_FLIP_TO_FRONT;
+               PlaySE(SE_RG_CARD_FLIP);
+           }
+#endif
            else
            {
                BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, sData->blendColor);
@@ -608,8 +621,7 @@ static bool8 LoadCardGfx(void)
     case 3:
 #if IS_HNS
         DecompressDataWithHeaderWram(sHnsTrainerCardBadgesCombined_Gfx, sData->badgeTiles);
-        if (IsInHoennMap())
-            DecompressDataWithHeaderWram(sHoennTrainerCardBadges_Gfx, sData->badgeTiles);
+        DecompressDataWithHeaderWram(sHoennTrainerCardBadges_Gfx, sData->hoennBadgeTiles);
 #else
         if (sData->cardType != CARD_TYPE_FRLG)
             DecompressDataWithHeaderWram(sHoennTrainerCardBadges_Gfx, sData->badgeTiles);
@@ -923,12 +935,8 @@ static void SetDataFromTrainerCard(void)
             sData->badgeCount[i]++;
     }
 #if IS_HNS
-    // In Hoenn the front row of the card shows the Hoenn badges.
-    if (IsInHoennMap())
-    {
-        for (i = 0; i < NUM_BADGES_FRONT; i++)
-            sData->badgeCount[i] = FlagGet(FLAG_BADGE_HOENN_START + i) ? 1 : 0;
-    }
+    for (i = 0; i < 8; i++)
+        sData->hoennBadgeCount[i] = FlagGet(FLAG_BADGE_HOENN_START + i) ? 1 : 0;
 #endif
 }
 
@@ -1554,6 +1562,9 @@ static u8 SetCardBgsAndPals(void)
     {
     case 0:
         LoadBgTiles(3, sData->badgeTiles, ARRAY_COUNT(sData->badgeTiles), 0);
+#if IS_HNS
+        LoadBgTiles(3, sData->hoennBadgeTiles, sizeof(sData->hoennBadgeTiles), 160);
+#endif
         break;
     case 1:
         LoadBgTiles(0, sData->cardTiles, 0x1800, 0);
@@ -1563,7 +1574,7 @@ static u8 SetCardBgsAndPals(void)
         if (sData->cardType == CARD_TYPE_HNS)
         {
             LoadPalette(sHnsTrainerCardPals[sData->trainerCard.stars], BG_PLTT_ID(0), 3 * PLTT_SIZE_4BPP);
-            LoadPalette(IsInHoennMap() ? sHoennTrainerCardBadges_Pal : sHnsTrainerCardBadges_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
+            LoadPalette(sHnsTrainerCardBadges_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
             LoadPalette(sKantoTrainerCardBadges_Pal, BG_PLTT_ID(6), PLTT_SIZE_4BPP);
             if (sData->trainerCard.gender != MALE)
                 LoadPalette(sHnsTrainerCardFemaleBg_Pal, BG_PLTT_ID(1), PLTT_SIZE_4BPP);
@@ -1651,12 +1662,18 @@ static void DrawStarsAndBadgesOnCard(void)
         x = 4;
         y = IS_FRLG ? 16 : 15;
 #if IS_HNS
+        if (sData->hoennPage)
+            tileNum = 192 + 160; // Hoenn badge tiles
         for (i = 0; i < NUM_BADGES_FRONT; i++, tileNum += 2, x += 3)
 #else
         for (i = 0; i < NUM_BADGES; i++, tileNum += 2, x += 3)
 #endif
         {
+#if IS_HNS
+            if (sData->hoennPage ? sData->hoennBadgeCount[i] : sData->badgeCount[i])
+#else
             if (sData->badgeCount[i])
+#endif
             {
                 FillBgTilemapBufferRect(3, tileNum, x, y, 1, 1, palNum);
                 FillBgTilemapBufferRect(3, tileNum + 1, x + 1, y, 1, 1, palNum);
@@ -1900,6 +1917,10 @@ static bool8 Task_SetCardFlipped(struct Task *task)
     // If on back of card, draw front of card because its being flipped
     if (sData->onBack)
     {
+#if IS_HNS
+        if (sData->cardType == CARD_TYPE_HNS)
+            LoadPalette(sData->hoennPage ? sHoennTrainerCardBadges_Pal : sHnsTrainerCardBadges_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
+#endif
         DrawTrainerCardWindow(WIN_TRAINER_PIC);
         DrawCardScreenBackground(sData->bgTilemap);
         DrawCardFrontOrBack(sData->frontTilemap);
