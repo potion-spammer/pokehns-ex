@@ -543,6 +543,7 @@ SlateportCity_Harbor_Text_ThisWillHelpResearch:
 SlateportCity_Harbor_EventScript_JohtoSailor::
 	lock
 	faceplayer
+	goto_if_unset FLAG_VISITED_LILYCOVE_CITY, SlateportCity_Harbor_EventScript_JohtoSailor_Closed
 	msgbox SlateportCity_Harbor_Text_JohtoSailor_AskSail, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, FALSE, SlateportCity_Harbor_EventScript_JohtoSailor_Declined
 	msgbox SlateportCity_Harbor_Text_JohtoSailor_AllAboard, MSGBOX_DEFAULT
@@ -553,6 +554,17 @@ SlateportCity_Harbor_EventScript_JohtoSailor::
 	waitstate
 	release
 	end
+
+SlateportCity_Harbor_EventScript_JohtoSailor_Closed::
+	msgbox SlateportCity_Harbor_Text_JohtoSailor_Closed, MSGBOX_DEFAULT
+	release
+	end
+
+SlateportCity_Harbor_Text_JohtoSailor_Closed:
+	.string "The crossing home isn't open yet.\p"
+	.string "Come back once you've seen LILYCOVE\n"
+	.string "CITY. The captain wants the north\l"
+	.string "coast checked first.$"
 
 SlateportCity_Harbor_EventScript_JohtoSailor_Declined::
 	msgbox SlateportCity_Harbor_Text_JohtoSailor_Declined, MSGBOX_DEFAULT

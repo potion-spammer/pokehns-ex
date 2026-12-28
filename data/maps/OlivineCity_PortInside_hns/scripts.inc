@@ -319,6 +319,7 @@ OlivinePort_Text_SailorBeforeHOF:
 OlivinePort_EventScript_HoennSailor::
 	lock
 	faceplayer
+	goto_if_unset FLAG_VISITED_LILYCOVE_CITY, OlivinePort_EventScript_HoennSailor_Closed
 	goto_if_unset FLAG_AMPHAROS_HEALED, OlivinePort_EventScript_HoennSailor_LighthouseDark
 	msgbox OlivinePort_Text_HoennSailor_AskSail, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, FALSE, OlivinePort_EventScript_HoennSailor_Declined
@@ -331,6 +332,16 @@ OlivinePort_EventScript_HoennSailor::
 	waitstate
 	release
 	end
+
+OlivinePort_EventScript_HoennSailor_Closed::
+	msgbox OlivinePort_Text_HoennSailor_Closed, MSGBOX_DEFAULT
+	release
+	end
+
+OlivinePort_Text_HoennSailor_Closed:
+	.string "The ferry out of here isn't running.\p"
+	.string "The open sea past the LIGHTHOUSE is\n"
+	.string "closed to passenger ships for now.$"
 
 OlivinePort_EventScript_HoennSailor_LighthouseDark::
 	msgbox OlivinePort_Text_HoennSailor_LighthouseDark, MSGBOX_DEFAULT

@@ -1814,7 +1814,28 @@ static void RegionMap_InitializeStateBasedOnSSTidalLocation(void)
     sRegionMap->cursorPosY = GetActiveRegionMapEntries()[sRegionMap->mapSecId].y + y + MAPCURSOR_Y_MIN;
 }
 
+#if IS_HNS
+static u8 GetMapsecTypeBase(mapsec_u16_t mapSecId);
+
+// While the player is in Kanto, Johto stays out of Fly reach until the Magnet Train is repaired
+// (the machine part is back at the Power Plant); after that they can fly home whenever they like.
 static u8 GetMapsecType(mapsec_u16_t mapSecId)
+{
+    u8 type = GetMapsecTypeBase(mapSecId);
+    u32 hereSec = gMapHeader.regionMapSectionId;
+
+    if (type == MAPSECTYPE_CITY_CANFLY
+     && mapSecId >= JOHTO_MAPSEC_START && mapSecId <= JOHTO_MAPSEC_END
+     && hereSec >= KANTO_MAPSEC_START && hereSec <= KANTO_MAPSEC_END
+     && !FlagGet(FLAG_RETURNED_MACHINE_PART))
+        return MAPSECTYPE_CITY_CANTFLY;
+    return type;
+}
+
+static u8 GetMapsecTypeBase(mapsec_u16_t mapSecId)
+#else
+static u8 GetMapsecType(mapsec_u16_t mapSecId)
+#endif
 {
     switch (mapSecId)
     {
@@ -3141,10 +3162,10 @@ static s8 sFlyPickerChoice;
 
 static void CB2_FlyRegionPicker(void);
 
-// Hoenn is selectable once the player has set foot in one of its harbor cities.
+// Flying between Hoenn and Johto/Kanto opens once the player has reached Lilycove City.
 static bool8 IsHoennFlyUnlocked(void)
 {
-    return FlagGet(FLAG_VISITED_SLATEPORT_CITY) || FlagGet(FLAG_VISITED_LILYCOVE_CITY);
+    return FlagGet(FLAG_VISITED_LILYCOVE_CITY);
 }
 
 // TRUE if the player is currently somewhere on the Hoenn map.
@@ -3163,7 +3184,8 @@ void CB2_OpenFlyRegionPicker(void)
         sFlyHoennSelected = FALSE;
         if (!IsHoennFlyUnlocked())
         {
-            // Nothing to choose between yet: open the Johto/Kanto Fly map as before.
+            // Nothing to choose between yet: open the map of the region the player is in.
+            sFlyHoennSelected = IsPlayerInHoenn();
             SetMainCallback2(CB2_OpenFlyMap);
             return;
         }

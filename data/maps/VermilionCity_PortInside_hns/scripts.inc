@@ -216,6 +216,7 @@ VermilionPort_Text_NoTicket:
 VermilionPort_EventScript_HoennSailor::
 	lock
 	faceplayer
+	goto_if_unset FLAG_VISITED_LILYCOVE_CITY, VermilionPort_EventScript_HoennSailor_Closed
 	goto_if_unset FLAG_AMPHAROS_HEALED, VermilionPort_EventScript_HoennSailor_Dark
 	msgbox VermilionPort_Text_HoennSailor_AskSail, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, FALSE, VermilionPort_EventScript_HoennSailor_Declined
@@ -228,6 +229,16 @@ VermilionPort_EventScript_HoennSailor::
 	waitstate
 	release
 	end
+
+VermilionPort_EventScript_HoennSailor_Closed::
+	msgbox VermilionPort_Text_HoennSailor_Closed, MSGBOX_DEFAULT
+	release
+	end
+
+VermilionPort_Text_HoennSailor_Closed:
+	.string "The northern ferry isn't running.\p"
+	.string "Nobody is sailing past the horizon\n"
+	.string "these days.$"
 
 VermilionPort_EventScript_HoennSailor_Dark::
 	msgbox VermilionPort_Text_HoennSailor_Dark, MSGBOX_DEFAULT
