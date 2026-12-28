@@ -26,8 +26,22 @@ CeruleanCity_EventScript_Boy::
 	end
 
 CeruleanCity_EventScript_Guard::
+	goto_if_set FLAG_VISITED_LITTLEROOT_TOWN, CeruleanCity_EventScript_GuardHoenn
+	msgbox CeruleanCity_Text_CaveClosedKanto, MSGBOX_NPC
+	end
+
+CeruleanCity_EventScript_GuardHoenn::
 	msgbox CeruleanCity_Text_ThisIsCeruleanCave, MSGBOX_NPC
 	end
+
+CeruleanCity_Text_CaveClosedKanto::
+    .string "This is CERULEAN CAVE.\p"
+    .string "Horribly strong POKéMON live inside\n"
+    .string "there. Lately, even stronger.\p"
+    .string "The POKéMON LEAGUE has sealed it off.\n"
+    .string "Nobody gets in, no exceptions.\p"
+    .string "Something in there has gone quiet,\n"
+    .string "and that worries everyone more.$"
 
 CeruleanCity_Text_ThisIsCeruleanCave::
     .string "This is CERULEAN CAVE.\p"
@@ -35,8 +49,8 @@ CeruleanCity_Text_ThisIsCeruleanCave::
     .string "there. Lately, even stronger.\p"
     .string "People say a powerful presence there\n"
     .string "has been called away by someone.\p"
-    .string "Nobody goes in until the trouble in\n"
-    .string "HOENN is settled.$"
+    .string "Nobody goes in until the trouble that\n"
+    .string "started in HOENN is settled.$"
 
 CeruleanCity_Text_CooltrainerM1:
 	.string "KANTO's POWER PLANT?\p"
