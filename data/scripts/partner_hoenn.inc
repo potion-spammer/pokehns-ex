@@ -218,7 +218,7 @@ PartnerMulti_MayWater_\@:
 @ ---- MOSSDEEP SPACE CENTER 1F: ARCHIE and MAXIE call a truce (the redemption beat) ----
 PartnerHoenn_EventScript_CheckTruce::
 	goto_if_unset FLAG_DEFEATED_MAGMA_SPACE_CENTER, PartnerHoenn_EventScript_Nop
-	goto_if_unset FLAG_BADGE23_GET, PartnerHoenn_EventScript_Nop
+	goto_if_lt VAR_SKY_PILLAR_STATE, 2, PartnerHoenn_EventScript_Nop
 	goto_if_set FLAG_HOENN_TRUCE_DONE, PartnerHoenn_EventScript_Nop
 	setvar VAR_TEMP_1, 1
 	return
