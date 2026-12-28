@@ -342,23 +342,26 @@ PetalburgWoods_Text_YouHaveToHelpMe:
 PetalburgWoods_Text_NoOneCrossesTeamAqua:
 	.string "Hunh? What do you think you're doing?\n"
 	.string "What, you're going to protect him?\p"
-	.string "TEAM AQUA is back, kid! After what\n"
-	.string "{PARTNER} did to us, the boss swore\l"
-	.string "we'd never lie low again.\p"
-	.string "No one who crosses TEAM AQUA gets any\n"
-	.string "mercy! Come on and battle me!$"
+	.string "Don't think TEAM AQUA has gone soft!\n"
+	.string "No one who crosses us gets any mercy,\l"
+	.string "not even a kid!\p"
+	.string "Come on and battle me!$"
 
 PetalburgWoods_Text_YoureKiddingMe:
 	.string "You're kidding me! You're tough!$"
 
 PetalburgWoods_Text_YouveGotSomeNerve:
-	.string "Grrr… You battle just like {PARTNER}.\n"
-	.string "I hate that!\p"
-	.string "But I'm out of POKéMON…\p"
+	.string "Grrr… You've got some nerve\n"
+	.string "meddling with TEAM AQUA!\p"
+	.string "I wish I could say come on and battle\n"
+	.string "me again, but I'm out of POKéMON…\p"
+	.string "…Look. Something's brewing since that\n"
+	.string "last time that kid kicked our butts.\p"
+	.string "Problem is, we're not the ones\n"
+	.string "starting it.\p"
 	.string "And, hey, we of TEAM AQUA are also\n"
 	.string "after something in RUSTBORO.\p"
-	.string "The boss wants it back. I'll let you\n"
-	.string "go today!$"
+	.string "I'll let you go today!$"
 
 PetalburgWoods_Text_ThatWasAwfullyClose:
 	.string "Whew…\n"

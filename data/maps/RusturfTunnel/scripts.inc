@@ -431,11 +431,8 @@ RusturfTunnel_Text_GruntIntro:
 	.string "be worthless!\p"
 	.string "And to think I made a getaway…\n"
 	.string "In this tunnel to nowhere!\p"
-	.string "Hey! You! You've got the look of\n"
-	.string "{PARTNER}'s crowd, the ones who sank\l"
-	.string "TEAM AQUA!\p"
-	.string "Well, we're back, kid! And I'm taking\n"
-	.string "it out on you!$"
+	.string "Hey! You! So you want to battle me?\p"
+	.string "TEAM AQUA still has teeth, kid!$"
 
 RusturfTunnel_Text_GruntDefeat:
 	.string "Urrrggh! My career in crime comes to\n"
