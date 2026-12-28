@@ -4,12 +4,17 @@
 #include "fldeff.h"
 #include "fldeff_misc.h"
 #include "party_menu.h"
+#include "caps.h"
 #include "constants/field_move.h"
 #include "constants/moves.h"
 #include "constants/party_menu.h"
 
 static bool32 IsFieldMoveUnlocked_Cut(void)
 {
+    // Hoenn maps use the Hoenn badges, in Emerald's original order.
+    if (IS_HNS && IsInHoennMap())
+        return FlagGet(FLAG_BADGE17_GET);
+
     if (IS_HNS)
         return FlagGet(FLAG_BADGE02_GET);
     if (IS_FRLG)
@@ -20,6 +25,10 @@ static bool32 IsFieldMoveUnlocked_Cut(void)
 
 static bool32 IsFieldMoveUnlocked_Flash(void)
 {
+    // Hoenn maps use the Hoenn badges, in Emerald's original order.
+    if (IS_HNS && IsInHoennMap())
+        return FlagGet(FLAG_BADGE18_GET);
+
     if (IS_HNS)
         return FlagGet(FLAG_BADGE01_GET);
     if (IS_FRLG)
@@ -30,6 +39,10 @@ static bool32 IsFieldMoveUnlocked_Flash(void)
 
 static bool32 IsFieldMoveUnlocked_RockSmash(void)
 {
+    // Hoenn maps use the Hoenn badges, in Emerald's original order.
+    if (IS_HNS && IsInHoennMap())
+        return FlagGet(FLAG_BADGE19_GET);
+
     if (IS_HNS)
         return FlagGet(FLAG_BADGE01_GET);
     if (IS_FRLG)
@@ -40,6 +53,10 @@ static bool32 IsFieldMoveUnlocked_RockSmash(void)
 
 static bool32 IsFieldMoveUnlocked_Strength(void)
 {
+    // Hoenn maps use the Hoenn badges, in Emerald's original order.
+    if (IS_HNS && IsInHoennMap())
+        return FlagGet(FLAG_BADGE20_GET);
+
     if (IS_HNS)
         return FlagGet(FLAG_BADGE03_GET);
 
@@ -48,6 +65,10 @@ static bool32 IsFieldMoveUnlocked_Strength(void)
 
 static bool32 IsFieldMoveUnlocked_Surf(void)
 {
+    // Hoenn maps use the Hoenn badges, in Emerald's original order.
+    if (IS_HNS && IsInHoennMap())
+        return FlagGet(FLAG_BADGE21_GET);
+
     if (IS_HNS)
         return FlagGet(FLAG_BADGE04_GET);
 
@@ -66,6 +87,10 @@ static bool32 IsFieldMoveUnlocked_Fly(void)
 
 static bool32 IsFieldMoveUnlocked_Dive(void)
 {
+    // Hoenn maps use the Hoenn badges, in Emerald's original order.
+    if (IS_HNS && IsInHoennMap())
+        return FlagGet(FLAG_BADGE23_GET);
+
     if (IS_HNS)
         return FlagGet(FLAG_BADGE07_GET);
 
@@ -74,6 +99,10 @@ static bool32 IsFieldMoveUnlocked_Dive(void)
 
 static bool32 IsFieldMoveUnlocked_Waterfall(void)
 {
+    // Hoenn maps use the Hoenn badges, in Emerald's original order.
+    if (IS_HNS && IsInHoennMap())
+        return FlagGet(FLAG_BADGE24_GET);
+
     if (IS_HNS)
         return FlagGet(FLAG_BADGE08_GET);
     if (IS_FRLG)
