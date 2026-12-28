@@ -11,7 +11,16 @@ LavaridgeTown_OnTransition:
 	call Common_EventScript_SetupRivalOnBikeGfxId
 	call_if_eq VAR_LAVARIDGE_TOWN_STATE, 1, LavaridgeTown_EventScript_CheckSetRivalPos
 	call_if_eq VAR_LAVARIDGE_TOWN_STATE, 1, LavaridgeTown_EventScript_HideMapNamePopup
+	call LavaridgeTown_EventScript_CheckPartnerCall
 	end
+
+LavaridgeTown_EventScript_CheckPartnerCall::
+	goto_if_unset FLAG_DEFEATED_EVIL_TEAM_MT_CHIMNEY, PartnerHoenn_EventScript_Nop
+	goto_if_unset FLAG_PARTNER_MET, PartnerHoenn_EventScript_Nop
+	goto_if_set FLAG_PARTNER_ROCKET_CALL_DONE, PartnerHoenn_EventScript_Nop
+	goto_if_eq VAR_LAVARIDGE_TOWN_STATE, 1, PartnerHoenn_EventScript_Nop
+	setvar VAR_TEMP_1, 1
+	return
 
 LavaridgeTown_EventScript_ClearLavaridgeWhiteOut::
 	clearflag FLAG_WHITEOUT_TO_LAVARIDGE
@@ -39,6 +48,7 @@ LavaridgeTown_EventScript_HideMapNamePopup::
 
 LavaridgeTown_OnFrame:
 	map_script_2 VAR_LAVARIDGE_TOWN_STATE, 1, LavaridgeTown_EventScript_RivalGiveGoGoggles
+	map_script_2 VAR_TEMP_1, 1, PartnerHoenn_EventScript_RocketCall
 	.2byte 0
 
 LavaridgeTown_EventScript_RivalGiveGoGoggles::

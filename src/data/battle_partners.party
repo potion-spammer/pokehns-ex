@@ -183,6 +183,204 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunderbolt
 - Hypnosis
 
+=== PARTNER_MAY_FIRE_HNS ===
+Name: MAY
+Class: Champion Hns
+Pic: May
+Gender: Female
+Music: Hg Champion
+Back Pic: May
+AI: Basic Trainer
+
+Blaziken
+Level: 40
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Close Combat
+- Rock Slide
+- Protect
+
+Gardevoir
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Moonblast
+- Shadow Ball
+- Calm Mind
+
+Altaria
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Pulse
+- Hurricane
+- Roost
+- Moonblast
+
+=== PARTNER_MAY_WATER_HNS ===
+Name: MAY
+Class: Champion Hns
+Pic: May
+Gender: Female
+Music: Hg Champion
+Back Pic: May
+AI: Basic Trainer
+
+Swampert
+Level: 40
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Earthquake
+- Ice Punch
+- Protect
+
+Gardevoir
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Moonblast
+- Shadow Ball
+- Calm Mind
+
+Altaria
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Pulse
+- Hurricane
+- Roost
+- Moonblast
+
+=== PARTNER_MAY_GRASS_HNS ===
+Name: MAY
+Class: Champion Hns
+Pic: May
+Gender: Female
+Music: Hg Champion
+Back Pic: May
+AI: Basic Trainer
+
+Sceptile
+Level: 40
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Blade
+- Dragon Claw
+- Earthquake
+- Protect
+
+Gardevoir
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Moonblast
+- Shadow Ball
+- Calm Mind
+
+Altaria
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Pulse
+- Hurricane
+- Roost
+- Moonblast
+
+=== PARTNER_BRENDAN_FIRE_HNS ===
+Name: BRENDAN
+Class: Champion Hns
+Pic: Brendan
+Gender: Male
+Music: Hg Champion
+Back Pic: Brendan
+AI: Basic Trainer
+
+Blaziken
+Level: 40
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flare Blitz
+- Close Combat
+- Rock Slide
+- Protect
+
+Gardevoir
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Moonblast
+- Shadow Ball
+- Calm Mind
+
+Altaria
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Pulse
+- Hurricane
+- Roost
+- Moonblast
+
+=== PARTNER_BRENDAN_WATER_HNS ===
+Name: BRENDAN
+Class: Champion Hns
+Pic: Brendan
+Gender: Male
+Music: Hg Champion
+Back Pic: Brendan
+AI: Basic Trainer
+
+Swampert
+Level: 40
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Earthquake
+- Ice Punch
+- Protect
+
+Gardevoir
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Moonblast
+- Shadow Ball
+- Calm Mind
+
+Altaria
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Pulse
+- Hurricane
+- Roost
+- Moonblast
+
+=== PARTNER_BRENDAN_GRASS_HNS ===
+Name: BRENDAN
+Class: Champion Hns
+Pic: Brendan
+Gender: Male
+Music: Hg Champion
+Back Pic: Brendan
+AI: Basic Trainer
+
+Sceptile
+Level: 40
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Leaf Blade
+- Dragon Claw
+- Earthquake
+- Protect
+
+Gardevoir
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Moonblast
+- Shadow Ball
+- Calm Mind
+
+Altaria
+Level: 38
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Dragon Pulse
+- Hurricane
+- Roost
+- Moonblast
+
 === PARTNER_DUMMY ===
 Name:
 Class: Pkmn Trainer 1
