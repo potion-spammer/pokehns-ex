@@ -4,6 +4,12 @@ CeruleanCity_hns_MapScripts::
 
 CeruleanCity_EventScript_CityEnter::
 	setflag FLAG_VISITED_CERULEAN_CITY
+	clearflag FLAG_HIDE_CERULEANCAVE_GUARD
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, CeruleanCity_EventScript_HideCaveGuard
+	end
+
+CeruleanCity_EventScript_HideCaveGuard::
+	setflag FLAG_HIDE_CERULEANCAVE_GUARD
 	end
 
 CeruleanCity_EventScript_CooltrainerM1::
@@ -26,14 +32,11 @@ CeruleanCity_EventScript_Guard::
 CeruleanCity_Text_ThisIsCeruleanCave::
     .string "This is CERULEAN CAVE.\p"
     .string "Horribly strong POKéMON live inside\n"
-    .string "there.\p"
-    .string "It takes a very special TRAINER to\n"
-    .string "be allowed inside there.\p"
-    .string "You'd have to be strong enough to\n"
-    .string "become the KANTO POKéMON LEAGUE\l"
-    .string "CHAMPION for starters.\p"
-    .string "And, you would have to have\n"
-    .string "made a great achievement.$"
+    .string "there. Lately, even stronger.\p"
+    .string "People say a powerful presence there\n"
+    .string "has been called away by someone.\p"
+    .string "Nobody goes in until the trouble in\n"
+    .string "HOENN is settled.$"
 
 CeruleanCity_Text_CooltrainerM1:
 	.string "KANTO's POWER PLANT?\p"

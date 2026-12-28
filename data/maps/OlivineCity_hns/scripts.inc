@@ -383,7 +383,6 @@ OlivineCity_EventScript_EonTicketWoman::
 
 OlivineCity_EventScript_EonTicketWomanChamp::
 	msgbox OlivineCity_Text_EonTicketWoman2, MSGBOX_DEFAULT
-	giveitem ITEM_AURORA_TICKET
 	closemessage
 	release
 	end
@@ -409,7 +408,7 @@ OlivineCity_Text_EonTicketWoman2:
 	.string "Oh my goodness! The champion!\p"
 	.string "I heard about you on MARY's\n"
 	.string "radio show!\p"
-	.string "Here, take this!$"
+	.string "I'm so proud of you!$"
 
 OlivineCity_Text_EonTicketWoman3:
 	.string "I can't believe I met the\n"

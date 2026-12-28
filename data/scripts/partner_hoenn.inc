@@ -365,14 +365,59 @@ PartnerHoenn_EventScript_FinalWon::
 	setflag FLAG_GIOVANNI_FINAL_DONE
 	msgbox PartnerHoenn_Text_FinalWon, MSGBOX_DEFAULT
 	closemessage
+	clearflag FLAG_HIDE_SILVER_SPACE_CENTER
+	addobject LOCALID_SPACE_CENTER_SILVER
+	delay 20
+	applymovement LOCALID_SPACE_CENTER_SILVER, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox PartnerHoenn_Text_SilverArrives, MSGBOX_DEFAULT
+	closemessage
+	msgbox PartnerHoenn_Text_GiovanniReleases, MSGBOX_DEFAULT
+	closemessage
+	playfanfare MUS_OBTAIN_ITEM
+	giveitem ITEM_AURORA_TICKET
+	msgbox PartnerHoenn_Text_GiovanniTicket, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_HIDE_CERULEANCAVE_GUARD
 	fadescreen FADE_TO_BLACK
 	setflag FLAG_HIDE_SPACE_CENTER_GIOVANNI
 	removeobject LOCALID_SPACE_CENTER_GIOVANNI
 	removeobject LOCALID_SPACE_CENTER_PARTNER_FINAL
 	setflag FLAG_HIDE_PARTNER_SPACE_CENTER
+	removeobject LOCALID_SPACE_CENTER_SILVER
+	setflag FLAG_HIDE_SILVER_SPACE_CENTER
 	fadescreen FADE_FROM_BLACK
 	releaseall
 	end
+
+PartnerHoenn_Text_SilverArrives:
+	.string "???: Father.\p"
+	.string "SILVER: It's over. Please.\n"
+	.string "No more.\p"
+	.string "{PARTNER}: SILVER…\p"
+	.string "GIOVANNI: …SILVER. You came all this\n"
+	.string "way. After everything I did.\p"
+	.string "SILVER: I came because I finally\n"
+	.string "learned something. You can too.$"
+
+PartnerHoenn_Text_GiovanniReleases:
+	.string "GIOVANNI: …Perhaps I can.\p"
+	.string "MEWTWO. DEOXYS. You are no longer\n"
+	.string "mine to command. Go.\p"
+	.string "MEWTWO will return to its cave in\n"
+	.string "CERULEAN. DEOXYS will fly back to\l"
+	.string "BIRTH ISLAND.\p"
+	.string "And the titans will return to their\n"
+	.string "own places, with their orbs.\p"
+	.string "Take this, {PLAYER}. It's the ticket\n"
+	.string "to BIRTH ISLAND. I won't need it.$"
+
+PartnerHoenn_Text_GiovanniTicket:
+	.string "GIOVANNI: Use it well.\p"
+	.string "SILVER: Come on, Father. We have a lot\n"
+	.string "to answer for.\p"
+	.string "{PARTNER}: {PLAYER}… Let's go home.\n"
+	.string "I think the sea and the land can rest.$"
 
 PartnerHoenn_Text_FinalIntro:
 	.string "GIOVANNI: You came. And with the\n"
