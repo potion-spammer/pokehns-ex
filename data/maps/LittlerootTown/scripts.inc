@@ -910,11 +910,14 @@ LittlerootTown_Text_OurNewHomeLetsGoInside:
 	.string "I got here ahead of the truck with\n"
 	.string "the keys, and… well, look at it!\p"
 	.string "This is our place.\n"
-	.string "Ours. It still feels unreal.\p"
-	.string "It's quiet here, but it feels like\n"
-	.string "somewhere we can really live.\p"
+	.string "Ours. After the wedding and all the\l"
+	.string "packing, it still feels unreal.\p"
+	.string "Six years ago we were two teenagers\n"
+	.string "chasing badges across the map.\p"
+	.string "Now we're coming home to the same\n"
+	.string "front door. Where did the time go?\p"
 	.string "Come on, {PLAYER}.\n"
-	.string "Let's go inside.$"
+	.string "Let's go inside. Our house is waiting.$"
 
 LittlerootTown_Text_WaitPlayer:
 	.string "{PARTNER}: Wait, {PLAYER}!$"
