@@ -274,9 +274,11 @@ PartnerHoenn_Text_TruceB:
 	.string "MAXIE: Neither will I.\p"
 	.string "ARCHIE: Then it's a truce. For now.\n"
 	.string "MAXIE: For now.\p"
-	.string "MAXIE: Take the RED ORB. It belongs\n"
-	.string "with someone who'll use it well.\p"
-	.string "ARCHIE: And the BLUE ORB. Don't make\n"
+	.string "MAXIE: Take the BLUE ORB. My people\n"
+	.string "recovered it from the volcano after\l"
+	.string "they fled. It belongs with someone\l"
+	.string "who'll use it well.\p"
+	.string "ARCHIE: And the RED ORB. Don't make\n"
 	.string "us regret it.$"
 
 PartnerHoenn_Text_TruceC:

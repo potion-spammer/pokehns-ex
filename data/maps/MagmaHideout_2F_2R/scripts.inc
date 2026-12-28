@@ -49,7 +49,7 @@ MagmaHideout_2F_2R_Text_Grunt7Defeat:
 	.string "Huh? How did you find us?"
 
 MagmaHideout_2F_2R_Text_Grunt7PostBattle:
-	.string "The BOSS wants the RED ORB. We're\n"
+	.string "The BOSS wants the BLUE ORB. We're\n"
 	.string "not sure where MAXIE hid it."
 
 MagmaHideout_2F_2R_Text_Grunt8Intro:

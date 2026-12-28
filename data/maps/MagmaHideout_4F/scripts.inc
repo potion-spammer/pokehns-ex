@@ -173,14 +173,14 @@ MagmaHideout_4F_Text_MaxieAwakenGroudon:
 	.string "PROTON: GROUDON…\p"
 	.string "The MAGMA fools kept you asleep,\n"
 	.string "afraid of your power.\p"
-	.string "They hid the RED ORB. We found it.\p"
+	.string "They hid the BLUE ORB. We found it.\p"
 	.string "Wake! Show me the full extent of\n"
 	.string "your power!"
 
 MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
 	.string "PROTON: GROUDON!\n"
 	.string "Where are you going?\p"
-	.string "The RED ORB should have bound you!\p"
+	.string "The BLUE ORB should have bound you!\p"
 	.string "GROUDON!\n"
 	.string "Where have you gone…"
 

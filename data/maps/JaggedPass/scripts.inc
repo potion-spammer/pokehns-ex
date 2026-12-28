@@ -296,7 +296,7 @@ JaggedPass_Text_MaxieDisplaced1:
 	.string "I left TEAM MAGMA's base to chase the\n"
 	.string "meteorite. Men in black uniforms\l"
 	.string "moved in the moment I turned my back.\p"
-	.string "They took the RED ORB's hiding place.\n"
+	.string "They took the BLUE ORB's hiding place.\n"
 	.string "They woke GROUDON. And then it was\l"
 	.string "gone. Gone!\p"
 	.string "I only wanted more land. More room for\n"

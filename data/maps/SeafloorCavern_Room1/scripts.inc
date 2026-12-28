@@ -30,7 +30,7 @@ SeafloorCavern_Room1_Text_Grunt2Defeat:
 	.string "Losing makes me sore!$"
 
 SeafloorCavern_Room1_Text_Grunt2PostBattle:
-	.string "That submarine we jacked, man,\n"
-	.string "it's brutal as a ride.\l"
-	.string "It's way too tight in there!$"
+	.string "That submarine we got back from those\n"
+	.string "black-suited thieves, man, it's brutal\l"
+	.string "as a ride. It's way too tight in there!$"
 
