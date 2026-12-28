@@ -152,8 +152,22 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "0x0",
+      "script": "PartnerHoenn_EventScript_GiovanniFinal",
       "flag": "FLAG_HIDE_SPACE_CENTER_GIOVANNI"
+    },
+    {
+      "local_id": "LOCALID_SPACE_CENTER_PARTNER_FINAL",
+      "graphics_id": "OBJ_EVENT_GFX_VAR_C",
+      "x": 3,
+      "y": 5,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "0x0",
+      "flag": "FLAG_HIDE_PARTNER_SPACE_CENTER"
     }
   ],
   "warp_events": [

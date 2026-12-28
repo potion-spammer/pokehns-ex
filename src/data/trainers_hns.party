@@ -16002,3 +16002,143 @@ Tera Type: Fighting
 - Bulk Up  
 - Throat Chop
 
+=== TRAINER_GIOVANNI_FINAL_1 ===
+Name: GIOVANNI
+Class: Rocket Admin Hns
+Pic: Giovanni Hns
+Gender: Male
+Music: Rocket
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Dark Red
+Items: Full Restore / Full Restore
+
+Persian
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Slash
+- Night Slash
+- Thunderbolt
+
+Kangaskhan @ Kangaskhanite
+Level: 60
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Double-Edge
+- Earthquake
+- Sucker Punch
+- Power-Up Punch
+
+Mewtwo
+Level: 62
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psystrike
+- Aura Sphere
+- Shadow Ball
+- Recover
+
+=== TRAINER_ARCHER_FINAL ===
+Name: ARCHER
+Class: Rocket Admin Hns
+Pic: Archer Hns
+Gender: Male
+Music: Rocket
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Dark Red
+Items: Full Restore / Full Restore
+
+Houndoom
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Dark Pulse
+- Sludge Bomb
+- Will-O-Wisp
+
+Crobat
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Cross Poison
+- Brave Bird
+- Taunt
+- Roost
+
+Weezing
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Sludge Bomb
+- Fire Blast
+- Will-O-Wisp
+- Pain Split
+
+=== TRAINER_GIOVANNI_FINAL_2 ===
+Name: GIOVANNI
+Class: Rocket Admin Hns
+Pic: Giovanni Hns
+Gender: Male
+Music: Rocket
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Dark Red
+Items: Full Restore / Full Restore
+
+Groudon @ Red Orb
+Level: 62
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Precipice Blades
+- Fire Punch
+- Rock Slide
+- Swords Dance
+
+Kyogre @ Blue Orb
+Level: 62
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Origin Pulse
+- Ice Beam
+- Thunder
+- Calm Mind
+
+Deoxys
+Level: 62
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psycho Boost
+- Superpower
+- Shadow Ball
+- Recover
+
+=== TRAINER_ARIANA_FINAL ===
+Name: ARIANA
+Class: Rocket Admin Hns
+Pic: Ariana Hns
+Gender: Female
+Music: Rocket
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Dark Red
+Items: Full Restore / Full Restore
+
+Arbok
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Gunk Shot
+- Earthquake
+- Glare
+- Sucker Punch
+
+Vileplume
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Sludge Bomb
+- Moonlight
+- Sleep Powder
+
+Murkrow
+Level: 58
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Brave Bird
+- Dark Pulse
+- Haze
+- Sucker Punch
+

@@ -187,3 +187,234 @@ PartnerHoenn_Text_PartnerReply:
 	.string "{PARTNER}: …What's coming?\p"
 	.string "{PLAYER}, we'll talk later. I need to\n"
 	.string "check on something. Stay safe!$"
+
+@ ---- Picks the partner entry that matches the player's gender and Johto starter, then fights a tag battle ----
+	.macro partner_multi t1:req, l1:req, t2:req, l2:req, after:req
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, PartnerMulti_May_\@
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, PartnerMulti_BrendanFire_\@
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, PartnerMulti_BrendanWater_\@
+	multi_2_vs_2 \t1, \l1, \t2, \l2, PARTNER_BRENDAN_GRASS_HNS
+	goto \after
+PartnerMulti_BrendanFire_\@:
+	multi_2_vs_2 \t1, \l1, \t2, \l2, PARTNER_BRENDAN_FIRE_HNS
+	goto \after
+PartnerMulti_BrendanWater_\@:
+	multi_2_vs_2 \t1, \l1, \t2, \l2, PARTNER_BRENDAN_WATER_HNS
+	goto \after
+PartnerMulti_May_\@:
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, PartnerMulti_MayFire_\@
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, PartnerMulti_MayWater_\@
+	multi_2_vs_2 \t1, \l1, \t2, \l2, PARTNER_MAY_GRASS_HNS
+	goto \after
+PartnerMulti_MayFire_\@:
+	multi_2_vs_2 \t1, \l1, \t2, \l2, PARTNER_MAY_FIRE_HNS
+	goto \after
+PartnerMulti_MayWater_\@:
+	multi_2_vs_2 \t1, \l1, \t2, \l2, PARTNER_MAY_WATER_HNS
+	goto \after
+	.endm
+
+@ ---- MOSSDEEP SPACE CENTER 1F: ARCHIE and MAXIE call a truce (the redemption beat) ----
+PartnerHoenn_EventScript_CheckTruce::
+	goto_if_unset FLAG_DEFEATED_MAGMA_SPACE_CENTER, PartnerHoenn_EventScript_Nop
+	goto_if_unset FLAG_BADGE23_GET, PartnerHoenn_EventScript_Nop
+	goto_if_set FLAG_HOENN_TRUCE_DONE, PartnerHoenn_EventScript_Nop
+	setvar VAR_TEMP_1, 1
+	return
+
+PartnerHoenn_EventScript_TruceScene::
+	lockall
+	call PartnerJohto_SetGfx
+	clearflag FLAG_HIDE_TRUCE_PEOPLE
+	addobject LOCALID_SPACE_CENTER_1F_TRUCE_ARCHIE
+	addobject LOCALID_SPACE_CENTER_1F_TRUCE_MAXIE
+	addobject LOCALID_SPACE_CENTER_1F_TRUCE_PARTNER
+	delay 20
+	msgbox PartnerHoenn_Text_TruceA, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SPACE_CENTER_1F_TRUCE_ARCHIE, Common_Movement_FaceRight
+	applymovement LOCALID_SPACE_CENTER_1F_TRUCE_MAXIE, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox PartnerHoenn_Text_TruceB, MSGBOX_DEFAULT
+	closemessage
+	playfanfare MUS_OBTAIN_ITEM
+	giveitem ITEM_BLUE_ORB
+	giveitem ITEM_RED_ORB
+	msgbox PartnerHoenn_Text_TruceC, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_SPACE_CENTER_1F_TRUCE_ARCHIE
+	removeobject LOCALID_SPACE_CENTER_1F_TRUCE_MAXIE
+	removeobject LOCALID_SPACE_CENTER_1F_TRUCE_PARTNER
+	setflag FLAG_HIDE_TRUCE_PEOPLE
+	setflag FLAG_HOENN_TRUCE_DONE
+	setvar VAR_TEMP_1, 2
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
+
+PartnerHoenn_Text_TruceA:
+	.string "{PARTNER}: {PLAYER}! Over here.\p"
+	.string "I found two people who need to say\n"
+	.string "something. To each other, and to you.\p"
+	.string "ARCHIE: Don't look at me like that.\n"
+	.string "I'm only here because I have to be.\p"
+	.string "MAXIE: …The feeling is mutual.$"
+
+PartnerHoenn_Text_TruceB:
+	.string "ARCHIE: MAXIE. Years of fighting.\n"
+	.string "The sea against the land.\p"
+	.string "And a stranger in black walks in and\n"
+	.string "takes both our homes at once.\p"
+	.string "MAXIE: GIOVANNI wants GROUDON and\n"
+	.string "KYOGRE. Not to share the world. To own\l"
+	.string "it.\p"
+	.string "ARCHIE: I won't let him.\n"
+	.string "MAXIE: Neither will I.\p"
+	.string "ARCHIE: Then it's a truce. For now.\n"
+	.string "MAXIE: For now.\p"
+	.string "MAXIE: Take the RED ORB. It belongs\n"
+	.string "with someone who'll use it well.\p"
+	.string "ARCHIE: And the BLUE ORB. Don't make\n"
+	.string "us regret it.$"
+
+PartnerHoenn_Text_TruceC:
+	.string "ARCHIE: My crew will hold the harbor.\n"
+	.string "MAXIE: Mine will hold the roads.\p"
+	.string "Find GIOVANNI. We'll keep his people\n"
+	.string "busy.\p"
+	.string "{PARTNER}: I'll be upstairs with you.\n"
+	.string "We finish this together, {PLAYER}.$"
+
+@ ---- MOSSDEEP SPACE CENTER 2F: GIOVANNI waits for the final battle ----
+PartnerHoenn_EventScript_ShowGiovanniIfReady::
+	goto_if_unset FLAG_HOENN_TRUCE_DONE, PartnerHoenn_EventScript_Nop
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, PartnerHoenn_EventScript_Nop
+	clearflag FLAG_HIDE_SPACE_CENTER_GIOVANNI
+	return
+
+PartnerHoenn_EventScript_GiovanniFinal::
+	lock
+	faceplayer
+	call PartnerJohto_SetGfx
+	msgbox PartnerHoenn_Text_FinalIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PartnerHoenn_EventScript_FinalNotReady
+	clearflag FLAG_HIDE_PARTNER_SPACE_CENTER
+	addobject LOCALID_SPACE_CENTER_PARTNER_FINAL
+	applymovement LOCALID_SPACE_CENTER_PARTNER_FINAL, Common_Movement_FaceUp
+	waitmovement 0
+	msgbox PartnerHoenn_Text_FinalPartnerJoins, MSGBOX_DEFAULT
+	closemessage
+	special SavePlayerParty
+	fadescreen FADE_TO_BLACK
+	special ChooseHalfPartyForBattle
+	waitstate
+	goto_if_eq VAR_RESULT, 0, PartnerHoenn_EventScript_FinalCancel
+	partner_multi TRAINER_GIOVANNI_FINAL_1, PartnerHoenn_Text_Giovanni1Defeat, TRAINER_ARCHER_FINAL, PartnerHoenn_Text_ArcherDefeat, PartnerHoenn_EventScript_FinalRound1Done
+
+PartnerHoenn_EventScript_FinalNotReady::
+	msgbox PartnerHoenn_Text_FinalNotReady, MSGBOX_DEFAULT
+	release
+	end
+
+PartnerHoenn_EventScript_FinalCancel::
+	special LoadPlayerParty
+	removeobject LOCALID_SPACE_CENTER_PARTNER_FINAL
+	setflag FLAG_HIDE_PARTNER_SPACE_CENTER
+	release
+	end
+
+PartnerHoenn_EventScript_FinalRound1Done::
+	switch VAR_RESULT
+	case 1, PartnerHoenn_EventScript_FinalRound1Won
+	fadescreen FADE_TO_BLACK
+	special SetCB2WhiteOut
+	waitstate
+
+PartnerHoenn_EventScript_FinalRound1Won::
+	special LoadPlayerParty
+	special HealPlayerParty
+	msgbox PartnerHoenn_Text_FinalBetween, MSGBOX_DEFAULT
+	closemessage
+	special SavePlayerParty
+	fadescreen FADE_TO_BLACK
+	special ChooseHalfPartyForBattle
+	waitstate
+	goto_if_eq VAR_RESULT, 0, PartnerHoenn_EventScript_FinalRound2Pick
+	partner_multi TRAINER_GIOVANNI_FINAL_2, PartnerHoenn_Text_Giovanni2Defeat, TRAINER_ARIANA_FINAL, PartnerHoenn_Text_ArianaDefeat, PartnerHoenn_EventScript_FinalRound2Done
+
+PartnerHoenn_EventScript_FinalRound2Pick::
+	special LoadPlayerParty
+	special SavePlayerParty
+	fadescreen FADE_TO_BLACK
+	special ChooseHalfPartyForBattle
+	waitstate
+	goto_if_eq VAR_RESULT, 0, PartnerHoenn_EventScript_FinalRound2Pick
+	partner_multi TRAINER_GIOVANNI_FINAL_2, PartnerHoenn_Text_Giovanni2Defeat, TRAINER_ARIANA_FINAL, PartnerHoenn_Text_ArianaDefeat, PartnerHoenn_EventScript_FinalRound2Done
+
+PartnerHoenn_EventScript_FinalRound2Done::
+	switch VAR_RESULT
+	case 1, PartnerHoenn_EventScript_FinalWon
+	fadescreen FADE_TO_BLACK
+	special SetCB2WhiteOut
+	waitstate
+
+PartnerHoenn_EventScript_FinalWon::
+	special LoadPlayerParty
+	setflag FLAG_GIOVANNI_FINAL_DONE
+	msgbox PartnerHoenn_Text_FinalWon, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_HIDE_SPACE_CENTER_GIOVANNI
+	removeobject LOCALID_SPACE_CENTER_GIOVANNI
+	removeobject LOCALID_SPACE_CENTER_PARTNER_FINAL
+	setflag FLAG_HIDE_PARTNER_SPACE_CENTER
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
+
+PartnerHoenn_Text_FinalIntro:
+	.string "GIOVANNI: You came. And with the\n"
+	.string "HOENN CHAMPION's blessing, no doubt.\p"
+	.string "The titans answer to MEWTWO's mind\n"
+	.string "and DEOXYS's signal. My signal.\p"
+	.string "Are you ready to face them?$"
+
+PartnerHoenn_Text_FinalNotReady:
+	.string "GIOVANNI: Take your time. The\n"
+	.string "world will still be mine afterward.$"
+
+PartnerHoenn_Text_FinalPartnerJoins:
+	.string "{PARTNER}: I'm here, {PLAYER}.\p"
+	.string "GIOVANNI: …So it is you. The one who\n"
+	.string "shamed two teams and sent them home.\p"
+	.string "How fitting. Now both of you at once.$"
+
+PartnerHoenn_Text_Giovanni1Defeat:
+	.string "Hmph. Not bad.\n"
+	.string "But that was only the warm-up.$"
+
+PartnerHoenn_Text_ArcherDefeat:
+	.string "Lord GIOVANNI… I failed.$"
+
+PartnerHoenn_Text_FinalBetween:
+	.string "GIOVANNI: You're strong. Both of you.\p"
+	.string "Then you'll see what a real signal\n"
+	.string "can do.\p"
+	.string "{PARTNER}: Heal up, {PLAYER}. Here.\n"
+	.string "Pick your next three. This is it.$"
+
+PartnerHoenn_Text_Giovanni2Defeat:
+	.string "Impossible… The titans…\n"
+	.string "The signal… it was perfect!$"
+
+PartnerHoenn_Text_ArianaDefeat:
+	.string "No! Lord GIOVANNI!$"
+
+PartnerHoenn_Text_FinalWon:
+	.string "GIOVANNI: …I see.\p"
+	.string "I built this on the strength of\n"
+	.string "others. I lost to the strength of\l"
+	.string "two. How… poetic.\p"
+	.string "{PARTNER}: It's over, GIOVANNI.$"

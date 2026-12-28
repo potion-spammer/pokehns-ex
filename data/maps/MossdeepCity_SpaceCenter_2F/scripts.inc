@@ -5,6 +5,8 @@ MossdeepCity_SpaceCenter_2F_MapScripts::
 
 MossdeepCity_SpaceCenter_2F_OnTransition:
 	setflag FLAG_HIDE_SPACE_CENTER_GIOVANNI
+	setflag FLAG_HIDE_PARTNER_SPACE_CENTER
+	call PartnerHoenn_EventScript_ShowGiovanniIfReady
 	call_if_eq VAR_MOSSDEEP_CITY_STATE, 2, MossdeepCity_SpaceCenter_2F_EventScript_MoveCivilians
 	call_if_eq VAR_MOSSDEEP_SPACE_CENTER_STATE, 2, MossdeepCity_SpaceCenter_2F_EventScript_MoveDefeatedGrunts
 	end

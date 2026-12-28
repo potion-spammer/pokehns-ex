@@ -685,7 +685,11 @@
 #define TRAINER_PARTNER_CHAMPION_BRENDAN_FIRE    1512
 #define TRAINER_PARTNER_CHAMPION_BRENDAN_WATER   1513
 #define TRAINER_PARTNER_CHAMPION_BRENDAN_GRASS   1514
-#define TRAINERS_COUNT_HNS                       1515
+#define TRAINER_GIOVANNI_FINAL_1                 1515
+#define TRAINER_ARCHER_FINAL                     1516
+#define TRAINER_GIOVANNI_FINAL_2                 1517
+#define TRAINER_ARIANA_FINAL                     1518
+#define TRAINERS_COUNT_HNS                       1519
 #define MAX_TRAINERS_COUNT_HNS                   1520
 #define HNS_HOENN_TRAINER_ID_BASE                653
 

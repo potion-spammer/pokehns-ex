@@ -1,9 +1,16 @@
 MossdeepCity_SpaceCenter_1F_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, MossdeepCity_SpaceCenter_1F_OnLoad
 	map_script MAP_SCRIPT_ON_TRANSITION, MossdeepCity_SpaceCenter_1F_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, MossdeepCity_SpaceCenter_1F_OnFrame
 	.byte 0
 
+MossdeepCity_SpaceCenter_1F_OnFrame:
+	map_script_2 VAR_TEMP_1, 1, PartnerHoenn_EventScript_TruceScene
+	.2byte 0
+
 MossdeepCity_SpaceCenter_1F_OnTransition:
+	setflag FLAG_HIDE_TRUCE_PEOPLE
+	call PartnerHoenn_EventScript_CheckTruce
 	goto_if_eq VAR_MOSSDEEP_CITY_STATE, 2, MossdeepCity_SpaceCenter_1F_EventScript_MoveObjectsForTeamMagma
 	end
 
