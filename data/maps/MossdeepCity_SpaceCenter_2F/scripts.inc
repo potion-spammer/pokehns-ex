@@ -422,7 +422,7 @@ MossdeepCity_SpaceCenter_2F_Text_Grunt5PostBattle:
 MossdeepCity_SpaceCenter_2F_Text_WellTakeCareOfYou:
 	.string "Hehehe!\p"
 	.string "We come all the way here to get some\n"
-	.string "fuel, and a kid interferes again!\p"
+	.string "fuel, and a trainer interferes again!\p"
 	.string "If you're going to mess with us,\n"
 	.string "we'll take care of you right now!$"
 
@@ -457,7 +457,7 @@ MossdeepCity_SpaceCenter_2F_Text_StevenHurryGetReadyQuickly:
 	.string "Get ready quickly!$"
 
 MossdeepCity_SpaceCenter_2F_Text_JustWantToExpandLand:
-	.string "ARCHER: Foolish brats…\n"
+	.string "ARCHER: Foolish meddlers…\n"
 	.string "You have no idea what you're facing.$"
 
 MossdeepCity_SpaceCenter_Text_TabithaDefeat:
@@ -465,7 +465,7 @@ MossdeepCity_SpaceCenter_Text_TabithaDefeat:
 
 MossdeepCity_SpaceCenter_2F_Text_MaxieWeFailedIsAquaAlsoMisguided:
 	.string "ARCHER: Impossible…\p"
-	.string "We lost to two kids?\p"
+	.string "We lost to two trainers?\p"
 	.string "The signal is ready. The fuel was only\n"
 	.string "the first step. We don't need it now.\p"
 	.string "ARIANA: He's right. The BOSS already\n"
@@ -508,7 +508,7 @@ MossdeepCity_SpaceCenter_2F_Text_GiovanniReveal1:
 	.string "The signal is away.\p"
 	.string "STEVEN: …GIOVANNI.\n"
 	.string "I should have known.\p"
-	.string "GIOVANNI: I know your face, child.\n"
+	.string "GIOVANNI: I know your face, trainer.\n"
 	.string "Trainers like you appear wherever\l"
 	.string "my plans are about to bear fruit.$"
 

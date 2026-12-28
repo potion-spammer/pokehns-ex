@@ -186,13 +186,13 @@ MagmaHideout_4F_Text_MaxieGroudonWhatsWrong:
 
 MagmaHideout_4F_Text_MaxieOhItWasYou:
 	.string "PROTON: …\p"
-	.string "Oh. So you're the kid ARIANA warned\n"
+	.string "Oh. So you're the meddler ARIANA warned\n"
 	.string "me about. The meddler.\p"
 	.string "You wrecked a perfectly good\n"
 	.string "operation!"
 
 MagmaHideout_4F_Text_MaxieDefeat:
-	.string "How can a kid be this strong?\n"
+	.string "How can a mere trainer be this strong?\n"
 	.string "Even the BOSS will hear of this!"
 
 MagmaHideout_4F_Text_MaxieImGoingAfterGroudon:

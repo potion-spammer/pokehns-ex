@@ -293,7 +293,7 @@ SlateportCity_OceanicMuseum_2F_Text_WereTeamAqua:
 
 SlateportCity_OceanicMuseum_2F_Text_Grunt1Defeat:
 	.string "Awaaaah!\n"
-	.string "A kid beat me!$"
+	.string "A rookie beat me!$"
 
 SlateportCity_OceanicMuseum_2F_Text_BossGoingToBeFurious:
 	.string "Oh, man, what a disaster…\n"
@@ -311,12 +311,12 @@ SlateportCity_OceanicMuseum_2F_Text_MeddlingKid:
 	.string "Now what? If we don't get the parts,\n"
 	.string "we're in for it!\p"
 	.string "Arrgh, first {PARTNER}, and now another\n"
-	.string "meddling kid!$"
+	.string "meddling trainer!$"
 
 SlateportCity_OceanicMuseum_2F_Text_CameToSeeWhatsTakingSoLong:
 	.string "I came to see what was taking so\n"
 	.string "long to snatch some parts, and you\l"
-	.string "simps are held up by a mere child?$"
+	.string "simps are held up by a mere trainer?$"
 
 SlateportCity_OceanicMuseum_2F_Text_ArchieWarning:
 	.string "We are TEAM AQUA,\n"
@@ -330,14 +330,14 @@ SlateportCity_OceanicMuseum_2F_Text_ArchieWarning:
 	.string "You're not dressed for the part.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "Hmph. Another meddling child.\n"
+	.string "Hmph. Another meddling trainer.\n"
 	.string "We've had our fill of those.\p"
 	.string "POKéMON, people… All life depends on\n"
 	.string "the sea.\p"
 	.string "So, TEAM AQUA is dedicated to\n"
 	.string "the expansion of the sea.\p"
 	.string "Ah, fine…\n"
-	.string "You're still too young to understand\l"
+	.string "You still don't understand\l"
 	.string "our noble objective.\p"
 	.string "But, I warn you, don't even consider\n"
 	.string "interfering with our plans again.\p"

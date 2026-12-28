@@ -57,7 +57,7 @@ AquaHideout_1F_Text_OurBossIsSnatchingSomething:
 	.string "left their HIDEOUT lying around.\p"
 	.string "The BOSS isn't here. He's off\n"
 	.string "borrowing something important.\p"
-	.string "Where? Ha! Like I'd tell a kid.$"
+	.string "Where? Ha! Like I'd tell you.$"
 
 AquaHideout_1F_Text_WhereMightMagmaHideoutBe:
 	.string "Hm? You smell like TEAM MAGMA.\p"
@@ -99,7 +99,7 @@ AquaHideout_1F_Text_BossIsInSlateportCity:
 	.string "you something that crucial?$"
 
 AquaHideout_1F_Text_Grunt1Intro:
-	.string "Wah! A kid in our new HIDEOUT?\p"
+	.string "Wah! A visitor in our new HIDEOUT?\p"
 	.string "This place came with free fish!$"
 
 AquaHideout_1F_Text_Grunt1Defeat:

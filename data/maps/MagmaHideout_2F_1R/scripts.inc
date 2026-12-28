@@ -55,7 +55,7 @@ MagmaHideout_2F_1R_Text_Grunt4PostBattle:
 	.string "Not our problem."
 
 MagmaHideout_2F_1R_Text_Grunt5Intro:
-	.string "Our orders are to watch for kids\n"
+	.string "Our orders are to watch for trainers\n"
 	.string "with strong POKéMON.\p"
 	.string "That's you!"
 

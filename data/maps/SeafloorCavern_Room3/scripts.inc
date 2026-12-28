@@ -15,7 +15,7 @@ SeafloorCavern_Room3_Text_ShellyIntro:
 	.string "Ahahahaha!\p"
 	.string "How did you manage to get here without\n"
 	.string "a submarine?\l"
-	.string "What an impressive child!\p"
+	.string "What an impressive trainer!\p"
 	.string "But… It won't do to have you\n"
 	.string "meddling about here.\p"
 	.string "And, I do want payback for what\n"

@@ -16,7 +16,7 @@ MagmaHideout_3F_1R_Text_Grunt9Intro:
 	.string "Good! I'd hate to share the credit."
 
 MagmaHideout_3F_1R_Text_Grunt9Defeat:
-	.string "I lost to a kid again…"
+	.string "I lost to a trainer again…"
 
 MagmaHideout_3F_1R_Text_Grunt9PostBattle:
 	.string "Go ahead. PROTON will wipe that\n"

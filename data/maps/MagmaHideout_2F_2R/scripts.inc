@@ -28,7 +28,7 @@ MagmaHideout_2F_2R_Text_Grunt15Defeat:
 	.string "I was supposed to be ready for you…"
 
 MagmaHideout_2F_2R_Text_Grunt15PostBattle:
-	.string "Sneaky kids. I can't stand them."
+	.string "Sneaky trainers. I can't stand them."
 
 MagmaHideout_2F_2R_Text_Grunt6Intro:
 	.string "This volcano is a great hideout.\n"

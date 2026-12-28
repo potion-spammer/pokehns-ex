@@ -432,7 +432,7 @@ RusturfTunnel_Text_GruntIntro:
 	.string "And to think I made a getaway…\n"
 	.string "In this tunnel to nowhere!\p"
 	.string "Hey! You! So you want to battle me?\p"
-	.string "TEAM AQUA still has teeth, kid!$"
+	.string "TEAM AQUA still has teeth, trainer!$"
 
 RusturfTunnel_Text_GruntDefeat:
 	.string "Urrrggh! My career in crime comes to\n"

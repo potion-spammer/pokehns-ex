@@ -7,7 +7,7 @@ MagmaHideout_3F_2R_EventScript_Grunt10::
 	end
 
 MagmaHideout_3F_2R_Text_Grunt10Intro:
-	.string "What? A kid?\n"
+	.string "What? A trainer?\n"
 	.string "You can't be here!"
 
 MagmaHideout_3F_2R_Text_Grunt10Defeat:

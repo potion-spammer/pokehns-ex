@@ -108,7 +108,7 @@ AquaHideout_B2F_Text_MattPostBattle:
 	.string "keep, and you're not invited!$"
 
 AquaHideout_B2F_Text_Grunt4Intro:
-	.string "Hey! No kids allowed!\p"
+	.string "Hey! No visitors allowed!\p"
 	.string "This is a TEAM ROCKET operation now!$"
 
 AquaHideout_B2F_Text_Grunt4Defeat:
@@ -131,7 +131,7 @@ AquaHideout_B2F_Text_Grunt6PostBattle:
 
 AquaHideout_B2F_Text_Grunt8Intro:
 	.string "The BOSS gave us this job.\n"
-	.string "I won't let a brat ruin it!$"
+	.string "I won't let a meddler ruin it!$"
 
 AquaHideout_B2F_Text_Grunt8Defeat:
 	.string "I'm going to need a better job.$"

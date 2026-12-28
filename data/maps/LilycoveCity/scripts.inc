@@ -780,7 +780,7 @@ LilycoveCity_EventScript_ArchieAgain::
 	end
 
 LilycoveCity_Text_ArchieDisplaced1:
-	.string "ARCHIE: Ahoy, kid. You're the one who\n"
+	.string "ARCHIE: Ahoy, matey. You're the one who\n"
 	.string "cleaned out my old HIDEOUT, aren't ye?\p"
 	.string "Hmph. Don't look so smug. I'd have\n"
 	.string "done it myself if I could.\p"

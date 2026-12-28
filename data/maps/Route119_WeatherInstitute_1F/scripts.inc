@@ -76,7 +76,7 @@ Route119_WeatherInstitute_1F_Text_Grunt1Intro:
 
 Route119_WeatherInstitute_1F_Text_Grunt1Defeat:
 	.string "Blast it…\n"
-	.string "Blasted by a kid…$"
+	.string "Blasted by a rookie…$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1PostBattle:
 	.string "Our BOSS knows everything.\p"
@@ -85,7 +85,7 @@ Route119_WeatherInstitute_1F_Text_Grunt1PostBattle:
 
 Route119_WeatherInstitute_1F_Text_Grunt4Intro:
 	.string "Huh?\n"
-	.string "What's a kid doing here?$"
+	.string "What's an outsider doing here?$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Defeat:
 	.string "Huh?\n"
@@ -93,7 +93,7 @@ Route119_WeatherInstitute_1F_Text_Grunt4Defeat:
 
 Route119_WeatherInstitute_1F_Text_Grunt4PostBattle:
 	.string "Oh, no…\n"
-	.string "I'll catch an earful for losing to a kid…\p"
+	.string "I'll catch an earful for losing to a rookie…\p"
 	.string "I should just take a nap in the bed…$"
 
 Route119_WeatherInstitute_1F_Text_EveryoneWentUpstairs:

@@ -141,7 +141,7 @@ AquaHideout_B1F_Text_Grunt5PostBattle:
 
 AquaHideout_B1F_Text_Grunt7Intro:
 	.string "You just walked into the wrong\n"
-	.string "HIDEOUT, kid!$"
+	.string "HIDEOUT, pal!$"
 
 AquaHideout_B1F_Text_Grunt7Defeat:
 	.string "Well, that was embarrassing.$"

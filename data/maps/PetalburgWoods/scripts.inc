@@ -344,7 +344,7 @@ PetalburgWoods_Text_NoOneCrossesTeamAqua:
 	.string "What, you're going to protect him?\p"
 	.string "Don't think TEAM AQUA has gone soft!\n"
 	.string "No one who crosses us gets any mercy,\l"
-	.string "not even a kid!\p"
+	.string "not even a rookie!\p"
 	.string "Come on and battle me!$"
 
 PetalburgWoods_Text_YoureKiddingMe:

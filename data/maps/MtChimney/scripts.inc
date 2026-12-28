@@ -556,9 +556,9 @@ MtChimney_Text_MaxieIntro:
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
 	.string "I'd heard ARCHIE bemoaning another\n"
-	.string "child meddling in TEAM AQUA's affairs.\p"
+	.string "trainer meddling in TEAM AQUA's affairs.\p"
 	.string "It must be you he meant.\n"
-	.string "Children seem to be our curse. First\l"
+	.string "Trainers seem to be our curse. First\l"
 	.string "{PARTNER}, and now you.\p"
 	.string "Humph! So you're thinking of\n"
 	.string "interfering with us, TEAM MAGMA?\p"
@@ -640,7 +640,7 @@ MtChimney_Text_Grunt1Defeat:
 	.string "My dream of a big house…$"
 
 MtChimney_Text_Grunt1PostBattle:
-	.string "A kid like you, you ought to be\n"
+	.string "Someone like you ought to be\n"
 	.string "splashing about in the waves!\p"
 	.string "Our funding doubled overnight. I don't\n"
 	.string "ask where from. I just build my house.$"
