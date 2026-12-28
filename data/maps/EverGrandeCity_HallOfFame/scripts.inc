@@ -43,6 +43,7 @@ EverGrandeCity_HallOfFame_EventScript_EnterHallOfFame::
 	delay 40
 	setvar VAR_TEMP_1, 1
 	call EverGrandeCity_HallOfFame_EventScript_SetGameClearFlags
+	call EverGrandeCity_HallOfFame_EventScript_ChampionTickets
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, EverGrandeCity_HallOfFame_EventScript_GameClearMale
 	goto_if_eq VAR_RESULT, FEMALE, EverGrandeCity_HallOfFame_EventScript_GameClearFemale
@@ -95,3 +96,31 @@ EverGrandeCity_HallOfFame_Text_LetsRecordYouAndYourPartnersNames:
 	.string "the POKéMON LEAGUE, and the names of\l"
 	.string "the partners who battled with you.$"
 
+
+@ HOENN champion reward: the remaining event tickets, so every event POKeMON is reachable.
+EverGrandeCity_HallOfFame_EventScript_ChampionTickets::
+	msgbox EverGrandeCity_HallOfFame_Text_ChampionTickets, MSGBOX_DEFAULT
+	checkitem ITEM_EON_TICKET
+	goto_if_eq VAR_RESULT, FALSE, EverGrandeCity_HallOfFame_EventScript_GiveEonTicket
+EverGrandeCity_HallOfFame_EventScript_CheckMysticTicket::
+	checkitem ITEM_MYSTIC_TICKET
+	goto_if_eq VAR_RESULT, FALSE, EverGrandeCity_HallOfFame_EventScript_GiveMysticTicket
+	closemessage
+	return
+
+EverGrandeCity_HallOfFame_EventScript_GiveEonTicket::
+	giveitem ITEM_EON_TICKET
+	goto EverGrandeCity_HallOfFame_EventScript_CheckMysticTicket
+
+EverGrandeCity_HallOfFame_EventScript_GiveMysticTicket::
+	giveitem ITEM_MYSTIC_TICKET
+	setflag FLAG_ENABLE_SHIP_NAVEL_ROCK
+	closemessage
+	return
+
+EverGrandeCity_HallOfFame_Text_ChampionTickets:
+	.string "WALLACE: One more thing, {PLAYER}.\p"
+	.string "The world is full of places that\n"
+	.string "only a CHAMPION may visit.\p"
+	.string "Please take these tickets with my\n"
+	.string "thanks.$"
