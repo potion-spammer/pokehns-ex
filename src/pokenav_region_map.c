@@ -293,6 +293,7 @@ void FreeRegionMapSubstruct2(void)
 {
     struct Pokenav_RegionMapGfx *state = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP_ZOOM);
     FreeRegionMapIconResources();
+    RegionMap_ClearRegionSelection();
     FreeCityZoomViewGfx();
     RemoveWindow(state->infoWindowId);
     FreePokenavSubstruct(POKENAV_SUBSTRUCT_REGION_MAP);
@@ -338,6 +339,7 @@ static u32 LoopedTask_OpenRegionMap(s32 taskState)
         SetBgMode(1);
         InitBgTemplates(sRegionMapBgTemplates, ARRAY_COUNT(sRegionMapBgTemplates) - 1);
         regionMap = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP);
+        RegionMap_SelectRegionForCurrentLocation();
         InitRegionMapData(regionMap, &sRegionMapBgTemplates[1], ShouldOpenRegionMapZoomed());
         LoadCityZoomViewGfx();
         return LT_INC_AND_PAUSE;
@@ -349,6 +351,7 @@ static u32 LoopedTask_OpenRegionMap(s32 taskState)
         {
             CreateRegionMapPlayerIcon(4, 9);
             CreateRegionMapCursor(5, 10);
+            CreateRegionMapRematchPins();
             TrySetPlayerIconBlink();
         }
         else

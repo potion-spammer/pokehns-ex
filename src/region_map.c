@@ -21,6 +21,8 @@
 #include "fldeff.h"
 #include "regions.h"
 #include "region_map.h"
+#include "battle_setup.h"
+#include "constants/rematches.h"
 #include "decompress.h"
 #include "constants/region_map_sections.h"
 #include "heal_location.h"
@@ -83,6 +85,11 @@ static EWRAM_DATA struct {
 } *sFlyMap = NULL;
 
 static bool32 sDrawFlyDestTextWindow;
+
+#if IS_HNS
+static void DestroyRematchPins(void);
+static bool8 IsPlayerInHoenn(void);
+#endif
 
 #if IS_HNS
 // Set by the Fly region picker: TRUE while the Fly map shows Hoenn instead of Johto/Kanto.
@@ -1163,6 +1170,9 @@ void BlendRegionMap(u16 color, u32 coeff)
 
 void FreeRegionMapIconResources(void)
 {
+#if IS_HNS
+    DestroyRematchPins();
+#endif
     if (sRegionMap->cursorSprite != NULL)
     {
         DestroySprite(sRegionMap->cursorSprite);
@@ -2440,6 +2450,159 @@ static void GetMapSecDimensions(mapsec_u16_t mapSecId, u16 *x, u16 *y, u16 *widt
     *width = GetActiveRegionMapEntries()[mapSecId].width;
     *height = GetActiveRegionMapEntries()[mapSecId].height;
 }
+
+#if IS_HNS
+// ---------------------------------------------------------------------------------------------
+// Rematch pins: a small blinking marker on every map section where a registered trainer is
+// waiting for a rematch, so the player can see at a glance where to go.
+// ---------------------------------------------------------------------------------------------
+#define TAG_REMATCH_PIN 0x7A50
+#define MAX_REMATCH_PINS 40
+
+static const u16 sRematchPin_Pal[] = INCBIN_U16("graphics/pokenav/region_map/rematch_pin.gbapal");
+static const u8 sRematchPin_Gfx[] = INCBIN_U8("graphics/pokenav/region_map/rematch_pin.4bpp");
+
+static const struct OamData sOamData_RematchPin =
+{
+    .shape = SPRITE_SHAPE(8x8),
+    .size = SPRITE_SIZE(8x8),
+    .priority = 1,
+};
+
+static const union AnimCmd sAnim_RematchPin[] =
+{
+    ANIMCMD_FRAME(0, 8),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd *const sAnims_RematchPin[] =
+{
+    sAnim_RematchPin,
+};
+
+static void SpriteCB_RematchPin(struct Sprite *sprite);
+
+static const struct SpriteTemplate sRematchPinSpriteTemplate =
+{
+    .tileTag = TAG_REMATCH_PIN,
+    .paletteTag = TAG_REMATCH_PIN,
+    .oam = &sOamData_RematchPin,
+    .anims = sAnims_RematchPin,
+    .images = NULL,
+    .affineAnims = gDummySpriteAffineAnimTable,
+    .callback = SpriteCB_RematchPin,
+};
+
+static struct Sprite *sRematchPinSprites[MAX_REMATCH_PINS];
+static u8 sNumRematchPins;
+static bool8 sRematchPinResourcesLoaded;
+
+// Pins only line up with the map when it is zoomed out, and they blink so they stand out.
+static void SpriteCB_RematchPin(struct Sprite *sprite)
+{
+    if (sRegionMap == NULL || sRegionMap->zoomed)
+    {
+        sprite->invisible = TRUE;
+        return;
+    }
+    sprite->data[0]++;
+    sprite->invisible = ((sprite->data[0] >> 4) & 3) == 3;
+}
+
+static void DestroyRematchPins(void)
+{
+    u32 i;
+
+    for (i = 0; i < sNumRematchPins; i++)
+    {
+        if (sRematchPinSprites[i] != NULL)
+            DestroySprite(sRematchPinSprites[i]);
+        sRematchPinSprites[i] = NULL;
+    }
+    sNumRematchPins = 0;
+    if (sRematchPinResourcesLoaded)
+    {
+        FreeSpriteTilesByTag(TAG_REMATCH_PIN);
+        FreeSpritePaletteByTag(TAG_REMATCH_PIN);
+        sRematchPinResourcesLoaded = FALSE;
+    }
+}
+
+void CreateRegionMapRematchPins(void)
+{
+    u32 i, j;
+    struct SpriteSheet sheet = {sRematchPin_Gfx, 0x20, TAG_REMATCH_PIN};
+    struct SpritePalette palette = {sRematchPin_Pal, TAG_REMATCH_PIN};
+
+    DestroyRematchPins();
+    LoadSpriteSheet(&sheet);
+    LoadSpritePalette(&palette);
+    sRematchPinResourcesLoaded = TRUE;
+
+    for (i = 0; i < REMATCH_SPECIAL_TRAINER_START && sNumRematchPins < MAX_REMATCH_PINS; i++)
+    {
+        const struct MapHeader *mapHeader;
+        mapsec_u16_t mapSec;
+        u16 x, y, width, height;
+        u8 spriteId;
+        bool8 alreadyPinned = FALSE;
+
+        if (gRematchTable[i].trainerIds[0] == 0
+         || !FlagGet(TRAINER_REGISTERED_FLAGS_START + i)
+         || gSaveBlock1Ptr->trainerRematches[i] == 0)
+            continue;
+
+        mapHeader = Overworld_GetMapHeaderByGroupAndId(gRematchTable[i].mapGroup, gRematchTable[i].mapNum);
+        mapSec = mapHeader->regionMapSectionId;
+        if (!IsMapSecOnShownMap(mapSec))
+            continue;
+
+        for (j = 0; j < sNumRematchPins; j++)
+        {
+            if (sRematchPinSprites[j]->data[7] == mapSec)
+                alreadyPinned = TRUE;
+        }
+        if (alreadyPinned)
+            continue;
+
+        GetMapSecDimensions(mapSec, &x, &y, &width, &height);
+        spriteId = CreateSprite(&sRematchPinSpriteTemplate,
+                                (x + MAPCURSOR_X_MIN) * 8 + width * 4,
+                                (y + MAPCURSOR_Y_MIN) * 8 + height * 4,
+                                3);
+        if (spriteId == MAX_SPRITES)
+            break;
+        gSprites[spriteId].data[0] = sNumRematchPins * 5; // stagger the blinking
+        gSprites[spriteId].data[7] = mapSec;
+        sRematchPinSprites[sNumRematchPins++] = &gSprites[spriteId];
+    }
+}
+
+// The Town Map and the PokeNav map show the region the player is standing in, so the pins (and the
+// player icon) are on the right map in Hoenn as well as in Johto/Kanto.
+void RegionMap_SelectRegionForCurrentLocation(void)
+{
+    sFlyHoennSelected = IsPlayerInHoenn();
+}
+
+// Called when the Town Map / PokeNav map closes so other screens see the usual Johto/Kanto default again.
+void RegionMap_ClearRegionSelection(void)
+{
+    sFlyHoennSelected = FALSE;
+}
+#else
+void CreateRegionMapRematchPins(void)
+{
+}
+
+void RegionMap_SelectRegionForCurrentLocation(void)
+{
+}
+
+void RegionMap_ClearRegionSelection(void)
+{
+}
+#endif // IS_HNS
 
 bool8 IsRegionMapZoomed(void)
 {
