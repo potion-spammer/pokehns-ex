@@ -431,8 +431,11 @@ RusturfTunnel_Text_GruntIntro:
 	.string "be worthless!\p"
 	.string "And to think I made a getaway…\n"
 	.string "In this tunnel to nowhere!\p"
-	.string "Hey! You!\n"
-	.string "So you want to battle me?$"
+	.string "Hey! You! You've got the look of\n"
+	.string "{PARTNER}'s crowd, the ones who sank\l"
+	.string "TEAM AQUA!\p"
+	.string "Well, we're back, kid! And I'm taking\n"
+	.string "it out on you!$"
 
 RusturfTunnel_Text_GruntDefeat:
 	.string "Urrrggh! My career in crime comes to\n"
@@ -440,8 +443,8 @@ RusturfTunnel_Text_GruntDefeat:
 
 RusturfTunnel_Text_GruntTakePackage:
 	.string "This is plain not right…\p"
-	.string "The BOSS told me this would be a\n"
-	.string "slick-and-easy job to pull.\p"
+	.string "The BOSS told me bringing TEAM AQUA\n"
+	.string "back would be slick and easy.\p"
 	.string "All I had to do was steal some package\n"
 	.string "from DEVON.\p"
 	.string "Tch!\n"
