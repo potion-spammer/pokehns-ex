@@ -125,8 +125,8 @@ PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling:
 	.string "from my husband…\p"
 	.string "But our WALLY left VERDANTURF TOWN\n"
 	.string "without telling anyone.\p"
-	.string "You know, WALLY is frail, but\n"
-	.string "he's surprisingly strong-willed.\p"
+	.string "You know, WALLY was frail as a boy,\n"
+	.string "but he's surprisingly strong-willed.\p"
 	.string "I'm sure that he'll come back safe\n"
 	.string "and sound one day!$"
 
