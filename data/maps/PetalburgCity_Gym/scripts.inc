@@ -1175,64 +1175,59 @@ PetalburgCity_Gym_Text_DadYoureHereWithYourPokemon:
 	.string "I'll be looking forward to a battle!$"
 
 PetalburgCity_Gym_Text_WallyIdLikeAPokemon:
-	.string "Um… I…\n"
-	.string "I'd like to get a POKéMON, please…$"
+	.string "WALLY: Mr. NORMAN! I'm back!\p"
+	.string "I finally have a chance to show you\n"
+	.string "what I've been working on…$"
 
 PetalburgCity_Gym_Text_DadOhYoureWallyRight:
-	.string "NORMAN: Hm? You're… Uh… Oh, right.\n"
-	.string "You're WALLY, right?$"
+	.string "NORMAN: Hm? You're… WALLY?\p"
+	.string "Look at you. Standing tall, color in\n"
+	.string "your cheeks. You hardly look like the\l"
+	.string "same boy.$"
 
 PetalburgCity_Gym_Text_WallyIveNeverCaughtAPokemon:
-	.string "WALLY: I'm going to go stay with my\n"
-	.string "relatives in VERDANTURF TOWN.\p"
-	.string "I thought I would be lonely by myself,\n"
-	.string "so I wanted to take a POKéMON along.\p"
-	.string "But I've never caught a POKéMON before.\n"
-	.string "I don't know how…$"
+	.string "WALLY: I've been training hard in\n"
+	.string "VERDANTURF TOWN. I'm healthy now.\p"
+	.string "I never forgot that {PARTNER} and you\n"
+	.string "gave me a chance to catch my very\l"
+	.string "first POKéMON.\p"
+	.string "And you must be {PLAYER}! {PARTNER}\n"
+	.string "told me so much about you.$"
 
 PetalburgCity_Gym_Text_DadHmISee:
 	.string "NORMAN: Hm. I see.$"
 
 PetalburgCity_Gym_Text_DadPlayerGoWithWally:
-	.string "NORMAN: {PLAYER}, you heard that,\n"
-	.string "right?\p"
-	.string "Would you go with WALLY and make sure\n"
-	.string "that he safely catches a POKéMON?$"
+	.string "NORMAN: {PLAYER}, WALLY is headed to\n"
+	.string "the edge of town for some training.\p"
+	.string "Would you walk out with him?\n"
+	.string "He's been dying to meet you properly.$"
 
 PetalburgCity_Gym_Text_IllLoanYouMyZigzagoon:
-	.string "WALLY, here, I'll loan you my POKéMON.\p"
-	.string "WALLY received a ZIGZAGOON!$"
+	.string "NORMAN: Take it easy out there, you two.$"
 
 PetalburgCity_Gym_Text_WallyThankYouAndDadGivesPokeBall:
-	.string "WALLY: Oh, wow!\n"
-	.string "A POKéMON!\p"
-	.string "NORMAN: Hm. I'll give you a POKé BALL, too.\n"
-	.string "Go for it!\p"
-	.string "WALLY received a POKé BALL!$"
+	.string "WALLY: Thank you, Mr. NORMAN!\p"
+	.string "NORMAN: Hm. Go on.$"
 
 PetalburgCity_Gym_Text_WallyOhWowThankYou:
-	.string "WALLY: Oh, wow!\n"
-	.string "Thank you!$"
+	.string "WALLY: This is going to be fun!$"
 
 PetalburgCity_Gym_Text_WouldYouReallyComeWithMe:
-	.string "{PLAYER}… Would you really come\n"
-	.string "with me?$"
+	.string "{PLAYER}… Thanks for coming with me.\n"
+	.string "Let's go!$"
 
 PetalburgCity_Gym_Text_DadSoDidItWorkOut:
-	.string "NORMAN: So, did it work out?$"
+	.string "NORMAN: Back already? Hm.\n"
+	.string "I hope WALLY wasn't too much trouble.$"
 
 PetalburgCity_Gym_Text_WallyThankYouBye:
-	.string "WALLY: Thank you, yes, it did.\n"
-	.string "Here's your POKéMON back.\p"
-	.string "{PLAYER}, thank you for coming along\n"
-	.string "with me.\p"
-	.string "You two are why I was able to catch\n"
-	.string "my POKéMON.\p"
-	.string "I promise I'll take really good\n"
-	.string "care of it.\p"
-	.string "Oh! My mom's waiting for me,\n"
-	.string "so I have to go!\p"
-	.string "Bye, {PLAYER}!$"
+	.string "WALLY: Not at all! It was great to\n"
+	.string "walk with you, {PLAYER}.\p"
+	.string "I'm going to keep training. If you make\n"
+	.string "it to VICTORY ROAD, I'll be waiting.\p"
+	.string "And I won't go easy on you!\p"
+	.string "See you, {PLAYER}!$"
 
 PetalburgCity_Gym_Text_DadGoCollectBadges:
 	.string "NORMAN: Now…\p"

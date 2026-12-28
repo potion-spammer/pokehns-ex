@@ -105,11 +105,10 @@ VerdanturfTown_WandasHouse_Text_WallysNextDoor:
 	.string "WALLY's next door.\p"
 	.string "But, boy, there's something I have to\n"
 	.string "tell you.\p"
-	.string "This natural environment is doing\n"
-	.string "wonders for WALLY's health.\p"
-	.string "Maybe it's not just the environment.\n"
-	.string "It could be POKéMON that are giving\l"
-	.string "the boy hope.$"
+	.string "This natural environment did wonders\n"
+	.string "for WALLY's health.\p"
+	.string "He trains from morning till night now.\n"
+	.string "I'd say the POKéMON gave him hope.$"
 
 VerdanturfTown_WandasHouse_Text_WallySlippedOff:
 	.string "WALLY's gone away…\n"
