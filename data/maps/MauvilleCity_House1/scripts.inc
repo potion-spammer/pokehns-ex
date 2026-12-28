@@ -28,7 +28,8 @@ MauvilleCity_House1_Text_ImRockSmashDudeTakeThis:
 	.string "Anyways, your POKéMON look pretty\n"
 	.string "strong.\p"
 	.string "I like that!\n"
-	.string "Here, take this HIDDEN MACHINE!$"
+	.string "Here, take this to help along your\n"
+	.string "journey!$"
 
 MauvilleCity_House1_Text_ExplainRockSmash:
 	.string "That HM contains ROCK SMASH.\p"
