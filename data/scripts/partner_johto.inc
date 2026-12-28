@@ -382,3 +382,128 @@ PartnerJohto_Text_PlateauCall:
 	.string "every bit of it.\p"
 	.string "I'll be waiting at the other end.\n"
 	.string "Go get them, {PLAYER}!$"
+
+
+@ ---- After the 8th KANTO badge: a PokeGEAR call, then the scene in the player's New Bark home ----
+@ Tail of the VIRIDIAN gym trip: the partner (who sailed home from VERMILION) is back in JOHTO and calls.
+PartnerJohto_EventScript_HomeCall::
+	lock
+	call PartnerJohto_SetGfx
+	setspeaker PartnerJohto_Text_PlateauName
+	pokenavcall PartnerJohto_Text_HomeCall
+	waitmessage
+	delay 30
+	setvar VAR_TEMP_1, 2
+	setflag FLAG_PARTNER_HOME_CALL_DONE
+	release
+	end
+
+@ Called from the New Bark home's OnTransition: the partner sits at the table with Mom until the scene is done.
+PartnerJohto_UpdateHome::
+	call PartnerJohto_SetGfx
+	setflag FLAG_HIDE_PARTNER_HOME
+	goto_if_set FLAG_PARTNER_HOME_SCENE_DONE, PartnerJohto_UpdateHome_End
+	goto_if_unset FLAG_PARTNER_HOME_CALL_DONE, PartnerJohto_UpdateHome_End
+	clearflag FLAG_HIDE_PARTNER_HOME
+	setobjectxyperm LOCALID_MOM, 8, 4
+	setobjectmovementtype LOCALID_MOM, MOVEMENT_TYPE_FACE_LEFT
+PartnerJohto_UpdateHome_End::
+	return
+
+PartnerJohto_EventScript_HomeScene::
+	lock
+	faceplayer
+	msgbox PartnerJohto_Text_HomeGreet, MSGBOX_DEFAULT
+	msgbox PartnerJohto_Text_HomeAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PartnerJohto_HomeNo
+	msgbox PartnerJohto_Text_HomeYes, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_PARTNER_HOME_SCENE_DONE
+	setflag FLAG_HIDE_PARTNER_HOME
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_PARTNER_HOME
+	fadescreen FADE_FROM_BLACK
+	msgbox PartnerJohto_Text_HomeMomAfter, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+PartnerJohto_HomeNo::
+	msgbox PartnerJohto_Text_HomeNo, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+PartnerJohto_Text_HomeCall:
+	.string "{PLAYER}! It's {PARTNER}.\p"
+	.string "I took the ferry back to JOHTO. Dad\n"
+	.string "wanted to hear all about KANTO, and\l"
+	.string "I wanted to be somewhere you'd\l"
+	.string "come home to.\p"
+	.string "Your mom found out I was in NEW BARK\n"
+	.string "and practically dragged me inside\l"
+	.string "for dinner. She's a lot. In the best\l"
+	.string "way.\p"
+	.string "You've beaten every GYM in KANTO by\n"
+	.string "now, haven't you? The whole region\l"
+	.string "is talking about it.\p"
+	.string "Come home when you can. There's\n"
+	.string "something I'd rather say to you in\l"
+	.string "person than over a POKéGEAR.\p"
+	.string "If the MAGNET TRAIN isn't running\n"
+	.string "yet, that's the way back. I'll wait.$"
+
+PartnerJohto_Text_HomeGreet:
+	.string "MOM: There you are, {PLAYER}!\p"
+	.string "{PARTNER} has been telling me all\n"
+	.string "about your trip. I couldn't get a\l"
+	.string "word in!\p"
+	.string "{PARTNER}: Hi, {PLAYER}. I hope it's\n"
+	.string "okay that I'm here. Your mom made\l"
+	.string "me stay for dinner. Twice.\p"
+	.string "MOM: I'll go and check on the stove.\n"
+	.string "You two take your time.$"
+
+PartnerJohto_Text_HomeAsk:
+	.string "{PARTNER}: I've been rehearsing this\n"
+	.string "since JOHTO. Since the LIGHTHOUSE,\l"
+	.string "really.\p"
+	.string "I came to you for help that day, and\n"
+	.string "you just went. No questions. Every\l"
+	.string "badge since then, every time you got\l"
+	.string "back up…\p"
+	.string "I don't want to be the friend who\n"
+	.string "only calls, {PLAYER}. I want to be the\l"
+	.string "one who's with you, for real.\l"
+	.string "Whatever comes next.\p"
+	.string "Will you be with me?$"
+
+PartnerJohto_Text_HomeYes:
+	.string "{PARTNER}: …Really?\p"
+	.string "I mean, okay. Good. I was afraid you\n"
+	.string "were going to say you needed to\l"
+	.string "think about it.\p"
+	.string "MOM: I heard that! Congratulations,\n"
+	.string "you two!\p"
+	.string "{PARTNER}: Thank you, ma'am!\p"
+	.string "{PARTNER}: I should head home and tell\n"
+	.string "Dad. He'll pretend he isn't thrilled.\l"
+	.string "He'll fail.\p"
+	.string "Finish what you started here, {PLAYER}.\n"
+	.string "The ELITE FOUR is waiting. And then\l"
+	.string "come to HOENN. I'll be there.\p"
+	.string "I'll call you every night. Don't you\n"
+	.string "dare not pick up!$"
+
+PartnerJohto_Text_HomeNo:
+	.string "{PARTNER}: Oh. Okay.\p"
+	.string "No, it's all right. That was a lot to\n"
+	.string "spring on you in your own kitchen.\p"
+	.string "Take your time. I'm not going\n"
+	.string "anywhere.$"
+
+PartnerJohto_Text_HomeMomAfter:
+	.string "MOM: Look at you. All grown up, and\n"
+	.string "so brave. I'm so proud of you.\p"
+	.string "Now go win that LEAGUE, dear.\n"
+	.string "Everyone's waiting for you.$"

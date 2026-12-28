@@ -41,6 +41,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "NewBarkTown_PlayersHouse_1F_EventScript_MomsFriend",
       "flag": "FLAG_HIDE_MOMS_FRIEND"
+    },
+    {
+      "local_id": "LOCALID_PARTNER_HOME",
+      "graphics_id": "OBJ_EVENT_GFX_VAR_C",
+      "x": 5,
+      "y": 4,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "PartnerJohto_EventScript_HomeScene",
+      "flag": "FLAG_HIDE_PARTNER_HOME"
     }
   ],
   "warp_events": [

@@ -1544,6 +1544,10 @@
 #define FLAG_HIDE_PARTNER_SPACE_CENTER             (HOENN_FLAGS_START + 800)
 #define FLAG_HIDE_SILVER_SPACE_CENTER              (HOENN_FLAGS_START + 801)
 #define FLAG_IS_HOENN_CHAMPION                     (HOENN_FLAGS_START + 802)
+// After the 8th KANTO badge the partner calls, then waits in the player's New Bark home; the scene there formalizes the relationship.
+#define FLAG_PARTNER_HOME_CALL_DONE                (HOENN_FLAGS_START + 803)
+#define FLAG_HIDE_PARTNER_HOME                     (HOENN_FLAGS_START + 804)
+#define FLAG_PARTNER_HOME_SCENE_DONE               (HOENN_FLAGS_START + 805)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
 #define FLAG_MET_WAILMER_TRAINER                    (HOENN_FLAGS_START + 99)
 #define FLAG_EVIL_LEADER_PLEASE_STOP                (HOENN_FLAGS_START + 100)
