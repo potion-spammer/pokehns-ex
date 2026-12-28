@@ -5,6 +5,7 @@ PalletTown_Lab_EventScript_Oak::
 	lock
 	faceplayer
 	call_if_unset FLAG_SYS_NATIONAL_DEX, PalletTown_Lab_EventScript_OakGiveNatDex_ForPlaytesters
+	goto_if_set FLAG_IS_HOENN_CHAMPION, PalletTown_Lab_EventScript_OakReserve
 	goto_if_eq VAR_PALLETTOWN_LABSTATE, 1, PalletTown_Lab_EventScript_OakBadgeCheck
 	goto_if_eq VAR_PALLETTOWN_LABSTATE, 2, PalletTown_Lab_EventScript_OakDex
 	msgbox PalletTown_Lab_Text_OakWelcomeKanto, MSGBOX_DEFAULT
@@ -154,3 +155,38 @@ PalletTown_Lab_Text_OaksLabPC:
 	.string "getting quite a reputation.\p"
 	.string "I'm delighted to hear that.\p"
 	.string "ELM in NEW BARK TOWN 8-)$"
+
+PalletTown_Lab_EventScript_OakReserve::
+	msgbox PalletTown_Lab_Text_OakReserveIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PalletTown_Lab_EventScript_OakReserveNo
+	msgbox PalletTown_Lab_Text_OakReserveGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	warp MAP_SAFARI_ZONE_CENTER, 26, 29
+	waitstate
+	release
+	end
+
+PalletTown_Lab_EventScript_OakReserveNo::
+	msgbox PalletTown_Lab_Text_OakReserveNo, MSGBOX_DEFAULT
+	release
+	end
+
+PalletTown_Lab_Text_OakReserveIntro:
+	.string "OAK: {PLAYER}! Champion of HOENN,\n"
+	.string "and KANTO, and JOHTO besides!\p"
+	.string "You've done something remarkable.\p"
+	.string "As a reward, I'd like to show you my\n"
+	.string "private reserve. It's a place where\l"
+	.string "starter POKéMON from every region\l"
+	.string "roam free.\p"
+	.string "Would you like to visit?$"
+
+PalletTown_Lab_Text_OakReserveGo:
+	.string "OAK: Splendid! Hold on tight.\p"
+	.string "You can catch as many as you like.\n"
+	.string "Just treat them kindly!$"
+
+PalletTown_Lab_Text_OakReserveNo:
+	.string "OAK: Of course. Come back whenever\n"
+	.string "you wish.$"
