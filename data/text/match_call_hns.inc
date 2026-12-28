@@ -1296,3 +1296,60 @@ MatchCall_HNS_Charles_Battle::
 	.string "The highway stars want\n"
 	.string "revenge! Come to\l"
 	.string "CYCLING ROAD!$"
+
+@ Hoenn trainers (shared texts). STR_VAR_1 = trainer name, STR_VAR_2 = where they are, STR_VAR_3 = a POKéMON.
+MatchCall_HNS_Hoenn_General1::
+	.string "Hello, {PLAYER}! It's {STR_VAR_1}.\p"
+	.string "I'm out at {STR_VAR_2} again,\n"
+	.string "training with my {STR_VAR_3}.\p"
+	.string "It's a good day for it.\n"
+	.string "Come see us sometime!$"
+
+MatchCall_HNS_Hoenn_General2::
+	.string "Hi, {PLAYER}, it's {STR_VAR_1}!\p"
+	.string "My {STR_VAR_3} has been getting\n"
+	.string "stronger every day.\p"
+	.string "I'm still around {STR_VAR_2}.\n"
+	.string "Stop by if you're passing through!$"
+
+MatchCall_HNS_Hoenn_General3::
+	.string "{PLAYER}? It's {STR_VAR_1}.\p"
+	.string "I was thinking about our battle.\n"
+	.string "My {STR_VAR_3} still remembers it.\p"
+	.string "You can find me at {STR_VAR_2}.$"
+
+MatchCall_HNS_Hoenn_General4::
+	.string "Hey there, {PLAYER}!\n"
+	.string "{STR_VAR_1} here.\p"
+	.string "The weather's been strange lately,\n"
+	.string "but my {STR_VAR_3} doesn't mind.\p"
+	.string "I'm at {STR_VAR_2}.\n"
+	.string "Take care out there!$"
+
+MatchCall_HNS_Hoenn_General5::
+	.string "This is {STR_VAR_1}, {PLAYER}.\p"
+	.string "People keep saying strange things\n"
+	.string "are happening in the region.\p"
+	.string "I'll keep training my {STR_VAR_3}\n"
+	.string "here at {STR_VAR_2}, just in case.$"
+
+MatchCall_HNS_Hoenn_Battle1::
+	.string "{PLAYER}! It's {STR_VAR_1}!\p"
+	.string "My {STR_VAR_3} and I have been\n"
+	.string "training hard.\p"
+	.string "I'm at {STR_VAR_2}.\n"
+	.string "Let's have a rematch!$"
+
+MatchCall_HNS_Hoenn_Battle2::
+	.string "Hello, {PLAYER}, it's {STR_VAR_1}.\p"
+	.string "I think I've gotten stronger.\n"
+	.string "I'd like to show you.\p"
+	.string "Come find me at {STR_VAR_2}\n"
+	.string "and battle me again!$"
+
+MatchCall_HNS_Hoenn_Battle3::
+	.string "Hey, {PLAYER}! {STR_VAR_1} here.\p"
+	.string "I can't stop thinking about our\n"
+	.string "last battle.\p"
+	.string "I'm waiting at {STR_VAR_2}.\n"
+	.string "Don't keep me waiting!$"

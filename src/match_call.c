@@ -1821,6 +1821,31 @@ bool32 SelectMatchCallMessage(int trainerId, u8 *str)
         }
     }
 
+    // Hoenn trainers have no hand-written calls: they share a pool of generic texts that name the
+    // trainer and the place they are waiting at.
+    if (text == NULL && rematchIdx >= 0 && trainerId >= HNS_HOENN_TRAINER_ID_BASE)
+    {
+        static const u8 *const sHoennGeneralTexts[] = {
+            MatchCall_HNS_Hoenn_General1, MatchCall_HNS_Hoenn_General2, MatchCall_HNS_Hoenn_General3,
+            MatchCall_HNS_Hoenn_General4, MatchCall_HNS_Hoenn_General5,
+        };
+        static const u8 *const sHoennBattleTexts[] = {
+            MatchCall_HNS_Hoenn_Battle1, MatchCall_HNS_Hoenn_Battle2, MatchCall_HNS_Hoenn_Battle3,
+        };
+
+        if (gSaveBlock1Ptr->trainerRematches[rematchIdx] != 0)
+        {
+            text = sHoennBattleTexts[Random() % ARRAY_COUNT(sHoennBattleTexts)];
+            newRematchRequest = TRUE;
+        }
+        else
+        {
+            text = sHoennGeneralTexts[Random() % ARRAY_COUNT(sHoennGeneralTexts)];
+        }
+        StringCopy(gStringVar1, GetTrainerNameFromId(trainerId));
+        GetMapName(gStringVar2, GetRematchTrainerLocation(rematchIdx), 0);
+    }
+
     if (text != NULL)
     {
         u16 lastBeatenId = GetLastBeatenRematchTrainerId(trainerId);
