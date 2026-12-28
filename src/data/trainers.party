@@ -96,10 +96,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_1 ===
 Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Aqua
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -109,10 +109,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_2 ===
 Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Aqua
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -126,10 +126,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_3 ===
 Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Aqua
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -139,10 +139,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_4 ===
 Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Aqua
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -482,10 +482,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_5 ===
 Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Rocket Hns
+Pic: Rocket Grunt F Hns
 Gender: Female
-Music: Aqua
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -495,10 +495,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_6 ===
 Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Rocket Hns
+Pic: Rocket Grunt F Hns
 Gender: Female
-Music: Aqua
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -524,11 +524,11 @@ Level: 30
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_MATT ===
-Name: MATT
-Class: Aqua Admin
-Pic: Aqua Admin M
+Name: PETREL
+Class: Rocket Admin Hns
+Pic: Petrel Hns
 Gender: Male
-Music: Aqua
+Music: Rocket
 Items: Super Potion
 Double Battle: No
 AI: Basic Trainer
@@ -3380,10 +3380,10 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_7 ===
 Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt F
+Class: Team Rocket Hns
+Pic: Rocket Grunt F Hns
 Gender: Female
-Music: Aqua
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -3397,10 +3397,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_AQUA_HIDEOUT_8 ===
 Name: GRUNT
-Class: Team Aqua
-Pic: Aqua Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Aqua
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -11001,11 +11001,11 @@ Level: 15
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
 === TRAINER_MAXIE_MAGMA_HIDEOUT ===
-Name: MAXIE
-Class: Magma Leader
-Pic: Magma Leader Maxie
+Name: PROTON
+Class: Rocket Admin Hns
+Pic: Proton Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Items: Super Potion / Super Potion
 Double Battle: No
 AI: Basic Trainer
@@ -13269,10 +13269,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_1 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13282,10 +13282,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_2 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13295,10 +13295,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_3 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13308,10 +13308,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_4 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13325,10 +13325,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_5 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13342,10 +13342,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_6 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13355,10 +13355,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_7 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13368,10 +13368,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_8 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13381,10 +13381,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_9 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13394,10 +13394,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_10 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13407,10 +13407,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_11 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13420,10 +13420,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_12 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13433,10 +13433,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_13 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
+Class: Team Rocket Hns
+Pic: Rocket Grunt M Hns
 Gender: Male
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13446,10 +13446,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_14 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt F
+Class: Team Rocket Hns
+Pic: Rocket Grunt F Hns
 Gender: Female
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13459,10 +13459,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_15 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt F
+Class: Team Rocket Hns
+Pic: Rocket Grunt F Hns
 Gender: Female
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13472,10 +13472,10 @@ IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_GRUNT_MAGMA_HIDEOUT_16 ===
 Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt F
+Class: Team Rocket Hns
+Pic: Rocket Grunt F Hns
 Gender: Female
-Music: Magma
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 
@@ -13484,11 +13484,11 @@ Level: 29
 IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
 
 === TRAINER_TABITHA_MAGMA_HIDEOUT ===
-Name: TABITHA
-Class: Magma Admin
-Pic: Magma Admin
-Gender: Male
-Music: Magma
+Name: ARIANA
+Class: Rocket Admin Hns
+Pic: Ariana Hns
+Gender: Female
+Music: Rocket
 Double Battle: No
 AI: Check Bad Move
 

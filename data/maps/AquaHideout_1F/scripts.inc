@@ -51,69 +51,61 @@ AquaHideout_1F_EventScript_Grunt1Defeated::
 	end
 
 AquaHideout_1F_Text_OurBossIsSnatchingSomething:
-	.string "What? What? What do you want with \n"
-	.string "TEAM AQUA?\p"
-	.string "Our BOSS isn't here! He's gone off to\n"
-	.string "snatch something important!\p"
-	.string "… …\n"
-	.string "Where did he go?\p"
-	.string "Wahaha! Do you really think I'd tell\n"
-	.string "you something that crucial?$"
+	.string "Hm? What do you want with TEAM\n"
+	.string "ROCKET?\p"
+	.string "Yeah, we moved in. The AQUA fish-heads\n"
+	.string "left their HIDEOUT lying around.\p"
+	.string "The BOSS isn't here. He's off\n"
+	.string "borrowing something important.\p"
+	.string "Where? Ha! Like I'd tell a kid.$"
 
 AquaHideout_1F_Text_WhereMightMagmaHideoutBe:
-	.string "What? What?\n"
-	.string "Are you a TEAM MAGMA grunt?\p"
-	.string "I hear that TEAM MAGMA is trying to\n"
-	.string "awaken an awesome POKéMON at their\l"
-	.string "HIDEOUT.\p"
-	.string "But where might their HIDEOUT be?$"
+	.string "Hm? You smell like TEAM MAGMA.\p"
+	.string "Don't bother. Our crew took their\n"
+	.string "HIDEOUT too. It's past JAGGED PASS,\l"
+	.string "up in the mountain.\p"
+	.string "Oops. I wasn't supposed to say that.$"
 
 AquaHideout_1F_Text_BossWentToJackASubmarine:
-	.string "What? What? What do you want with \n"
-	.string "TEAM AQUA?\p"
-	.string "Our BOSS isn't here!\n"
-	.string "He's gone off to jack a submarine!\p"
-	.string "… …\n"
-	.string "Where did he go?\p"
-	.string "Wahaha! Do you really think I'd tell\n"
+	.string "Hm? What do you want with TEAM\n"
+	.string "ROCKET?\p"
+	.string "The BOSS isn't here!\n"
+	.string "He's gone to borrow a submarine!\p"
+	.string "The AQUA fools never even locked it.\p"
+	.string "Where? Ha! Do you think I'd tell\n"
 	.string "you something that crucial?$"
 
 AquaHideout_1F_Text_BossIsOnRoute122:
-	.string "What? What? What do you want with \n"
-	.string "TEAM AQUA?\p"
-	.string "Our BOSS isn't here! He's on his way to\n"
+	.string "Hm? What do you want with TEAM\n"
+	.string "ROCKET?\p"
+	.string "The BOSS isn't here. He's headed for\n"
 	.string "MT. PYRE on ROUTE 122!\p"
-	.string "… …\n"
-	.string "Why did he go?\p"
-	.string "Wahaha! Do you really think I'd tell\n"
-	.string "you something that crucial?$"
+	.string "Why? Ha! Like I'd tell you\n"
+	.string "something that crucial!$"
 
 AquaHideout_1F_Text_TeamMagmaAtMtChimney:
-	.string "What? What?\n"
-	.string "Are you a TEAM MAGMA grunt?\p"
-	.string "I hear that TEAM MAGMA is after\n"
-	.string "an awesome POKéMON at MT. CHIMNEY.\p"
-	.string "But what is that POKéMON like?$"
+	.string "Hm? You aren't one of ours.\p"
+	.string "Word is TEAM MAGMA is still fussing\n"
+	.string "over a meteorite at MT. CHIMNEY.\p"
+	.string "They think they're in charge.\n"
+	.string "Adorable.$"
 
 AquaHideout_1F_Text_BossIsInSlateportCity:
-	.string "What? What? What do you want with\n"
-	.string "TEAM AQUA?\p"
-	.string "Our BOSS isn't here!\n"
+	.string "Hm? What do you want with TEAM\n"
+	.string "ROCKET?\p"
+	.string "The BOSS isn't here!\n"
 	.string "He's on his way to SLATEPORT CITY!\p"
-	.string "… …\n"
-	.string "Why did he go?\p"
-	.string "Wahaha! Do you really think I'd tell\n"
+	.string "Why? Ha! Do you think I'd tell\n"
 	.string "you something that crucial?$"
 
 AquaHideout_1F_Text_Grunt1Intro:
-	.string "Ayiyiyi!\n"
-	.string "Suspicious character spotted!$"
+	.string "Wah! A kid in our new HIDEOUT?\p"
+	.string "This place came with free fish!$"
 
 AquaHideout_1F_Text_Grunt1Defeat:
-	.string "Grrrrr…\n"
-	.string "I lost it!$"
+	.string "The fish are better trainers than I am…$"
 
 AquaHideout_1F_Text_Grunt1PostBattle:
-	.string "I took the loss for the TEAM,\n"
-	.string "but I did my job…$"
+	.string "Whatever. We only needed the base\n"
+	.string "for a little while longer.$"
 
