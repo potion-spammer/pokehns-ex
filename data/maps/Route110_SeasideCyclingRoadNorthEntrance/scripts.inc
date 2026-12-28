@@ -22,10 +22,7 @@ Route110_SeasideCyclingRoadNorthEntrance_EventScript_BikeCheck::
 	lockall
 	specialvar VAR_RESULT, GetPlayerAvatarBike
 	goto_if_eq VAR_RESULT, 0, Route110_SeasideCyclingRoadNorthEntrance_EventScript_NoBike
-	checkitem ITEM_MACH_BIKE
-	goto_if_eq VAR_RESULT, TRUE, Route110_SeasideCyclingRoadNorthEntrance_EventScript_BikeInspected
-	checkitem ITEM_ACRO_BIKE
-	goto_if_eq VAR_RESULT, FALSE, Route110_SeasideCyclingRoadNorthEntrance_EventScript_NeedsInspection
+	goto_if_unset FLAG_RECEIVED_HOENN_BIKE, Route110_SeasideCyclingRoadNorthEntrance_EventScript_NeedsInspection
 Route110_SeasideCyclingRoadNorthEntrance_EventScript_BikeInspected::
 	specialvar VAR_RESULT, GetPlayerAvatarBike
 	call_if_eq VAR_RESULT, 2, Route110_SeasideCyclingRoadNorthEntrance_EventScript_OnMachBike
