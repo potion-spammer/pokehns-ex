@@ -45,6 +45,7 @@ EverGrandeCity_HallOfFame_EventScript_EnterHallOfFame::
 	call EverGrandeCity_HallOfFame_EventScript_SetGameClearFlags
 	setflag FLAG_IS_HOENN_CHAMPION
 	call EverGrandeCity_HallOfFame_EventScript_ChampionTickets
+	call EverGrandeCity_HallOfFame_EventScript_Epilogue
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, EverGrandeCity_HallOfFame_EventScript_GameClearMale
 	goto_if_eq VAR_RESULT, FEMALE, EverGrandeCity_HallOfFame_EventScript_GameClearFemale
@@ -125,3 +126,50 @@ EverGrandeCity_HallOfFame_Text_ChampionTickets:
 	.string "only a CHAMPION may visit.\p"
 	.string "Please take these tickets with my\n"
 	.string "thanks.$"
+
+@ A short epilogue before the credits roll. Repeat runs get a shorter line.
+EverGrandeCity_HallOfFame_EventScript_Epilogue::
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, EverGrandeCity_HallOfFame_EventScript_EpilogueFull
+	return
+
+EverGrandeCity_HallOfFame_EventScript_EpilogueFull::
+	msgbox EverGrandeCity_HallOfFame_Text_EpilogueA, MSGBOX_DEFAULT
+	goto_if_set FLAG_PARTNER_DECLINED, EverGrandeCity_HallOfFame_EventScript_EpilogueSolo
+	msgbox EverGrandeCity_HallOfFame_Text_EpilogueTogether, MSGBOX_DEFAULT
+	goto EverGrandeCity_HallOfFame_EventScript_EpilogueEnd
+
+EverGrandeCity_HallOfFame_EventScript_EpilogueSolo::
+	msgbox EverGrandeCity_HallOfFame_Text_EpilogueSolo, MSGBOX_DEFAULT
+
+EverGrandeCity_HallOfFame_EventScript_EpilogueEnd::
+	msgbox EverGrandeCity_HallOfFame_Text_EpilogueB, MSGBOX_DEFAULT
+	closemessage
+	return
+
+EverGrandeCity_HallOfFame_Text_EpilogueA:
+	.string "A journey that began in a small\n"
+	.string "town in JOHTO had carried {PLAYER}\l"
+	.string "across three regions.\p"
+	.string "Six years, twenty-four badges, and\n"
+	.string "more friends than could be counted.$"
+
+EverGrandeCity_HallOfFame_Text_EpilogueTogether:
+	.string "Back in LITTLEROOT, a house was\n"
+	.string "waiting, and someone special was\l"
+	.string "waiting inside it.\p"
+	.string "Whatever came next, {PLAYER} would\n"
+	.string "not be facing it alone.$"
+
+EverGrandeCity_HallOfFame_Text_EpilogueSolo:
+	.string "Back in LITTLEROOT, the house was\n"
+	.string "quiet, but the road was full of\l"
+	.string "friends and rivals.\p"
+	.string "Whatever came next, {PLAYER} had\n"
+	.string "a whole world of allies.$"
+
+EverGrandeCity_HallOfFame_Text_EpilogueB:
+	.string "But the gyms of JOHTO, KANTO and\n"
+	.string "HOENN would soon reopen, and\l"
+	.string "every legend was still out there.\p"
+	.string "The story of the CHAMPION was far\n"
+	.string "from over.$"

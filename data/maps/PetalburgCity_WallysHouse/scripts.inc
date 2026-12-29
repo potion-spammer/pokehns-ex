@@ -29,6 +29,7 @@ PetalburgCity_WallysHouse_EventScript_GiveHMSurf::
 PetalburgCity_WallysHouse_EventScript_WallysDad::
 	lock
 	faceplayer
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, PetalburgCity_WallysHouse_EventScript_AfterFinale
 	goto_if_set FLAG_DEFEATED_WALLY_VICTORY_ROAD, PetalburgCity_WallysHouse_EventScript_DefeatedWallyInVictoryRoad
 	goto_if_set FLAG_RECEIVED_HM_SURF, PetalburgCity_WallysHouse_EventScript_ReceievedHMSurf
 	goto_if_set FLAG_THANKED_FOR_PLAYING_WITH_WALLY, PetalburgCity_WallysHouse_EventScript_PlayedWithWally
@@ -130,3 +131,35 @@ PetalburgCity_WallysHouse_Text_WallyLeftWithoutTelling:
 	.string "I'm sure that he'll come back safe\n"
 	.string "and sound one day!$"
 
+
+@ After the ROCKET finale: WALLY has written home. On the solo path the grudge between him and the player is gone too.
+PetalburgCity_WallysHouse_EventScript_AfterFinale::
+	goto_if_set FLAG_PARTNER_DECLINED, PetalburgCity_WallysHouse_EventScript_AfterFinaleSolo
+	msgbox PetalburgCity_WallysHouse_Text_AfterFinale, MSGBOX_DEFAULT
+	release
+	end
+
+PetalburgCity_WallysHouse_EventScript_AfterFinaleSolo::
+	msgbox PetalburgCity_WallysHouse_Text_AfterFinaleSolo, MSGBOX_DEFAULT
+	release
+	end
+
+PetalburgCity_WallysHouse_Text_AfterFinale:
+	.string "WALLY sent us a letter from the\n"
+	.string "road. He wrote that he stood\l"
+	.string "beside you when HOENN needed it.\p"
+	.string "He has grown so much. Strong, kind,\n"
+	.string "and healthy as can be.\p"
+	.string "Thank you for believing in him\n"
+	.string "when no one else did.$"
+
+PetalburgCity_WallysHouse_Text_AfterFinaleSolo:
+	.string "WALLY sent us a letter from the\n"
+	.string "road. He asked me to tell you\l"
+	.string "something.\p"
+	.string "He said, 'I was cold to {PLAYER}, and I\n"
+	.string "am sorry. Some things don't work\l"
+	.string "out, but that doesn't make a\l"
+	.string "friend any less of a friend.'\p"
+	.string "He wants to battle you again when\n"
+	.string "he has trained a little more.$"
