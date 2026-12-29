@@ -13,6 +13,8 @@ CeruleanCity_EventScript_HideCaveGuard::
 	end
 
 CeruleanCity_EventScript_CooltrainerM1::
+	goto_if_eq VAR_KANTO_ROCKET_STORY_STATE, 5, CeruleanCity_EventScript_CooltrainerMPartHint
+	goto_if_eq VAR_KANTO_ROCKET_STORY_STATE, 6, CeruleanCity_EventScript_CooltrainerMPartHint
 	goto_if_set FLAG_RETURNED_MACHINE_PART, CeruleanCity_EventScript_CooltrainerMReturnedPart
 	msgbox CeruleanCity_Text_CooltrainerM1, MSGBOX_NPC
 	end
@@ -20,6 +22,20 @@ CeruleanCity_EventScript_CooltrainerM1::
 CeruleanCity_EventScript_CooltrainerMReturnedPart::
 	msgbox CeruleanCity_Text_CooltrainerM2, MSGBOX_NPC
 	end
+
+CeruleanCity_EventScript_CooltrainerMPartHint::
+	msgbox CeruleanCity_Text_CooltrainerMPartHint, MSGBOX_NPC
+	end
+
+CeruleanCity_Text_CooltrainerMPartHint:
+	.string "Did you hear? The POWER PLANT's\n"
+	.string "MANAGER is furious. Somebody swiped a\l"
+	.string "part off his generator.\p"
+	.string "A strange man was running around the\n"
+	.string "GYM earlier. If you walk into the GYM,\l"
+	.string "look for a sparkle in the water.\p"
+	.string "Then take the part to the POWER PLANT\n"
+	.string "at the end of ROUTE 9.$"
 
 CeruleanCity_EventScript_Boy::
 	msgbox CeruleanCity_Text_SuperNerd, MSGBOX_NPC

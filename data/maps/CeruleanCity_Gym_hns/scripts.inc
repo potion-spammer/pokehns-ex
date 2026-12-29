@@ -65,10 +65,23 @@ CeruleanCity_Gym_EventScript_MachinePart::
 CeruleanCity_Gym_EventScript_MachinePartItem::
 	goto_if_lt VAR_KANTO_ROCKET_STORY_STATE, 5, CeruleanCity_Gym_EventScript_DoNothing
 	goto_if_ge VAR_KANTO_ROCKET_STORY_STATE, 6, CeruleanCity_Gym_EventScript_DoNothing
+	checkitemspace ITEM_MACHINE_PART
+	goto_if_eq VAR_RESULT, FALSE, CeruleanCity_Gym_EventScript_MachinePartNoRoom
 	finditem ITEM_MACHINE_PART
 	setvar VAR_KANTO_ROCKET_STORY_STATE, 6
 	setflag FLAG_HIDDEN_ITEM_MACHINE_PART
 	end
+
+@ A full bag must not eat the story item: leave it in the water and let the player come back.
+CeruleanCity_Gym_EventScript_MachinePartNoRoom::
+	msgbox CeruleanGym_Text_MachinePartNoRoom, MSGBOX_DEFAULT
+	release
+	end
+
+CeruleanGym_Text_MachinePartNoRoom:
+	.string "Something metal glints under the\n"
+	.string "water, but your BAG is full!\p"
+	.string "Make some room and try again.$"
 
 CeruleanCity_Gym_EventScript_DoNothing::
 	end
