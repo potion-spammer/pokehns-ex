@@ -1659,7 +1659,10 @@ SootopolisCity_Text_NeverBeenToSkyPillar:
 SootopolisCity_Text_SoThatsRayquaza:
 	.string "STEVEN: So that's RAYQUAZA…\p"
 	.string "It's incredible how the two rampaging\n"
-	.string "POKéMON would flee from it in fear…$"
+	.string "POKéMON would flee from it in fear…\p"
+	.string "Even after all of the journeys you've\n"
+	.string "made, {PLAYER}{KUN}, this is one sight\l"
+	.string "neither of us will ever forget.$"
 
 SootopolisCity_Text_MaxieArchieLeft:
 	.string "STEVEN: It looks like both MAXIE and\n"
@@ -1688,6 +1691,9 @@ SootopolisCity_Text_ThankYouForHelpAcceptThis:
 	.string "Thanks to your help, SOOTOPOLIS…\n"
 	.string "No, all of HOENN was saved.\p"
 	.string "On behalf of the people, I thank you.\p"
+	.string "I hear {PARTNER} watched the sky clear\n"
+	.string "from the shore at LILYCOVE, and cheered\l"
+	.string "so loudly the whole pier turned around.\p"
 	.string "This is a gift from me.\n"
 	.string "Please accept it.$"
 
