@@ -275,6 +275,22 @@ CherryGroveCity_Silver_AfterBattle::
 	setflag FLAG_HIDE_SILVER_CHERRYGROVE
 	setvar VAR_CHERRYGROVE_CITY_STATE, 4
 	fadedefaultbgm
+	delay 30
+	@ GREEN is on SILVER's trail. She runs in from the east along the road he came by, stops beside the player,
+	@ then races on west after him.
+	clearflag FLAG_HIDE_GREEN_CHERRYGROVE
+	addobject LOCALID_CHERRYGROVE_GREEN
+	applymovement LOCALID_CHERRYGROVE_GREEN, CherryGroveCity_Movement_GreenChaseIn
+	waitmovement LOCALID_CHERRYGROVE_GREEN
+	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
+	applymovement LOCALID_CHERRYGROVE_GREEN, Common_Movement_FaceLeft
+	waitmovement 0
+	msgbox Green_Text_Cherrygrove, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_CHERRYGROVE_GREEN, CherryGroveCity_Movement_GreenChaseOn
+	waitmovement LOCALID_CHERRYGROVE_GREEN
+	removeobject LOCALID_CHERRYGROVE_GREEN
+	setflag FLAG_HIDE_GREEN_CHERRYGROVE
 	release
 	end
 
@@ -549,6 +565,33 @@ CherryGroveCity_Movement_Silver_Leave1Player:
 	walk_fast_down
 	unlock_facing_direction
 	face_up
+	step_end
+
+CherryGroveCity_Movement_GreenChaseIn:
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_down
+	face_left
+	step_end
+
+CherryGroveCity_Movement_GreenChaseOn:
+	walk_fast_up
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
 	step_end
 
 CherryGroveCity_Movement_Silver_Return:

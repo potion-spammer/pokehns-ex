@@ -55,3 +55,6 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 ## Cutscene movement pass
 - Route 101: the kid now shouts, then runs in from the west edge (off screen) along the free column of the two-wide path and stops right beside you (left or right depending on your column). The player and kid turn to face each other before he speaks. His old spot was inside the tree line; it is gone. Text fixed to plain FOSSIL PARK.
 - Lilycove: May steps out of the CONTEST HALL door (door sound), calls out, and walks down the column beside the door, across row 5 and down to the tile right of you. The player is first stepped to a known tile so the path is always clear, and the route avoids every wandering NPC's range. After the explanation she walks back to the door and leaves (new flag FLAG_HIDE_LILYCOVE_LOBBY_MAY, 965). (Not playtested.)
+
+## Green in Cherrygrove
+- Green no longer stands in Cherrygrove before the Silver fight. She now arrives as a cutscene right after Silver leaves: she runs in from the east along the road he came by, stops beside the player (on the right), asks about the boy with long red hair, then races on west after him. Her Johto and Kanto lines now use the name the player gave the rival instead of the fixed name SILVER. (Not playtested.)

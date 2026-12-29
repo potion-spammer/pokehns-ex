@@ -75,11 +75,10 @@ Green_NoRoom::
 	release
 	end
 
+@ GREEN only runs through CHERRYGROVE once, as a cutscene right after SILVER leaves (see CherrygroveCity_hns),
+@ so she is always hidden here.
 Green_UpdateCherrygrove::
 	setflag FLAG_HIDE_GREEN_CHERRYGROVE
-	goto_if_unset FLAG_HIDE_SILVER_CHERRYGROVE, Green_UpdateDone
-	goto_if_set FLAG_BADGE02_GET, Green_UpdateDone
-	clearflag FLAG_HIDE_GREEN_CHERRYGROVE
 Green_UpdateDone::
 	return
 
@@ -168,7 +167,7 @@ Green_Text_PalletAgain:
 	.string "GREEN: PROF. OAK still gives me a look\n"
 	.string "whenever I carry a POKé BALL out of the\l"
 	.string "lab. I can't blame him.\p"
-	.string "…Have you seen SILVER lately? I keep\n"
+	.string "…Have you seen {RIVAL} lately? I keep\n"
 	.string "looking for a boy with red hair.$"
 
 Green_Text_LavenderIntro:
@@ -192,7 +191,7 @@ Green_Text_LavenderGift:
 Green_Text_LavenderAgain:
 	.string "GREEN: Boo! …Okay, that was weak.\n"
 	.string "The kids laughed, though. That counts.\p"
-	.string "I laugh because it helps. SILVER never\n"
+	.string "I laugh because it helps. {RIVAL} never\n"
 	.string "learned that. I keep hoping he will.$"
 
 Green_Text_NoRoom:
@@ -217,7 +216,7 @@ Green_Text_Cherrygrove:
 	.string "GREEN: Whoa! Did a boy with long red\n"
 	.string "hair just run past? Sharp eyes, worse\l"
 	.string "attitude?\p"
-	.string "…That was SILVER, wasn't it? I won't\n"
+	.string "…That was {RIVAL}, wasn't it? I won't\n"
 	.string "ask what he took. I've done my share\l"
 	.string "of that. I just wish somebody had\l"
 	.string "caught me before I got used to it.\p"
@@ -229,7 +228,7 @@ Green_Text_Cherrygrove:
 Green_Text_Goldenrod:
 	.string "GREEN: {PLAYER}! I saw what happened\n"
 	.string "at the RADIO TOWER.\p"
-	.string "SILVER was there, wasn't he? He walked\n"
+	.string "{RIVAL} was there, wasn't he? He walked\n"
 	.string "out like nothing was wrong, didn't he?\p"
 	.string "That's how he copes. I know, because I\n"
 	.string "used to do the same thing.\p"
@@ -243,7 +242,7 @@ Green_Text_GoldenrodGift:
 	.string "his big sister says to eat something.$"
 
 Green_Text_GoldenrodAgain:
-	.string "GREEN: Don't tell SILVER I called him\n"
+	.string "GREEN: Don't tell {RIVAL} I called him\n"
 	.string "my little brother. He'd never speak to\l"
 	.string "me again.$"
 
@@ -252,7 +251,7 @@ Green_Text_MtMoon:
 	.string "I saw the end of that battle from the\n"
 	.string "tunnel. He's getting stronger. But he's\l"
 	.string "also carrying more than he lets on.\p"
-	.string "SILVER and I got out of a bad place\n"
+	.string "{RIVAL} and I got out of a bad place\n"
 	.string "together a long time ago. He doesn't\l"
 	.string "like to be reminded.\p"
 	.string "Thank you for fighting him fair. Here.\n"
@@ -267,7 +266,7 @@ Green_Text_MtMoonGift:
 	.string "luck.$"
 
 Green_Text_MoonHint:
-	.string "GREEN: Oh! Before I forget. SILVER told\n"
+	.string "GREEN: Oh! Before I forget. {RIVAL} told\n"
 	.string "me he was heading to MT. MOON to train.\p"
 	.string "If you pass through there, would you\n"
 	.string "check on him? He pretends he doesn't\l"
