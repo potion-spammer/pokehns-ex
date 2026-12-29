@@ -1593,6 +1593,13 @@
 #define FLAG_HIDE_HERO_NEWBARK                     (HOENN_FLAGS_START + 843)
 // The Keeper of the Legends in the SINJOH RUINS temple has been met.
 #define FLAG_LEGEND_KEEPER_MET                     (HOENN_FLAGS_START + 844)
+#define FLAG_FOSSIL_GIFT_J2                        (HOENN_FLAGS_START + 845)
+#define FLAG_FOSSIL_GIFT_K2                        (HOENN_FLAGS_START + 846)
+#define FLAG_FOSSIL_GIFT_H2                        (HOENN_FLAGS_START + 847)
+#define FLAG_FOSSIL_GIFT_J3                        (HOENN_FLAGS_START + 848)
+#define FLAG_FOSSIL_GIFT_K3                        (HOENN_FLAGS_START + 849)
+#define FLAG_FOSSIL_GIFT_H3                        (HOENN_FLAGS_START + 850)
+#define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
 #define FLAG_MET_WAILMER_TRAINER                    (HOENN_FLAGS_START + 99)
 #define FLAG_EVIL_LEADER_PLEASE_STOP                (HOENN_FLAGS_START + 100)
