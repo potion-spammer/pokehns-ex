@@ -1215,6 +1215,7 @@ EventScript_BackupMrBrineyLocation::
 	.include "data/scripts/hero_cameo.inc"
 	.include "data/scripts/legend_hub.inc"
 	.include "data/scripts/elite_swap.inc"
+	.include "data/scripts/elite_tier_lines.inc"
 	.include "data/scripts/fossil_restorer.inc"
 	.include "data/scripts/tiers_leaders.inc"
 	.include "data/scripts/hoenn_hm_gifts.inc"

@@ -37,10 +37,12 @@ EliteSwap_KAREN_Site1_Alt::
 
 EliteSwap_KAREN_Site2::
 	goto_if_set FLAG_ELITE_SWAP_KAREN, EliteSwap_KAREN_Site2_Alt
+	call EliteTier_KAREN
 	trainerbattle_no_intro TRAINER_KAREN_1_HNS, PokemonLeague_KarensRoom_Text_Beaten
 	return
 
 EliteSwap_KAREN_Site2_Alt::
+	call EliteTier_SIDNEY
 	trainerbattle_no_intro TRAINER_SIDNEY, EverGrandeCity_SidneysRoom_Text_Defeat
 	return
 
@@ -55,10 +57,12 @@ EliteSwap_KAREN_Site3_Alt::
 
 EliteSwap_KAREN_Site4::
 	goto_if_set FLAG_ELITE_SWAP_KAREN, EliteSwap_KAREN_Site4_Alt
+	call EliteTier_KAREN
 	trainerbattle_no_intro TRAINER_KAREN_2_HNS, PokemonLeague_KarensRoom_Text_Beaten
 	return
 
 EliteSwap_KAREN_Site4_Alt::
+	call EliteTier_SIDNEY
 	trainerbattle_no_intro TRAINER_SIDNEY, EverGrandeCity_SidneysRoom_Text_Defeat
 	return
 
@@ -73,10 +77,12 @@ EliteSwap_KAREN_Site5_Alt::
 
 EliteSwap_KAREN_Site6::
 	goto_if_set FLAG_ELITE_SWAP_KAREN, EliteSwap_KAREN_Site6_Alt
+	call EliteTier_KAREN
 	trainerbattle_no_intro TRAINER_KAREN_POSTOBC_HNS, PokemonLeague_KarensRoom_Text_Beaten
 	return
 
 EliteSwap_KAREN_Site6_Alt::
+	call EliteTier_SIDNEY
 	trainerbattle_no_intro TRAINER_SIDNEY, EverGrandeCity_SidneysRoom_Text_Defeat
 	return
 
@@ -133,10 +139,12 @@ EliteSwap_SIDNEY_Site1_Alt::
 
 EliteSwap_SIDNEY_Site2::
 	goto_if_set FLAG_ELITE_SWAP_SIDNEY, EliteSwap_SIDNEY_Site2_Alt
+	call EliteTier_SIDNEY
 	trainerbattle_no_intro TRAINER_SIDNEY, EverGrandeCity_SidneysRoom_Text_Defeat
 	return
 
 EliteSwap_SIDNEY_Site2_Alt::
+	call EliteTier_KAREN
 	trainerbattle_no_intro TRAINER_KAREN_2_HNS, PokemonLeague_KarensRoom_Text_Beaten
 	return
 
@@ -193,10 +201,12 @@ EliteSwap_PHOEBE_Site1_Alt::
 
 EliteSwap_PHOEBE_Site2::
 	goto_if_set FLAG_ELITE_SWAP_PHOEBE, EliteSwap_PHOEBE_Site2_Alt
+	call EliteTier_PHOEBE
 	trainerbattle_no_intro TRAINER_PHOEBE, EverGrandeCity_PhoebesRoom_Text_Defeat
 	return
 
 EliteSwap_PHOEBE_Site2_Alt::
+	call EliteTier_AGATHA
 	trainerbattle_no_intro TRAINER_SWAP_AGATHA, EliteSwap_Text_AgathaBeaten
 	return
 
@@ -253,10 +263,12 @@ EliteSwap_GLACIA_Site1_Alt::
 
 EliteSwap_GLACIA_Site2::
 	goto_if_set FLAG_ELITE_SWAP_GLACIA, EliteSwap_GLACIA_Site2_Alt
+	call EliteTier_GLACIA
 	trainerbattle_no_intro TRAINER_GLACIA, EverGrandeCity_GlaciasRoom_Text_Defeat
 	return
 
 EliteSwap_GLACIA_Site2_Alt::
+	call EliteTier_LORELEI
 	trainerbattle_no_intro TRAINER_SWAP_LORELEI, EliteSwap_Text_LoreleiBeaten
 	return
 
@@ -313,10 +325,12 @@ EliteSwap_DRAKE_Site1_Alt::
 
 EliteSwap_DRAKE_Site2::
 	goto_if_set FLAG_ELITE_SWAP_DRAKE, EliteSwap_DRAKE_Site2_Alt
+	call EliteTier_DRAKE
 	trainerbattle_no_intro TRAINER_DRAKE, EverGrandeCity_DrakesRoom_Text_Defeat
 	return
 
 EliteSwap_DRAKE_Site2_Alt::
+	call EliteTier_LANCE
 	trainerbattle_no_intro TRAINER_LANCE_2_HNS, EliteSwap_Text_LanceBeaten
 	return
 

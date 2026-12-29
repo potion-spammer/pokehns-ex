@@ -49,6 +49,7 @@ EverGrandeCity_ChampionsRoom_EventScript_Wallace::
 	goto_if_eq VAR_RESULT, 2, HoennChampion_Partner
 	goto_if_eq VAR_RESULT, 3, HoennChampion_ExRival
 	msgbox EverGrandeCity_ChampionsRoom_Text_IntroSpeech, MSGBOX_DEFAULT
+	call EliteTier_WALLACE
 	trainerbattle_no_intro TRAINER_WALLACE, EverGrandeCity_ChampionsRoom_Text_Defeat
 	goto EverGrandeCity_ChampionsRoom_EventScript_Defeated
 	end
@@ -421,6 +422,7 @@ HoennChampion_GfxBrendan::
 HoennChampion_Steven::
 	setvar VAR_TEMP_2, 1
 	msgbox HoennChampion_Text_StevenIntro, MSGBOX_DEFAULT
+	call EliteTier_STEVEN
 	trainerbattle_no_intro TRAINER_STEVEN_HNS, HoennChampion_Text_StevenWin
 	goto HoennChampion_RotationDefeated
 
@@ -429,10 +431,12 @@ HoennChampion_ExRival::
 	msgbox HoennChampion_Text_ExRivalIntro, MSGBOX_DEFAULT
 	checkplayergender
 	goto_if_eq VAR_RESULT, FEMALE, HoennChampion_ExRivalMay
+	call EliteTier_EXRIVAL
 	trainerbattle_no_intro TRAINER_EX_RIVAL_BRENDAN, HoennChampion_Text_ExRivalWin
 	goto HoennChampion_RotationDefeated
 
 HoennChampion_ExRivalMay::
+	call EliteTier_EXRIVAL
 	trainerbattle_no_intro TRAINER_EX_RIVAL_MAY, HoennChampion_Text_ExRivalWin
 	goto HoennChampion_RotationDefeated
 
@@ -444,28 +448,34 @@ HoennChampion_Partner::
 	goto_if_eq VAR_RESULT, MALE, HoennChampion_PartnerMay
 	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, HoennChampion_PartnerBrendanFire
 	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, HoennChampion_PartnerBrendanWater
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_BRENDAN_GRASS, HoennChampion_Text_PartnerWin
 	goto HoennChampion_RotationDefeated
 
 HoennChampion_PartnerBrendanFire::
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_BRENDAN_FIRE, HoennChampion_Text_PartnerWin
 	goto HoennChampion_RotationDefeated
 
 HoennChampion_PartnerBrendanWater::
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_BRENDAN_WATER, HoennChampion_Text_PartnerWin
 	goto HoennChampion_RotationDefeated
 
 HoennChampion_PartnerMay::
 	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, HoennChampion_PartnerMayFire
 	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, HoennChampion_PartnerMayWater
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_MAY_GRASS, HoennChampion_Text_PartnerWin
 	goto HoennChampion_RotationDefeated
 
 HoennChampion_PartnerMayFire::
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_MAY_FIRE, HoennChampion_Text_PartnerWin
 	goto HoennChampion_RotationDefeated
 
 HoennChampion_PartnerMayWater::
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_MAY_WATER, HoennChampion_Text_PartnerWin
 	goto HoennChampion_RotationDefeated
 

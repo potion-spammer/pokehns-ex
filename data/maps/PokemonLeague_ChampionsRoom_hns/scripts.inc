@@ -49,6 +49,7 @@ PokemonLeague_WillsRoom_EventScript_Lance::
 	msgbox PokemonLeague_ChampionsRoom_Text_BattleIntro, MSGBOX_DEFAULT
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
+	call EliteTier_LANCE
 	trainerbattle_no_intro TRAINER_LANCE_1_HNS, PokemonLeague_ChampionsRoom_Text_BattleWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatJohto
 
@@ -65,6 +66,7 @@ PokemonLeague_WillsRoom_EventScript_LanceRematchStandard::
 	msgbox PokemonLeague_ChampionsRoom_Text_RematchBattleIntro, MSGBOX_DEFAULT
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
+	call EliteTier_LANCE
 	trainerbattle_no_intro TRAINER_LANCE_2_HNS, PokemonLeague_ChampionsRoom_Text_BattleWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
@@ -72,6 +74,7 @@ PokemonLeague_WillsRoom_EventScript_LanceRematchPostOBC::
 	msgbox PokemonLeague_ChampionsRoom_Text_RematchBattleIntro, MSGBOX_DEFAULT
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
+	call EliteTier_LANCE
 	trainerbattle_no_intro TRAINER_LANCE_POSTOBC_HNS, PokemonLeague_ChampionsRoom_Text_BattleWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
@@ -524,6 +527,7 @@ ChampionRotation_Blue::
 	msgbox ChampionRotation_Text_BlueIntro, MSGBOX_DEFAULT
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
+	call EliteTier_BLUE
 	trainerbattle_no_intro TRAINER_BLUE_2_HNS, ChampionRotation_Text_BlueWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
@@ -547,28 +551,34 @@ ChampionRotation_PartnerBattle::
 	goto_if_eq VAR_RESULT, MALE, ChampionRotation_PartnerMay
 	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, ChampionRotation_PartnerBrendanFire
 	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, ChampionRotation_PartnerBrendanWater
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_BRENDAN_GRASS, ChampionRotation_Text_PartnerWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
 ChampionRotation_PartnerBrendanFire::
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_BRENDAN_FIRE, ChampionRotation_Text_PartnerWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
 ChampionRotation_PartnerBrendanWater::
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_BRENDAN_WATER, ChampionRotation_Text_PartnerWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
 ChampionRotation_PartnerMay::
 	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, ChampionRotation_PartnerMayFire
 	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, ChampionRotation_PartnerMayWater
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_MAY_GRASS, ChampionRotation_Text_PartnerWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
 ChampionRotation_PartnerMayFire::
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_MAY_FIRE, ChampionRotation_Text_PartnerWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
 ChampionRotation_PartnerMayWater::
+	call EliteTier_PARTNER
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_MAY_WATER, ChampionRotation_Text_PartnerWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
@@ -595,10 +605,12 @@ ChampionRotation_Hero::
 	msgbox ChampionRotation_Text_HeroIntro, MSGBOX_DEFAULT
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, ChampionRotation_HeroKrisTyphlosion
+	call EliteTier_HERO
 	trainerbattle_no_intro TRAINER_CHAMPION_GOLD_TYPHLOSION, ChampionRotation_Text_HeroWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
 ChampionRotation_HeroKrisTyphlosion::
+	call EliteTier_HERO
 	trainerbattle_no_intro TRAINER_CHAMPION_KRIS_TYPHLOSION, ChampionRotation_Text_HeroWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
@@ -607,10 +619,12 @@ ChampionRotation_HeroFeraligatr::
 	msgbox ChampionRotation_Text_HeroIntro, MSGBOX_DEFAULT
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, ChampionRotation_HeroKrisFeraligatr
+	call EliteTier_HERO
 	trainerbattle_no_intro TRAINER_CHAMPION_GOLD_FERALIGATR, ChampionRotation_Text_HeroWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
 ChampionRotation_HeroKrisFeraligatr::
+	call EliteTier_HERO
 	trainerbattle_no_intro TRAINER_CHAMPION_KRIS_FERALIGATR, ChampionRotation_Text_HeroWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
@@ -619,10 +633,12 @@ ChampionRotation_HeroMeganium::
 	msgbox ChampionRotation_Text_HeroIntro, MSGBOX_DEFAULT
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, ChampionRotation_HeroKrisMeganium
+	call EliteTier_HERO
 	trainerbattle_no_intro TRAINER_CHAMPION_GOLD_MEGANIUM, ChampionRotation_Text_HeroWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
 ChampionRotation_HeroKrisMeganium::
+	call EliteTier_HERO
 	trainerbattle_no_intro TRAINER_CHAMPION_KRIS_MEGANIUM, ChampionRotation_Text_HeroWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
