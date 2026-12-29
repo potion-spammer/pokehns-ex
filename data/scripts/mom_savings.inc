@@ -56,10 +56,10 @@ MomMilestone_EventScript_Gift1::
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_1
 	playmoncry SPECIES_PIDGEOTTO, CRY_MODE_NORMAL
-	msgbox MomMilestone_Text_Delivery1, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_SUPER_POTION, 5
-	giveitem ITEM_REPEL, 5
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_SUPER_POTION, 5
+	mom_deliver ITEM_REPEL, 5
 	releaseall
 	end
 
@@ -70,10 +70,10 @@ MomMilestone_EventScript_Gift2::
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_2
 	playmoncry SPECIES_NOCTOWL, CRY_MODE_NORMAL
-	msgbox MomMilestone_Text_Delivery2, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_GREAT_BALL, 10
-	giveitem ITEM_REVIVE, 2
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_GREAT_BALL, 10
+	mom_deliver ITEM_REVIVE, 2
 	releaseall
 	end
 
@@ -84,10 +84,10 @@ MomMilestone_EventScript_Gift3::
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_3
 	playmoncry SPECIES_XATU, CRY_MODE_NORMAL
-	msgbox MomMilestone_Text_Delivery3, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_HYPER_POTION, 5
-	giveitem ITEM_FULL_HEAL, 5
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_HYPER_POTION, 5
+	mom_deliver ITEM_FULL_HEAL, 5
 	releaseall
 	end
 
@@ -98,10 +98,10 @@ MomMilestone_EventScript_Gift4::
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_4
 	playmoncry SPECIES_CROBAT, CRY_MODE_NORMAL
-	msgbox MomMilestone_Text_Delivery4, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_MAX_REVIVE, 2
-	giveitem ITEM_RARE_CANDY, 2
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_MAX_REVIVE, 2
+	mom_deliver ITEM_RARE_CANDY, 2
 	releaseall
 	end
 
@@ -112,10 +112,10 @@ MomMilestone_EventScript_Gift5::
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_5
 	playmoncry SPECIES_FEAROW, CRY_MODE_NORMAL
-	msgbox MomMilestone_Text_Delivery5, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_ULTRA_BALL, 10
-	giveitem ITEM_MAX_REPEL, 5
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_ULTRA_BALL, 10
+	mom_deliver ITEM_MAX_REPEL, 5
 	releaseall
 	end
 
@@ -126,10 +126,10 @@ MomMilestone_EventScript_Gift6::
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_6
 	playmoncry SPECIES_PIDGEOT, CRY_MODE_NORMAL
-	msgbox MomMilestone_Text_Delivery6, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_FULL_RESTORE, 3
-	giveitem ITEM_MAX_REVIVE, 2
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_FULL_RESTORE, 3
+	mom_deliver ITEM_MAX_REVIVE, 2
 	releaseall
 	end
 
@@ -140,10 +140,10 @@ MomMilestone_EventScript_Gift7::
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_7
 	playmoncry SPECIES_AERODACTYL, CRY_MODE_NORMAL
-	msgbox MomMilestone_Text_Delivery7, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_RARE_CANDY, 3
-	giveitem ITEM_PP_UP, 3
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_RARE_CANDY, 3
+	mom_deliver ITEM_PP_UP, 3
 	releaseall
 	end
 
@@ -154,10 +154,10 @@ MomMilestone_EventScript_Gift8::
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_8
 	playmoncry SPECIES_DRAGONITE, CRY_MODE_NORMAL
-	msgbox MomMilestone_Text_Delivery8, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_RARE_CANDY, 3
-	giveitem ITEM_PP_MAX
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_RARE_CANDY, 3
+	mom_deliver ITEM_PP_MAX
 	releaseall
 	end
 
@@ -170,10 +170,6 @@ MomMilestone_Text_Call1:
 	.string "so I may have gone a little\l"
 	.string "overboard. Free shipping, too!$"
 
-MomMilestone_Text_Delivery1:
-	.string "A PIDGEOTTO in a tiny POKéZON cap\n"
-	.string "fluttered down with a package from\l"
-	.string "MOM!$"
 
 MomMilestone_Text_Call2:
 	.string "MOM: Hi, sweetie!\p"
@@ -183,9 +179,6 @@ MomMilestone_Text_Call2:
 	.string "you: BALLS and REVIVES.\p"
 	.string "Don't forget to eat!$"
 
-MomMilestone_Text_Delivery2:
-	.string "A NOCTOWL glided in with a package\n"
-	.string "from MOM!$"
 
 MomMilestone_Text_Call3:
 	.string "MOM: Hi, sweetie!\p"
@@ -194,9 +187,6 @@ MomMilestone_Text_Call3:
 	.string "Here's something for the tough\n"
 	.string "battles ahead. Be careful, okay?$"
 
-MomMilestone_Text_Delivery3:
-	.string "A XATU stared at you, then dropped a\n"
-	.string "package from MOM!$"
 
 MomMilestone_Text_Call4:
 	.string "MOM: Hi, sweetie!\p"
@@ -205,9 +195,6 @@ MomMilestone_Text_Call4:
 	.string "This is a little reward from me.\n"
 	.string "You've earned every bit of it!$"
 
-MomMilestone_Text_Delivery4:
-	.string "A CROBAT swooped in silently and left\n"
-	.string "a package from MOM!$"
 
 MomMilestone_Text_Call5:
 	.string "MOM: Hi, sweetie!\p"
@@ -216,9 +203,6 @@ MomMilestone_Text_Call5:
 	.string "I sent some things for the road.\n"
 	.string "Call me when you can!$"
 
-MomMilestone_Text_Delivery5:
-	.string "A FEAROW screeched and dropped a\n"
-	.string "package from MOM!$"
 
 MomMilestone_Text_Call6:
 	.string "MOM: Hi, sweetie!\p"
@@ -226,9 +210,6 @@ MomMilestone_Text_Call6:
 	.string "I hope these help with the tough\n"
 	.string "ones. Please stay safe, sweetie.$"
 
-MomMilestone_Text_Delivery6:
-	.string "A PIDGEOT flew in with a package from\n"
-	.string "MOM!$"
 
 MomMilestone_Text_Call7:
 	.string "MOM: Hi, sweetie!\p"
@@ -236,9 +217,6 @@ MomMilestone_Text_Call7:
 	.string "The neighbors keep asking about you.\n"
 	.string "I sent a little something to help.$"
 
-MomMilestone_Text_Delivery7:
-	.string "An AERODACTYL roared and dropped a\n"
-	.string "package from MOM!$"
 
 MomMilestone_Text_Call8:
 	.string "MOM: Hi, sweetie!\p"
@@ -247,6 +225,7 @@ MomMilestone_Text_Call8:
 	.string "This present is on its way. A very\n"
 	.string "special delivery for a very special\lchild!$"
 
-MomMilestone_Text_Delivery8:
-	.string "A DRAGONITE came down gently with a\n"
-	.string "package from MOM!$"
+
+MomDelivery_Text_Sent:
+	.string "POKéZON delivery:\n"
+	.string "MOM has sent you {STR_VAR_1} {STR_VAR_2}!$"

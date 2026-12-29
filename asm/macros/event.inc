@@ -2977,3 +2977,14 @@
 	hidehelpwindow
 	closemessage
 	.endm
+
+	@ POKéZON delivery (Mom's present calls): adds the item to the bag and shows "POKéZON delivery: MOM has sent you
+	@ <quantity> <item>!" with the item fanfare. The caller has already checked there is room in the bag.
+	.macro mom_deliver item:req, quantity=1
+	additem \item, \quantity
+	bufferitemnameplural STR_VAR_2, \item, \quantity
+	buffernumberstring 0, \quantity
+	playfanfare MUS_OBTAIN_ITEM
+	msgbox MomDelivery_Text_Sent, MSGBOX_DEFAULT
+	waitfanfare
+	.endm

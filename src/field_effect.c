@@ -3874,6 +3874,58 @@ static void StartFlyBirdReturnToBall(u8 spriteId)
     gSprites[spriteId].callback = SpriteCB_FlyBirdReturnToBall;
 }
 
+#if IS_HNS
+// POKéZON delivery: the Fly bird swoops across the screen over the player and flies away, then the script goes on.
+// Used by Mom's present calls (data/scripts/mom_savings.inc). Start with `special StartMomDeliveryAnim` + `waitstate`.
+#define tDeliveryState data[0]
+#define tDeliveryBird  data[1]
+
+static void Task_MomDelivery(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+
+    switch (tDeliveryState)
+    {
+    case 0:
+        tDeliveryBird = CreateFlyBirdSprite(); // leaves the "ball" first
+        PlaySE(SE_M_FLY);
+        tDeliveryState++;
+        break;
+    case 1:
+        if (GetFlyBirdAnimCompleted(tDeliveryBird))
+        {
+            StartFlyBirdSwoopDown(tDeliveryBird);
+            PlaySE(SE_M_FLY);
+            tDeliveryState++;
+        }
+        break;
+    case 2:
+        if (GetFlyBirdAnimCompleted(tDeliveryBird))
+        {
+            StartFlyBirdReturnToBall(tDeliveryBird);
+            tDeliveryState++;
+        }
+        break;
+    case 3:
+        if (GetFlyBirdAnimCompleted(tDeliveryBird))
+        {
+            DestroySprite(&gSprites[tDeliveryBird]);
+            DestroyTask(taskId);
+            ScriptContext_Enable();
+        }
+        break;
+    }
+}
+
+#undef tDeliveryState
+#undef tDeliveryBird
+
+void StartMomDeliveryAnim(void)
+{
+    CreateTask(Task_MomDelivery, 80);
+}
+#endif // IS_HNS
+
 u8 FldEff_FlyIn(void)
 {
     CreateTask(Task_FlyIn, 254);

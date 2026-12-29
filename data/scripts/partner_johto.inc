@@ -609,13 +609,13 @@ PartnerSolo_EventScript_GiftStones1::
 	delay 30
 	setflag FLAG_PARTNER_GIFT_STONES_1
 	playmoncry SPECIES_SWELLOW, CRY_MODE_NORMAL
-	msgbox PartnerSolo_Text_DeliverySwellow, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_FIRE_STONE
-	giveitem ITEM_WATER_STONE
-	giveitem ITEM_THUNDER_STONE
-	giveitem ITEM_LEAF_STONE
-	giveitem ITEM_MOON_STONE
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_FIRE_STONE
+	mom_deliver ITEM_WATER_STONE
+	mom_deliver ITEM_THUNDER_STONE
+	mom_deliver ITEM_LEAF_STONE
+	mom_deliver ITEM_MOON_STONE
 	releaseall
 	end
 
@@ -626,13 +626,13 @@ PartnerSolo_EventScript_GiftStones2::
 	delay 30
 	setflag FLAG_PARTNER_GIFT_STONES_2
 	playmoncry SPECIES_PELIPPER, CRY_MODE_NORMAL
-	msgbox PartnerSolo_Text_DeliveryPelipper, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_SUN_STONE
-	giveitem ITEM_SHINY_STONE
-	giveitem ITEM_DUSK_STONE
-	giveitem ITEM_DAWN_STONE
-	giveitem ITEM_ICE_STONE
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_SUN_STONE
+	mom_deliver ITEM_SHINY_STONE
+	mom_deliver ITEM_DUSK_STONE
+	mom_deliver ITEM_DAWN_STONE
+	mom_deliver ITEM_ICE_STONE
 	releaseall
 	end
 
@@ -643,10 +643,10 @@ PartnerSolo_EventScript_GiftCandy::
 	delay 30
 	setflag FLAG_PARTNER_GIFT_CANDY
 	playmoncry SPECIES_PIDGEOT, CRY_MODE_NORMAL
-	msgbox PartnerSolo_Text_DeliveryPidgeot, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_RARE_CANDY, 5
-	giveitem ITEM_PP_MAX, 3
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_RARE_CANDY, 5
+	mom_deliver ITEM_PP_MAX, 3
 	releaseall
 	end
 
@@ -657,10 +657,10 @@ PartnerSolo_EventScript_GiftCapsule::
 	delay 30
 	setflag FLAG_PARTNER_GIFT_CAPSULE
 	playmoncry SPECIES_SKARMORY, CRY_MODE_NORMAL
-	msgbox PartnerSolo_Text_DeliverySkarmory, MSGBOX_DEFAULT
-	waitmoncry
-	giveitem ITEM_ABILITY_CAPSULE
-	giveitem ITEM_GOLD_BOTTLE_CAP
+	special StartMomDeliveryAnim
+	waitstate
+	mom_deliver ITEM_ABILITY_CAPSULE
+	mom_deliver ITEM_GOLD_BOTTLE_CAP
 	releaseall
 	end
 
@@ -696,21 +696,9 @@ PartnerSolo_Text_CallCapsule:
 	.string "day. It's on its way to you.\p"
 	.string "Come home and see me soon, okay?$"
 
-PartnerSolo_Text_DeliverySwellow:
-	.string "A SWELLOW swooped down with a package\n"
-	.string "from MOM!$"
 
-PartnerSolo_Text_DeliveryPelipper:
-	.string "A PELIPPER glided in and dropped off a\n"
-	.string "package from MOM!$"
 
-PartnerSolo_Text_DeliveryPidgeot:
-	.string "A PIDGEOT flew in with a package from\n"
-	.string "MOM!$"
 
-PartnerSolo_Text_DeliverySkarmory:
-	.string "A SKARMORY landed with a clang and\n"
-	.string "handed over a package from MOM!$"
 
 @ Grudges while the player has turned the partner down (FLAG_PARTNER_DECLINED) and the story has not reached the
 @ finale (FLAG_GIOVANNI_FINAL_DONE). Each person says their piece once, then returns to the scene that called.
