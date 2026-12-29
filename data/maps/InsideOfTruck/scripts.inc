@@ -24,7 +24,7 @@ InsideOfTruck_EventScript_SetIntroFlags::
 InsideOfTruck_EventScript_SetIntroFlagsMale::
 	setrespawn HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F
 	setvar VAR_LITTLEROOT_INTRO_STATE, 1
-	setflag FLAG_PARTNER_MOVED_IN
+	call InsideOfTruck_EventScript_SetPartnerMovedIn
 	setflag FLAG_PARTNER_MET
 	setflag FLAG_ENABLE_MOM_MATCH_CALL
 	setflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_MOM
@@ -40,7 +40,7 @@ InsideOfTruck_EventScript_SetIntroFlagsMale::
 InsideOfTruck_EventScript_SetIntroFlagsFemale::
 	setrespawn HEAL_LOCATION_LITTLEROOT_TOWN_MAYS_HOUSE_2F
 	setvar VAR_LITTLEROOT_INTRO_STATE, 2
-	setflag FLAG_PARTNER_MOVED_IN
+	call InsideOfTruck_EventScript_SetPartnerMovedIn
 	setflag FLAG_PARTNER_MET
 	setflag FLAG_ENABLE_MOM_MATCH_CALL
 	setflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_MOM
@@ -52,6 +52,15 @@ InsideOfTruck_EventScript_SetIntroFlagsFemale::
 	setdynamicwarp MAP_LITTLEROOT_TOWN, 12, 10
 	releaseall
 	end
+
+@ FLAG_PARTNER_MOVED_IN means the partner lives with the player. After a final NO (FLAG_PARTNER_DECLINED) it stays unset.
+InsideOfTruck_EventScript_SetPartnerMovedIn::
+	goto_if_set FLAG_PARTNER_DECLINED, InsideOfTruck_EventScript_SkipPartnerMovedIn
+	setflag FLAG_PARTNER_MOVED_IN
+	return
+
+InsideOfTruck_EventScript_SkipPartnerMovedIn::
+	return
 
 InsideOfTruck_EventScript_MovingBox::
 	msgbox InsideOfTruck_Text_BoxPrintedWithMonLogo, MSGBOX_SIGN

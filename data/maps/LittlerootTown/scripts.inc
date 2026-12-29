@@ -145,7 +145,7 @@ LittlerootTown_EventScript_GoInsideWithMom::
 	delay 10
 	applymovement LOCALID_LITTLEROOT_MOM, LittlerootTown_Movement_MomApproachPlayerAtTruck
 	waitmovement 0
-	msgbox LittlerootTown_Text_OurNewHomeLetsGoInside, MSGBOX_DEFAULT
+	call LittlerootTown_EventScript_SayOurNewHome
 	closemessage
 	applymovement LOCALID_LITTLEROOT_MOM, LittlerootTown_Movement_MomApproachDoor
 	applymovement LOCALID_PLAYER, LittlerootTown_Movement_PlayerApproachDoor
@@ -1129,10 +1129,10 @@ LittlerootTown_EventScript_HomeForSale::
 	call_if_eq VAR_RESULT, MALE, LittlerootTown_EventScript_SetPartnerGfxGirlfriend
 	call_if_eq VAR_RESULT, FEMALE, LittlerootTown_EventScript_SetPartnerGfxBoyfriend
 	msgbox LittlerootTown_Text_TimeSkip1, MSGBOX_DEFAULT
-	msgbox LittlerootTown_Text_TimeSkip2, MSGBOX_DEFAULT
+	call LittlerootTown_EventScript_SayTimeSkip2
 	msgbox LittlerootTown_Text_TimeSkip3, MSGBOX_DEFAULT
 	@ A pet waits at home. YES makes it an ARCANINE, NO a PERSIAN (graphic kept in VAR_OBJ_GFX_ID_D).
-	msgbox LittlerootTown_Text_PetQuestion, MSGBOX_YESNO
+	call LittlerootTown_EventScript_AskPet
 	call_if_eq VAR_RESULT, YES, LittlerootTown_EventScript_SetPetArcanine
 	call_if_eq VAR_RESULT, NO, LittlerootTown_EventScript_SetPetPersian
 	closemessage
@@ -1215,3 +1215,58 @@ LittlerootTown_Text_TimeSkip3:
 
 LittlerootTown_Text_HomeOneDay:
 	.string "…One day, I will own this place.$"
+
+@ Solo path (FLAG_PARTNER_DECLINED): friendlier versions of the partner-as-spouse texts.
+LittlerootTown_EventScript_SayOurNewHome::
+	goto_if_set FLAG_PARTNER_DECLINED, LittlerootTown_EventScript_SayOurNewHome_Friend
+	msgbox LittlerootTown_Text_OurNewHomeLetsGoInside, MSGBOX_DEFAULT
+	return
+
+LittlerootTown_EventScript_SayOurNewHome_Friend::
+	msgbox LittlerootTown_Text_FriendNewHomeLetsGoInside, MSGBOX_DEFAULT
+	return
+
+LittlerootTown_EventScript_SayTimeSkip2::
+	goto_if_set FLAG_PARTNER_DECLINED, LittlerootTown_EventScript_SayTimeSkip2_Solo
+	msgbox LittlerootTown_Text_TimeSkip2, MSGBOX_DEFAULT
+	return
+
+LittlerootTown_EventScript_SayTimeSkip2_Solo::
+	msgbox LittlerootTown_Text_TimeSkip2Solo, MSGBOX_DEFAULT
+	return
+
+LittlerootTown_EventScript_AskPet::
+	goto_if_set FLAG_PARTNER_DECLINED, LittlerootTown_EventScript_AskPet_Solo
+	msgbox LittlerootTown_Text_PetQuestion, MSGBOX_YESNO
+	return
+
+LittlerootTown_EventScript_AskPet_Solo::
+	msgbox LittlerootTown_Text_PetQuestionSolo, MSGBOX_YESNO
+	return
+
+LittlerootTown_Text_FriendNewHomeLetsGoInside:
+	.string "{PARTNER}: {PLAYER}! You made it!\p"
+	.string "I got here ahead of the truck with\n"
+	.string "the keys, and… well, look at it!\p"
+	.string "This is your place.\n"
+	.string "All yours. After the years of travel\l"
+	.string "and the packing, it must feel unreal.\p"
+	.string "Six years ago we were two teenagers\n"
+	.string "chasing badges across the map.\p"
+	.string "Now you're coming home to your own\n"
+	.string "front door. Where did the time go?\p"
+	.string "Come on, {PLAYER}.\n"
+	.string "Let's go inside. Your house is waiting.$"
+
+LittlerootTown_Text_TimeSkip2Solo:
+	.string "Along the way, friends came and\n"
+	.string "went, and one rival became an ally.\p"
+	.string "Alone, with careful planning, they\n"
+	.string "saved up and bought the little house\l"
+	.string "in HOENN with the sign on the door.$"
+
+LittlerootTown_Text_PetQuestionSolo:
+	.string "Someone is waiting by the door at\n"
+	.string "home, tail swishing.\p"
+	.string "Is your pet an ARCANINE?\n"
+	.string "(NO means a PERSIAN.)$"

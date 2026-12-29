@@ -26,6 +26,7 @@ bool8 Mom_CheckForGiftPurchase(u32 newBalance, u32 oldBalance, bool8 isAutomatic
 void Mom_EnsureInitialized(void);
 void InitMomSavings(void);
 bool8 Mom_TryTriggerGiftCall(void);
+bool8 Partner_TryTriggerSoloGiftCall(void);
 void Special_MomOpenDepositInput(void);
 void Special_MomOpenWithdrawInput(void);
 

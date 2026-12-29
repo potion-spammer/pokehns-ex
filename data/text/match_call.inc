@@ -3089,6 +3089,30 @@ MatchCall_Text_PartnerHns4::
 	.string "Let's celebrate somewhere quiet,\n"
 	.string "just the two of us.$"
 
+MatchCall_Text_PartnerFriendHns1::
+	.string "{PARTNER}: Hey, {PLAYER}. How's the new\n"
+	.string "house treating you?\p"
+	.string "Mom is happy to be back with Dad in\n"
+	.string "PETALBURG, and I'm still working my\l"
+	.string "way through the JOHTO gyms.\p"
+	.string "Call me whenever you like.$"
+
+MatchCall_Text_PartnerFriendHns3::
+	.string "{PARTNER}: Six BADGES…\p"
+	.string "I used to be the one chasing you\n"
+	.string "across the map. Now I'm the one\l"
+	.string "trying to catch up.\p"
+	.string "I'm proud of you. Don't be a\n"
+	.string "stranger, okay?$"
+
+MatchCall_Text_PartnerFriendHns4::
+	.string "{PARTNER}: You did it, didn't you?\n"
+	.string "All eight BADGES in HOENN.\p"
+	.string "I'm not surprised. I'm just really\n"
+	.string "happy for you.\p"
+	.string "Let's meet up somewhere quiet and\n"
+	.string "swap stories.$"
+
 MatchCall_Text_PartnerHnsRumor1::
 	.string "{PARTNER}: Hey, {PLAYER}. Two BADGES\n"
 	.string "already, nice!\p"

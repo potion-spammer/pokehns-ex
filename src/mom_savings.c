@@ -29,6 +29,10 @@
 extern const u8 EventScript_MomGiftCall_Item[];
 extern const u8 EventScript_MomGiftCall_Berry[];
 extern const u8 EventScript_MomGiftCall_Decoration[];
+extern const u8 PartnerSolo_EventScript_GiftStones1[];
+extern const u8 PartnerSolo_EventScript_GiftStones2[];
+extern const u8 PartnerSolo_EventScript_GiftCandy[];
+extern const u8 PartnerSolo_EventScript_GiftCapsule[];
 
 #define MAX_PLAYER_MONEY 9999999
 #define MOM_GIFT_STARTER_DOLL 0xFFFF
@@ -286,6 +290,54 @@ bool8 Mom_TryTriggerGiftCall(void)
     else
         ScriptContext_SetupScript(EventScript_MomGiftCall_Item);
 
+    return TRUE;
+}
+
+// Solo path (FLAG_PARTNER_DECLINED): Mom calls and a flying POKéMON delivers the presents the partner would
+// have given at the Littleroot house (stones at badge 18/20, candy at 22, capsule at 24). A set is only sent
+// once the bag has room for all of it, so nothing is lost.
+bool8 Partner_TryTriggerSoloGiftCall(void)
+{
+    u8 mapType = gMapHeader.mapType;
+    const u8 *script = NULL;
+
+    if (!FlagGet(FLAG_PARTNER_DECLINED) || !FlagGet(FLAG_BADGE18_GET))
+        return FALSE;
+    if (gSaveBlock3Ptr->challengeSettings.disableMatchCall)
+        return FALSE;
+    if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
+     && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
+        return FALSE;
+
+    if (!FlagGet(FLAG_PARTNER_GIFT_STONES_1))
+    {
+        if (CheckBagHasSpace(ITEM_FIRE_STONE, 1) && CheckBagHasSpace(ITEM_WATER_STONE, 1)
+         && CheckBagHasSpace(ITEM_THUNDER_STONE, 1) && CheckBagHasSpace(ITEM_LEAF_STONE, 1)
+         && CheckBagHasSpace(ITEM_MOON_STONE, 1))
+            script = PartnerSolo_EventScript_GiftStones1;
+    }
+    else if (FlagGet(FLAG_BADGE20_GET) && !FlagGet(FLAG_PARTNER_GIFT_STONES_2))
+    {
+        if (CheckBagHasSpace(ITEM_SUN_STONE, 1) && CheckBagHasSpace(ITEM_SHINY_STONE, 1)
+         && CheckBagHasSpace(ITEM_DUSK_STONE, 1) && CheckBagHasSpace(ITEM_DAWN_STONE, 1)
+         && CheckBagHasSpace(ITEM_ICE_STONE, 1))
+            script = PartnerSolo_EventScript_GiftStones2;
+    }
+    else if (FlagGet(FLAG_BADGE22_GET) && FlagGet(FLAG_PARTNER_GIFT_STONES_2) && !FlagGet(FLAG_PARTNER_GIFT_CANDY))
+    {
+        if (CheckBagHasSpace(ITEM_RARE_CANDY, 5) && CheckBagHasSpace(ITEM_PP_MAX, 3))
+            script = PartnerSolo_EventScript_GiftCandy;
+    }
+    else if (FlagGet(FLAG_BADGE24_GET) && FlagGet(FLAG_PARTNER_GIFT_CANDY) && !FlagGet(FLAG_PARTNER_GIFT_CAPSULE))
+    {
+        if (CheckBagHasSpace(ITEM_ABILITY_CAPSULE, 1) && CheckBagHasSpace(ITEM_GOLD_BOTTLE_CAP, 1))
+            script = PartnerSolo_EventScript_GiftCapsule;
+    }
+
+    if (script == NULL)
+        return FALSE;
+
+    ScriptContext_SetupScript(script);
     return TRUE;
 }
 

@@ -258,12 +258,30 @@ static const match_call_text_data_t sPartnerTextScripts[] = {
     { MatchCall_Text_PartnerJ4,   FLAG_PARTNER_SCENE_BLACKTHORN_DONE,    NO_FLAG_TO_SET },
     { MatchCall_Text_PartnerJ5,   FLAG_IS_CHAMPION,                      NO_FLAG_TO_SET },
     { MatchCall_Text_PartnerJ6,   FLAG_PARTNER_SCENE_VERMILION_DONE,     NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerHns1, FLAG_PARTNER_MOVED_IN,                 NO_FLAG_TO_SET },
     { MatchCall_Text_PartnerHnsRumor1, FLAG_BADGE18_GET,                 NO_FLAG_TO_SET },
     { MatchCall_Text_PartnerHns2, FLAG_BADGE19_GET,                      NO_FLAG_TO_SET },
     { MatchCall_Text_PartnerHnsRumor2, FLAG_BADGE20_GET,                 NO_FLAG_TO_SET },
     { MatchCall_Text_PartnerHns3, FLAG_BADGE22_GET,                      NO_FLAG_TO_SET },
     { MatchCall_Text_PartnerHns4, FLAG_BADGE24_GET,                      NO_FLAG_TO_SET },
-    { MatchCall_Text_PartnerHns1, FLAG_PARTNER_MOVED_IN,                 NO_FLAG_TO_SET },
+    MATCH_CALL_TEXT_END
+};
+
+// Used instead of the table above once the player has turned the partner down for good (FLAG_PARTNER_DECLINED):
+// the same contact, but as a friend and ally rather than a spouse.
+static const match_call_text_data_t sPartnerFriendTextScripts[] = {
+    { MatchCall_Text_PartnerJ1,   ALWAYS_AVAILABLE,                      NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerJ2,   FLAG_PARTNER_SCENE_CIANWOOD_DONE,      NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerJ3,   FLAG_PARTNER_SCENE_MAHOGANY_DONE,      NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerJ4,   FLAG_PARTNER_SCENE_BLACKTHORN_DONE,    NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerJ5,   FLAG_IS_CHAMPION,                      NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerJ6,   FLAG_PARTNER_SCENE_VERMILION_DONE,     NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerFriendHns1, FLAG_VISITED_LITTLEROOT_TOWN,    NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerHnsRumor1, FLAG_BADGE18_GET,                 NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerHns2, FLAG_BADGE19_GET,                      NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerHnsRumor2, FLAG_BADGE20_GET,                 NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerFriendHns3, FLAG_BADGE22_GET,                NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerFriendHns4, FLAG_BADGE24_GET,                NO_FLAG_TO_SET },
     MATCH_CALL_TEXT_END
 };
 
@@ -1537,6 +1555,13 @@ void MatchCall_GetMessage(u32 idx, u8 *dest)
 
 static void MatchCall_GetMessage_NPC(match_call_t matchCall, u8 *dest)
 {
+#if IS_HNS
+    if (matchCall.npc == &sPartnerMatchCallHeader && FlagGet(FLAG_PARTNER_DECLINED))
+    {
+        MatchCall_BufferCallMessageText(sPartnerFriendTextScripts, dest);
+        return;
+    }
+#endif
     MatchCall_BufferCallMessageText(matchCall.npc->textData, dest);
 }
 

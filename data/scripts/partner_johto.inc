@@ -598,3 +598,116 @@ PartnerJohto_Text_HomeMomAfter:
 	.string "so brave. I'm so proud of you.\p"
 	.string "Now go win that LEAGUE, dear.\n"
 	.string "Everyone's waiting for you.$"
+
+@ Solo path (FLAG_PARTNER_DECLINED): with no partner at the Littleroot house, the presents that used to come from them
+@ are sent by the player's own Mom. She calls, and a flying POKéMON delivers the package wherever the player is.
+@ Partner_TryTriggerSoloGiftCall (mom_savings.c) picks the script, only when the bag has room for the whole set.
+PartnerSolo_EventScript_GiftStones1::
+	lockall
+	pokenavcall PartnerSolo_Text_CallStones1
+	waitmessage
+	delay 30
+	setflag FLAG_PARTNER_GIFT_STONES_1
+	playmoncry SPECIES_SWELLOW, CRY_MODE_NORMAL
+	msgbox PartnerSolo_Text_DeliverySwellow, MSGBOX_DEFAULT
+	waitmoncry
+	giveitem ITEM_FIRE_STONE
+	giveitem ITEM_WATER_STONE
+	giveitem ITEM_THUNDER_STONE
+	giveitem ITEM_LEAF_STONE
+	giveitem ITEM_MOON_STONE
+	releaseall
+	end
+
+PartnerSolo_EventScript_GiftStones2::
+	lockall
+	pokenavcall PartnerSolo_Text_CallStones2
+	waitmessage
+	delay 30
+	setflag FLAG_PARTNER_GIFT_STONES_2
+	playmoncry SPECIES_PELIPPER, CRY_MODE_NORMAL
+	msgbox PartnerSolo_Text_DeliveryPelipper, MSGBOX_DEFAULT
+	waitmoncry
+	giveitem ITEM_SUN_STONE
+	giveitem ITEM_SHINY_STONE
+	giveitem ITEM_DUSK_STONE
+	giveitem ITEM_DAWN_STONE
+	giveitem ITEM_ICE_STONE
+	releaseall
+	end
+
+PartnerSolo_EventScript_GiftCandy::
+	lockall
+	pokenavcall PartnerSolo_Text_CallCandy
+	waitmessage
+	delay 30
+	setflag FLAG_PARTNER_GIFT_CANDY
+	playmoncry SPECIES_PIDGEOT, CRY_MODE_NORMAL
+	msgbox PartnerSolo_Text_DeliveryPidgeot, MSGBOX_DEFAULT
+	waitmoncry
+	giveitem ITEM_RARE_CANDY, 5
+	giveitem ITEM_PP_MAX, 3
+	releaseall
+	end
+
+PartnerSolo_EventScript_GiftCapsule::
+	lockall
+	pokenavcall PartnerSolo_Text_CallCapsule
+	waitmessage
+	delay 30
+	setflag FLAG_PARTNER_GIFT_CAPSULE
+	playmoncry SPECIES_SKARMORY, CRY_MODE_NORMAL
+	msgbox PartnerSolo_Text_DeliverySkarmory, MSGBOX_DEFAULT
+	waitmoncry
+	giveitem ITEM_ABILITY_CAPSULE
+	giveitem ITEM_GOLD_BOTTLE_CAP
+	releaseall
+	end
+
+PartnerSolo_Text_CallStones1:
+	.string "MOM: Hi, sweetie!\p"
+	.string "I keep hearing wonderful things about\n"
+	.string "you in HOENN.\p"
+	.string "I put together a little package of\n"
+	.string "stones for your POKéMON.\p"
+	.string "A flying POKéMON is bringing it to\n"
+	.string "you right now. Take care!$"
+
+PartnerSolo_Text_CallStones2:
+	.string "MOM: Hi, sweetie!\p"
+	.string "You're doing so well! I packed some\n"
+	.string "more rare stones for you.\p"
+	.string "Look up, it should be there any\n"
+	.string "moment. Take care!$"
+
+PartnerSolo_Text_CallCandy:
+	.string "MOM: Hi, sweetie!\p"
+	.string "Six BADGES in HOENN! I'm so proud.\p"
+	.string "I sent something to help your\n"
+	.string "POKéMON grow strong.\p"
+	.string "It's on its way. Don't push yourself\n"
+	.string "too hard, okay?$"
+
+PartnerSolo_Text_CallCapsule:
+	.string "MOM: Hi, sweetie!\p"
+	.string "All eight BADGES in HOENN… I knew you\n"
+	.string "could do it!\p"
+	.string "I saved the best present for this\n"
+	.string "day. It's on its way to you.\p"
+	.string "Come home and see me soon, okay?$"
+
+PartnerSolo_Text_DeliverySwellow:
+	.string "A SWELLOW swooped down with a package\n"
+	.string "from MOM!$"
+
+PartnerSolo_Text_DeliveryPelipper:
+	.string "A PELIPPER glided in and dropped off a\n"
+	.string "package from MOM!$"
+
+PartnerSolo_Text_DeliveryPidgeot:
+	.string "A PIDGEOT flew in with a package from\n"
+	.string "MOM!$"
+
+PartnerSolo_Text_DeliverySkarmory:
+	.string "A SKARMORY landed with a clang and\n"
+	.string "handed over a package from MOM!$"

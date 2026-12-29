@@ -3,12 +3,12 @@ PlayersHouse_2F_EventScript_BlockStairsUntilClockIsSet::
 	return
 
 PlayersHouse_1F_EventScript_EnterHouseMovingIn::
-	msgbox PlayersHouse_1F_Text_IsntItNiceInHere, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_SayIsntItNiceInHere
 	applymovement VAR_0x8004, Common_Movement_FacePlayer
 	waitmovement 0
 	call_if_eq VAR_0x8005, MALE, PlayersHouse_1F_EventScript_MomFacePlayerMovingInMale
 	call_if_eq VAR_0x8005, FEMALE, PlayersHouse_1F_EventScript_MomFacePlayerMovingInFemale
-	msgbox PlayersHouse_1F_Text_MoversPokemonGoSetClock, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_SayMoversPokemonGoSetClock
 	closemessage
 	setvar VAR_LITTLEROOT_INTRO_STATE, 4
 	applymovement LOCALID_PLAYER, PlayersHouse_1F_Movement_PlayerWalkIn
@@ -32,7 +32,7 @@ PlayersHouse_1F_Movement_PlayerWalkIn:
 	step_end
 
 PlayersHouse_1F_EventScript_MomGoSeeRoom::
-	msgbox PlayersHouse_1F_Text_ArentYouInterestedInRoom, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_SayArentYouInterestedInRoom
 	closemessage
 	applymovement VAR_0x8004, Common_Movement_WalkInPlaceFasterUp
 	applymovement LOCALID_PLAYER, PlayersHouse_1F_Movement_MovePlayerAwayFromDoor
@@ -315,7 +315,7 @@ PlayersHouse_1F_EventScript_Mom::
 	goto_if_set FLAG_RESCUED_BIRCH, PlayersHouse_1F_EventScript_MomHealsParty
 	goto_if_eq VAR_TEMP_1, 1, PlayersHouse_1F_EventScript_SeeYouHoney
 	goto_if_eq VAR_LITTLEROOT_INTRO_STATE, 7, PlayersHouse_1F_EventScript_DidYouMeetProfBirch
-	msgbox PlayersHouse_1F_Text_IsntItNiceInHere, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_SayIsntItNiceInHere
 	release
 	end
 
@@ -356,7 +356,7 @@ PlayersHouse_1F_EventScript_TryGiveAmuletCoin::
 PlayersHouse_1F_EventScript_MomHealsParty::
 	specialvar VAR_RESULT, IsPokecenterChallengeActivated
 	goto_if_eq VAR_RESULT, TRUE, PlayersHouse_1F_EventScript_MomHealsParty_PokecenterChallenge
-	msgbox PlayersHouse_1F_Text_YouShouldRestABit, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_SayYouShouldRestABit
 	goto PlayersHouse_1F_EventScript_HealParty
 	end
 
@@ -371,7 +371,7 @@ PlayersHouse_1F_Text_YouShouldRestABit_PokecenterChallenge:
 	.string "with the POKéCENTER challenge!$"
 
 PlayersHouse_1F_EventScript_SeeYouHoney::
-	msgbox PlayersHouse_1F_Text_SeeYouHoney, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_SaySeeYouHoney
 	release
 	end
 
@@ -379,7 +379,7 @@ PlayersHouse_1F_EventScript_HealParty::
 	closemessage
 	call Common_EventScript_OutOfCenterPartyHeal
 	incrementgamestat GAME_STAT_RESTED_AT_HOME
-	msgbox PlayersHouse_1F_Text_TakeCareHoney, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_SayTakeCareHoney
 	release
 	end
 
@@ -453,7 +453,7 @@ PlayersHouse_1F_EventScript_GetSSTicketAndSeeLatiTV::
 	delay 20
 	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_DadApproachPlayerMale
 	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_DadApproachPlayerFemale
-	msgbox PlayersHouse_1F_Text_TicketFromBrineyCameForYou, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_SayTicketFromBrineyCameForYou
 	giveitem ITEM_SS_TICKET
 	msgbox PlayersHouse_1F_Text_PortsInSlateportLilycove, MSGBOX_DEFAULT
 	closemessage
@@ -471,7 +471,7 @@ PlayersHouse_1F_EventScript_GetSSTicketAndSeeLatiTV::
 	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_MomApproachPlayerMale
 	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_MomApproachPlayerFemale
 	delay 20
-	msgbox PlayersHouse_1F_Text_DadShouldStayLonger, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_SayDadShouldStayLonger
 	closemessage
 	setflag FLAG_SYS_TV_LATIAS_LATIOS
 	special TurnOnTVScreen
@@ -498,6 +498,7 @@ PlayersHouse_1F_EventScript_GetSSTicketAndSeeLatiTV::
 	closemessage
 	setvar VAR_LITTLEROOT_HOUSES_STATE_MAY, 4
 	setvar VAR_LITTLEROOT_HOUSES_STATE_BRENDAN, 4
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_SoloPartnerLeaves
 	releaseall
 	end
 
@@ -855,3 +856,111 @@ PlayersHouse_1F_Text_PetPersian:
 	.string "look.\p"
 	.string "It seems to have decided that you\n"
 	.string "can stay.$"
+
+@ Solo path (FLAG_PARTNER_DECLINED): the partner is a friend helping with moving day, so the spouse-style lines
+@ are swapped for friendly ones. Each helper picks the right text and returns to the calling script.
+PlayersHouse_1F_EventScript_SayIsntItNiceInHere::
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_SayIsntItNiceInHere_Friend
+	msgbox PlayersHouse_1F_Text_IsntItNiceInHere, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayIsntItNiceInHere_Friend::
+	msgbox PlayersHouse_1F_Text_FriendIsntItNiceInHere, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayMoversPokemonGoSetClock::
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_SayMoversPokemonGoSetClock_Friend
+	msgbox PlayersHouse_1F_Text_MoversPokemonGoSetClock, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayMoversPokemonGoSetClock_Friend::
+	msgbox PlayersHouse_1F_Text_FriendMoversPokemonGoSetClock, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayArentYouInterestedInRoom::
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_SayArentYouInterestedInRoom_Friend
+	msgbox PlayersHouse_1F_Text_ArentYouInterestedInRoom, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayArentYouInterestedInRoom_Friend::
+	msgbox PlayersHouse_1F_Text_FriendArentYouInterestedInRoom, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SaySeeYouHoney::
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_SaySeeYouHoney_Friend
+	msgbox PlayersHouse_1F_Text_SeeYouHoney, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SaySeeYouHoney_Friend::
+	msgbox PlayersHouse_1F_Text_FriendSeeYouHoney, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayYouShouldRestABit::
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_SayYouShouldRestABit_Friend
+	msgbox PlayersHouse_1F_Text_YouShouldRestABit, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayYouShouldRestABit_Friend::
+	msgbox PlayersHouse_1F_Text_FriendYouShouldRestABit, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayTakeCareHoney::
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_SayTakeCareHoney_Friend
+	msgbox PlayersHouse_1F_Text_TakeCareHoney, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayTakeCareHoney_Friend::
+	msgbox PlayersHouse_1F_Text_FriendTakeCareHoney, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayTicketFromBrineyCameForYou::
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_SayTicketFromBrineyCameForYou_Friend
+	msgbox PlayersHouse_1F_Text_TicketFromBrineyCameForYou, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayTicketFromBrineyCameForYou_Friend::
+	msgbox PlayersHouse_1F_Text_FriendTicketFromBrineyCameForYou, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayDadShouldStayLonger::
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_SayDadShouldStayLonger_Friend
+	msgbox PlayersHouse_1F_Text_DadShouldStayLonger, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayDadShouldStayLonger_Friend::
+	msgbox PlayersHouse_1F_Text_FriendDadShouldStayLonger, MSGBOX_DEFAULT
+	return
+
+@ Moving day ends. The friend heads off (Mom is on her way to PETALBURG, the friend to a JOHTO challenge of their own)
+@ and leaves an AMULET COIN as a housewarming present. The player's house is then theirs alone.
+PlayersHouse_1F_EventScript_SoloPartnerLeaves::
+	delay 20
+	msgbox PlayersHouse_1F_Text_FriendFarewell, MSGBOX_DEFAULT
+	giveitem ITEM_AMULET_COIN
+	setflag FLAG_RECEIVED_AMULET_COIN
+	msgbox PlayersHouse_1F_Text_FriendFarewell2, MSGBOX_DEFAULT
+	closemessage
+	playse SE_DOOR
+	removeobject VAR_0x800A
+	call_if_eq VAR_0x8008, MALE, PlayersHouse_1F_EventScript_HidePartnerMale
+	call_if_eq VAR_0x8008, FEMALE, PlayersHouse_1F_EventScript_HidePartnerFemale
+	delay 30
+	releaseall
+	end
+
+PlayersHouse_1F_EventScript_HidePartnerMale::
+	setflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_MOM
+	return
+
+PlayersHouse_1F_EventScript_HidePartnerFemale::
+	setflag FLAG_HIDE_LITTLEROOT_TOWN_MAYS_HOUSE_MOM
+	return
+
+PlayersHouse_1F_EventScript_SayGoSetTheClock::
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_SayGoSetTheClock_Friend
+	msgbox PlayersHouse_1F_Text_GoSetTheClock, MSGBOX_DEFAULT
+	return
+
+PlayersHouse_1F_EventScript_SayGoSetTheClock_Friend::
+	msgbox PlayersHouse_1F_Text_FriendGoSetTheClock, MSGBOX_DEFAULT
+	return

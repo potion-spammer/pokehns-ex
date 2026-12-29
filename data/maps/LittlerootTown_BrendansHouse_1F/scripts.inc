@@ -56,7 +56,7 @@ LittlerootTown_BrendansHouse_1F_OnFrame:
 
 LittlerootTown_BrendansHouse_1F_EventScript_GoUpstairsToSetClock::
 	lockall
-	msgbox PlayersHouse_1F_Text_GoSetTheClock, MSGBOX_DEFAULT
+	call PlayersHouse_1F_EventScript_SayGoSetTheClock
 	closemessage
 	applymovement LOCALID_PLAYER, LittlerootTown_BrendansHouse_1F_Movement_PushTowardStairs
 	applymovement LOCALID_PLAYERS_HOUSE_1F_MOM, LittlerootTown_BrendansHouse_1F_Movement_PushTowardStairs
@@ -440,3 +440,79 @@ PlayersHouse_1F_Text_WhatColorDidTheySay:
 PlayersHouse_1F_Text_StillUnknownPokemon:
 	.string "{PARTNER}: Well, isn't that something!\n"
 	.string "There are still unknown POKéMON.$"
+
+@ Solo path (FLAG_PARTNER_DECLINED): the partner is a friend helping the player move in.
+PlayersHouse_1F_Text_FriendIsntItNiceInHere:
+	.string "{PARTNER}: Welcome home, {PLAYER}.\n"
+	.string "It still feels new, doesn't it?\p"
+	.string "Six years since we first met. I never\n"
+	.string "imagined you'd end up with a whole\l"
+	.string "house of your own.\p"
+	.string "I'm glad I could help you move in.$"
+
+PlayersHouse_1F_Text_FriendMoversPokemonGoSetClock:
+	.string "{PARTNER}: The movers' POKéMON do all the\n"
+	.string "work of moving you in and cleaning up.\l"
+	.string "This is so convenient!\p"
+	.string "{PLAYER}, your room is upstairs.\n"
+	.string "Go and take a look!\p"
+	.string "I picked up a new clock to mark your\n"
+	.string "first day here.\l"
+	.string "Don't forget to set it!$"
+
+PlayersHouse_1F_Text_FriendArentYouInterestedInRoom:
+	.string "{PARTNER}: Well, {PLAYER}?\p"
+	.string "Aren't you curious to see your room\n"
+	.string "upstairs?$"
+
+PlayersHouse_1F_Text_FriendGoSetTheClock:
+	.string "{PARTNER}: {PLAYER}.\p"
+	.string "Go set the clock in your room!$"
+
+PlayersHouse_1F_Text_FriendSeeYouHoney:
+	.string "{PARTNER}: See you around, {PLAYER}!$"
+
+PlayersHouse_1F_Text_FriendYouShouldRestABit:
+	.string "{PARTNER}: How are you doing, {PLAYER}?\n"
+	.string "You look a little tired.\p"
+	.string "You should rest a bit.$"
+
+PlayersHouse_1F_Text_FriendTakeCareHoney:
+	.string "{PARTNER}: Take care out there!$"
+
+PlayersHouse_1F_Text_FriendTicketFromBrineyCameForYou:
+	.string "NORMAN: Hm?\p"
+	.string "Oh. It's {PLAYER}.\p"
+	.string "I dropped by to see my kid. And to take\n"
+	.string "a good look at the new owner of this\l"
+	.string "house.\p"
+	.string "…You look stronger than I expected.\n"
+	.string "That's the impression I get.\p"
+	.string "I'll be watching how you do,\n"
+	.string "{PLAYER}.\p"
+	.string "Oh, yes, I have something for you.\n"
+	.string "This came to you from someone named\l"
+	.string "MR. BRINEY.$"
+
+PlayersHouse_1F_Text_FriendDadShouldStayLonger:
+	.string "{PARTNER}: Sorry about my dad. He means\n"
+	.string "well. He just brings the GYM everywhere.\p"
+	.string "You finally move in, and all he talks\n"
+	.string "about is POKéMON.\p"
+	.string "Let's see what's on TV, okay?$"
+
+PlayersHouse_1F_Text_FriendFarewell:
+	.string "{PARTNER}: Well, {PLAYER}, that's the last\n"
+	.string "of the boxes.\p"
+	.string "My mom is already packing to move\n"
+	.string "back in with my dad in PETALBURG.\p"
+	.string "And I'm heading back to JOHTO to start\n"
+	.string "a gym challenge of my own.\p"
+	.string "Before I go, here's a housewarming\n"
+	.string "present. It's an AMULET COIN.$"
+
+PlayersHouse_1F_Text_FriendFarewell2:
+	.string "{PARTNER}: Hold it, and a POKéMON will\n"
+	.string "bring home extra prize money.\p"
+	.string "I'm only a call away, {PLAYER}.\n"
+	.string "Take care of this place, okay?$"

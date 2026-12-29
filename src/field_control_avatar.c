@@ -731,6 +731,8 @@ static bool8 TryStartStepBasedScript(struct MapPosition *position, u16 metatileB
 #if IS_HNS
     if (Mom_TryTriggerGiftCall() == TRUE)
         return TRUE;
+    if (Partner_TryTriggerSoloGiftCall() == TRUE)
+        return TRUE;
 #endif
     if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_FORCED_MOVE) && !MetatileBehavior_IsForcedMovementTile(metatileBehavior) && UpdateRepelCounter() == TRUE)
         return TRUE;
