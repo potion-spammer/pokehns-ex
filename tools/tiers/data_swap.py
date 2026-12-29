@@ -26,31 +26,32 @@ DIRECT = {
 
 TEAMS = {
  "SWAP_AGATHA": ("AGATHA", [
-   ("Gengar", "Black Sludge", "Cursed Body", "Timid", ["Shadow Ball", "Sludge Bomb", "Focus Blast", "Destiny Bond"], "spec"),
    ("Crobat", "Sitrus Berry", "Inner Focus", "Jolly", ["Cross Poison", "Brave Bird", "Taunt", "Toxic"], "phys"),
    ("Mismagius", "Spell Tag", "Levitate", "Timid", ["Shadow Ball", "Dazzling Gleam", "Nasty Plot", "Thunderbolt"], "spec"),
-   ("Toxicroak", "Black Sludge", "Dry Skin", "Adamant", ["Drain Punch", "Gunk Shot", "Sucker Punch", "Swords Dance"], "phys"),
+   ("Arbok", "Black Sludge", "Intimidate", "Adamant", ["Gunk Shot", "Earthquake", "Glare", "Sucker Punch"], "phys"),
    ("Dusknoir", "Leftovers", "Pressure", "Impish", ["Shadow Sneak", "Pain Split", "Will-O-Wisp", "Earthquake"], "bulk"),
+   ("Gengar", "Black Sludge", "Cursed Body", "Timid", ["Shadow Ball", "Sludge Bomb", "Focus Blast", "Destiny Bond"], "spec"),
  ], [
-   ("Gengar", "Focus Sash", "Cursed Body", "Timid", ["Shadow Ball", "Sludge Wave", "Focus Blast", "Destiny Bond"], "spec"),
    ("Crobat", "Heavy-Duty Boots", "Infiltrator", "Jolly", ["Cross Poison", "Brave Bird", "Defog", "Roost"], "phys"),
    ("Gholdengo", "Air Balloon", "Good as Gold", "Timid", ["Make It Rain", "Shadow Ball", "Nasty Plot", "Trick"], "spec"),
-   ("Toxapex", "Black Sludge", "Regenerator", "Bold", ["Toxic Spikes", "Recover", "Scald", "Haze"], "bulk"),
+   ("Arbok", "Black Sludge", "Intimidate", "Adamant", ["Gunk Shot", "Earthquake", "Glare", "Sucker Punch"], "phys"),
    ("Dusknoir", "Leftovers", "Pressure", "Impish", ["Shadow Sneak", "Pain Split", "Will-O-Wisp", "Earthquake"], "bulk"),
    ("Dragapult", "Choice Specs", "Infiltrator", "Timid", ["Shadow Ball", "Draco Meteor", "Flamethrower", "U-turn"], "spec"),
+   ("Gengar", "Focus Sash", "Cursed Body", "Timid", ["Shadow Ball", "Sludge Wave", "Focus Blast", "Destiny Bond"], "spec"),
  ], ["TRAINER_SWAP_AGATHA"]),
  "SWAP_LORELEI": ("LORELEI", [
-   ("Lapras", "Life Orb", "Water Absorb", "Modest", ["Surf", "Ice Beam", "Thunderbolt", "Freeze-Dry"], "spec"),
+   ("Dewgong", "Leftovers", "Thick Fat", "Calm", ["Surf", "Ice Beam", "Rest", "Sleep Talk"], "bulk"),
+   ("Slowbro", "Leftovers", "Regenerator", "Bold", ["Surf", "Psychic", "Slack Off", "Thunder Wave"], "bulk"),
+   ("Cloyster", "Focus Sash", "Skill Link", "Jolly", ["Icicle Spear", "Rock Blast", "Shell Smash", "Hydro Pump"], "phys"),
    ("Jynx", "Sitrus Berry", "Dry Skin", "Timid", ["Ice Beam", "Psychic", "Lovely Kiss", "Nasty Plot"], "spec"),
-   ("Cloyster", "Focus Sash", "Skill Link", "Jolly", ["Icicle Spear", "Rock Blast", "Shell Smash", "Hydro Pump"], "phys"),
-   ("Weavile", "Choice Band", "Pressure", "Jolly", ["Triple Axel", "Knock Off", "Ice Shard", "Low Kick"], "phys"),
-   ("Mamoswine", "Leftovers", "Thick Fat", "Adamant", ["Icicle Crash", "Earthquake", "Ice Shard", "Stealth Rock"], "phys"),
- ], [
+   ("Mamoswine", "Life Orb", "Thick Fat", "Adamant", ["Icicle Crash", "Earthquake", "Ice Shard", "Stealth Rock"], "phys"),
    ("Lapras", "Leftovers", "Water Absorb", "Modest", ["Surf", "Freeze-Dry", "Thunderbolt", "Rest"], "spec"),
-   ("Jynx", "Focus Sash", "Dry Skin", "Timid", ["Ice Beam", "Psychic", "Lovely Kiss", "Nasty Plot"], "spec"),
+ ], [
+   ("Dewgong", "Leftovers", "Thick Fat", "Calm", ["Surf", "Ice Beam", "Rest", "Sleep Talk"], "bulk"),
+   ("Slowbro", "Leftovers", "Regenerator", "Bold", ["Surf", "Psychic", "Slack Off", "Thunder Wave"], "bulk"),
    ("Cloyster", "Focus Sash", "Skill Link", "Jolly", ["Icicle Spear", "Rock Blast", "Shell Smash", "Hydro Pump"], "phys"),
-   ("Weavile", "Choice Band", "Pressure", "Jolly", ["Triple Axel", "Knock Off", "Ice Shard", "Low Kick"], "phys"),
+   ("Jynx", "Focus Sash", "Dry Skin", "Timid", ["Ice Beam", "Psychic", "Lovely Kiss", "Nasty Plot"], "spec"),
    ("Baxcalibur", "Loaded Dice", "Thermal Exchange", "Adamant", ["Glaive Rush", "Icicle Crash", "Earthquake", "Swords Dance"], "phys"),
-   ("Glaceon", "Choice Specs", "Ice Body", "Modest", ["Ice Beam", "Freeze-Dry", "Shadow Ball", "Mud Shot"], "spec"),
+   ("Lapras", "Leftovers", "Water Absorb", "Modest", ["Surf", "Freeze-Dry", "Thunderbolt", "Rest"], "spec"),
  ], ["TRAINER_SWAP_LORELEI"]),
 }

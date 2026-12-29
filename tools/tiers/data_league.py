@@ -76,12 +76,12 @@ TEAMS = {
    ("Crobat", "Choice Band", "Inner Focus", "Jolly", ["Brave Bird", "Cross Poison", "U-turn", "Taunt"], "phys"),
    ("Venomoth", "Leftovers", "Tinted Lens", "Timid", ["Bug Buzz", "Sludge Bomb", "Quiver Dance", "Sleep Powder"], "spec"),
  ], [
-   ("Overqwil", "Rocky Helmet", "Intimidate", "Adamant", ["Barb Barrage", "Crunch", "Swords Dance", "Throat Chop"], "phys"),
+   ("Muk", "Black Sludge", "Poison Touch", "Impish", ["Poison Jab", "Knock Off", "Drain Punch", "Shadow Sneak"], "bulk"),
    ("Clodsire", "Black Sludge", "Water Absorb", "Impish", ["Earthquake", "Toxic Spikes", "Recover", "Poison Jab"], "bulk"),
    ("Ariados", "Focus Sash", "Sniper", "Jolly", ["Toxic Spikes", "Sticky Web", "Megahorn", "Poison Jab"], "phys"),
-   ("Dragalge", "Black Sludge", "Adaptability", "Modest", ["Draco Meteor", "Sludge Bomb", "Focus Blast", "Toxic Spikes"], "spec"),
    ("Nidoking", "Life Orb", "Sheer Force", "Modest", ["Sludge Wave", "Earth Power", "Ice Beam", "Thunderbolt"], "spec"),
    ("Crobat", "Choice Band", "Inner Focus", "Jolly", ["Brave Bird", "Cross Poison", "U-turn", "Taunt"], "phys"),
+   ("Venomoth", "Heavy-Duty Boots", "Tinted Lens", "Timid", ["Bug Buzz", "Sludge Bomb", "Quiver Dance", "Sleep Powder"], "spec"),
  ]),
  "LANCE": ("LANCE", [
    ("Gyarados", "Lum Berry", "Intimidate", "Jolly", ["Dragon Dance", "Waterfall", "Earthquake", "Stone Edge"], "phys"),

@@ -7412,16 +7412,16 @@ AI: Smart Trainer / Prediction
 Mugshot: Purple
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 
-Overqwil @ Rocky Helmet
-Ability: Intimidate
+Muk @ Black Sludge
+Ability: Poison Touch
 Level: 100
-Nature: Adamant
+Nature: Impish
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Barb Barrage
-- Crunch
-- Swords Dance
-- Throat Chop
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Poison Jab
+- Knock Off
+- Drain Punch
+- Shadow Sneak
 
 Clodsire @ Black Sludge
 Ability: Water Absorb
@@ -7445,17 +7445,6 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Megahorn
 - Poison Jab
 
-Dragalge @ Black Sludge
-Ability: Adaptability
-Level: 100
-Nature: Modest
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Draco Meteor
-- Sludge Bomb
-- Focus Blast
-- Toxic Spikes
-
 Nidoking @ Life Orb
 Ability: Sheer Force
 Level: 100
@@ -7477,6 +7466,17 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Cross Poison
 - U-turn
 - Taunt
+
+Venomoth @ Heavy-Duty Boots
+Ability: Tinted Lens
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Bug Buzz
+- Sludge Bomb
+- Quiver Dance
+- Sleep Powder
 
 === TRAINER_TIER2_LANCE ===
 Name: LANCE
@@ -9479,20 +9479,9 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Purple
 
-Gengar @ Black Sludge
-Ability: Cursed Body
-Level: 86
-Nature: Timid
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Shadow Ball
-- Sludge Bomb
-- Focus Blast
-- Destiny Bond
-
 Crobat @ Sitrus Berry
 Ability: Inner Focus
-Level: 87
+Level: 86
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
@@ -9503,7 +9492,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 
 Mismagius @ Spell Tag
 Ability: Levitate
-Level: 88
+Level: 87
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
@@ -9512,20 +9501,20 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Nasty Plot
 - Thunderbolt
 
-Toxicroak @ Black Sludge
-Ability: Dry Skin
-Level: 89
+Arbok @ Black Sludge
+Ability: Intimidate
+Level: 88
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Drain Punch
 - Gunk Shot
+- Earthquake
+- Glare
 - Sucker Punch
-- Swords Dance
 
 Dusknoir @ Leftovers
 Ability: Pressure
-Level: 90
+Level: 89
 Nature: Impish
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
@@ -9533,6 +9522,17 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Pain Split
 - Will-O-Wisp
 - Earthquake
+
+Gengar @ Black Sludge
+Ability: Cursed Body
+Level: 90
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Shadow Ball
+- Sludge Bomb
+- Focus Blast
+- Destiny Bond
 
 === TRAINER_TIER3_SWAP_AGATHA ===
 Name: AGATHA
@@ -9544,17 +9544,6 @@ Items: Full Restore / Full Restore / Full Restore / Full Restore
 Double Battle: No
 AI: Smart Trainer / Prediction
 Mugshot: Purple
-
-Gengar @ Focus Sash
-Ability: Cursed Body
-Level: 100
-Nature: Timid
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Shadow Ball
-- Sludge Wave
-- Focus Blast
-- Destiny Bond
 
 Crobat @ Heavy-Duty Boots
 Ability: Infiltrator
@@ -9578,16 +9567,16 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Nasty Plot
 - Trick
 
-Toxapex @ Black Sludge
-Ability: Regenerator
+Arbok @ Black Sludge
+Ability: Intimidate
 Level: 100
-Nature: Bold
+Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
-- Toxic Spikes
-- Recover
-- Scald
-- Haze
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Gunk Shot
+- Earthquake
+- Glare
+- Sucker Punch
 
 Dusknoir @ Leftovers
 Ability: Pressure
@@ -9611,6 +9600,17 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Flamethrower
 - U-turn
 
+Gengar @ Focus Sash
+Ability: Cursed Body
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Shadow Ball
+- Sludge Wave
+- Focus Blast
+- Destiny Bond
+
 === TRAINER_TIER2_SWAP_LORELEI ===
 Name: LORELEI
 Class: Elite Four
@@ -9622,31 +9622,31 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Blue
 
-Lapras @ Life Orb
-Ability: Water Absorb
-Level: 86
-Nature: Modest
+Dewgong @ Leftovers
+Ability: Thick Fat
+Level: 85
+Nature: Calm
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Surf
 - Ice Beam
-- Thunderbolt
-- Freeze-Dry
+- Rest
+- Sleep Talk
 
-Jynx @ Sitrus Berry
-Ability: Dry Skin
-Level: 87
-Nature: Timid
+Slowbro @ Leftovers
+Ability: Regenerator
+Level: 86
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Ice Beam
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Surf
 - Psychic
-- Lovely Kiss
-- Nasty Plot
+- Slack Off
+- Thunder Wave
 
 Cloyster @ Focus Sash
 Ability: Skill Link
-Level: 88
+Level: 87
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
@@ -9655,20 +9655,20 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Shell Smash
 - Hydro Pump
 
-Weavile @ Choice Band
-Ability: Pressure
-Level: 89
-Nature: Jolly
+Jynx @ Sitrus Berry
+Ability: Dry Skin
+Level: 88
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Triple Axel
-- Knock Off
-- Ice Shard
-- Low Kick
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Ice Beam
+- Psychic
+- Lovely Kiss
+- Nasty Plot
 
-Mamoswine @ Leftovers
+Mamoswine @ Life Orb
 Ability: Thick Fat
-Level: 90
+Level: 89
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
@@ -9676,6 +9676,17 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Earthquake
 - Ice Shard
 - Stealth Rock
+
+Lapras @ Leftovers
+Ability: Water Absorb
+Level: 90
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Surf
+- Freeze-Dry
+- Thunderbolt
+- Rest
 
 === TRAINER_TIER3_SWAP_LORELEI ===
 Name: LORELEI
@@ -9688,27 +9699,27 @@ Double Battle: No
 AI: Smart Trainer / Prediction
 Mugshot: Blue
 
-Lapras @ Leftovers
-Ability: Water Absorb
+Dewgong @ Leftovers
+Ability: Thick Fat
 Level: 100
-Nature: Modest
+Nature: Calm
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Surf
-- Freeze-Dry
-- Thunderbolt
-- Rest
-
-Jynx @ Focus Sash
-Ability: Dry Skin
-Level: 100
-Nature: Timid
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Ice Beam
+- Rest
+- Sleep Talk
+
+Slowbro @ Leftovers
+Ability: Regenerator
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Surf
 - Psychic
-- Lovely Kiss
-- Nasty Plot
+- Slack Off
+- Thunder Wave
 
 Cloyster @ Focus Sash
 Ability: Skill Link
@@ -9721,16 +9732,16 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Shell Smash
 - Hydro Pump
 
-Weavile @ Choice Band
-Ability: Pressure
+Jynx @ Focus Sash
+Ability: Dry Skin
 Level: 100
-Nature: Jolly
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Triple Axel
-- Knock Off
-- Ice Shard
-- Low Kick
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Ice Beam
+- Psychic
+- Lovely Kiss
+- Nasty Plot
 
 Baxcalibur @ Loaded Dice
 Ability: Thermal Exchange
@@ -9743,16 +9754,16 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Earthquake
 - Swords Dance
 
-Glaceon @ Choice Specs
-Ability: Ice Body
+Lapras @ Leftovers
+Ability: Water Absorb
 Level: 100
 Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Ice Beam
+- Surf
 - Freeze-Dry
-- Shadow Ball
-- Mud Shot
+- Thunderbolt
+- Rest
 
 === TRAINER_TIER2_GT_ROD_HNS ===
 Name: ROD
