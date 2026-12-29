@@ -38,13 +38,20 @@ Green_EventScript_Pallet::
 	goto_if_eq VAR_RESULT, FALSE, Green_NoRoom
 	setflag FLAG_GREEN_GIFT_PALLET
 	msgbox Green_Text_PalletGift, MSGBOX_DEFAULT
+	call Green_PalletMoonHint
 	release
 	end
 
 Green_Pallet_Again::
 	msgbox Green_Text_PalletAgain, MSGBOX_DEFAULT
+	call Green_PalletMoonHint
 	release
 	end
+
+Green_PalletMoonHint::
+	goto_if_ge VAR_PEWTER_CITY_STATE, 2, Green_UpdateDone
+	msgbox Green_Text_MoonHint, MSGBOX_DEFAULT
+	return
 
 Green_EventScript_Lavender::
 	lock
@@ -258,3 +265,10 @@ Green_Text_MtMoonGift:
 	.string "I'm going to go find him before he\n"
 	.string "does something he regrets. Wish me\l"
 	.string "luck.$"
+
+Green_Text_MoonHint:
+	.string "GREEN: Oh! Before I forget. SILVER told\n"
+	.string "me he was heading to MT. MOON to train.\p"
+	.string "If you pass through there, would you\n"
+	.string "check on him? He pretends he doesn't\l"
+	.string "need anyone. He does.$"

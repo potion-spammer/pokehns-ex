@@ -1275,6 +1275,30 @@ void ChooseStarter(void)
     gMain.savedCallback = CB2_GiveStarter;
 }
 
+#if IS_HNS
+static void CB2_GiveHoennGift(void);
+
+// Prof. Birch's rare-Pokemon thank-you (Hoenn). Script: special ChooseHoennGift, waitstate, call Common_EventScript_GiftMon.
+void ChooseHoennGift(void)
+{
+    SetHoennGiftMode(TRUE);
+    SetMainCallback2(CB2_ChooseStarter);
+    gMain.savedCallback = CB2_GiveHoennGift;
+}
+
+static void CB2_GiveHoennGift(void)
+{
+    u16 species = GetHoennGiftSpecies(gSpecialVar_Result);
+
+    SetHoennGiftMode(FALSE);
+    StringCopy(gStringVar1, GetSpeciesName(species));
+    VarSet(VAR_TEMP_TRANSFERRED_SPECIES, species);
+    gSpecialVar_Result = ScriptGiveMon(species, GetHoennGiftLevel(), ITEM_NONE);
+    ResetTasks();
+    SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
+}
+#endif
+
 static void CB2_GiveStarter(void)
 {
     u16 starterMon;

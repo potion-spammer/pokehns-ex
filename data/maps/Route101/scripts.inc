@@ -220,13 +220,16 @@ Route101_EventScript_BirchsBag::
 	faceplayer
 	setflag FLAG_SYS_POKEMON_GET
 	setflag FLAG_RESCUED_BIRCH
+	msgbox Route101_Text_UseYourOwn, MSGBOX_DEFAULT
+	closemessage
 	fadescreen FADE_TO_BLACK
-	removeobject LOCALID_ROUTE101_ZIGZAGOON
 	setobjectxy LOCALID_PLAYER, 6, 13
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
-	special ChooseStarter
-	waitstate
+	fadescreen FADE_FROM_BLACK
+	setwildbattle SPECIES_ZIGZAGOON, 3
+	dowildbattle
+	removeobject LOCALID_ROUTE101_ZIGZAGOON
 	applymovement LOCALID_ROUTE101_BIRCH, Route101_Movement_BirchApproachPlayer
 	waitmovement 0
 	msgbox Route101_Text_YouSavedMe, MSGBOX_DEFAULT
@@ -263,8 +266,13 @@ Route101_Text_HelpMe:
 Route101_Text_PleaseHelp:
 	.string "Hello! You over there!\n"
 	.string "Please! Help!\p"
-	.string "In my BAG!\n"
-	.string "There's a POKé BALL!$"
+	.string "This ZIGZAGOON won't leave me alone!$"
+
+Route101_Text_UseYourOwn:
+	.string "PROF. BIRCH: Ah, that's my BAG, but you\n"
+	.string "won't need anything from it!\p"
+	.string "You've got POKéMON of your own, don't\n"
+	.string "you? Please, chase that ZIGZAGOON off!$"
 
 Route101_Text_DontLeaveMe:
 	.string "Wh-Where are you going?!\n"
@@ -277,7 +285,8 @@ Route101_Text_YouSavedMe:
 	.string "You saved me.\n"
 	.string "Thanks a lot!\p"
 	.string "Oh?\p"
-	.string "Hi, you're {PLAYER}{KUN}!\p"
+	.string "Hi, you're {PLAYER}{KUN}! The one who\n"
+	.string "moved in down the street!\p"
 	.string "This is not the place to chat, so come\n"
 	.string "by my POKéMON LAB later, okay?$"
 

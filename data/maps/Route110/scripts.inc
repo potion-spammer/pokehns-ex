@@ -777,30 +777,27 @@ Route110_Text_MayLetsBattleEx:
 	.string "Battle me!$"
 
 Route110_Text_MayLetsBattle:
-	.string "MAY: Hi, {PLAYER}{KUN}, long time no see!\p"
-	.string "While I was searching for other\n"
-	.string "POKéMON, my POKéMON grew stronger.\p"
-	.string "So…\n"
-	.string "How about a little battle?$"
+	.string "MAY: {PLAYER}. Out on the road, too.\p"
+	.string "I've been training nonstop. Somebody\n"
+	.string "has to prove this region has a real\l"
+	.string "TRAINER in it, not just visitors with\l"
+	.string "badges from far away.\p"
+	.string "Battle me!$"
 
 Route110_Text_MayDefeated:
-	.string "Yikes!\n"
-	.string "You're better than I expected!$"
+	.string "…Heh. Still not enough.$"
 
 Route110_Text_MayTakeThis:
-	.string "MAY: {PLAYER}{KUN}, you've been busy\n"
-	.string "training, too, haven't you?\p"
-	.string "I think you deserve a reward!\n"
-	.string "This is from me!$"
+	.string "MAY: You've earned this.\p"
+	.string "It's not a gift. Think of it as me\n"
+	.string "paying a debt. Take it.$"
 
 Route110_Text_MayExplainItemfinder:
 	.string "MAY: That's an ITEMFINDER.\p"
-	.string "Try it out. If there is an item that's\n"
-	.string "not visible, it emits a sound.\p"
-	.string "Okay, {PLAYER}{KUN}, let's meet again!\p"
-	.string "I know it's a little silly coming from\n"
-	.string "me, but I think you should train a lot\l"
-	.string "harder for the next time.$"
+	.string "It makes a sound when a hidden item\n"
+	.string "is nearby. Try it on a quiet route.\p"
+	.string "Next time we meet, I'll be the one\n"
+	.string "winning.$"
 
 Route110_Text_BrendanLetsBattleEx:
 	.string "BRENDAN: Well, well. {PLAYER}.\n"
@@ -812,30 +809,27 @@ Route110_Text_BrendanLetsBattleEx:
 	.string "Let's battle!$"
 
 Route110_Text_BrendanLetsBattle:
-	.string "BRENDAN: Hey, {PLAYER}.\n"
-	.string "So this is where you were.\l"
-	.string "How's it going?\p"
-	.string "Have you been raising your POKéMON?\n"
-	.string "I'll check for you.$"
+	.string "BRENDAN: {PLAYER}. Out on the road, too.\p"
+	.string "I've been training nonstop. Somebody\n"
+	.string "has to prove this region has a real\l"
+	.string "TRAINER in it, not just visitors with\l"
+	.string "badges from far away.\p"
+	.string "Battle me!$"
 
 Route110_Text_BrendanDefeated:
-	.string "Hmm…\n"
-	.string "You're pretty good.$"
+	.string "…Heh. Still not enough.$"
 
 Route110_Text_BrendanTakeThis:
-	.string "BRENDAN: {PLAYER}, you've trained\n"
-	.string "without me noticing…\p"
-	.string "Good enough!\n"
-	.string "Here, take this.$"
+	.string "BRENDAN: You've earned this.\p"
+	.string "It's not a gift. Think of it as me\n"
+	.string "paying a debt. Take it.$"
 
 Route110_Text_BrendanExplainItemfinder:
 	.string "BRENDAN: That's an ITEMFINDER.\p"
-	.string "Use it to root around for items that\n"
-	.string "aren't visible.\p"
-	.string "If it senses something, it emits\n"
-	.string "a sound.\p"
-	.string "Anyway, I'm off to look for new\n"
-	.string "POKéMON.$"
+	.string "It makes a sound when a hidden item\n"
+	.string "is nearby. Try it on a quiet route.\p"
+	.string "Next time we meet, I'll be the one\n"
+	.string "winning.$"
 
 Route110_Text_RideBikeAtFullSpeed:
 	.string "Wouldn't it be great to ride a BIKE\n"
@@ -993,7 +987,7 @@ Route110_Text_ThereIsNoRecord:
 Route110_Text_ImagineSeeingYouHere:
 	.string "PROF. BIRCH: Oh, {PLAYER}{KUN}!\n"
 	.string "Imagine seeing you here!\p"
-	.string "And where might my {RIVAL} be?$"
+	.string "And where might my {EXRIVAL} be?$"
 
 Route110_Text_HeardYouInstallMatchCall:
 	.string "Oh, I see!\n"
@@ -1013,7 +1007,7 @@ Route110_Text_RegisteredBirchInPokenav:
 
 Route110_Text_KeepAnEyeOutForRival:
 	.string "PROF. BIRCH: {PLAYER}{KUN}…\p"
-	.string "Please keep an eye out for my {RIVAL}.\n"
+	.string "Please keep an eye out for my {EXRIVAL}.\n"
 	.string "… … … … … …\p"
 	.string "Well, I had better get going.\n"
 	.string "See you again, {PLAYER}{KUN}!$"

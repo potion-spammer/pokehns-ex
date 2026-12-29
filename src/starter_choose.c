@@ -16,6 +16,7 @@
 #include "sound.h"
 #include "sprite.h"
 #include "starter_choose.h"
+#include "caps.h"
 #include "strings.h"
 #include "task.h"
 #include "text.h"
@@ -440,6 +441,52 @@ static void PickOneTypeChallengeStarters(void)
 }
 
 // .text
+#if IS_HNS
+// Prof. Birch's thank-you in Hoenn: the experienced player picks one of three rare Pokemon from other regions
+// (a lab colleague abroad sent them). The screen is the starter bag, but nothing touches VAR_STARTER_MON.
+// Each ball is an evolution line; the stage shown and given depends on the gift level.
+static bool8 sHoennGiftMode;
+
+static const struct { u16 species[3]; u8 evoLevel[2]; } sHoennGiftLines[STARTER_MON_COUNT] =
+{
+    { { SPECIES_GIBLE,   SPECIES_GABITE,   SPECIES_GARCHOMP }, { 24, 48 } },  // Sinnoh
+    { { SPECIES_LARVESTA, SPECIES_VOLCARONA, SPECIES_VOLCARONA }, { 59, 59 } }, // Unova
+    { { SPECIES_GOOMY,   SPECIES_SLIGGOO,  SPECIES_GOODRA }, { 40, 50 } },    // Kalos
+};
+
+void SetHoennGiftMode(bool8 on)
+{
+    sHoennGiftMode = on;
+}
+
+u32 GetHoennGiftLevel(void)
+{
+    u32 cap = GetCurrentLevelCap();
+    u32 level = (cap > 45) ? cap - 5 : 40;
+
+    return (level > 100) ? 100 : level;
+}
+
+u16 GetHoennGiftSpecies(u16 choice)
+{
+    u32 level = GetHoennGiftLevel();
+    const typeof(sHoennGiftLines[0]) *line = &sHoennGiftLines[(choice >= STARTER_MON_COUNT) ? 0 : choice];
+
+    if (level >= line->evoLevel[1])
+        return line->species[2];
+    if (level >= line->evoLevel[0])
+        return line->species[1];
+    return line->species[0];
+}
+
+static u16 GetChoiceMon(u16 choice)
+{
+    return sHoennGiftMode ? GetHoennGiftSpecies(choice) : GetStarterPokemon(choice);
+}
+#else
+#define GetChoiceMon GetStarterPokemon
+#endif
+
 u16 GetStarterPokemon(u16 chosenStarterId)
 {
     if (chosenStarterId >= STARTER_MON_COUNT)
@@ -596,7 +643,7 @@ static void Task_HandleStarterChooseInput(u8 taskId)
         gTasks[taskId].tCircleSpriteId = spriteId;
 
         // Create Pokémon sprite
-        spriteId = CreatePokemonFrontSprite(GetStarterPokemon(gTasks[taskId].tStarterSelection), sPokeballCoords[selection][0], sPokeballCoords[selection][1]);
+        spriteId = CreatePokemonFrontSprite(GetChoiceMon(gTasks[taskId].tStarterSelection), sPokeballCoords[selection][0], sPokeballCoords[selection][1]);
         gSprites[spriteId].affineAnims = &sAffineAnims_StarterPokemon;
         gSprites[spriteId].callback = SpriteCB_StarterPokemon;
 
@@ -627,7 +674,7 @@ static void Task_WaitForStarterSprite(u8 taskId)
 
 static void Task_AskConfirmStarter(u8 taskId)
 {
-    PlayCry_Normal(GetStarterPokemon(gTasks[taskId].tStarterSelection), 0);
+    PlayCry_Normal(GetChoiceMon(gTasks[taskId].tStarterSelection), 0);
     FillWindowPixelBuffer(0, PIXEL_FILL(1));
     AddTextPrinterParameterized(0, FONT_NORMAL, gText_ConfirmStarterChoice, 0, 1, 0, NULL);
     ScheduleBgCopyTilemapToVram(0);
@@ -675,7 +722,7 @@ static void CreateStarterPokemonLabel(u8 selection)
     s32 width;
     u8 labelLeft, labelRight, labelTop, labelBottom;
 
-    u16 species = GetStarterPokemon(selection);
+    u16 species = GetChoiceMon(selection);
     CopyMonCategoryText(species, categoryText);
     speciesName = GetSpeciesName(species);
 

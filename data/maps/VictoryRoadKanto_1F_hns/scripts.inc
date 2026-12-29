@@ -154,4 +154,6 @@ VictoryRoad_Text_RivalAfter:
     .string "When I do, I will challenge you.\p"
     .string "And I'll beat you down with all my\n"
     .string "power.\p"
+    .string "I'll be training at MT. MOON. Find\n"
+    .string "me there when you think you're ready.\p"
     .string "…Humph! You keep at it until then.$"

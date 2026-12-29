@@ -47,5 +47,6 @@ EverGrandeCity_HallOfFame_EventScript_ReadyReceiveSSTicketEvent::
 	return
 
 EverGrandeCity_HallOfFame_EventScript_ReadyDexUpgradeEvent::
-	setvar VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 1
+	@ The player already owns the National Dex (JOHTO), so BIRCH's upgrade scene is skipped.
+	setvar VAR_DEX_UPGRADE_JOHTO_STARTER_STATE, 3
 	return
