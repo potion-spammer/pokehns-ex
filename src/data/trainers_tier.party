@@ -471,38 +471,38 @@ AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore
 Mugshot: Green
 
-Whimsicott @ Leftovers
-Ability: Prankster
+Wigglytuff @ Sitrus Berry
+Ability: Competitive
 Level: 70
-Nature: Timid
+Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Moonblast
-- Encore
-- Tailwind
-- U-turn
+- Dazzling Gleam
+- Fire Blast
+- Ice Beam
+- Wish
 
-Sableye @ Leftovers
-Ability: Prankster
+Granbull @ Life Orb
+Ability: Intimidate
 Level: 70
-Nature: Careful
+Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
-- Knock Off
-- Will-O-Wisp
-- Recover
-- Foul Play
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Play Rough
+- Crunch
+- Earthquake
+- Close Combat
 
-Gengar @ Life Orb
-Ability: Cursed Body
+Nidoqueen @ Life Orb
+Ability: Sheer Force
 Level: 71
-Nature: Timid
+Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Shadow Ball
-- Sludge Bomb
+- Earth Power
+- Sludge Wave
+- Ice Beam
 - Focus Blast
-- Thunderbolt
 
 Clefable @ Leftovers
 Ability: Magic Guard
@@ -513,29 +513,26 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Moonblast
 - Calm Mind
 - Soft-Boiled
-- Flamethrower
+- Metronome
 
-Persian-Alola @ Sitrus Berry
-Ability: Technician
+Ditto @ Choice Scarf
+Ability: Imposter
 Level: 72
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Fake Out
-- Knock Off
-- Foul Play
-- U-turn
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Transform
 
-Venusaur @ Life Orb
-Ability: Chlorophyll
+Blastoise @ Blastoisinite
+Ability: Torrent
 Level: 74
 Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Giga Drain
-- Sludge Bomb
-- Sleep Powder
-- Earth Power
+- Hydro Cannon
+- Aura Sphere
+- Dark Pulse
+- Ice Beam
 
 === TRAINER_HERO_S1_ETHAN_TYPHLOSION ===
 Name: ETHAN
@@ -3338,38 +3335,38 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Items: Full Restore / Full Restore
 Mugshot: Green
 
-Sableye @ Leftovers
-Ability: Prankster
+Granbull @ Life Orb
+Ability: Intimidate
 Level: 85
-Nature: Careful
+Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
-- Knock Off
-- Will-O-Wisp
-- Recover
-- Foul Play
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Play Rough
+- Crunch
+- Earthquake
+- Close Combat
 
-Whimsicott @ Leftovers
-Ability: Prankster
+Alakazam @ Focus Sash
+Ability: Magic Guard
 Level: 86
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Moonblast
-- Encore
-- Tailwind
-- U-turn
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Dazzling Gleam
 
-Gengar @ Life Orb
-Ability: Cursed Body
+Nidoqueen @ Life Orb
+Ability: Sheer Force
 Level: 87
-Nature: Timid
+Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Shadow Ball
-- Sludge Bomb
+- Earth Power
+- Sludge Wave
+- Ice Beam
 - Focus Blast
-- Thunderbolt
 
 Clefable @ Leftovers
 Ability: Magic Guard
@@ -3380,29 +3377,26 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Moonblast
 - Calm Mind
 - Soft-Boiled
-- Flamethrower
+- Metronome
 
-Persian-Alola @ Sitrus Berry
-Ability: Technician
+Ditto @ Choice Scarf
+Ability: Imposter
 Level: 89
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Fake Out
-- Knock Off
-- Foul Play
-- U-turn
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Transform
 
-Venusaur @ Life Orb
-Ability: Chlorophyll
+Blastoise @ Blastoisinite
+Ability: Torrent
 Level: 90
 Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Giga Drain
-- Sludge Bomb
-- Sleep Powder
-- Earth Power
+- Hydro Cannon
+- Aura Sphere
+- Dark Pulse
+- Ice Beam
 
 === TRAINER_TIER3_CHAMPION_GREEN ===
 Name: GREEN
@@ -3415,38 +3409,38 @@ AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Mugshot: Green
 
-Whimsicott @ Leftovers
-Ability: Prankster
+Wigglytuff @ Sitrus Berry
+Ability: Competitive
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Dazzling Gleam
+- Fire Blast
+- Ice Beam
+- Wish
+
+Alakazam @ Focus Sash
+Ability: Magic Guard
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Moonblast
-- Encore
-- Tailwind
-- U-turn
-
-Sableye @ Leftovers
-Ability: Prankster
-Level: 100
-Nature: Careful
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
-- Knock Off
-- Will-O-Wisp
-- Recover
-- Foul Play
-
-Gengar @ Life Orb
-Ability: Cursed Body
-Level: 100
-Nature: Timid
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
 - Shadow Ball
-- Sludge Bomb
 - Focus Blast
-- Thunderbolt
+- Dazzling Gleam
+
+Nidoqueen @ Life Orb
+Ability: Sheer Force
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Earth Power
+- Sludge Wave
+- Ice Beam
+- Focus Blast
 
 Clefable @ Leftovers
 Ability: Magic Guard
@@ -3457,29 +3451,26 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Moonblast
 - Calm Mind
 - Soft-Boiled
-- Flamethrower
+- Metronome
 
-Meowstic @ Light Clay
-Ability: Prankster
+Ditto @ Choice Scarf
+Ability: Imposter
 Level: 100
-Nature: Timid
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Psychic
-- Thunder Wave
-- Reflect
-- Light Screen
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Transform
 
-Venusaur @ Life Orb
-Ability: Chlorophyll
+Blastoise @ Blastoisinite
+Ability: Torrent
 Level: 100
 Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Giga Drain
-- Sludge Bomb
-- Sleep Powder
-- Earth Power
+- Hydro Cannon
+- Aura Sphere
+- Dark Pulse
+- Ice Beam
 
 === TRAINER_TIER2_ROXANNE ===
 Name: ROXANNE

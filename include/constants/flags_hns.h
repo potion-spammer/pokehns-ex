@@ -1628,6 +1628,8 @@
 #define FLAG_HIDE_GREEN_PALLET                     (HOENN_FLAGS_START + 943)
 #define FLAG_HIDE_GREEN_LAVENDER                   (HOENN_FLAGS_START + 944)
 #define FLAG_HIDE_GREEN_MTSILVER                   (HOENN_FLAGS_START + 945)
+#define FLAG_GREEN_CALL_JOHTO                      (HOENN_FLAGS_START + 946)
+#define FLAG_GREEN_CALL_HOENN                      (HOENN_FLAGS_START + 947)
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)

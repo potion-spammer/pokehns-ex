@@ -417,14 +417,13 @@ EliteTier_GREEN_T3::
 	return
 
 EliteTier_GREEN_Text2:
-	.string "GREEN: I have been behaving\n"
-	.string "myself for weeks. It was exhausting.\p"
-	.string "Now my team and I are back to\n"
-	.string "being a menace. Ready?$"
+	.string "GREEN: I owe a lot of people a lot of\n"
+	.string "second chances. The best way to\l"
+	.string "repay them is by getting stronger.\p"
+	.string "So I've been training. Hard.$"
 
 EliteTier_GREEN_Text3:
-	.string "GREEN: I have planned this battle\n"
-	.string "for a long time. No tricks, no\l"
-	.string "gags. Just the best team I have\l"
-	.string "ever raised.\p"
-	.string "…Okay, one trick. Just a small one.$"
+	.string "GREEN: I've had more second chances\n"
+	.string "than I deserved.\p"
+	.string "Let me show you what I did with\n"
+	.string "them. No tricks. Just my best.$"

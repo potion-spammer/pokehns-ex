@@ -146,7 +146,7 @@ def all_data():
 
 def mon_block(mon, level, tier):
     species, item, ability, nature, moves, role = mon
-    assert len(moves) == 4, (species, moves)
+    assert 1 <= len(moves) <= 4, (species, moves)
     ev = ROLES[role]
     if tier == 2:
         ev = tuple(v // 2 for v in ev)

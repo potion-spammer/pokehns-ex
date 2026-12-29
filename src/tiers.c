@@ -179,6 +179,8 @@ extern const u8 HeroCall_EventScript_1[];
 extern const u8 HeroCall_EventScript_2[];
 extern const u8 HeroCall_EventScript_3[];
 extern const u8 ExRivalCall_EventScript[];
+extern const u8 GreenCall_EventScript_Johto[];
+extern const u8 GreenCall_EventScript_Hoenn[];
 
 // PokeGear calls from the other New Bark hero, once each scene of the KANTO journey is over and the next badge is in.
 bool8 HeroCall_TryTrigger(void)
@@ -209,6 +211,16 @@ bool8 HeroCall_TryTrigger(void)
     {
         script = ExRivalCall_EventScript;
         flag = FLAG_EXRIVAL_CALL;
+    }
+    else if (VarGet(VAR_GOLDENROD_CITY_STATE) >= 11 && !FlagGet(FLAG_GREEN_CALL_JOHTO))
+    {
+        script = GreenCall_EventScript_Johto;
+        flag = FLAG_GREEN_CALL_JOHTO;
+    }
+    else if (FlagGet(FLAG_IS_HOENN_CHAMPION) && !FlagGet(FLAG_GREEN_CALL_HOENN))
+    {
+        script = GreenCall_EventScript_Hoenn;
+        flag = FLAG_GREEN_CALL_HOENN;
     }
     if (script == NULL)
         return FALSE;
