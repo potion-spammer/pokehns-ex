@@ -5,14 +5,14 @@ TEAMS = {
    ("Armaldo", "Life Orb", "Battle Armor", "Adamant", ["X-Scissor", "Stone Edge", "Swords Dance", "Earthquake"], "phys"),
    ("Carracosta", "Sitrus Berry", "Solid Rock", "Adamant", ["Shell Smash", "Aqua Jet", "Stone Edge", "Earthquake"], "phys"),
    ("Aurorus", "Leftovers", "Refrigerate", "Modest", ["Hyper Voice", "Freeze-Dry", "Earth Power", "Ancient Power"], "spec"),
-   ("Tyrantrum", "Choice Band", "Strong Jaw", "Adamant", ["Rock Slide", "Outrage", "Earthquake", "Crunch"], "phys"),
+   ("Tyrantrum", "Choice Band", "Rock Head", "Adamant", ["Head Smash", "Outrage", "Earthquake", "Crunch"], "phys"),
    ("Probopass", "Leftovers", "Sturdy", "Bold", ["Power Gem", "Flash Cannon", "Earth Power", "Stealth Rock"], "bulk"),
  ], [
    ("Cradily", "Leftovers", "Storm Drain", "Bold", ["Giga Drain", "Stone Edge", "Recover", "Toxic"], "bulk"),
    ("Armaldo", "Life Orb", "Battle Armor", "Adamant", ["X-Scissor", "Stone Edge", "Swords Dance", "Earthquake"], "phys"),
    ("Drednaw", "Choice Band", "Strong Jaw", "Adamant", ["Liquidation", "Stone Edge", "Crunch", "Earthquake"], "phys"),
    ("Lycanroc", "Focus Sash", "Sand Rush", "Jolly", ["Accelerock", "Stone Edge", "Close Combat", "Swords Dance"], "phys"),
-   ("Tyrantrum", "Choice Band", "Strong Jaw", "Adamant", ["Rock Slide", "Outrage", "Earthquake", "Crunch"], "phys"),
+   ("Tyrantrum", "Choice Band", "Rock Head", "Adamant", ["Head Smash", "Outrage", "Earthquake", "Crunch"], "phys"),
    ("Probopass", "Leftovers", "Sturdy", "Bold", ["Power Gem", "Flash Cannon", "Earth Power", "Stealth Rock"], "bulk"),
  ]),
  "BRAWLY": ("BRAWLY", [

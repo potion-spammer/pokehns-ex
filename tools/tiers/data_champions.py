@@ -17,7 +17,7 @@ _ARCANINE = ("Arcanine", "Life Orb", "Intimidate", "Jolly", ["Flare Blitz", "Ext
 _XATU = ("Xatu", "Sitrus Berry", "Magic Bounce", "Timid", ["Psychic", "Roost", "U-turn", "Heat Wave"], "spec")
 _PARASECT = ("Parasect", "Focus Sash", "Dry Skin", "Impish", ["Spore", "Leech Life", "Seed Bomb", "Swords Dance"], "phys")
 _MRMIME = ("Mr. Mime", "Light Clay", "Filter", "Timid", ["Psychic", "Dazzling Gleam", "Focus Blast", "Reflect"], "spec")
-_HITMONCHAN = ("Hitmonchan", "Life Orb", "Iron Fist", "Jolly", ["Mach Punch", "Close Combat", "Ice Punch", "Thunder Punch"], "phys")
+_HITMONCHAN = ("Hitmonchan", "Life Orb", "Iron Fist", "Jolly", ["Mach Punch", "Drain Punch", "Ice Punch", "Thunder Punch"], "phys")
 _LUCARIO = ("Lucario", "Life Orb", "Justified", "Jolly", ["Swords Dance", "Close Combat", "Meteor Mash", "Extreme Speed"], "phys")
 
 ACES = {

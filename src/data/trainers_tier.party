@@ -291,7 +291,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -368,7 +368,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -445,7 +445,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -1139,7 +1139,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -1215,7 +1215,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -1291,7 +1291,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -1595,7 +1595,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -1671,7 +1671,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -1747,7 +1747,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -2418,7 +2418,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -2495,7 +2495,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -2572,7 +2572,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -2649,7 +2649,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -2726,7 +2726,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -2803,7 +2803,7 @@ Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
-- Close Combat
+- Drain Punch
 - Ice Punch
 - Thunder Punch
 
@@ -3305,12 +3305,12 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Ancient Power
 
 Tyrantrum @ Choice Band
-Ability: Strong Jaw
+Ability: Rock Head
 Level: 89
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Rock Slide
+- Head Smash
 - Outrage
 - Earthquake
 - Crunch
@@ -3381,12 +3381,12 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Swords Dance
 
 Tyrantrum @ Choice Band
-Ability: Strong Jaw
+Ability: Rock Head
 Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Rock Slide
+- Head Smash
 - Outrage
 - Earthquake
 - Crunch
@@ -6401,7 +6401,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Throat Chop
 
 Weezing-Galar @ Black Sludge
-Ability: Neutralizing Gas
+Ability: Levitate
 Level: 100
 Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -6423,7 +6423,7 @@ Mugshot: Pink
 Items: Full Restore / Full Restore
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 85
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -6533,7 +6533,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Focus Blast
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -7047,7 +7047,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Mach Punch
 - Ice Punch
 - Thunder Punch
-- Bullet Punch
+- Drain Punch
 
 Heracross @ Flame Orb
 Ability: Guts
@@ -7124,7 +7124,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Mach Punch
 - Ice Punch
 - Thunder Punch
-- Bullet Punch
+- Drain Punch
 
 Tauros-Paldea-Blaze @ Choice Band
 Ability: Intimidate
@@ -15678,12 +15678,12 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Rock Polish
 
 Tyrantrum @ Choice Band
-Ability: Strong Jaw
+Ability: Rock Head
 Level: 84
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Rock Slide
+- Head Smash
 - Outrage
 - Earthquake
 - Crunch
@@ -15753,12 +15753,12 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Earthquake
 
 Tyrantrum @ Choice Band
-Ability: Strong Jaw
+Ability: Rock Head
 Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Rock Slide
+- Head Smash
 - Outrage
 - Earthquake
 - Crunch
@@ -15841,12 +15841,12 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Earthquake
 
 Tyrantrum @ Choice Band
-Ability: Strong Jaw
+Ability: Rock Head
 Level: 86
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Rock Slide
+- Head Smash
 - Outrage
 - Earthquake
 - Crunch
@@ -15907,12 +15907,12 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Toxic
 
 Tyrantrum @ Choice Band
-Ability: Strong Jaw
+Ability: Rock Head
 Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Rock Slide
+- Head Smash
 - Outrage
 - Earthquake
 - Crunch
@@ -17891,7 +17891,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Dragon Pulse
 
 Weezing-Galar @ Black Sludge
-Ability: Neutralizing Gas
+Ability: Levitate
 Level: 100
 Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -18030,7 +18030,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Spikes
 
 Weezing-Galar @ Black Sludge
-Ability: Neutralizing Gas
+Ability: Levitate
 Level: 100
 Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -18169,7 +18169,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Dragon Pulse
 
 Weezing-Galar @ Black Sludge
-Ability: Neutralizing Gas
+Ability: Levitate
 Level: 100
 Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -18308,7 +18308,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Spikes
 
 Weezing-Galar @ Black Sludge
-Ability: Neutralizing Gas
+Ability: Levitate
 Level: 100
 Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -18447,7 +18447,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Throat Chop
 
 Weezing-Galar @ Black Sludge
-Ability: Neutralizing Gas
+Ability: Levitate
 Level: 100
 Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -18500,7 +18500,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Light Screen
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 86
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -18756,7 +18756,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Nasty Plot
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 84
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -18842,7 +18842,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Helping Hand
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -18895,7 +18895,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Recover
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 84
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -18959,7 +18959,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Rock Slide
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -19069,7 +19069,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Rapid Spin
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 87
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -19529,12 +19529,12 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Earthquake
 
 Tyrantrum @ Choice Band
-Ability: Strong Jaw
+Ability: Rock Head
 Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Rock Slide
+- Head Smash
 - Outrage
 - Earthquake
 - Crunch
@@ -19829,12 +19829,12 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Aerial Ace
 
 Tyrantrum @ Choice Band
-Ability: Strong Jaw
+Ability: Rock Head
 Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Rock Slide
+- Head Smash
 - Outrage
 - Earthquake
 - Crunch
@@ -24088,7 +24088,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Light Screen
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 85
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -24131,7 +24131,7 @@ Double Battle: Yes
 AI: Smart Trainer / Prediction
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -24517,7 +24517,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Focus Blast
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 86
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -24548,7 +24548,7 @@ Double Battle: No
 AI: Smart Trainer / Prediction
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -24773,7 +24773,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Toxic
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 84
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -24837,7 +24837,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Rock Slide
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -25020,7 +25020,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Rock Slide
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -25073,7 +25073,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Recover
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 86
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -25126,7 +25126,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Trick Room
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -25212,7 +25212,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Thunder Wave
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 86
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -25243,7 +25243,7 @@ Double Battle: No
 AI: Smart Trainer / Prediction
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -25468,7 +25468,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Trick Room
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 84
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -25554,7 +25554,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Rock Slide
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 100
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
@@ -25768,7 +25768,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Light Screen
 
 Espeon @ Focus Sash
-Ability: Synchronize
+Ability: Magic Bounce
 Level: 86
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe

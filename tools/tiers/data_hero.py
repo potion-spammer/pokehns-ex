@@ -20,7 +20,7 @@ LYRA = {
  "XATU":      ("Xatu", "Sitrus Berry", "Magic Bounce", "Timid", ["Psychic", "Roost", "U-turn", "Heat Wave"], "spec"),
  "PARASECT":  ("Parasect", "Focus Sash", "Dry Skin", "Impish", ["Spore", "Leech Life", "Seed Bomb", "Swords Dance"], "phys"),
  "MRMIME":    ("Mr. Mime", "Light Clay", "Filter", "Timid", ["Psychic", "Dazzling Gleam", "Focus Blast", "Reflect"], "spec"),
- "HITMONCHAN": ("Hitmonchan", "Life Orb", "Iron Fist", "Jolly", ["Mach Punch", "Close Combat", "Ice Punch", "Thunder Punch"], "phys"),
+ "HITMONCHAN": ("Hitmonchan", "Life Orb", "Iron Fist", "Jolly", ["Mach Punch", "Drain Punch", "Ice Punch", "Thunder Punch"], "phys"),
 }
 
 SCENES = {

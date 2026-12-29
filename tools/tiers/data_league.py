@@ -40,14 +40,14 @@ TEAMS = {
  ]),
  "BRUNO": ("BRUNO", [
    ("Hitmonlee", "Choice Band", "Unburden", "Jolly", ["High Jump Kick", "Knock Off", "Mach Punch", "Stone Edge"], "phys"),
-   ("Hitmonchan", "Life Orb", "Iron Fist", "Adamant", ["Mach Punch", "Ice Punch", "Thunder Punch", "Bullet Punch"], "phys"),
+   ("Hitmonchan", "Life Orb", "Iron Fist", "Adamant", ["Mach Punch", "Ice Punch", "Thunder Punch", "Drain Punch"], "phys"),
    ("Heracross", "Flame Orb", "Guts", "Adamant", ["Facade", "Megahorn", "Close Combat", "Earthquake"], "phys"),
    ("Hariyama", "Assault Vest", "Thick Fat", "Adamant", ["Close Combat", "Knock Off", "Bullet Punch", "Ice Punch"], "bulk"),
    ("Steelix", "Leftovers", "Rock Head", "Impish", ["Heavy Slam", "Earthquake", "Stealth Rock", "Roar"], "bulk"),
    ("Machamp", "Life Orb", "No Guard", "Adamant", ["Dynamic Punch", "Stone Edge", "Ice Punch", "Bullet Punch"], "phys"),
  ], [
    ("Hitmonlee", "Choice Band", "Unburden", "Jolly", ["High Jump Kick", "Knock Off", "Mach Punch", "Stone Edge"], "phys"),
-   ("Hitmonchan", "Life Orb", "Iron Fist", "Adamant", ["Mach Punch", "Ice Punch", "Thunder Punch", "Bullet Punch"], "phys"),
+   ("Hitmonchan", "Life Orb", "Iron Fist", "Adamant", ["Mach Punch", "Ice Punch", "Thunder Punch", "Drain Punch"], "phys"),
    ("Tauros-Paldea-Blaze", "Choice Band", "Intimidate", "Jolly", ["Raging Bull", "Close Combat", "Earthquake", "Stone Edge"], "phys"),
    ("Hariyama", "Assault Vest", "Thick Fat", "Adamant", ["Close Combat", "Knock Off", "Bullet Punch", "Ice Punch"], "bulk"),
    ("Steelix", "Leftovers", "Rock Head", "Impish", ["Heavy Slam", "Earthquake", "Stealth Rock", "Roar"], "bulk"),
