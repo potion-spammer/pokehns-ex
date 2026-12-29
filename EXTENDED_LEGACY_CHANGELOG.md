@@ -1,0 +1,26 @@
+# Pokémon Heart Soul Extended Legacy — Change Log
+
+Personal fork of Pokémon Heart & Soul (`pokehns-expansion`) that adds Hoenn. Not for release.
+Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything below is untested in an emulator unless noted.
+
+## 2026-12-29
+
+### Characters and story
+- **Green** (FRLG's female lead, reformed Pokémon Adventures personality) joins the Johto/Kanto champion rotation (now Lance, partner, Blue, Green, other hero), with a manga-based team (Mega Blastoise, Ditto, Clefable, Nidoqueen, Wigglytuff, Granbull/Alakazam by tier).
+- Green appears in person after Silver's first fight (Cherrygrove), after the Radio Tower (Goldenrod, 3 Revives), after Silver's last fight (Mt. Moon, Razor Claw), and in Pallet, Lavender and Mt. Silver, always worried about Silver.
+- Green's Hoenn story is by phone only: after the 3rd Hoenn badge, after the truce, and after Silver leaves with Giovanni.
+- Ex-rival thaw call after the Giovanni finale; Wally's family lines and a short epilogue before the credits; Birch's lab aide gifts; Sootopolis text pass.
+- Solo-path home healing through the player's dog.
+
+### Post-story friend calls
+- Silver, Green, Wally and the partner call occasionally after the finale: 3000-step cooldown, one call per turn, 3 lines each (lines 2 and 3 need tier 2 and tier 3 clears), partner skipped on the solo path.
+
+### POKéZON deliveries
+- Mom's deliveries are made by a random region-themed flying Pokémon (Johto, Kanto and Hoenn pools) that swoops in at an angle, hovers during the message, and leaves toward the opposite corner. Its name and cry come from the picked species.
+
+### Trainers and balance
+- Legality audit of gym leader, trainer, E4 and champion movesets and items (illegal moves replaced, mismatched items fixed); a few competitive tweaks (Espeon, Weezing-Galar, Hitmonchan, Tyrantrum).
+- Cerulean machine-part quest no longer consumes story state when the bag is full, and Cerulean gained a hint NPC line.
+
+### Credits
+- New in-game credits page: Design & Direction (Potion_Spammer), Code & Writing (Claude AI).
