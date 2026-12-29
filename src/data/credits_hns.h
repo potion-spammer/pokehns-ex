@@ -14,6 +14,7 @@ enum
     PAGE_HNS_MAPS,
     PAGE_HNS_ENGINE,
     PAGE_HNS_GAMEPLAY,
+    PAGE_HNS_EXTENDED_LEGACY,
     PAGE_HNS_SPECIAL_THANKS,
     PAGE_HNS_PLAYTESTERS_1,
     PAGE_HNS_PLAYTESTERS_2,
@@ -289,6 +290,10 @@ static const struct CreditsEntry sCreditsEntry_Zero = {11, FALSE, sCreditsText_Z
 static const u8 sCreditsText_PkmnEmeraldVersion[]             = _("POKéMON EMERALD VERSION");
 static const u8 sCreditsText_Credits[]                        = _("Credits");
 static const u8 sCreditsText_ExecutiveDirector[]              = _("Executive Director");
+static const u8 sCreditsText_DesignDirection[]               = _("Design & Direction");
+static const u8 sCreditsText_PotionSpammer[]                  = _("Potion_Spammer");
+static const u8 sCreditsText_CodeWriting[]                    = _("Code & Writing");
+static const u8 sCreditsText_ClaudeAI[]                       = _("Claude AI");
 static const u8 sCreditsText_Director[]                       = _("Director");
 static const u8 sCreditsText_ArtDirector[]                    = _("Art Director");
 static const u8 sCreditsText_BattleDirector[]                 = _("Battle Director");
@@ -550,6 +555,10 @@ static const struct CreditsEntry sCreditsEntry_wally217   = {11, FALSE, sCredits
 
 static const struct CreditsEntry sCreditsEntry_EmptyString                      = { 0, FALSE, sCreditsText_EmptyString};
 static const struct CreditsEntry sCreditsEntry_PkmnEmeraldVersion               = { 7,  TRUE, sCreditsText_PkmnEmeraldVersion};
+static const struct CreditsEntry sCreditsEntry_DesignDirection                  = { 8,  TRUE, sCreditsText_DesignDirection};
+static const struct CreditsEntry sCreditsEntry_PotionSpammer                    = { 9, FALSE, sCreditsText_PotionSpammer};
+static const struct CreditsEntry sCreditsEntry_CodeWriting                      = { 9,  TRUE, sCreditsText_CodeWriting};
+static const struct CreditsEntry sCreditsEntry_ClaudeAI                         = {11, FALSE, sCreditsText_ClaudeAI};
 static const struct CreditsEntry sCreditsEntry_Director                         = {12,  TRUE, sCreditsText_Director};
 static const struct CreditsEntry sCreditsEntry_ArtDirector                      = {10,  TRUE, sCreditsText_ArtDirector};
 static const struct CreditsEntry sCreditsEntry_BattleDirector                   = {10,  TRUE, sCreditsText_BattleDirector};
@@ -806,6 +815,13 @@ static const struct CreditsEntry *const sCreditsEntryPointerTable[PAGE_COUNT][EN
         &sCreditsEntry_slawter666,
         &sCreditsEntry_wally217,
         &sCreditsEntry_RavePossum,
+    },
+    [PAGE_HNS_EXTENDED_LEGACY] = {
+        &sCreditsEntry_DesignDirection,
+        &sCreditsEntry_PotionSpammer,
+        _,
+        &sCreditsEntry_CodeWriting,
+        &sCreditsEntry_ClaudeAI,
     },
     [PAGE_HNS_SPECIAL_THANKS] = {
         _,
