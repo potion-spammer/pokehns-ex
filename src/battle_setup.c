@@ -1286,16 +1286,30 @@ void ChooseHoennGift(void)
     gMain.savedCallback = CB2_GiveHoennGift;
 }
 
+static u16 sHoennGiftSpecies;
+
 static void CB2_GiveHoennGift(void)
 {
-    u16 species = GetHoennGiftSpecies(gSpecialVar_Result);
+    sHoennGiftSpecies = GetHoennGiftSpecies(gSpecialVar_Result);
 
     SetHoennGiftMode(FALSE);
-    StringCopy(gStringVar1, GetSpeciesName(species));
-    VarSet(VAR_TEMP_TRANSFERRED_SPECIES, species);
-    gSpecialVar_Result = ScriptGiveMon(species, GetHoennGiftLevel(), ITEM_NONE);
+    StringCopy(gStringVar1, GetSpeciesName(sHoennGiftSpecies));
+    VarSet(VAR_TEMP_TRANSFERRED_SPECIES, sHoennGiftSpecies);
     ResetTasks();
     SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
+}
+
+// VAR_0x8004: 0 = add to the team (box if the team is full), 1 = send straight to the box.
+// Result: MON_GIVEN_TO_PARTY / MON_GIVEN_TO_PC, for Common_EventScript_GiftMon.
+void GiveHoennGiftMon(void)
+{
+    struct Pokemon mon;
+
+    CreateRandomMon(&mon, sHoennGiftSpecies, GetHoennGiftLevel());
+    if (gSpecialVar_0x8004 == 1)
+        gSpecialVar_Result = CopyMonToPC(&mon);
+    else
+        gSpecialVar_Result = GiveScriptedMonToPlayer(&mon, PARTY_SIZE);
 }
 #endif
 

@@ -450,7 +450,7 @@ static bool8 sHoennGiftMode;
 static const struct { u16 species[3]; u8 evoLevel[2]; } sHoennGiftLines[STARTER_MON_COUNT] =
 {
     { { SPECIES_GIBLE,   SPECIES_GABITE,   SPECIES_GARCHOMP }, { 24, 48 } },  // Sinnoh
-    { { SPECIES_LARVESTA, SPECIES_VOLCARONA, SPECIES_VOLCARONA }, { 59, 59 } }, // Unova
+    { { SPECIES_DEINO,   SPECIES_ZWEILOUS, SPECIES_HYDREIGON }, { 50, 64 } },  // Unova
     { { SPECIES_GOOMY,   SPECIES_SLIGGOO,  SPECIES_GOODRA }, { 40, 50 } },    // Kalos
 };
 

@@ -230,12 +230,19 @@ Route101_EventScript_BirchsBag::
 	faceplayer
 	setflag FLAG_SYS_POKEMON_GET
 	setflag FLAG_RESCUED_BIRCH
-	msgbox Route101_Text_UseYourOwn, MSGBOX_DEFAULT
+	msgbox Route101_Text_UseTheBag, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
 	setobjectxy LOCALID_PLAYER, 6, 13
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
+	special ChooseHoennGift
+	waitstate
+	msgbox Route101_Text_AddToTeam, MSGBOX_YESNO
+	setvar VAR_0x8004, 0
+	call_if_eq VAR_RESULT, NO, Route101_EventScript_GiftToBox
+	special GiveHoennGiftMon
+	call Common_EventScript_GiftMon
 	fadescreen FADE_FROM_BLACK
 	setwildbattle SPECIES_TYRANTRUM, 60
 	dowildbattle
@@ -249,6 +256,10 @@ Route101_EventScript_BirchsBag::
 	msgbox Route101_Text_TyrantrumHauledAway, MSGBOX_DEFAULT
 	goto Route101_EventScript_BirchThanks
 	end
+
+Route101_EventScript_GiftToBox::
+	setvar VAR_0x8004, 1
+	return
 
 Route101_EventScript_TyrantrumCaught::
 	msgbox Route101_Text_TyrantrumCaught, MSGBOX_DEFAULT
@@ -291,13 +302,20 @@ Route101_Text_HelpMe:
 Route101_Text_PleaseHelp:
 	.string "Hello! You over there!\n"
 	.string "Please! Help!\p"
-	.string "This TYRANTRUM won't leave me alone!$"
+	.string "This TYRANTRUM won't leave me alone!\p"
+	.string "My BAG! There are POKé BALLS in it!\n"
+	.string "Grab one!$"
 
-Route101_Text_UseYourOwn:
-	.string "PROF. BIRCH: That's my BAG, but you won't\n"
-	.string "find anything useful in it!\p"
-	.string "You've got POKéMON of your own, don't\n"
-	.string "you? Please, keep that TYRANTRUM off me!$"
+Route101_Text_AddToTeam:
+	.string "Add the new POKéMON to your team?\n"
+	.string "(NO sends it to a BOX.)$"
+
+Route101_Text_UseTheBag:
+	.string "PROF. BIRCH: My BAG! Quick, take one of\n"
+	.string "the POKé BALLS inside!\p"
+	.string "Colleagues abroad sent me those rare\n"
+	.string "POKéMON. Choose one to help you, then\l"
+	.string "keep that TYRANTRUM off me!$"
 
 Route101_Text_KidTyrantrum:
 	.string "KID: I can't believe it!\p"
@@ -312,7 +330,7 @@ Route101_Text_KidStillShaking:
 	.string "shaking!$"
 
 Route101_Text_TyrantrumHauledAway:
-	.string "A truck marked POKéZON FOSSIL PARK\n"
+	.string "A truck marked FOSSIL PARK\n"
 	.string "rumbles in. Handlers wrap the TYRANTRUM\l"
 	.string "in nets and haul it away.\p"
 	.string "PROF. BIRCH: Fossil POKéMON, loose on\n"

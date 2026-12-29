@@ -108,9 +108,6 @@ LittlerootTown_ProfessorBirchsLab_EventScript_GiveStarterEvent::
 	lockall
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon, MSGBOX_DEFAULT
 	closemessage
-	special ChooseHoennGift
-	waitstate
-	call Common_EventScript_GiftMon
 	goto LittlerootTown_ProfessorBirchsLab_EventScript_GoSeeRival
 	end
 
@@ -681,16 +678,13 @@ LittlerootTown_ProfessorBirchsLab_Text_BirchEnjoysRivalsHelpToo:
 	.string "There's a lot of love there.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_LikeYouToHavePokemon:
-	.string "PROF. BIRCH: So, {PLAYER}{KUN}.\p"
+	.string "PROF. BIRCH: There you are, {PLAYER}{KUN}.\p"
 	.string "I've heard so much about you. A TRAINER\n"
 	.string "who has beaten the LEAGUE in JOHTO and\l"
 	.string "KANTO, living right here in LITTLEROOT!\p"
-	.string "The way you handled that ZIGZAGOON\n"
-	.string "was a pleasure to watch.\p"
-	.string "As thanks for rescuing me, I'd like you\n"
-	.string "to have one of these. Colleagues abroad\l"
-	.string "sent them to my lab. They are rare.\p"
-	.string "Choose well!$"
+	.string "Thank you again for saving me from that\n"
+	.string "TYRANTRUM. I hope the POKéMON from my\l"
+	.string "BAG serves you well.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_WhyNotGiveNicknameToMon:
 	.string "PROF. BIRCH: While you're at it, why not\n"
