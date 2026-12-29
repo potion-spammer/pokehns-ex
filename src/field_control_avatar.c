@@ -738,6 +738,8 @@ static bool8 TryStartStepBasedScript(struct MapPosition *position, u16 metatileB
         return TRUE;
     if (Tier_TryTriggerCall() == TRUE)
         return TRUE;
+    if (HeroCall_TryTrigger() == TRUE)
+        return TRUE;
 #endif
     if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_FORCED_MOVE) && !MetatileBehavior_IsForcedMovementTile(metatileBehavior) && UpdateRepelCounter() == TRUE)
         return TRUE;

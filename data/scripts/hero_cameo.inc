@@ -617,3 +617,240 @@ HeroCameo_Text_Reply3Lyra:
 	.string "not distracting anyone, I promise!\p"
 	.string "You've got great friends, {PLAYER}.\n"
 	.string "Now go show them how it's done!$"
+
+@ ---- Rumors (VIOLET / GOLDENROD / ECRUTEAK) and PokeGear calls about the other New Bark hero ----
+HeroCameo_EventScript_RumorViolet::
+	lock
+	faceplayer
+	call HeroCameo_BufferName
+	msgbox HeroCameo_Text_RumorViolet, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_EventScript_RumorGoldenrod::
+	lock
+	faceplayer
+	call HeroCameo_BufferName
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_RumorGoldenrodEthan
+	msgbox HeroCameo_Text_RumorGoldenrodLyra, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_RumorGoldenrodEthan::
+	msgbox HeroCameo_Text_RumorGoldenrodEthan, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_EventScript_RumorEcruteak::
+	lock
+	faceplayer
+	call HeroCameo_BufferName
+	msgbox HeroCameo_Text_RumorEcruteak, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_Text_RumorViolet:
+	.string "A trainer from NEW BARK TOWN came\n"
+	.string "through here not long ago.\p"
+	.string "They said {STR_VAR_2} used to help\n"
+	.string "out in PROF. ELM's lab.$"
+
+HeroCameo_Text_RumorGoldenrodEthan:
+	.string "I saw ETHAN at the DAY-CARE! He is\n"
+	.string "always fussing over the eggs.\p"
+	.string "He says every POKéMON deserves a\n"
+	.string "good start in life.$"
+
+HeroCameo_Text_RumorGoldenrodLyra:
+	.string "Have you met LYRA? She has a net\n"
+	.string "full of POKéMON and a notebook.\p"
+	.string "She says she wants to meet every\n"
+	.string "single species there is!$"
+
+HeroCameo_Text_RumorEcruteak:
+	.string "Somebody called {STR_VAR_2} was asking\n"
+	.string "about the way to KANTO.\p"
+	.string "Said there are so many POKéMON out\n"
+	.string "there to see, one life isn't\l"
+	.string "enough.$"
+
+@ PokeGear calls (src/tiers.c: HeroCall_TryTrigger). VAR_0x8004 = 1 when match calls are disabled.
+HeroCall_EventScript_1::
+	lockall
+	call HeroCameo_BufferName
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCall_1_Ethan
+	goto_if_eq VAR_0x8004, 1, HeroCall_1_LyraDirect
+	pokenavcall HeroCall_Text_1Lyra
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+HeroCall_1_LyraDirect::
+	msgbox HeroCall_Text_1Lyra, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+HeroCall_1_Ethan::
+	goto_if_eq VAR_0x8004, 1, HeroCall_1_EthanDirect
+	pokenavcall HeroCall_Text_1Ethan
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+HeroCall_1_EthanDirect::
+	msgbox HeroCall_Text_1Ethan, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+HeroCall_EventScript_2::
+	lockall
+	call HeroCameo_BufferName
+	goto_if_eq VAR_0x8004, 1, HeroCall_2_Direct
+	pokenavcall HeroCall_Text_2
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+HeroCall_2_Direct::
+	msgbox HeroCall_Text_2, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+HeroCall_EventScript_3::
+	lockall
+	call HeroCameo_BufferName
+	goto_if_eq VAR_0x8004, 1, HeroCall_3_Direct
+	pokenavcall HeroCall_Text_3
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+HeroCall_3_Direct::
+	msgbox HeroCall_Text_3, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+HeroCall_End::
+	closemessage
+	releaseall
+	end
+
+HeroCall_Text_1Ethan:
+	.string "ETHAN: Hey, {PLAYER}! It's ETHAN!\p"
+	.string "I heard you got the CERULEAN\n"
+	.string "BADGE. Nice work!\p"
+	.string "I found a lonely egg on the road\n"
+	.string "yesterday. Nobody has claimed it,\l"
+	.string "so I'm looking after it.\p"
+	.string "Keep going. I'll see you around!$"
+
+HeroCall_Text_1Lyra:
+	.string "LYRA: Hi, {PLAYER}! It's LYRA!\p"
+	.string "I heard you got the CERULEAN\n"
+	.string "BADGE. Nice work!\p"
+	.string "I'm doing fieldwork for PROF. OAK.\n"
+	.string "Did you know there are POKéMON on\l"
+	.string "these routes I've never even seen?\p"
+	.string "Keep going. I'll see you around!$"
+
+HeroCall_Text_2:
+	.string "{STR_VAR_2}: {PLAYER}, it's me!\p"
+	.string "People keep telling me about a\n"
+	.string "trainer who's beating gym after\l"
+	.string "gym. I told them I know you.\p"
+	.string "Don't think I'm giving up on a\n"
+	.string "rematch. I'm training hard!$"
+
+HeroCall_Text_3:
+	.string "{STR_VAR_2}: {PLAYER}! You're about to\n"
+	.string "challenge the POKéMON LEAGUE!\p"
+	.string "I can't tell you how proud I am.\n"
+	.string "From the same little town, too!\p"
+	.string "Go get 'em. I'll be cheering for\n"
+	.string "you the whole way!$"
+
+@ ---- PALLET TOWN LAB: the other hero drops by once the INDIGO PLATEAU scene is over ----
+HeroCameo_SetGfxF::
+	checkplayergender
+	goto_if_eq VAR_RESULT, FEMALE, HeroCameo_SetGfxFEthan
+	setvar VAR_OBJ_GFX_ID_F, OBJ_EVENT_GFX_KRIS_NORMAL_HNS
+	return
+
+HeroCameo_SetGfxFEthan::
+	setvar VAR_OBJ_GFX_ID_F, OBJ_EVENT_GFX_GOLD_NORMAL_HNS
+	return
+
+PalletTown_Lab_OnTransition::
+	call HeroCameo_SetGfxF
+	goto_if_set FLAG_HERO_S3_DONE, HeroCameo_ShowLab
+	setflag FLAG_HIDE_HERO_LAB
+	end
+
+HeroCameo_ShowLab::
+	clearflag FLAG_HIDE_HERO_LAB
+	end
+
+HeroCameo_EventScript_Lab::
+	lock
+	faceplayer
+	call HeroCameo_BufferName
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_LabEthan
+	goto_if_set FLAG_HERO_LAB_GIFT, HeroCameo_LabLyraAgain
+	msgbox HeroCameo_Text_LabLyra, MSGBOX_DEFAULT
+	goto HeroCameo_LabGift
+
+HeroCameo_LabLyraAgain::
+	msgbox HeroCameo_Text_LabLyraAgain, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_LabEthan::
+	goto_if_set FLAG_HERO_LAB_GIFT, HeroCameo_LabEthanAgain
+	msgbox HeroCameo_Text_LabEthan, MSGBOX_DEFAULT
+	goto HeroCameo_LabGift
+
+HeroCameo_LabEthanAgain::
+	msgbox HeroCameo_Text_LabEthanAgain, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_LabGift::
+	checkitemspace ITEM_PP_UP, 3
+	goto_if_eq VAR_RESULT, FALSE, HeroCameo_LabNoRoom
+	giveitem ITEM_PP_UP, 3
+	setflag FLAG_HERO_LAB_GIFT
+	release
+	end
+
+HeroCameo_LabNoRoom::
+	msgbox HeroCameo_Text_LabNoRoom, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_Text_LabLyra:
+	.string "LYRA: {PLAYER}! I work here now,\n"
+	.string "helping PROF. OAK with his research.\p"
+	.string "Remember how I said I wanted to\n"
+	.string "meet every POKéMON? Well, he has\l"
+	.string "let me get a lot closer.\p"
+	.string "Here, take these. They turn up\n"
+	.string "in my fieldwork all the time.$"
+
+HeroCameo_Text_LabLyraAgain:
+	.string "LYRA: The notes are piling up, but\n"
+	.string "I love every minute of it!$"
+
+HeroCameo_Text_LabEthan:
+	.string "ETHAN: {PLAYER}! I'm just here to\n"
+	.string "compare notes with PROF. OAK on how\l"
+	.string "POKéMON hatch and grow.\p"
+	.string "He knows a lot more than I do.\n"
+	.string "Here, take these. I found a few\l"
+	.string "more than I could use.$"
+
+HeroCameo_Text_LabEthanAgain:
+	.string "ETHAN: PROF. OAK has so many\n"
+	.string "stories. I could listen all day.$"
+
+HeroCameo_Text_LabNoRoom:
+	.string "Your BAG is full. Come back when you\n"
+	.string "have room!$"

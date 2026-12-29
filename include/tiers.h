@@ -27,6 +27,7 @@ u16 Tier_MapTrainerId(u16 trainerId);         // the tier's team for gym/E4 trai
 bool8 Tier_IsRegionCleared(u32 region);       // gyms of that region cleared again at the current tier
 void Tier_StartNext(void);                    // special: begin the next tier and reopen every gym
 bool8 Tier_TryTriggerCall(void);              // step hook: Mr. Pokemon calls when the next tier is ready
+bool8 HeroCall_TryTrigger(void);
 void Tier_TryAddWildGen(u16 *species, bool8 water);
 u32 Tier_GetUnlockedGen(u32 region);          // 0 = none, otherwise the generation unlocked for that region's routes
 

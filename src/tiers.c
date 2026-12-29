@@ -175,6 +175,43 @@ void Tier_TryAddWildGen(u16 *species, bool8 water)
     *species = pool[Random() % count];
 }
 
+extern const u8 HeroCall_EventScript_1[];
+extern const u8 HeroCall_EventScript_2[];
+extern const u8 HeroCall_EventScript_3[];
+
+// PokeGear calls from the other New Bark hero, once each scene of the KANTO journey is over and the next badge is in.
+bool8 HeroCall_TryTrigger(void)
+{
+    u8 mapType = gMapHeader.mapType;
+    const u8 *script = NULL;
+    u16 flag = 0;
+
+    if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
+     && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
+        return FALSE;
+    if (FlagGet(FLAG_HERO_S1_DONE) && FlagGet(FLAG_BADGE10_GET) && !FlagGet(FLAG_HERO_CALL1))
+    {
+        script = HeroCall_EventScript_1;
+        flag = FLAG_HERO_CALL1;
+    }
+    else if (FlagGet(FLAG_HERO_S2_DONE) && FlagGet(FLAG_BADGE14_GET) && !FlagGet(FLAG_HERO_CALL2))
+    {
+        script = HeroCall_EventScript_2;
+        flag = FLAG_HERO_CALL2;
+    }
+    else if (FlagGet(FLAG_HERO_S3_DONE) && FlagGet(FLAG_BADGE16_GET) && !FlagGet(FLAG_HERO_CALL3))
+    {
+        script = HeroCall_EventScript_3;
+        flag = FLAG_HERO_CALL3;
+    }
+    if (script == NULL)
+        return FALSE;
+    FlagSet(flag);
+    VarSet(VAR_0x8004, gSaveBlock3Ptr->challengeSettings.disableMatchCall);
+    ScriptContext_SetupScript(script);
+    return TRUE;
+}
+
 extern const u8 TierCall_EventScript_Tier2[];
 extern const u8 TierCall_EventScript_Tier3[];
 
