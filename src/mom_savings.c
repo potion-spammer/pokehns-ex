@@ -341,6 +341,66 @@ bool8 Partner_TryTriggerSoloGiftCall(void)
     return TRUE;
 }
 
+// Milestone presents from Mom in JOHTO and KANTO (every second BADGE, 2 to 16). Mom calls and a flying POKéMON
+// delivers the package. A present is only sent once the bag has room for all of it, so nothing is lost.
+extern const u8 MomMilestone_EventScript_Gift1[];
+extern const u8 MomMilestone_EventScript_Gift2[];
+extern const u8 MomMilestone_EventScript_Gift3[];
+extern const u8 MomMilestone_EventScript_Gift4[];
+extern const u8 MomMilestone_EventScript_Gift5[];
+extern const u8 MomMilestone_EventScript_Gift6[];
+extern const u8 MomMilestone_EventScript_Gift7[];
+extern const u8 MomMilestone_EventScript_Gift8[];
+
+struct MomMilestoneGift
+{
+    u16 badgeFlag;
+    u16 doneFlag;
+    u16 item1;
+    u16 qty1;
+    u16 item2;
+    u16 qty2;
+    const u8 *script;
+};
+
+static const struct MomMilestoneGift sMomMilestoneGifts[] = {
+    {FLAG_BADGE02_GET, FLAG_MOM_MILESTONE_GIFT_1, ITEM_SUPER_POTION, 5, ITEM_REPEL, 5, MomMilestone_EventScript_Gift1},
+    {FLAG_BADGE04_GET, FLAG_MOM_MILESTONE_GIFT_2, ITEM_GREAT_BALL, 10, ITEM_REVIVE, 2, MomMilestone_EventScript_Gift2},
+    {FLAG_BADGE06_GET, FLAG_MOM_MILESTONE_GIFT_3, ITEM_HYPER_POTION, 5, ITEM_FULL_HEAL, 5, MomMilestone_EventScript_Gift3},
+    {FLAG_BADGE08_GET, FLAG_MOM_MILESTONE_GIFT_4, ITEM_MAX_REVIVE, 2, ITEM_RARE_CANDY, 2, MomMilestone_EventScript_Gift4},
+    {FLAG_BADGE10_GET, FLAG_MOM_MILESTONE_GIFT_5, ITEM_ULTRA_BALL, 10, ITEM_MAX_REPEL, 5, MomMilestone_EventScript_Gift5},
+    {FLAG_BADGE12_GET, FLAG_MOM_MILESTONE_GIFT_6, ITEM_FULL_RESTORE, 3, ITEM_MAX_REVIVE, 2, MomMilestone_EventScript_Gift6},
+    {FLAG_BADGE14_GET, FLAG_MOM_MILESTONE_GIFT_7, ITEM_RARE_CANDY, 3, ITEM_PP_UP, 3, MomMilestone_EventScript_Gift7},
+    {FLAG_BADGE16_GET, FLAG_MOM_MILESTONE_GIFT_8, ITEM_RARE_CANDY, 3, ITEM_PP_MAX, 1, MomMilestone_EventScript_Gift8},
+};
+
+bool8 Mom_TryTriggerMilestoneCall(void)
+{
+    u8 mapType = gMapHeader.mapType;
+    u32 i;
+
+    if (!FlagGet(FLAG_BADGE02_GET))
+        return FALSE;
+    if (gSaveBlock3Ptr->challengeSettings.disableMatchCall)
+        return FALSE;
+    if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
+     && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
+        return FALSE;
+
+    for (i = 0; i < ARRAY_COUNT(sMomMilestoneGifts); i++)
+    {
+        const struct MomMilestoneGift *gift = &sMomMilestoneGifts[i];
+
+        if (!FlagGet(gift->badgeFlag) || FlagGet(gift->doneFlag))
+            continue;
+        if (!CheckBagHasSpace(gift->item1, gift->qty1) || !CheckBagHasSpace(gift->item2, gift->qty2))
+            return FALSE;
+        ScriptContext_SetupScript(gift->script);
+        return TRUE;
+    }
+    return FALSE;
+}
+
 // ===== Money Input UI =====
 
 #define MOM_MAX_INPUT 999999
