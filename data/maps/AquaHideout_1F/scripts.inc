@@ -99,6 +99,7 @@ AquaHideout_1F_Text_BossIsInSlateportCity:
 	.string "you something that crucial?$"
 
 AquaHideout_1F_Text_Grunt1Intro:
+	.string "Wait… what are YOU doing here?!\p"
 	.string "Wah! A visitor in our new HIDEOUT?\p"
 	.string "This place came with free fish!$"
 

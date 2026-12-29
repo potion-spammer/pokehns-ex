@@ -17,6 +17,7 @@ MagmaHideout_1F_EventScript_Grunt2::
 	end
 
 MagmaHideout_1F_Text_Grunt1Intro:
+	.string "Wait… what are YOU doing here?!\p"
 	.string "Intruder! This is a TEAM ROCKET\n"
 	.string "property now!"
 

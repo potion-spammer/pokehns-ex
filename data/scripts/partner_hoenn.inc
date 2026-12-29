@@ -434,8 +434,12 @@ PartnerHoenn_Text_FinalNotReady:
 
 PartnerHoenn_Text_FinalPartnerJoins:
 	.string "{PARTNER}: I'm here, {PLAYER}.\p"
-	.string "GIOVANNI: …So it is you. The one who\n"
-	.string "shamed two teams and sent them home.\p"
+	.string "GIOVANNI: …So it is you. Another\n"
+	.string "meddling child, like RED years ago.\p"
+	.string "And beside you, the one who broke\n"
+	.string "AQUA and MAGMA. Wherever I go, you\l"
+	.string "two keep turning up.\p"
+	.string "Whatever binds you, it is a nuisance.\n"
 	.string "How fitting. Now both of you at once.$"
 
 PartnerHoenn_Text_Giovanni1Defeat:
