@@ -854,3 +854,26 @@ HeroCameo_Text_LabEthanAgain:
 HeroCameo_Text_LabNoRoom:
 	.string "Your BAG is full. Come back when you\n"
 	.string "have room!$"
+
+@ Post-finale PokeGear call: the ex-rival finally thaws, mirroring Wally's family.
+ExRivalCall_EventScript::
+	lockall
+	goto_if_eq VAR_0x8004, 1, ExRivalCall_Direct
+	pokenavcall ExRivalCall_Text
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+ExRivalCall_Direct::
+	msgbox ExRivalCall_Text, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+ExRivalCall_Text:
+	.string "{EXRIVAL}: …It's me. Don't hang up.\p"
+	.string "I watched what you did at the SPACE\n"
+	.string "CENTER on the news. All of it.\p"
+	.string "I said you weren't good enough for\n"
+	.string "them. I was wrong, and I hate that\l"
+	.string "I'm the one saying it.\p"
+	.string "I'm still going to beat you someday.\n"
+	.string "But I'll do it as a friend. Deal?$"

@@ -178,6 +178,7 @@ void Tier_TryAddWildGen(u16 *species, bool8 water)
 extern const u8 HeroCall_EventScript_1[];
 extern const u8 HeroCall_EventScript_2[];
 extern const u8 HeroCall_EventScript_3[];
+extern const u8 ExRivalCall_EventScript[];
 
 // PokeGear calls from the other New Bark hero, once each scene of the KANTO journey is over and the next badge is in.
 bool8 HeroCall_TryTrigger(void)
@@ -203,6 +204,11 @@ bool8 HeroCall_TryTrigger(void)
     {
         script = HeroCall_EventScript_3;
         flag = FLAG_HERO_CALL3;
+    }
+    else if (FlagGet(FLAG_GIOVANNI_FINAL_DONE) && FlagGet(FLAG_EX_RIVAL_CONFRONTED) && !FlagGet(FLAG_EXRIVAL_CALL))
+    {
+        script = ExRivalCall_EventScript;
+        flag = FLAG_EXRIVAL_CALL;
     }
     if (script == NULL)
         return FALSE;
