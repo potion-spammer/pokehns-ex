@@ -59,6 +59,7 @@ PokemonLeague_WillsRoom_EventScript_LanceRematch::
 	goto_if_eq VAR_RESULT, 1, ChampionRotation_Partner
 	goto_if_eq VAR_RESULT, 2, ChampionRotation_Blue
 	goto_if_eq VAR_RESULT, 3, ChampionRotation_Hero
+	goto_if_eq VAR_RESULT, 4, ChampionRotation_Green
 	goto_if_unset FLAG_IS_KANTO_CHAMPION, PokemonLeague_WillsRoom_EventScript_LanceRematchStandard
 	goto_if_ge VAR_SINJOH_STORYLINE, 13, PokemonLeague_WillsRoom_EventScript_LanceRematchPostOBC
 
@@ -449,7 +450,12 @@ PokemonLeague_ChampionsRoom_OnTransition::
 	goto_if_eq VAR_RESULT, 1, ChampionRotation_GfxPartner
 	goto_if_eq VAR_RESULT, 2, ChampionRotation_GfxBlue
 	goto_if_eq VAR_RESULT, 3, ChampionRotation_GfxHero
+	goto_if_eq VAR_RESULT, 4, ChampionRotation_GfxGreen
 	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_LANCE_HNS
+	end
+
+ChampionRotation_GfxGreen::
+	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_LEAF
 	end
 
 ChampionRotation_GfxBlue::
@@ -476,9 +482,11 @@ ChampionRotation_GfxMay::
 	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_MAY_NORMAL
 	end
 
+@ Rotation state: BIT0 + 2*BIT1 + 4*BIT2. 0 Lance, 1 partner, 2 BLUE, 3 GREEN, 4 the other hero (VAR_RESULT 0, 1, 2, 4, 3).
 ChampionRotation_Select::
 	goto_if_unset FLAG_IS_CHAMPION, ChampionRotation_SelectLance
 	goto_if_unset FLAG_IS_KANTO_CHAMPION, ChampionRotation_SelectPartner
+	goto_if_set FLAG_CHAMPION_ROTATION_BIT2, ChampionRotation_SelectHero
 	goto_if_set FLAG_CHAMPION_ROTATION_BIT1, ChampionRotation_SelectUpper
 	goto_if_set FLAG_CHAMPION_ROTATION_BIT0, ChampionRotation_SelectPartner
 ChampionRotation_SelectLance::
@@ -490,17 +498,22 @@ ChampionRotation_SelectPartner::
 	return
 
 ChampionRotation_SelectUpper::
-	goto_if_set FLAG_CHAMPION_ROTATION_BIT0, ChampionRotation_SelectHero
+	goto_if_set FLAG_CHAMPION_ROTATION_BIT0, ChampionRotation_SelectGreen
 	setvar VAR_RESULT, 2
+	return
+
+ChampionRotation_SelectGreen::
+	setvar VAR_RESULT, 4
 	return
 
 ChampionRotation_SelectHero::
 	setvar VAR_RESULT, 3
 	return
 
-@ Rotation state 0 (Lance) -> 1 (partner) -> 2 (Blue) -> 3 (hero) -> 0. Only advances once the KANTO LEAGUE has been won.
+@ Advances only once the KANTO LEAGUE has been won.
 ChampionRotation_Advance::
 	goto_if_unset FLAG_IS_KANTO_CHAMPION, ChampionRotation_AdvanceDone
+	goto_if_set FLAG_CHAMPION_ROTATION_BIT2, ChampionRotation_AdvanceFrom4
 	goto_if_set FLAG_CHAMPION_ROTATION_BIT1, ChampionRotation_AdvanceFromUpper
 	goto_if_set FLAG_CHAMPION_ROTATION_BIT0, ChampionRotation_AdvanceFrom1
 	setflag FLAG_CHAMPION_ROTATION_BIT0
@@ -519,6 +532,11 @@ ChampionRotation_AdvanceFromUpper::
 ChampionRotation_AdvanceFrom3::
 	clearflag FLAG_CHAMPION_ROTATION_BIT0
 	clearflag FLAG_CHAMPION_ROTATION_BIT1
+	setflag FLAG_CHAMPION_ROTATION_BIT2
+	return
+
+ChampionRotation_AdvanceFrom4::
+	clearflag FLAG_CHAMPION_ROTATION_BIT2
 ChampionRotation_AdvanceDone::
 	return
 
@@ -529,6 +547,15 @@ ChampionRotation_Blue::
 	setflag FLAG_TEMP_5
 	call EliteTier_BLUE
 	trainerbattle_no_intro TRAINER_BLUE_2_HNS, ChampionRotation_Text_BlueWin
+	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
+
+ChampionRotation_Green::
+	setvar VAR_TEMP_1, 4
+	msgbox ChampionRotation_Text_GreenIntro, MSGBOX_DEFAULT
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	call EliteTier_GREEN
+	trainerbattle_no_intro TRAINER_CHAMPION_GREEN, ChampionRotation_Text_GreenWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
 ChampionRotation_Partner::
@@ -646,7 +673,16 @@ ChampionRotation_AfterText::
 	goto_if_eq VAR_TEMP_1, 1, ChampionRotation_AfterPartner
 	goto_if_eq VAR_TEMP_1, 2, ChampionRotation_AfterBlue
 	goto_if_eq VAR_TEMP_1, 3, ChampionRotation_AfterHero
+	goto_if_eq VAR_TEMP_1, 4, ChampionRotation_AfterGreen
 	msgbox PokemonLeague_ChampionsRoom_Text_BattleAfter, MSGBOX_DEFAULT
+	return
+
+ChampionRotation_AfterGreen::
+	msgbox ChampionRotation_Text_GreenAfter, MSGBOX_DEFAULT
+	return
+
+ChampionRotation_NoisyGreen::
+	msgbox ChampionRotation_Text_GreenNoisy, MSGBOX_DEFAULT
 	return
 
 ChampionRotation_AfterBlue::
@@ -671,6 +707,7 @@ ChampionRotation_NoisyText::
 	goto_if_eq VAR_TEMP_1, 1, ChampionRotation_NoisyPartner
 	goto_if_eq VAR_TEMP_1, 2, ChampionRotation_NoisyBlue
 	goto_if_eq VAR_TEMP_1, 3, ChampionRotation_NoisyHero
+	goto_if_eq VAR_TEMP_1, 4, ChampionRotation_NoisyGreen
 	msgbox PokemonLeague_ChampionsRoom_Text_Noisy, MSGBOX_DEFAULT
 	return
 
@@ -717,6 +754,39 @@ ChampionRotation_Text_BlueNoisy:
 	.string "BLUE: Man, it's loud in here.\p"
 	.string "{PLAYER}, let's get out of the\n"
 	.string "spotlight.$"
+
+ChampionRotation_Text_GreenIntro:
+	.string "GREEN: Surprise!\p"
+	.string "Did you think the champion's chair\n"
+	.string "would be empty? I told the League I\l"
+	.string "would sit in it only if I got to\l"
+	.string "keep the whoopee cushion.\p"
+	.string "…Okay, kidding. Mostly.\p"
+	.string "Red, Blue and I started out the same\n"
+	.string "week, {PLAYER}. I stopped pulling\l"
+	.string "pranks long enough to get strong.\p"
+	.string "Now let me show you the one trick\n"
+	.string "I never stopped practicing!$"
+
+ChampionRotation_Text_GreenWin:
+	.string "GREEN: Ha! You got me fair and\n"
+	.string "square.\p"
+	.string "Next time I'm hiding a squeaky toy\n"
+	.string "in your POKé BALL. I'm kidding!$"
+
+ChampionRotation_Text_GreenAfter:
+	.string "GREEN: Okay, okay. You win.\p"
+	.string "I used to think beating someone\n"
+	.string "was the whole point. I like it better\l"
+	.string "when we both laugh afterward.\p"
+	.string "Go on. The HALL OF FAME's waiting.\n"
+	.string "Try not to trip on the carpet. I did\l"
+	.string "not touch it.$"
+
+ChampionRotation_Text_GreenNoisy:
+	.string "GREEN: Whoa, that's loud!\p"
+	.string "Let's go before someone asks me to\n"
+	.string "explain the confetti.$"
 
 ChampionRotation_Text_HeroIntro:
 	.string "{STR_VAR_2}: {PLAYER}! I wondered when\n"

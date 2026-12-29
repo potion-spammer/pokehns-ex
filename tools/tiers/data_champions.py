@@ -83,3 +83,19 @@ for _who, _ace in (("BRENDAN", ("Swampert", "Leftovers", "Torrent", "Adamant", [
        _ace]
     TEAMS["EXRIVAL_" + _who] = (_who, _t2, _t3, ["TRAINER_EX_RIVAL_" + _who])
     HEADERS["EXRIVAL_" + _who] = {"Class": "Champion Hns", "Music": "Hg Champion", "AI": "Basic Trainer"}
+
+
+# GREEN (the FRLG girl): prankster champion. Joins the Johto/Kanto rotation after BLUE. Her ace is Venusaur (her starter).
+_G_WHIMSICOTT = ("Whimsicott", "Leftovers", "Prankster", "Timid", ["Moonblast", "Encore", "Tailwind", "U-turn"], "spec")
+_G_SABLEYE = ("Sableye", "Leftovers", "Prankster", "Careful", ["Knock Off", "Will-O-Wisp", "Recover", "Foul Play"], "bulk")
+_G_GENGAR = ("Gengar", "Life Orb", "Cursed Body", "Timid", ["Shadow Ball", "Sludge Bomb", "Focus Blast", "Thunderbolt"], "spec")
+_G_CLEFABLE = ("Clefable", "Leftovers", "Magic Guard", "Bold", ["Moonblast", "Calm Mind", "Soft-Boiled", "Flamethrower"], "bulk")
+_G_PERSIAN = ("Persian-Alola", "Sitrus Berry", "Technician", "Jolly", ["Fake Out", "Knock Off", "Foul Play", "U-turn"], "phys")
+_G_MEOWSTIC = ("Meowstic", "Light Clay", "Prankster", "Timid", ["Psychic", "Thunder Wave", "Reflect", "Light Screen"], "spec")
+_G_VENUSAUR = ("Venusaur", "Life Orb", "Chlorophyll", "Modest", ["Giga Drain", "Sludge Bomb", "Sleep Powder", "Earth Power"], "spec")
+_G_HDR = ["Name: GREEN", "Class: Champion Hns", "Pic: Leaf", "Gender: Female", "Music: Hg Champion", "Double Battle: No",
+          "AI: Smart Trainer / Prediction", "Items: Full Restore / Full Restore", "Mugshot: Green"]
+DIRECT["CHAMPION_GREEN"] = (_G_HDR, [_G_WHIMSICOTT, _G_SABLEYE, _G_GENGAR, _G_CLEFABLE, _G_PERSIAN, _G_VENUSAUR], [70, 70, 71, 71, 72, 74])
+TEAMS["CHAMPION_GREEN"] = ("GREEN",
+    [_G_SABLEYE, _G_WHIMSICOTT, _G_GENGAR, _G_CLEFABLE, _G_PERSIAN, _G_VENUSAUR],
+    [_G_WHIMSICOTT, _G_SABLEYE, _G_GENGAR, _G_CLEFABLE, _G_MEOWSTIC, _G_VENUSAUR], ["TRAINER_CHAMPION_GREEN"])

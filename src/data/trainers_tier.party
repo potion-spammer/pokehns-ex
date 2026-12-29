@@ -460,6 +460,83 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Leech Seed
 - Synthesis
 
+=== TRAINER_CHAMPION_GREEN ===
+Name: GREEN
+Class: Champion Hns
+Pic: Leaf
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore
+Mugshot: Green
+
+Whimsicott @ Leftovers
+Ability: Prankster
+Level: 70
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Moonblast
+- Encore
+- Tailwind
+- U-turn
+
+Sableye @ Leftovers
+Ability: Prankster
+Level: 70
+Nature: Careful
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Knock Off
+- Will-O-Wisp
+- Recover
+- Foul Play
+
+Gengar @ Life Orb
+Ability: Cursed Body
+Level: 71
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Shadow Ball
+- Sludge Bomb
+- Focus Blast
+- Thunderbolt
+
+Clefable @ Leftovers
+Ability: Magic Guard
+Level: 71
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Moonblast
+- Calm Mind
+- Soft-Boiled
+- Flamethrower
+
+Persian-Alola @ Sitrus Berry
+Ability: Technician
+Level: 72
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fake Out
+- Knock Off
+- Foul Play
+- U-turn
+
+Venusaur @ Life Orb
+Ability: Chlorophyll
+Level: 74
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Earth Power
+
 === TRAINER_HERO_S1_ETHAN_TYPHLOSION ===
 Name: ETHAN
 Class: Pkmn Trainer 1 Hns
@@ -3249,6 +3326,160 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Close Combat
 - Swords Dance
 - Stone Edge
+
+=== TRAINER_TIER2_CHAMPION_GREEN ===
+Name: GREEN
+Class: Champion Hns
+Pic: Leaf
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Items: Full Restore / Full Restore
+Mugshot: Green
+
+Sableye @ Leftovers
+Ability: Prankster
+Level: 85
+Nature: Careful
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Knock Off
+- Will-O-Wisp
+- Recover
+- Foul Play
+
+Whimsicott @ Leftovers
+Ability: Prankster
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Moonblast
+- Encore
+- Tailwind
+- U-turn
+
+Gengar @ Life Orb
+Ability: Cursed Body
+Level: 87
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Shadow Ball
+- Sludge Bomb
+- Focus Blast
+- Thunderbolt
+
+Clefable @ Leftovers
+Ability: Magic Guard
+Level: 88
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Moonblast
+- Calm Mind
+- Soft-Boiled
+- Flamethrower
+
+Persian-Alola @ Sitrus Berry
+Ability: Technician
+Level: 89
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Fake Out
+- Knock Off
+- Foul Play
+- U-turn
+
+Venusaur @ Life Orb
+Ability: Chlorophyll
+Level: 90
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Earth Power
+
+=== TRAINER_TIER3_CHAMPION_GREEN ===
+Name: GREEN
+Class: Champion Hns
+Pic: Leaf
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Mugshot: Green
+
+Whimsicott @ Leftovers
+Ability: Prankster
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Moonblast
+- Encore
+- Tailwind
+- U-turn
+
+Sableye @ Leftovers
+Ability: Prankster
+Level: 100
+Nature: Careful
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Knock Off
+- Will-O-Wisp
+- Recover
+- Foul Play
+
+Gengar @ Life Orb
+Ability: Cursed Body
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Shadow Ball
+- Sludge Bomb
+- Focus Blast
+- Thunderbolt
+
+Clefable @ Leftovers
+Ability: Magic Guard
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Moonblast
+- Calm Mind
+- Soft-Boiled
+- Flamethrower
+
+Meowstic @ Light Clay
+Ability: Prankster
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Thunder Wave
+- Reflect
+- Light Screen
+
+Venusaur @ Life Orb
+Ability: Chlorophyll
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Earth Power
 
 === TRAINER_TIER2_ROXANNE ===
 Name: ROXANNE

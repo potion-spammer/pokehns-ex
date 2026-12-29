@@ -402,3 +402,29 @@ EliteTier_WILL_Text3:
 	.string "them you win. Let us see about the\l"
 	.string "rest.$"
 
+
+EliteTier_GREEN::
+	goto_if_set FLAG_TIER3_ACTIVE, EliteTier_GREEN_T3
+	goto_if_set FLAG_TIER2_ACTIVE, EliteTier_GREEN_T2
+	return
+
+EliteTier_GREEN_T2::
+	msgbox EliteTier_GREEN_Text2, MSGBOX_DEFAULT
+	return
+
+EliteTier_GREEN_T3::
+	msgbox EliteTier_GREEN_Text3, MSGBOX_DEFAULT
+	return
+
+EliteTier_GREEN_Text2:
+	.string "GREEN: I have been behaving\n"
+	.string "myself for weeks. It was exhausting.\p"
+	.string "Now my team and I are back to\n"
+	.string "being a menace. Ready?$"
+
+EliteTier_GREEN_Text3:
+	.string "GREEN: I have planned this battle\n"
+	.string "for a long time. No tricks, no\l"
+	.string "gags. Just the best team I have\l"
+	.string "ever raised.\p"
+	.string "…Okay, one trick. Just a small one.$"
