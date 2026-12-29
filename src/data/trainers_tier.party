@@ -1,3 +1,1208 @@
+=== TRAINER_TIER2_ROXANNE ===
+Name: ROXANNE
+Class: Leader
+Pic: Leader Roxanne
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Cradily @ Leftovers
+Ability: Storm Drain
+Level: 85
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Giga Drain
+- Stone Edge
+- Recover
+- Toxic
+
+Armaldo @ Life Orb
+Ability: Battle Armor
+Level: 86
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- X-Scissor
+- Stone Edge
+- Swords Dance
+- Earthquake
+
+Carracosta @ Sitrus Berry
+Ability: Solid Rock
+Level: 87
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Shell Smash
+- Aqua Jet
+- Stone Edge
+- Earthquake
+
+Aurorus @ Leftovers
+Ability: Refrigerate
+Level: 88
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hyper Voice
+- Freeze-Dry
+- Earth Power
+- Ancient Power
+
+Tyrantrum @ Choice Band
+Ability: Strong Jaw
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Rock Slide
+- Outrage
+- Earthquake
+- Crunch
+
+Probopass @ Leftovers
+Ability: Sturdy
+Level: 90
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Power Gem
+- Flash Cannon
+- Earth Power
+- Stealth Rock
+
+=== TRAINER_TIER3_ROXANNE ===
+Name: ROXANNE
+Class: Leader
+Pic: Leader Roxanne
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Prediction
+
+Cradily @ Leftovers
+Ability: Storm Drain
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Stone Edge
+- Recover
+- Toxic
+
+Armaldo @ Life Orb
+Ability: Battle Armor
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- X-Scissor
+- Stone Edge
+- Swords Dance
+- Earthquake
+
+Drednaw @ Choice Band
+Ability: Strong Jaw
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Liquidation
+- Stone Edge
+- Crunch
+- Earthquake
+
+Lycanroc @ Focus Sash
+Ability: Sand Rush
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Accelerock
+- Stone Edge
+- Close Combat
+- Swords Dance
+
+Tyrantrum @ Choice Band
+Ability: Strong Jaw
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Rock Slide
+- Outrage
+- Earthquake
+- Crunch
+
+Probopass @ Leftovers
+Ability: Sturdy
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Power Gem
+- Flash Cannon
+- Earth Power
+- Stealth Rock
+
+=== TRAINER_TIER2_BRAWLY ===
+Name: BRAWLY
+Class: Leader
+Pic: Leader Brawly
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Throh @ Flame Orb
+Ability: Guts
+Level: 85
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Storm Throw
+- Knock Off
+- Bulk Up
+- Payback
+
+Medicham @ Life Orb
+Ability: Pure Power
+Level: 86
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- High Jump Kick
+- Zen Headbutt
+- Ice Punch
+- Bullet Punch
+
+Breloom @ Focus Sash
+Ability: Technician
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Mach Punch
+- Seed Bomb
+- Spore
+- Rock Tomb
+
+Hawlucha @ Choice Scarf
+Ability: Unburden
+Level: 88
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- High Jump Kick
+- Acrobatics
+- Close Combat
+- Swords Dance
+
+Gallade @ Choice Band
+Ability: Justified
+Level: 89
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Sacred Sword
+- Psycho Cut
+- Night Slash
+- Leaf Blade
+
+Hariyama @ Flame Orb
+Ability: Guts
+Level: 90
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Facade
+- Close Combat
+- Knock Off
+- Bullet Punch
+
+=== TRAINER_TIER3_BRAWLY ===
+Name: BRAWLY
+Class: Leader
+Pic: Leader Brawly
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Prediction
+
+Falinks @ Focus Sash
+Ability: Defiant
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Close Combat
+- No Retreat
+- Iron Head
+- Knock Off
+
+Sirfetch'd @ Leek
+Ability: Steadfast
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Brave Bird
+- Close Combat
+- Swords Dance
+- Leaf Blade
+
+Pangoro @ Assault Vest
+Ability: Iron Fist
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Hammer Arm
+- Knock Off
+- Parting Shot
+- Bullet Punch
+
+Hawlucha @ Choice Scarf
+Ability: Unburden
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- High Jump Kick
+- Acrobatics
+- Close Combat
+- Swords Dance
+
+Medicham @ Life Orb
+Ability: Pure Power
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- High Jump Kick
+- Zen Headbutt
+- Ice Punch
+- Bullet Punch
+
+Hariyama @ Flame Orb
+Ability: Guts
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Facade
+- Close Combat
+- Knock Off
+- Bullet Punch
+
+=== TRAINER_TIER2_WATTSON ===
+Name: WATTSON
+Class: Leader
+Pic: Leader Wattson
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Electrode @ Focus Sash
+Ability: Static
+Level: 85
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Volt Switch
+- Taunt
+- Foul Play
+
+Emolga @ Leftovers
+Ability: Motor Drive
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Volt Switch
+- Air Slash
+- Roost
+- Encore
+
+Galvantula @ Focus Sash
+Ability: Compound Eyes
+Level: 87
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunder
+- Bug Buzz
+- Sticky Web
+- Giga Drain
+
+Eelektross @ Assault Vest
+Ability: Levitate
+Level: 88
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Wild Charge
+- Flamethrower
+- Drain Punch
+- Knock Off
+
+Heliolisk @ Life Orb
+Ability: Dry Skin
+Level: 89
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Surf
+- Focus Blast
+- Grass Knot
+
+Manectric @ Choice Specs
+Ability: Lightning Rod
+Level: 90
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Flamethrower
+- Volt Switch
+- Overheat
+
+=== TRAINER_TIER3_WATTSON ===
+Name: WATTSON
+Class: Leader
+Pic: Leader Wattson
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Prediction
+
+Electrode @ Focus Sash
+Ability: Static
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Volt Switch
+- Taunt
+- Foul Play
+
+Kilowattrel @ Choice Specs
+Ability: Volt Absorb
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hurricane
+- Thunderbolt
+- Volt Switch
+- Roost
+
+Galvantula @ Focus Sash
+Ability: Compound Eyes
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunder
+- Bug Buzz
+- Sticky Web
+- Giga Drain
+
+Pawmot @ Life Orb
+Ability: Natural Cure
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Double Shock
+- Close Combat
+- Thunder Punch
+- Ice Punch
+
+Eelektross @ Assault Vest
+Ability: Levitate
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Wild Charge
+- Flamethrower
+- Drain Punch
+- Knock Off
+
+Manectric @ Choice Specs
+Ability: Lightning Rod
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Flamethrower
+- Volt Switch
+- Overheat
+
+=== TRAINER_TIER2_FLANNERY ===
+Name: FLANNERY
+Class: Leader
+Pic: Leader Flannery
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Magcargo @ Leftovers
+Ability: Flame Body
+Level: 86
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Lava Plume
+- Recover
+- Stealth Rock
+- Earth Power
+
+Heatmor @ Life Orb
+Ability: Flash Fire
+Level: 87
+Nature: Naive
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 64 Atk / 0 Def / 64 SpA / 0 SpD / 124 Spe
+- Flamethrower
+- Focus Blast
+- Sucker Punch
+- Giga Drain
+
+Pyroar @ Choice Specs
+Ability: Unnerve
+Level: 88
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Fire Blast
+- Hyper Voice
+- Dark Pulse
+- Solar Beam
+
+Camerupt @ Leftovers
+Ability: Solid Rock
+Level: 89
+Nature: Quiet
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Eruption
+- Earth Power
+- Fire Blast
+- Stealth Rock
+
+Torkoal @ Charcoal
+Ability: Drought
+Level: 90
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Lava Plume
+- Earth Power
+- Rapid Spin
+- Stealth Rock
+
+=== TRAINER_TIER3_FLANNERY ===
+Name: FLANNERY
+Class: Leader
+Pic: Leader Flannery
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Prediction
+
+Heatmor @ Life Orb
+Ability: Flash Fire
+Level: 100
+Nature: Naive
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 128 Atk / 0 Def / 128 SpA / 0 SpD / 248 Spe
+- Flamethrower
+- Focus Blast
+- Sucker Punch
+- Giga Drain
+
+Pyroar @ Choice Specs
+Ability: Unnerve
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Fire Blast
+- Hyper Voice
+- Dark Pulse
+- Solar Beam
+
+Scovillain @ Life Orb
+Ability: Chlorophyll
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Flamethrower
+- Energy Ball
+- Giga Drain
+- Overheat
+
+Magcargo @ Leftovers
+Ability: Flame Body
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Lava Plume
+- Recover
+- Stealth Rock
+- Earth Power
+
+Camerupt @ Leftovers
+Ability: Solid Rock
+Level: 100
+Nature: Quiet
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Earth Power
+- Fire Blast
+- Stealth Rock
+
+Torkoal @ Charcoal
+Ability: Drought
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Lava Plume
+- Earth Power
+- Rapid Spin
+- Stealth Rock
+
+=== TRAINER_TIER2_NORMAN ===
+Name: NORMAN
+Class: Leader
+Pic: Leader Norman
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Spinda @ Focus Sash
+Ability: Contrary
+Level: 85
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Superpower
+- Fake Out
+- Sucker Punch
+- Return
+
+Linoone @ Silk Scarf
+Ability: Gluttony
+Level: 86
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Belly Drum
+- Extreme Speed
+- Seed Bomb
+- Shadow Claw
+
+Kangaskhan @ Sitrus Berry
+Ability: Scrappy
+Level: 87
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Fake Out
+- Double-Edge
+- Close Combat
+- Earthquake
+
+Stoutland @ Choice Band
+Ability: Intimidate
+Level: 88
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Double-Edge
+- Crunch
+- Wild Charge
+- Superpower
+
+Braviary @ Life Orb
+Ability: Defiant
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Brave Bird
+- Close Combat
+- Double-Edge
+- Superpower
+
+Slaking @ Choice Band
+Ability: Truant
+Level: 90
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Giga Impact
+- Earthquake
+- Shadow Claw
+- Double-Edge
+
+=== TRAINER_TIER3_NORMAN ===
+Name: NORMAN
+Class: Leader
+Pic: Leader Norman
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Prediction
+
+Obstagoon @ Flame Orb
+Ability: Guts
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Facade
+- Knock Off
+- Close Combat
+- Gunk Shot
+
+Kangaskhan @ Sitrus Berry
+Ability: Scrappy
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fake Out
+- Double-Edge
+- Close Combat
+- Earthquake
+
+Stoutland @ Choice Band
+Ability: Intimidate
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Double-Edge
+- Crunch
+- Wild Charge
+- Superpower
+
+Braviary @ Life Orb
+Ability: Defiant
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Brave Bird
+- Close Combat
+- Double-Edge
+- Superpower
+
+Linoone @ Silk Scarf
+Ability: Gluttony
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Belly Drum
+- Extreme Speed
+- Seed Bomb
+- Shadow Claw
+
+Slaking @ Choice Band
+Ability: Truant
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Giga Impact
+- Earthquake
+- Shadow Claw
+- Double-Edge
+
+=== TRAINER_TIER2_WINONA ===
+Name: WINONA
+Class: Leader
+Pic: Leader Winona
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Swellow @ Flame Orb
+Ability: Guts
+Level: 85
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Brave Bird
+- Facade
+- Quick Attack
+- U-turn
+
+Swanna @ Leftovers
+Ability: Hydration
+Level: 86
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hurricane
+- Scald
+- Roost
+- Ice Beam
+
+Unfezant @ Life Orb
+Ability: Super Luck
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Brave Bird
+- Return
+- Roost
+- U-turn
+
+Mandibuzz @ Leftovers
+Ability: Overcoat
+Level: 88
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Foul Play
+- Roost
+- Toxic
+- U-turn
+
+Noivern @ Life Orb
+Ability: Frisk
+Level: 89
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Draco Meteor
+- Hurricane
+- Flamethrower
+- Roost
+
+Altaria @ Lum Berry
+Ability: Natural Cure
+Level: 90
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Dragon Dance
+- Dragon Claw
+- Roost
+- Earthquake
+
+=== TRAINER_TIER3_WINONA ===
+Name: WINONA
+Class: Leader
+Pic: Leader Winona
+Gender: Female
+Music: Female
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Prediction
+
+Swellow @ Flame Orb
+Ability: Guts
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Brave Bird
+- Facade
+- Quick Attack
+- U-turn
+
+Archeops @ Life Orb
+Ability: Defeatist
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Stone Edge
+- Earthquake
+- U-turn
+- Roost
+
+Flamigo @ Choice Band
+Ability: Scrappy
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Brave Bird
+- Close Combat
+- Throat Chop
+- U-turn
+
+Noivern @ Life Orb
+Ability: Frisk
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Draco Meteor
+- Hurricane
+- Flamethrower
+- Roost
+
+Mandibuzz @ Leftovers
+Ability: Overcoat
+Level: 100
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Foul Play
+- Roost
+- Toxic
+- U-turn
+
+Altaria @ Lum Berry
+Ability: Natural Cure
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Dragon Dance
+- Dragon Claw
+- Roost
+- Earthquake
+
+=== TRAINER_TIER2_TATE_LIZA ===
+Name: TATE&LIZA
+Class: Leader
+Pic: Leader Tate And Liza
+Gender: Male
+Music: Female
+Items: Full Restore / Full Restore
+Double Battle: Yes
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Beheeyem @ Sitrus Berry
+Ability: Analytic
+Level: 85
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Psychic
+- Thunderbolt
+- Signal Beam
+- Trick Room
+
+Meowstic @ Light Clay
+Ability: Prankster
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Psychic
+- Thunder Wave
+- Reflect
+- Light Screen
+
+Xatu @ Leftovers
+Ability: Magic Bounce
+Level: 87
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Psychic
+- Heat Wave
+- Roost
+- Thunder Wave
+
+Claydol @ Leftovers
+Ability: Levitate
+Level: 88
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Earth Power
+- Psychic
+- Stealth Rock
+- Rapid Spin
+
+Lunatone @ Life Orb
+Ability: Levitate
+Level: 89
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Psychic
+- Earth Power
+- Moonblast
+- Rock Slide
+
+Solrock @ Choice Band
+Ability: Levitate
+Level: 90
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Zen Headbutt
+- Stone Edge
+- Flare Blitz
+- Morning Sun
+
+=== TRAINER_TIER3_TATE_LIZA ===
+Name: TATE&LIZA
+Class: Leader
+Pic: Leader Tate And Liza
+Gender: Male
+Music: Female
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: Yes
+AI: Smart Trainer / Prediction
+
+Indeedee-F @ Psychic Seed
+Ability: Psychic Surge
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Psychic
+- Dazzling Gleam
+- Follow Me
+- Helping Hand
+
+Meowstic @ Light Clay
+Ability: Prankster
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Psychic
+- Thunder Wave
+- Reflect
+- Light Screen
+
+Espathra @ Leftovers
+Ability: Opportunist
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Lumina Crash
+- Dazzling Gleam
+- Roost
+- Stored Power
+
+Claydol @ Leftovers
+Ability: Levitate
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Earth Power
+- Psychic
+- Stealth Rock
+- Rapid Spin
+
+Lunatone @ Life Orb
+Ability: Levitate
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Earth Power
+- Moonblast
+- Rock Slide
+
+Solrock @ Choice Band
+Ability: Levitate
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Zen Headbutt
+- Stone Edge
+- Flare Blitz
+- Morning Sun
+
+=== TRAINER_TIER2_JUAN ===
+Name: JUAN
+Class: Leader
+Pic: Leader Juan
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Tentacruel @ Black Sludge
+Ability: Clear Body
+Level: 85
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Sludge Bomb
+- Surf
+- Toxic Spikes
+- Rapid Spin
+
+Crawdaunt @ Life Orb
+Ability: Adaptability
+Level: 86
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Crabhammer
+- Knock Off
+- Aqua Jet
+- Swords Dance
+
+Ludicolo @ Life Orb
+Ability: Swift Swim
+Level: 87
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hydro Pump
+- Giga Drain
+- Ice Beam
+- Rain Dance
+
+Whiscash @ Leftovers
+Ability: Oblivious
+Level: 88
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Earthquake
+- Waterfall
+- Dragon Dance
+- Stone Edge
+
+Sharpedo @ Focus Sash
+Ability: Speed Boost
+Level: 89
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Waterfall
+- Crunch
+- Protect
+- Ice Fang
+
+Kingdra @ King's Rock
+Ability: Sniper
+Level: 90
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Draco Meteor
+- Hydro Pump
+- Ice Beam
+- Dragon Pulse
+
+=== TRAINER_TIER3_JUAN ===
+Name: JUAN
+Class: Leader
+Pic: Leader Juan
+Gender: Male
+Music: Male
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Prediction
+
+Palafin @ Choice Band
+Ability: Zero to Hero
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Jet Punch
+- Close Combat
+- Flip Turn
+- Wave Crash
+
+Dondozo @ Leftovers
+Ability: Unaware
+Level: 100
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Wave Crash
+- Earthquake
+- Rest
+- Sleep Talk
+
+Basculegion @ Life Orb
+Ability: Swift Swim
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Wave Crash
+- Shadow Ball
+- Aqua Jet
+- Last Respects
+
+Ludicolo @ Life Orb
+Ability: Swift Swim
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hydro Pump
+- Giga Drain
+- Ice Beam
+- Rain Dance
+
+Sharpedo @ Focus Sash
+Ability: Speed Boost
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
+- Crunch
+- Protect
+- Ice Fang
+
+Kingdra @ King's Rock
+Ability: Sniper
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Draco Meteor
+- Hydro Pump
+- Ice Beam
+- Dragon Pulse
+
 === TRAINER_TIER2_FALKNER ===
 Name: FALKNER
 Class: Leader Hns
@@ -7,17 +1212,6 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Light Blue
-
-Noctowl @ Leftovers
-Ability: Tinted Lens
-Level: 85
-Nature: Modest
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
-- Hurricane
-- Psychic
-- Hypnosis
-- Roost
 
 Skarmory @ Rocky Helmet
 Ability: Sturdy
@@ -314,17 +1508,6 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Pink
 Items: Full Restore / Full Restore
-
-Ambipom @ Silk Scarf
-Ability: Technician
-Level: 85
-Nature: Jolly
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Fake Out
-- Double-Edge
-- Knock Off
-- U-turn
 
 Blissey @ Leftovers
 Ability: Natural Cure
@@ -1085,17 +2268,6 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Blue
 Items: Full Restore / Full Restore
 
-Flygon @ Life Orb
-Ability: Levitate
-Level: 85
-Nature: Jolly
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Earthquake
-- Outrage
-- U-turn
-- Dragon Dance
-
 Haxorus @ Choice Band
 Ability: Mold Breaker
 Level: 86
@@ -1227,4 +2399,1225 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Extreme Speed
 - Outrage
 - Fire Punch
+
+=== TRAINER_TIER2_BROCK ===
+Name: BROCK
+Class: Leader Kanto Hns
+Pic: Leader Brock Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Orange
+Items: Full Restore / Full Restore
+
+Golem @ Sitrus Berry
+Ability: Sturdy
+Level: 85
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Stone Edge
+- Earthquake
+- Explosion
+- Sucker Punch
+
+Kabutops @ Life Orb
+Ability: Weak Armor
+Level: 86
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Swords Dance
+- Stone Edge
+- Liquidation
+- Aqua Jet
+
+Aerodactyl @ Focus Sash
+Ability: Unnerve
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Stone Edge
+- Earthquake
+- Taunt
+- Aerial Ace
+
+Omastar @ Leftovers
+Ability: Weak Armor
+Level: 88
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Shell Smash
+- Hydro Pump
+- Ice Beam
+- Earth Power
+
+Rhyperior @ Eviolite
+Ability: Solid Rock
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Stone Edge
+- Earthquake
+- Megahorn
+- Rock Polish
+
+Steelix @ Leftovers
+Ability: Sturdy
+Level: 90
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Heavy Slam
+- Earthquake
+- Stealth Rock
+- Roar
+
+=== TRAINER_TIER3_BROCK ===
+Name: BROCK
+Class: Leader Kanto Hns
+Pic: Leader Brock Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Orange
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+
+Garganacl @ Leftovers
+Ability: Purifying Salt
+Level: 100
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Salt Cure
+- Recover
+- Stealth Rock
+- Earthquake
+
+Gigalith @ Sitrus Berry
+Ability: Sturdy
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Stone Edge
+- Earthquake
+- Wild Charge
+- Stealth Rock
+
+Aerodactyl @ Focus Sash
+Ability: Unnerve
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Stone Edge
+- Earthquake
+- Taunt
+- Aerial Ace
+
+Kabutops @ Life Orb
+Ability: Weak Armor
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Swords Dance
+- Stone Edge
+- Liquidation
+- Aqua Jet
+
+Tyranitar @ Choice Band
+Ability: Sand Stream
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Stone Edge
+- Crunch
+- Earthquake
+- Superpower
+
+Steelix @ Leftovers
+Ability: Sturdy
+Level: 100
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Heavy Slam
+- Earthquake
+- Stealth Rock
+- Roar
+
+=== TRAINER_TIER2_MISTY ===
+Name: MISTY
+Class: Leader Kanto Hns
+Pic: Leader Misty Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Light Blue
+Items: Full Restore / Full Restore
+
+Politoed @ Leftovers
+Ability: Drizzle
+Level: 85
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Hypnosis
+
+Vaporeon @ Leftovers
+Ability: Water Absorb
+Level: 86
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Scald
+- Wish
+- Protect
+- Ice Beam
+
+Slowbro @ Sitrus Berry
+Ability: Regenerator
+Level: 87
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Scald
+- Psychic
+- Slack Off
+- Thunder Wave
+
+Milotic @ Flame Orb
+Ability: Marvel Scale
+Level: 88
+Nature: Calm
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Scald
+- Recover
+- Ice Beam
+- Toxic
+
+Gyarados @ Lum Berry
+Ability: Intimidate
+Level: 89
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Dragon Dance
+- Waterfall
+- Earthquake
+- Stone Edge
+
+Starmie @ Life Orb
+Ability: Natural Cure
+Level: 90
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hydro Pump
+- Psychic
+- Ice Beam
+- Rapid Spin
+
+=== TRAINER_TIER3_MISTY ===
+Name: MISTY
+Class: Leader Kanto Hns
+Pic: Leader Misty Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Light Blue
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+
+Pelipper @ Damp Rock
+Ability: Drizzle
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hurricane
+- Hydro Pump
+- U-turn
+- Roost
+
+Toxapex @ Black Sludge
+Ability: Regenerator
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Recover
+- Toxic Spikes
+- Baneful Bunker
+
+Barraskewda @ Choice Band
+Ability: Swift Swim
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Liquidation
+- Close Combat
+- Crunch
+- Flip Turn
+
+Milotic @ Leftovers
+Ability: Marvel Scale
+Level: 100
+Nature: Calm
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Recover
+- Ice Beam
+- Toxic
+
+Gyarados @ Lum Berry
+Ability: Intimidate
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Dragon Dance
+- Waterfall
+- Earthquake
+- Stone Edge
+
+Starmie @ Life Orb
+Ability: Natural Cure
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hydro Pump
+- Psychic
+- Ice Beam
+- Rapid Spin
+
+=== TRAINER_TIER2_LTSURGE ===
+Name: LTSURGE
+Class: Leader Kanto Hns
+Pic: Leader Surge Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Items: Full Restore / Full Restore
+Mugshot: Yellow
+
+Manectric @ Choice Specs
+Ability: Lightning Rod
+Level: 85
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Flamethrower
+- Volt Switch
+- Overheat
+
+Ampharos @ Leftovers
+Ability: Static
+Level: 86
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Jolteon @ Life Orb
+Ability: Volt Absorb
+Level: 87
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Shadow Ball
+- Volt Switch
+- Hyper Voice
+
+Luxray @ Choice Band
+Ability: Intimidate
+Level: 88
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Wild Charge
+- Crunch
+- Ice Fang
+- Superpower
+
+Electivire @ Expert Belt
+Ability: Motor Drive
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Wild Charge
+- Cross Chop
+- Ice Punch
+- Earthquake
+
+Raichu @ Light Ball
+Ability: Lightning Rod
+Level: 90
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Grass Knot
+- Focus Blast
+- Nasty Plot
+
+=== TRAINER_TIER3_LTSURGE ===
+Name: LTSURGE
+Class: Leader Kanto Hns
+Pic: Leader Surge Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Mugshot: Yellow
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Hydro Pump
+- Volt Switch
+- Will-O-Wisp
+- Pain Split
+
+Toxtricity @ Throat Spray
+Ability: Punk Rock
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Overdrive
+- Sludge Wave
+- Boomburst
+- Nasty Plot
+
+Jolteon @ Life Orb
+Ability: Volt Absorb
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Shadow Ball
+- Volt Switch
+- Hyper Voice
+
+Luxray @ Choice Band
+Ability: Intimidate
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Wild Charge
+- Crunch
+- Ice Fang
+- Superpower
+
+Electivire @ Expert Belt
+Ability: Motor Drive
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Wild Charge
+- Cross Chop
+- Ice Punch
+- Earthquake
+
+Raichu-Alola @ Light Ball
+Ability: Surge Surfer
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Psyshock
+- Nasty Plot
+- Focus Blast
+
+=== TRAINER_TIER2_ERIKA ===
+Name: ERIKA
+Class: Leader Kanto Hns
+Pic: Leader Erika Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Green
+Items: Full Restore / Full Restore
+
+Victreebel @ Life Orb
+Ability: Chlorophyll
+Level: 86
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Leaf Blade
+- Sucker Punch
+- Sleep Powder
+- Swords Dance
+
+Tangrowth @ Assault Vest
+Ability: Regenerator
+Level: 87
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Power Whip
+- Knock Off
+- Sleep Powder
+- Earthquake
+
+Roserade @ Focus Sash
+Ability: Technician
+Level: 88
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Sludge Bomb
+- Giga Drain
+- Sleep Powder
+- Spikes
+
+Venusaur @ Black Sludge
+Ability: Chlorophyll
+Level: 89
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Growth
+
+Vileplume @ Leftovers
+Ability: Effect Spore
+Level: 90
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Moonblast
+
+=== TRAINER_TIER3_ERIKA ===
+Name: ERIKA
+Class: Leader Kanto Hns
+Pic: Leader Erika Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Green
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+
+Ferrothorn @ Leftovers
+Ability: Iron Barbs
+Level: 100
+Nature: Relaxed
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Power Whip
+- Gyro Ball
+- Leech Seed
+- Spikes
+
+Amoonguss @ Black Sludge
+Ability: Regenerator
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Spore
+- Giga Drain
+- Clear Smog
+- Foul Play
+
+Rillaboom @ Choice Band
+Ability: Grassy Surge
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Grassy Glide
+- Wood Hammer
+- Knock Off
+- U-turn
+
+Roserade @ Focus Sash
+Ability: Technician
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Sludge Bomb
+- Giga Drain
+- Sleep Powder
+- Spikes
+
+Venusaur @ Black Sludge
+Ability: Chlorophyll
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Growth
+
+Vileplume @ Leftovers
+Ability: Effect Spore
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Sludge Bomb
+- Sleep Powder
+- Moonblast
+
+=== TRAINER_TIER2_JANINE ===
+Name: JANINE
+Class: Leader Kanto Hns
+Pic: Leader Janine Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Purple
+Items: Full Restore / Full Restore
+
+Crobat @ Life Orb
+Ability: Inner Focus
+Level: 85
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Brave Bird
+- Cross Poison
+- U-turn
+- Taunt
+
+Muk @ Black Sludge
+Ability: Poison Touch
+Level: 86
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Gunk Shot
+- Knock Off
+- Shadow Sneak
+- Drain Punch
+
+Skuntank @ Sitrus Berry
+Ability: Aftermath
+Level: 87
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Crunch
+- Poison Jab
+- Flamethrower
+- Taunt
+
+Toxicroak @ Life Orb
+Ability: Dry Skin
+Level: 88
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Drain Punch
+- Gunk Shot
+- Sucker Punch
+- Swords Dance
+
+Drapion @ Rocky Helmet
+Ability: Sniper
+Level: 89
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Cross Poison
+- Knock Off
+- Earthquake
+- Toxic Spikes
+
+Weezing @ Black Sludge
+Ability: Levitate
+Level: 90
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Sludge Bomb
+- Fire Blast
+- Will-O-Wisp
+- Pain Split
+
+=== TRAINER_TIER3_JANINE ===
+Name: JANINE
+Class: Leader Kanto Hns
+Pic: Leader Janine Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Purple
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+
+Crobat @ Choice Band
+Ability: Inner Focus
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Brave Bird
+- Cross Poison
+- U-turn
+- Taunt
+
+Garbodor @ Black Sludge
+Ability: Weak Armor
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Gunk Shot
+- Drain Punch
+- Toxic Spikes
+- Spikes
+
+Salazzle @ Life Orb
+Ability: Corrosion
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Sludge Wave
+- Flamethrower
+- Nasty Plot
+- Dragon Pulse
+
+Glimmora @ Focus Sash
+Ability: Toxic Debris
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Mortal Spin
+- Power Gem
+- Earth Power
+- Stealth Rock
+
+Overqwil @ Rocky Helmet
+Ability: Intimidate
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Barb Barrage
+- Crunch
+- Swords Dance
+- Throat Chop
+
+Weezing-Galar @ Black Sludge
+Ability: Neutralizing Gas
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Strange Steam
+- Sludge Bomb
+- Will-O-Wisp
+- Defog
+
+=== TRAINER_TIER2_SABRINA ===
+Name: SABRINA
+Class: Leader Kanto Hns
+Pic: Leader Sabrina Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Pink
+Items: Full Restore / Full Restore
+
+Espeon @ Focus Sash
+Ability: Synchronize
+Level: 85
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Psychic
+- Shadow Ball
+- Calm Mind
+- Morning Sun
+
+Slowking @ Leftovers
+Ability: Regenerator
+Level: 86
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Scald
+- Psychic
+- Slack Off
+- Toxic
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 87
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Nasty Plot
+
+Reuniclus @ Leftovers
+Ability: Magic Guard
+Level: 88
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Psychic
+- Focus Blast
+- Shadow Ball
+- Recover
+
+Gardevoir @ Choice Scarf
+Ability: Trace
+Level: 89
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Moonblast
+- Psychic
+- Shadow Ball
+- Focus Blast
+
+Alakazam @ Life Orb
+Ability: Magic Guard
+Level: 90
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Dazzling Gleam
+
+=== TRAINER_TIER3_SABRINA ===
+Name: SABRINA
+Class: Leader Kanto Hns
+Pic: Leader Sabrina Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Pink
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+
+Mr. Rime @ Leftovers
+Ability: Screen Cleaner
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Freeze-Dry
+- Psychic
+- Focus Blast
+- Nasty Plot
+
+Hatterene @ Leftovers
+Ability: Magic Bounce
+Level: 100
+Nature: Quiet
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Dazzling Gleam
+- Psychic
+- Mystical Fire
+- Trick Room
+
+Armarouge @ Life Orb
+Ability: Flash Fire
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Armor Cannon
+- Psyshock
+- Energy Ball
+- Focus Blast
+
+Espeon @ Focus Sash
+Ability: Synchronize
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Shadow Ball
+- Calm Mind
+- Morning Sun
+
+Gardevoir @ Choice Scarf
+Ability: Trace
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Moonblast
+- Psychic
+- Shadow Ball
+- Focus Blast
+
+Alakazam @ Life Orb
+Ability: Magic Guard
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Dazzling Gleam
+
+=== TRAINER_TIER2_BLAINE ===
+Name: BLAINE
+Class: Leader Kanto Hns
+Pic: Leader Blaine Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Dark Red
+Items: Full Restore / Full Restore
+
+Flareon @ Life Orb
+Ability: Flash Fire
+Level: 85
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Flare Blitz
+- Facade
+- Superpower
+- Quick Attack
+
+Houndoom @ Choice Specs
+Ability: Flash Fire
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Flamethrower
+- Dark Pulse
+- Sludge Bomb
+- Nasty Plot
+
+Rapidash @ Life Orb
+Ability: Flash Fire
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Flare Blitz
+- Megahorn
+- Wild Charge
+- Morning Sun
+
+Magmortar @ Expert Belt
+Ability: Flame Body
+Level: 88
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Fire Blast
+- Thunderbolt
+- Focus Blast
+- Taunt
+
+Talonflame @ Sharp Beak
+Ability: Gale Wings
+Level: 89
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Brave Bird
+- Flare Blitz
+- Swords Dance
+- Roost
+
+Arcanine @ Choice Band
+Ability: Intimidate
+Level: 90
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+=== TRAINER_TIER3_BLAINE ===
+Name: BLAINE
+Class: Leader Kanto Hns
+Pic: Leader Blaine Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Dark Red
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+
+Houndoom @ Choice Specs
+Ability: Flash Fire
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Flamethrower
+- Dark Pulse
+- Sludge Bomb
+- Nasty Plot
+
+Magmortar @ Expert Belt
+Ability: Flame Body
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Fire Blast
+- Thunderbolt
+- Focus Blast
+- Taunt
+
+Centiskorch @ Leftovers
+Ability: Flash Fire
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fire Lash
+- Leech Life
+- Knock Off
+- Coil
+
+Coalossal @ Leftovers
+Ability: Flash Fire
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Flamethrower
+- Stealth Rock
+- Rapid Spin
+- Will-O-Wisp
+
+Ceruledge @ Life Orb
+Ability: Flash Fire
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bitter Blade
+- Shadow Sneak
+- Swords Dance
+- Close Combat
+
+Arcanine @ Choice Band
+Ability: Intimidate
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+=== TRAINER_TIER2_BLUE ===
+Name: BLUE
+Class: Leader Kanto Hns
+Pic: Leader Blue Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Blue
+Items: Full Restore / Full Restore
+
+Exeggutor @ Sitrus Berry
+Ability: Harvest
+Level: 85
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Giga Drain
+- Psychic
+- Sleep Powder
+- Substitute
+
+Rhyperior @ Eviolite
+Ability: Solid Rock
+Level: 86
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Earthquake
+- Stone Edge
+- Megahorn
+- Rock Polish
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Gyarados @ Lum Berry
+Ability: Intimidate
+Level: 88
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Dragon Dance
+- Waterfall
+- Earthquake
+- Stone Edge
+
+Alakazam @ Focus Sash
+Ability: Magic Guard
+Level: 89
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Dazzling Gleam
+
+Pidgeot @ Sharp Beak
+Ability: Keen Eye
+Level: 90
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hurricane
+- Heat Wave
+- Roost
+- U-turn
+
+=== TRAINER_TIER3_BLUE ===
+Name: BLUE
+Class: Leader Kanto Hns
+Pic: Leader Blue Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Blue
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+
+Exeggutor-Alola @ Life Orb
+Ability: Frisk
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Draco Meteor
+- Flamethrower
+- Giga Drain
+- Moonblast
+
+Rhyperior @ Eviolite
+Ability: Solid Rock
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Earthquake
+- Stone Edge
+- Megahorn
+- Rock Polish
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Gyarados @ Lum Berry
+Ability: Intimidate
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Dragon Dance
+- Waterfall
+- Earthquake
+- Stone Edge
+
+Alakazam @ Focus Sash
+Ability: Magic Guard
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Dazzling Gleam
+
+Pidgeot @ Sharp Beak
+Ability: Keen Eye
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hurricane
+- Heat Wave
+- Roost
+- U-turn
 

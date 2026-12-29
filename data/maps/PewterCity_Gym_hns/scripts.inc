@@ -11,6 +11,7 @@ PewterCity_Gym_EventScript_Jerry::
 PewterCity_Gym_EventScript_Brock::
 	lock
 	faceplayer
+	goto_if_set FLAG_TIER2_ACTIVE, Tier_Leader_Brock
 	goto_if_set FLAG_DEFEATED_PEWTER_GYM, PewterCity_Gym_EventScript_Brock_Defeated
 	msgbox PewterCity_Gym_Text_Brock_Intro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_BROCK_HNS, PewterCity_Gym_Text_Brock_WinLoss

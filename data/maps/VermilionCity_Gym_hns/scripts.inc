@@ -251,6 +251,7 @@ VermilionCity_Gym_EventScript_Horton::
 VermilionCity_Gym_EventScript_Surge::
 	lock
 	faceplayer
+	goto_if_set FLAG_TIER2_ACTIVE, Tier_Leader_Ltsurge
 	goto_if_set FLAG_DEFEATED_VERMILION_GYM, VermilionCity_Gym_EventScript_Surge_Defeated
 	msgbox VermilionGym_Text_LtSurgeIntro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_LTSURGE_HNS, VermilionGym_Text_LtSurgeWinLoss

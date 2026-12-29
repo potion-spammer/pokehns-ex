@@ -38,6 +38,8 @@ def main():
     for key, mapname, label, trainer, i2, i3, defeat, a2, a3 in lines:
         k = key.title().replace(" ", "")
         out.append("""Tier_Leader_%(k)s::
+	lock
+	faceplayer
 	goto_if_defeated %(t)s, Tier_Leader_%(k)s_Done
 	goto_if_set FLAG_TIER3_ACTIVE, Tier_Leader_%(k)s_Intro3
 	msgbox Tier_Text_%(k)s_Intro2, MSGBOX_DEFAULT
@@ -69,8 +71,12 @@ Tier_Leader_%(k)s_After3::
         hook = "\tgoto_if_set FLAG_TIER2_ACTIVE, Tier_Leader_%s\n" % k
         if hook not in s:
             m = re.search(r"^%s::\n(?:\t.*\n)*?\tfaceplayer\n" % re.escape(label), s, re.M)
-            assert m, (mapname, label)
-            s = s[:m.end()] + hook + s[m.end():]
+            if m:
+                s = s[:m.end()] + hook + s[m.end():]
+            else:  # Hoenn leaders start straight with trainerbattle: hook right below the label
+                m = re.search(r"^%s::\n" % re.escape(label), s, re.M)
+                assert m, (mapname, label)
+                s = s[:m.end()] + hook + s[m.end():]
             open(p, "w", encoding="utf-8").write(s)
     open(os.path.join(ROOT, "data/scripts/tiers_leaders.inc"), "w", encoding="utf-8").write("\n".join(out))
     print("wrote %d leader stubs" % len(lines))

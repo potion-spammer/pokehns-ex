@@ -3,7 +3,6 @@
 # The last mon of each team is the leader's ace.
 TEAMS = {
  "FALKNER": ("FALKNER", [
-   ("Noctowl", "Leftovers", "Tinted Lens", "Modest", ["Hurricane", "Psychic", "Hypnosis", "Roost"], "bulk"),
    ("Skarmory", "Rocky Helmet", "Sturdy", "Impish", ["Brave Bird", "Spikes", "Roost", "Iron Head"], "bulk"),
    ("Pidgeot", "Sharp Beak", "Keen Eye", "Timid", ["Hurricane", "Heat Wave", "Roost", "U-turn"], "spec"),
    ("Altaria", "Lum Berry", "Natural Cure", "Adamant", ["Dragon Dance", "Dragon Claw", "Roost", "Earthquake"], "phys"),
@@ -33,7 +32,6 @@ TEAMS = {
    ("Scizor", "Life Orb", "Technician", "Adamant", ["Bullet Punch", "Swords Dance", "Superpower", "Knock Off"], "phys"),
  ]),
  "WHITNEY": ("WHITNEY", [
-   ("Ambipom", "Silk Scarf", "Technician", "Jolly", ["Fake Out", "Double-Edge", "Knock Off", "U-turn"], "phys"),
    ("Blissey", "Leftovers", "Natural Cure", "Bold", ["Soft-Boiled", "Seismic Toss", "Toxic", "Heal Bell"], "bulk"),
    ("Porygon-Z", "Life Orb", "Adaptability", "Timid", ["Tri Attack", "Shadow Ball", "Thunderbolt", "Nasty Plot"], "spec"),
    ("Snorlax", "Chesto Berry", "Thick Fat", "Careful", ["Curse", "Body Slam", "Earthquake", "Rest"], "bulk"),
@@ -108,7 +106,6 @@ TEAMS = {
    ("Baxcalibur", "Loaded Dice", "Thermal Exchange", "Adamant", ["Icicle Crash", "Glaive Rush", "Dragon Dance", "Earthquake"], "phys"),
  ]),
  "CLAIR": ("CLAIR", [
-   ("Flygon", "Life Orb", "Levitate", "Jolly", ["Earthquake", "Outrage", "U-turn", "Dragon Dance"], "phys"),
    ("Haxorus", "Choice Band", "Mold Breaker", "Jolly", ["Outrage", "Earthquake", "Poison Jab", "Close Combat"], "phys"),
    ("Hydreigon", "Choice Specs", "Levitate", "Timid", ["Draco Meteor", "Dark Pulse", "Flamethrower", "Earth Power"], "spec"),
    ("Dragonite", "Lum Berry", "Multiscale", "Adamant", ["Dragon Dance", "Extreme Speed", "Outrage", "Fire Punch"], "phys"),

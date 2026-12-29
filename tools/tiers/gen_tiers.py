@@ -39,10 +39,13 @@ GYMS = {
 
 def load_party_headers():
     """name -> (const, header lines) for every trainer in trainers_hns.party, plus all consts per Name."""
-    path = os.path.join(ROOT, "src/data/trainers_hns.party")
     entries = {}
     cur = None
-    for line in open(path, encoding="utf-8"):
+    lines = []
+    for name in ("trainers_hns.party", "trainers.party"):
+        lines += open(os.path.join(ROOT, "src/data", name), encoding="utf-8").read().split("\n")
+        lines.append("")
+    for line in lines:
         line = line.rstrip("\n")
         m = re.match(r"=== (TRAINER_\w+) ===", line)
         if m:
@@ -131,12 +134,13 @@ def main():
         assert bases, "no base trainer for " + leader
         ids = {}
         for tier, mons in ((2, t2), (3, t3)):
-            assert len(mons) == 6, (key, tier)
-            const = "TRAINER_TIER%d_%s" % (tier, key)
+            assert len(mons) == 6 or (tier == 2 and len(mons) == 5), (key, tier)
+            const = "TRAINER_TIER%d_%s" % (tier, re.sub(r"\W", "_", key))
             ids[tier] = const
             consts.append((const, FIRST_ID + n))
             n += 1
             lvls = T2_LEVELS if tier == 2 else T3_LEVELS
+            lvls = lvls[len(lvls) - len(mons):]
             blk = ["=== %s ===" % const] + header(bases[0], tier) + [""]
             for mon, lv in zip(mons, lvls):
                 blk.append(mon_block(mon, lv, tier))
