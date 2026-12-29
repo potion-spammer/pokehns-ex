@@ -24,3 +24,17 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 
 ### Credits
 - New in-game credits page: Design & Direction (Potion_Spammer), Code & Writing (Claude AI).
+
+### Hoenn: Team Rocket and story
+- Rocket takes over Hoenn because Giovanni expects no opposition (Aqua/Magma were beaten by the partner). Grunts are surprised to see you; Giovanni calls the player and partner meddlers.
+- Rocket grunt teams in the Aqua, Magma and Space Center bases follow the brand: Water in Aqua bases, Fire in Magma bases, plus Poison, Dark and Psychic.
+- Silver tells you (or Green asks you) to look for him at Mt. Moon for the last fight.
+
+### Hoenn: Birch and the Pokédex
+- The starter pick is gone. After the Zigzagoon rescue Birch thanks you with one of three rare Pokémon from other regions (Gible line, Larvesta line, Goomy line), scaled to the current level cap. Your Johto starter record is untouched.
+- No second Pokédex: Birch only links your existing Pokédex to the Hoenn listing. The post-League National Dex upgrade scene is skipped.
+
+### Hoenn: ex-rival and May
+- The ex-rival's meetings (Route 103, Route 104/Rustboro, Route 110, Lilycove, Birch's lab) are rewritten as a bitter-to-respectful arc. Birch's child is `{EXRIVAL}` throughout the lab.
+- May introduces Pokémon Contests at the Lilycove Contest Lobby on your first visit (partner May for a male player, the ex-rival May for a female player) and gives the Contest Pass.
+- HM gating by Hoenn badge and substitute items for duplicate HMs were already in place.

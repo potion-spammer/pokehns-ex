@@ -25,7 +25,103 @@ LilycoveCity_ContestLobby_EventScript_ShowBlendMaster::
 LilycoveCity_ContestLobby_OnFrame:
 	map_script_2 VAR_LILYCOVE_CONTEST_LOBBY_STATE, 1, LilycoveCity_ContestLobby_EventScript_TryDoContestArtist
 	map_script_2 VAR_LILYCOVE_CONTEST_LOBBY_STATE, 2, LilycoveCity_ContestLobby_EventScript_TryDoLinkContestArtist
+	map_script_2 VAR_TEMP_1, 0, LilycoveCity_ContestLobby_EventScript_MayIntro
 	.2byte 0
+
+@ MAY always introduces POKéMON CONTESTS: as the partner (male player) or as the ex-rival (female player).
+LilycoveCity_ContestLobby_EventScript_MayIntro::
+	setvar VAR_TEMP_1, 1
+	goto_if_set FLAG_MAY_CONTEST_INTRO, LilycoveCity_ContestLobby_EventScript_MayIntroDone
+	lockall
+	setflag FLAG_MAY_CONTEST_INTRO
+	applymovement LOCALID_CONTEST_LOBBY_MAY, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_CONTEST_LOBBY_MAY, Common_Movement_FacePlayer
+	waitmovement 0
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, LilycoveCity_ContestLobby_EventScript_MayIntroPartner
+	msgbox LilycoveCity_ContestLobby_Text_MayIntroExRival, MSGBOX_DEFAULT
+	goto LilycoveCity_ContestLobby_EventScript_MayGivePass
+
+LilycoveCity_ContestLobby_EventScript_MayIntroPartner::
+	goto_if_set FLAG_PARTNER_DECLINED, LilycoveCity_ContestLobby_EventScript_MayIntroPartnerSolo
+	msgbox LilycoveCity_ContestLobby_Text_MayIntroPartner, MSGBOX_DEFAULT
+	goto LilycoveCity_ContestLobby_EventScript_MayGivePass
+
+LilycoveCity_ContestLobby_EventScript_MayIntroPartnerSolo::
+	msgbox LilycoveCity_ContestLobby_Text_MayIntroPartnerSolo, MSGBOX_DEFAULT
+	goto LilycoveCity_ContestLobby_EventScript_MayGivePass
+
+LilycoveCity_ContestLobby_EventScript_MayGivePass::
+	giveitem ITEM_CONTEST_PASS
+	msgbox LilycoveCity_ContestLobby_Text_MayExplainContests, MSGBOX_DEFAULT
+	releaseall
+	end
+
+LilycoveCity_ContestLobby_EventScript_MayIntroDone::
+	end
+
+LilycoveCity_ContestLobby_EventScript_May::
+	lock
+	faceplayer
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, LilycoveCity_ContestLobby_EventScript_MayChatPartner
+	msgbox LilycoveCity_ContestLobby_Text_MayChatExRival, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_ContestLobby_EventScript_MayChatPartner::
+	msgbox LilycoveCity_ContestLobby_Text_MayChatPartner, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_ContestLobby_Text_MayIntroPartner:
+	.string "MAY: {PLAYER}{KUN}! Over here!\p"
+	.string "I was hoping you'd come through\n"
+	.string "LILYCOVE. This is the CONTEST HALL.\p"
+	.string "Back home, my mom always said battles\n"
+	.string "show how strong a POKéMON is. CONTESTS\l"
+	.string "show how well you know it.$"
+
+LilycoveCity_ContestLobby_Text_MayIntroPartnerSolo:
+	.string "MAY: {PLAYER}{KUN}! Over here!\p"
+	.string "I know you're traveling on your own,\n"
+	.string "but I couldn't let you walk past the\l"
+	.string "CONTEST HALL without telling you\l"
+	.string "about it.\p"
+	.string "Battles show how strong a POKéMON is.\n"
+	.string "CONTESTS show how well you know it.$"
+
+LilycoveCity_ContestLobby_Text_MayIntroExRival:
+	.string "MAY: …Oh. It's you.\p"
+	.string "Don't look so surprised. This is the one\n"
+	.string "place where nobody asks me about\l"
+	.string "my ex or the LEAGUE.\p"
+	.string "This is the CONTEST HALL. Battles show\n"
+	.string "how strong a POKéMON is. CONTESTS show\l"
+	.string "how well you know it.\p"
+	.string "You've beaten me enough to have earned\n"
+	.string "a lesson in the other half.$"
+
+LilycoveCity_ContestLobby_Text_MayExplainContests:
+	.string "MAY: That's a CONTEST PASS. You pick\n"
+	.string "a category, COOL, BEAUTY, CUTE, SMART\l"
+	.string "or TOUGH, and enter a POKéMON.\p"
+	.string "First the judges look at how well it\n"
+	.string "was raised, with POKéBLOCKS. Then each\l"
+	.string "contestant performs with its moves.\p"
+	.string "Start at the NORMAL RANK, and work up.\n"
+	.string "Talk to the receptionist to enter!$"
+
+LilycoveCity_ContestLobby_Text_MayChatPartner:
+	.string "MAY: Don't worry about winning at\n"
+	.string "first. Learn what your POKéMON's moves\l"
+	.string "look like on stage!$"
+
+LilycoveCity_ContestLobby_Text_MayChatExRival:
+	.string "MAY: A good contest is nothing like a\n"
+	.string "battle. Nobody tries to beat you.\p"
+	.string "…I suppose that's why I like it.$"
 
 LilycoveCity_ContestLobby_EventScript_TryDoContestArtist::
 	goto_if_set FLAG_HIDE_LILYCOVE_MUSEUM_CURATOR, LilycoveCity_ContestLobby_EventScript_ContestArtist

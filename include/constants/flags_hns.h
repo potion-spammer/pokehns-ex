@@ -1637,6 +1637,8 @@
 #define FLAG_HIDE_GREEN_CHERRYGROVE                (HOENN_FLAGS_START + 952)
 #define FLAG_HIDE_GREEN_GOLDENROD                  (HOENN_FLAGS_START + 953)
 #define FLAG_HIDE_GREEN_MTMOON                     (HOENN_FLAGS_START + 954)
+#define FLAG_MAY_CONTEST_INTRO                     (HOENN_FLAGS_START + 955)
+
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
