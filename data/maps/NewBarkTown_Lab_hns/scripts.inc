@@ -54,6 +54,7 @@ NewBarkTown_EventScript_Aide2::
 	faceplayer
 	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 5, NewBarkTown_EventScript_Aide2Testimony
 	msgbox NewBarkTown_Lab_Text_AideSave, MSGBOX_DEFAULT
+	call HeroCameo_ElmAideLine
 	closemessage
 	release
 	end

@@ -1573,6 +1573,10 @@
 #define FLAG_TIER3_CLEAR_HOENN                     (HOENN_FLAGS_START + 827)
 #define FLAG_HOENN_CHAMPION_ROTATION_BIT0          (HOENN_FLAGS_START + 828)
 #define FLAG_HOENN_CHAMPION_ROTATION_BIT1          (HOENN_FLAGS_START + 829)
+// The other New Bark hero (ETHAN for a female player, LYRA for a male player): a friendly rival and ally.
+// Light mentions in JOHTO (ELM's aide, the DAY-CARE clerk), then scenes in KANTO.
+#define FLAG_HERO_ELM_AIDE_SAID                    (HOENN_FLAGS_START + 830)
+#define FLAG_HERO_DAYCARE_SAID                     (HOENN_FLAGS_START + 831)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
 #define FLAG_MET_WAILMER_TRAINER                    (HOENN_FLAGS_START + 99)
 #define FLAG_EVIL_LEADER_PLEASE_STOP                (HOENN_FLAGS_START + 100)

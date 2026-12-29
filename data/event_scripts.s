@@ -1212,6 +1212,7 @@ EventScript_BackupMrBrineyLocation::
 	.include "data/scripts/partner_hoenn.inc"
 	.include "data/scripts/defenders.inc"
 	.include "data/scripts/tiers.inc"
+	.include "data/scripts/hero_cameo.inc"
 	.include "data/scripts/tiers_leaders.inc"
 	.include "data/scripts/hoenn_hm_gifts.inc"
 	.include "data/scripts/set_gym_trainers.inc"

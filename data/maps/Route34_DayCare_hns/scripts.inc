@@ -147,6 +147,7 @@ Route34_DayCare_EventScript_ClerkRejection::
 
 Route34_DayCare_EventScript_ClerkAfter::
 	msgbox Route34_DayCare_Text_ClerkAfter, MSGBOX_DEFAULT
+	call HeroCameo_DayCareLine
 	closemessage
 	release
 	end
