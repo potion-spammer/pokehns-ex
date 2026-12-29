@@ -334,9 +334,11 @@ PartnerJohto_Text_Vermilion:
 	.string "You beat the JOHTO LEAGUE, and now\n"
 	.string "you're taking on KANTO. I'm so\l"
 	.string "proud of you.\p"
-	.string "I told Dad I'd stay in JOHTO a while\n"
-	.string "longer. Your mom said I could use\l"
-	.string "the spare room in NEW BARK.\p"
+	.string "Watching you made me want a JOHTO\n"
+	.string "journey of my own. I told Dad I'd\l"
+	.string "stay a while and take on the GYMs\l"
+	.string "here. Your mom said I could use the\l"
+	.string "spare room in NEW BARK as a base.\p"
 	.string "{PLAYER}… whenever you pass through,\n"
 	.string "stop by? I'd love to hear about\l"
 	.string "every GYM.\p"
@@ -419,6 +421,7 @@ PartnerJohto_EventScript_HomeScene::
 	goto_if_set FLAG_BADGE16_GET, PartnerJohto_HomeProposal
 	goto_if_set FLAG_BADGE14_GET, PartnerJohto_HomeChat3
 	goto_if_set FLAG_BADGE12_GET, PartnerJohto_HomeChat2
+	call PartnerJohto_BufferStarter
 	msgbox PartnerJohto_Text_HomeChat1, MSGBOX_DEFAULT
 	release
 	end
@@ -450,7 +453,23 @@ PartnerJohto_HomeProposal::
 	end
 
 PartnerJohto_HomeNo::
-	msgbox PartnerJohto_Text_HomeNo, MSGBOX_DEFAULT
+	msgbox PartnerJohto_Text_HomeNoFirst, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PartnerJohto_HomeNotYet
+	msgbox PartnerJohto_Text_HomeNoFinal, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_PARTNER_DECLINED
+	setflag FLAG_PARTNER_HOME_SCENE_DONE
+	setflag FLAG_HIDE_PARTNER_HOME
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_PARTNER_HOME
+	fadescreen FADE_FROM_BLACK
+	msgbox PartnerJohto_Text_HomeMomAfterNo, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+PartnerJohto_HomeNotYet::
+	msgbox PartnerJohto_Text_HomeNotYet, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
@@ -469,21 +488,21 @@ PartnerJohto_Text_HomeCall:
 	.string "here.$"
 
 PartnerJohto_Text_HomeChat1:
-	.string "{PARTNER}: Oh, hi, {PLAYER}! Your mom lets\n"
-	.string "me use the spare room. I think she\l"
-	.string "likes having someone to feed.\p"
-	.string "KANTO sounds so different from\n"
-	.string "JOHTO. Tell me about the new GYMs.\l"
-	.string "Don't skip the funny parts.$"
+	.string "{PARTNER}: Oh, hi, {PLAYER}! I'm using your\n"
+	.string "mom's spare room as a base while I\l"
+	.string "take on the JOHTO GYMs myself.\p"
+	.string "FALKNER went down this morning. My\n"
+	.string "{STR_VAR_1} won't let me forget it.\p"
+	.string "Now tell me about KANTO. Don't skip\n"
+	.string "the funny parts.$"
 
 PartnerJohto_Text_HomeChat2:
-	.string "{PARTNER}: Your mom keeps a tally of\n"
-	.string "your badges on the fridge. She\l"
-	.string "redraws it every time the news says\l"
-	.string "your name.\p"
-	.string "She has opinions about which GYM\n"
-	.string "should have been easier. I stay out\l"
-	.string "of it.$"
+	.string "{PARTNER}: Your mom keeps two tallies\n"
+	.string "on the fridge now, yours and mine.\l"
+	.string "Hers for you is longer. Don't tell\l"
+	.string "her I noticed.\p"
+	.string "JOHTO's GYMs are tougher than I\n"
+	.string "expected. I like it.$"
 
 PartnerJohto_Text_HomeChat3:
 	.string "{PARTNER}: Mom wrote. She says the\n"
@@ -539,12 +558,40 @@ PartnerJohto_Text_HomeYes:
 	.string "I'll call you every night. Don't you\n"
 	.string "dare not pick up!$"
 
-PartnerJohto_Text_HomeNo:
-	.string "{PARTNER}: Oh. Okay.\p"
-	.string "No, it's all right. That was a lot to\n"
-	.string "spring on you in your own kitchen.\p"
+PartnerJohto_Text_HomeNoFirst:
+	.string "{PARTNER}: Oh. …Okay.\p"
+	.string "Can I ask you one thing? Are you\n"
+	.string "sure? It's fine to need time. I'd\l"
+	.string "rather you tell me straight than\l"
+	.string "say yes to be kind.$"
+
+PartnerJohto_Text_HomeNotYet:
+	.string "{PARTNER}: That's all right. That was\n"
+	.string "a lot to spring on you in your own\l"
+	.string "kitchen.\p"
 	.string "Take your time. I'm not going\n"
 	.string "anywhere.$"
+
+PartnerJohto_Text_HomeNoFinal:
+	.string "{PARTNER}: …Okay. Thank you for telling\n"
+	.string "me straight. That's who you are.\p"
+	.string "It stings a little. I won't pretend\n"
+	.string "it doesn't. But I'd rather have you\l"
+	.string "as a friend than lose you over this.\p"
+	.string "I'll head back to HOENN and finish\n"
+	.string "what I started here on my own.\p"
+	.string "You can still call me. Any time.\n"
+	.string "If you ever need someone beside you\l"
+	.string "in a hard fight, you know my number.\p"
+	.string "Good luck at the LEAGUE, {PLAYER}.$"
+
+PartnerJohto_Text_HomeMomAfterNo:
+	.string "MOM: Oh, dear… Come here.\p"
+	.string "Some things take as long as they\n"
+	.string "take. Whatever you decide, I'm proud\l"
+	.string "of you.\p"
+	.string "Now go win that LEAGUE. I'll have\n"
+	.string "dinner waiting.$"
 
 PartnerJohto_Text_HomeMomAfter:
 	.string "MOM: Look at you. All grown up, and\n"

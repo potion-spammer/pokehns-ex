@@ -1548,6 +1548,8 @@
 #define FLAG_PARTNER_HOME_CALL_DONE                (HOENN_FLAGS_START + 803)
 #define FLAG_HIDE_PARTNER_HOME                     (HOENN_FLAGS_START + 804)
 #define FLAG_PARTNER_HOME_SCENE_DONE               (HOENN_FLAGS_START + 805)
+// The player turned the partner down for good: the partner stays a friend and ally, and the player moves to Littleroot alone.
+#define FLAG_PARTNER_DECLINED                      (HOENN_FLAGS_START + 806)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
 #define FLAG_MET_WAILMER_TRAINER                    (HOENN_FLAGS_START + 99)
 #define FLAG_EVIL_LEADER_PLEASE_STOP                (HOENN_FLAGS_START + 100)
