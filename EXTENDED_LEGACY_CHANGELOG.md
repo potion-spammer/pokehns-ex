@@ -38,3 +38,4 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - The ex-rival's meetings (Route 103, Route 104/Rustboro, Route 110, Lilycove, Birch's lab) are rewritten as a bitter-to-respectful arc. Birch's child is `{EXRIVAL}` throughout the lab.
 - May introduces Pokémon Contests at the Lilycove Contest Lobby on your first visit (partner May for a male player, the ex-rival May for a female player) and gives the Contest Pass.
 - HM gating by Hoenn badge and substitute items for duplicate HMs were already in place.
+- Birch's rescue on Route 101 is now a Jurassic Park moment: a kid runs up shouting that a TYRANTRUM escaped from the POKéZON FOSSIL PARK and is chasing Birch. After the fight a Fossil Park truck hauls it away ("life finds a way"); if you catch it, Birch is just stunned.

@@ -18,6 +18,12 @@ Route101_EventScript_HideMapNamePopup::
 
 Route101_EventScript_StartBirchRescue::
 	lockall
+	applymovement LOCALID_ROUTE101_KID, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_ROUTE101_KID, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox Route101_Text_KidTyrantrum, MSGBOX_DEFAULT
+	closemessage
 	playbgm MUS_HELP, TRUE
 	msgbox Route101_Text_HelpMe, MSGBOX_DEFAULT
 	closemessage
@@ -203,6 +209,10 @@ Route101_Movement_Unused2:
 	walk_up
 	step_end
 
+Route101_EventScript_Kid::
+	msgbox Route101_Text_KidStillShaking, MSGBOX_NPC
+	end
+
 Route101_EventScript_Youngster::
 	msgbox Route101_Text_TakeTiredPokemonToPokeCenter, MSGBOX_NPC
 	end
@@ -227,12 +237,27 @@ Route101_EventScript_BirchsBag::
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
 	waitmovement 0
 	fadescreen FADE_FROM_BLACK
-	setwildbattle SPECIES_ZIGZAGOON, 3
+	setwildbattle SPECIES_TYRANTRUM, 60
 	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_ROUTE101_ZIGZAGOON
+	fadescreen FADE_FROM_BLACK
 	applymovement LOCALID_ROUTE101_BIRCH, Route101_Movement_BirchApproachPlayer
 	waitmovement 0
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, Route101_EventScript_TyrantrumCaught
+	msgbox Route101_Text_TyrantrumHauledAway, MSGBOX_DEFAULT
+	goto Route101_EventScript_BirchThanks
+	end
+
+Route101_EventScript_TyrantrumCaught::
+	msgbox Route101_Text_TyrantrumCaught, MSGBOX_DEFAULT
+	goto Route101_EventScript_BirchThanks
+	end
+
+Route101_EventScript_BirchThanks::
 	msgbox Route101_Text_YouSavedMe, MSGBOX_DEFAULT
+	setflag FLAG_HIDE_ROUTE_101_KID
 	special HealPlayerParty
 	setflag FLAG_HIDE_ROUTE_101_BIRCH_ZIGZAGOON_BATTLE
 	clearflag FLAG_HIDE_LITTLEROOT_TOWN_BIRCHS_LAB_BIRCH
@@ -266,13 +291,39 @@ Route101_Text_HelpMe:
 Route101_Text_PleaseHelp:
 	.string "Hello! You over there!\n"
 	.string "Please! Help!\p"
-	.string "This ZIGZAGOON won't leave me alone!$"
+	.string "This TYRANTRUM won't leave me alone!$"
 
 Route101_Text_UseYourOwn:
-	.string "PROF. BIRCH: Ah, that's my BAG, but you\n"
-	.string "won't need anything from it!\p"
+	.string "PROF. BIRCH: That's my BAG, but you won't\n"
+	.string "find anything useful in it!\p"
 	.string "You've got POKéMON of your own, don't\n"
-	.string "you? Please, chase that ZIGZAGOON off!$"
+	.string "you? Please, keep that TYRANTRUM off me!$"
+
+Route101_Text_KidTyrantrum:
+	.string "KID: I can't believe it!\p"
+	.string "A TYRANTRUM got loose from the POKéZON\n"
+	.string "FOSSIL PARK, and it's chasing\l"
+	.string "PROF. BIRCH!\p"
+	.string "You've got to help him!$"
+
+Route101_Text_KidStillShaking:
+	.string "I've never seen a POKéMON that big up\n"
+	.string "close. My knees still won't stop\l"
+	.string "shaking!$"
+
+Route101_Text_TyrantrumHauledAway:
+	.string "A truck marked POKéZON FOSSIL PARK\n"
+	.string "rumbles in. Handlers wrap the TYRANTRUM\l"
+	.string "in nets and haul it away.\p"
+	.string "PROF. BIRCH: Fossil POKéMON, loose on\n"
+	.string "ROUTE 101… Well, I suppose life\l"
+	.string "finds a way.$"
+
+Route101_Text_TyrantrumCaught:
+	.string "PROF. BIRCH: You… caught it?!\p"
+	.string "Well! That's one way to keep it from\n"
+	.string "eating me. The FOSSIL PARK will want\l"
+	.string "a word, but thank you!$"
 
 Route101_Text_DontLeaveMe:
 	.string "Wh-Where are you going?!\n"
@@ -281,9 +332,8 @@ Route101_Text_DontLeaveMe:
 Route101_Text_YouSavedMe:
 	.string "PROF. BIRCH: Whew…\p"
 	.string "I was in the tall grass studying wild\n"
-	.string "POKéMON when I was jumped.\p"
-	.string "You saved me.\n"
-	.string "Thanks a lot!\p"
+	.string "POKéMON when… that happened.\p"
+	.string "You saved me. Thanks a lot!\p"
 	.string "Oh?\p"
 	.string "Hi, you're {PLAYER}{KUN}! The one who\n"
 	.string "moved in down the street!\p"
