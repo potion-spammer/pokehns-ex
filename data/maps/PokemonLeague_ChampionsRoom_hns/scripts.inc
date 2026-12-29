@@ -79,6 +79,7 @@ PokemonLeague_WillsRoom_EventScript_LanceOnDefeatJohto::
 	clearflag FLAG_TEMP_5
 	call ChampionRotation_AfterText
 	closemessage
+	call LeagueGrind_Johto
 	setmetatile 6, 1, 0x3F2, FALSE
 	setmetatile 6, 2, 0x296, FALSE	
 	playse SE_BANG
@@ -150,6 +151,7 @@ PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto::
 	call ChampionRotation_Advance
 	call ChampionRotation_AfterText
 	closemessage
+	call LeagueGrind_Kanto
 	setmetatile 6, 1, 0x3F2, FALSE
 	setmetatile 6, 2, 0x296, FALSE	
 	playse SE_BANG

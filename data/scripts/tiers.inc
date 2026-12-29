@@ -62,3 +62,79 @@ TierCall_Text_Tier3Notice:
 	.string "challenge!\p"
 	.string "The LEADERS and the ELITE FOUR will\n"
 	.string "give you everything they've got.$"
+
+@ ---- League grind reward: every repeat run of a league pays prize money and may drop a rare item ----
+@ The prize grows with the tier. The first run of each league gives nothing extra (its own story rewards apply).
+LeagueGrind_Johto::
+	goto_if_unset FLAG_IS_CHAMPION, LeagueGrind_Return
+	goto LeagueGrind_Reward
+
+LeagueGrind_Kanto::
+	goto_if_unset FLAG_IS_KANTO_CHAMPION, LeagueGrind_Return
+	goto LeagueGrind_Reward
+
+LeagueGrind_Hoenn::
+	goto_if_unset FLAG_IS_HOENN_CHAMPION, LeagueGrind_Return
+	goto LeagueGrind_Reward
+
+LeagueGrind_Return::
+	return
+
+LeagueGrind_Reward::
+	goto_if_set FLAG_TIER3_ACTIVE, LeagueGrind_Money3
+	goto_if_set FLAG_TIER2_ACTIVE, LeagueGrind_Money2
+	addmoney 10000
+	msgbox LeagueGrind_Text_Money1, MSGBOX_DEFAULT
+	goto LeagueGrind_Item
+
+LeagueGrind_Money2::
+	addmoney 25000
+	msgbox LeagueGrind_Text_Money2, MSGBOX_DEFAULT
+	goto LeagueGrind_Item
+
+LeagueGrind_Money3::
+	addmoney 50000
+	msgbox LeagueGrind_Text_Money3, MSGBOX_DEFAULT
+	goto LeagueGrind_Item
+
+LeagueGrind_Item::
+	random 100
+	goto_if_lt VAR_RESULT, 40, LeagueGrind_RareCandy
+	goto_if_lt VAR_RESULT, 60, LeagueGrind_PPMax
+	goto_if_lt VAR_RESULT, 75, LeagueGrind_BottleCap
+	goto_if_lt VAR_RESULT, 90, LeagueGrind_HeartScale
+	goto_if_lt VAR_RESULT, 98, LeagueGrind_AbilityCapsule
+	giveitem ITEM_GOLD_BOTTLE_CAP
+	return
+
+LeagueGrind_RareCandy::
+	giveitem ITEM_RARE_CANDY
+	return
+
+LeagueGrind_PPMax::
+	giveitem ITEM_PP_MAX
+	return
+
+LeagueGrind_BottleCap::
+	giveitem ITEM_BOTTLE_CAP
+	return
+
+LeagueGrind_HeartScale::
+	giveitem ITEM_HEART_SCALE, 3
+	return
+
+LeagueGrind_AbilityCapsule::
+	giveitem ITEM_ABILITY_CAPSULE
+	return
+
+LeagueGrind_Text_Money1:
+	.string "The LEAGUE pays a prize of ¥10,000\n"
+	.string "for another victory!$"
+
+LeagueGrind_Text_Money2:
+	.string "The LEAGUE pays a prize of ¥25,000\n"
+	.string "for another victory!$"
+
+LeagueGrind_Text_Money3:
+	.string "The LEAGUE pays a prize of ¥50,000\n"
+	.string "for another victory!$"

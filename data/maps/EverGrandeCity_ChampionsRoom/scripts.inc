@@ -55,6 +55,7 @@ EverGrandeCity_ChampionsRoom_EventScript_Wallace::
 
 EverGrandeCity_ChampionsRoom_EventScript_Defeated::
 	call HoennChampion_Advance
+	call LeagueGrind_Hoenn
 	playse SE_DOOR
 	setmetatile 6, 1, METATILE_EliteFour_OpenDoorChampion_Frame, FALSE
 	setmetatile 6, 2, METATILE_EliteFour_OpenDoorChampion_Opening, FALSE
@@ -490,6 +491,7 @@ HoennChampion_AfterExRival::
 
 HoennChampion_ToHallOfFame::
 	closemessage
+	call LeagueGrind_Hoenn
 	playse SE_DOOR
 	setflag FLAG_HIDE_PETALBURG_GYM_GREETER
 	warp MAP_EVER_GRANDE_CITY_HALL_OF_FAME, 7, 16
