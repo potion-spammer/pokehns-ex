@@ -221,6 +221,7 @@ OlivineCity_Gym_Text_GymGuidePreText:
 OlivineCity_Gym_EventScript_Jasmine::
 	lock
 	faceplayer
+	goto_if_set FLAG_TIER2_ACTIVE, Tier_Leader_Jasmine
 	goto_if_set FLAG_DEFEATED_OLIVINE_CITY_GYM, OlivineCity_Gym_EventScript_Jasmine_Defeated
 	msgbox OlivineCity_Gym_Text_JasmineSteelTypeIntro, MSGBOX_DEFAULT
 	goto_if_set FLAG_DEFEATED_CIANWOOD_GYM, OlivineCity_Gym_EventScript_CianwoodCheckMahog

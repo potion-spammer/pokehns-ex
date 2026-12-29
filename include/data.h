@@ -243,6 +243,10 @@ static inline bool32 IsSpecialTrainer(u16 trainerId)
     return FALSE;
 }
 
+#if IS_HNS
+u16 Tier_MapTrainerId(u16 trainerId);
+#endif
+
 static inline u16 SanitizeTrainerId(u16 trainerId)
 {
     assertf(trainerId < TRAINERS_COUNT, "invalid trainer: %d", trainerId)
@@ -277,6 +281,9 @@ static inline const struct Trainer *GetTrainerStructFromId(u16 trainerId)
     else
     {
         difficulty = GetTrainerDifficultyLevel(trainerId);
+#if IS_HNS
+        trainerId = Tier_MapTrainerId(trainerId); // tiered rounds: later gym / Elite Four rounds use stronger teams
+#endif
         return &gTrainers[difficulty][SanitizeTrainerId(trainerId)];
     }
 }

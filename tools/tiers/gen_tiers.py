@@ -1,0 +1,172 @@
+#!/usr/bin/env python3
+"""Generates the tiered (rematch round 2 / round 3) trainer teams.
+
+Inputs : tools/tiers/data_*.py  (hand-written leader / E4 teams, see data_johto.py)
+         src/data/trainers_hns.party (the base trainers, used to copy name/class/pic/music)
+         data/maps/<gym>/scripts.inc (to find each gym's trainers for the reset table)
+Outputs: src/data/trainers_tier.party        (new trainer entries)
+         include/constants/opponents_tier.h  (ids 1519 and up)
+         src/data/tier_tables.h              (base id -> tier ids, region leaders, reset list)
+
+Run from the repo root:  python3 tools/tiers/gen_tiers.py
+"""
+import glob, importlib.util, os, re, sys
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+FIRST_ID = 1519
+
+T2_LEVELS = [85, 86, 87, 88, 89, 90]
+T3_LEVELS = [100] * 6
+
+# EV spreads by role. Tier 2 gets about half of the tier 3 investment.
+ROLES = {
+    "phys": (4, 252, 0, 0, 0, 252),
+    "spec": (4, 0, 0, 252, 0, 252),
+    "bulk": (252, 0, 128, 0, 128, 0),
+    "mix":  (4, 128, 0, 128, 0, 248),
+}
+
+GYMS = {
+    "johto": ["VioletCity_Gym_hns", "AzaleaTown_Gym_hns", "GoldenrodCity_Gym_hns", "EcruteakCity_Gym_hns",
+              "CianwoodGym_hns", "OlivineCity_Gym_hns", "MahoganyTown_Gym_hns", "BlackthornCity_Gym_hns"],
+    "kanto": ["PewterCity_Gym_hns", "CeruleanCity_Gym_hns", "VermilionCity_Gym_hns", "CeladonCity_Gym_hns",
+              "FuchsiaCity_Gym_hns", "SaffronCity_Gym_hns", "SeafoamIslands_Gym_hns", "ViridianCity_Gym_hns"],
+    "hoenn": ["RustboroCity_Gym", "DewfordTown_Gym", "MauvilleCity_Gym", "LavaridgeTown_Gym_1F",
+              "LavaridgeTown_Gym_B1F", "PetalburgCity_Gym", "FortreeCity_Gym", "MossdeepCity_Gym",
+              "SootopolisCity_Gym_1F", "SootopolisCity_Gym_B1F"],
+}
+
+
+def load_party_headers():
+    """name -> (const, header lines) for every trainer in trainers_hns.party, plus all consts per Name."""
+    path = os.path.join(ROOT, "src/data/trainers_hns.party")
+    entries = {}
+    cur = None
+    for line in open(path, encoding="utf-8"):
+        line = line.rstrip("\n")
+        m = re.match(r"=== (TRAINER_\w+) ===", line)
+        if m:
+            cur = m.group(1)
+            entries[cur] = []
+            continue
+        if cur is not None:
+            if line.strip() == "":
+                cur = None
+            else:
+                entries[cur].append(line)
+    return entries
+
+
+def all_data():
+    teams = {}
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), "data_*.py"))):
+        spec = importlib.util.spec_from_file_location(os.path.basename(f)[:-3], f)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        for key, val in mod.TEAMS.items():
+            assert key not in teams, key
+            teams[key] = val
+    return teams
+
+
+def mon_block(mon, level, tier):
+    species, item, ability, nature, moves, role = mon
+    assert len(moves) == 4, (species, moves)
+    ev = ROLES[role]
+    if tier == 2:
+        ev = tuple(v // 2 for v in ev)
+    evs = " / ".join("%d %s" % (v, n) for v, n in zip(ev, ["HP", "Atk", "Def", "SpA", "SpD", "Spe"]))
+    out = ["%s @ %s" % (species, item)]
+    if ability:
+        out.append("Ability: %s" % ability)
+    out.append("Level: %d" % level)
+    out.append("Nature: %s" % nature)
+    out.append("IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe")
+    out.append("EVs: " + evs)
+    out += ["- " + m for m in moves]
+    return "\n".join(out)
+
+
+def gym_trainers(entries):
+    res = {}
+    for region, maps in GYMS.items():
+        ids = []
+        for m in maps:
+            p = os.path.join(ROOT, "data/maps", m, "scripts.inc")
+            if not os.path.exists(p):
+                print("warning: no scripts for", m, file=sys.stderr)
+                continue
+            for t in re.findall(r"trainerbattle\w* (TRAINER_\w+)", open(p, encoding="utf-8").read()):
+                if t.startswith("TRAINER_BATTLE_"):
+                    continue  # script keyword, not a trainer
+                if t not in ids:
+                    ids.append(t)
+        res[region] = ids
+    return res
+
+
+def main():
+    entries = load_party_headers()
+    teams = all_data()
+    party, consts, mapping = [], [], []
+    n = 0
+
+    def header(base, tier):
+        lines = entries[base]
+        out = []
+        for l in lines:
+            if l.startswith("AI:"):
+                l = "AI: Check Bad Move / Try To Faint / Check Viability" if tier == 2 else "AI: Smart Trainer / Prediction"
+            elif l.startswith("Items:"):
+                l = "Items: Full Restore / Full Restore" if tier == 2 else "Items: Full Restore / Full Restore / Full Restore / Full Restore"
+            out.append(l)
+        return out
+
+    for key, (leader, t2, t3) in teams.items():
+        # every base trainer constant that shares this leader's Name and class gets mapped
+        bases = [c for c, ls in entries.items()
+                 if any(l == "Name: %s" % leader for l in ls)
+                 and any(l.startswith("Class: Leader") or l.startswith("Class: Elite") or l.startswith("Class: Champion")
+                         for l in ls) is True]
+        assert bases, "no base trainer for " + leader
+        ids = {}
+        for tier, mons in ((2, t2), (3, t3)):
+            assert len(mons) == 6, (key, tier)
+            const = "TRAINER_TIER%d_%s" % (tier, key)
+            ids[tier] = const
+            consts.append((const, FIRST_ID + n))
+            n += 1
+            lvls = T2_LEVELS if tier == 2 else T3_LEVELS
+            blk = ["=== %s ===" % const] + header(bases[0], tier) + [""]
+            for mon, lv in zip(mons, lvls):
+                blk.append(mon_block(mon, lv, tier))
+                blk.append("")
+            party.append("\n".join(blk))
+        for b in bases:
+            mapping.append((b, ids[2], ids[3]))
+
+    with open(os.path.join(ROOT, "src/data/trainers_tier.party"), "w", encoding="utf-8") as f:
+        f.write("\n".join(party) + "\n")
+    with open(os.path.join(ROOT, "include/constants/opponents_tier.h"), "w") as f:
+        f.write("// Generated by tools/tiers/gen_tiers.py. Do not edit.\n#ifndef GUARD_CONSTANTS_OPPONENTS_TIER_H\n#define GUARD_CONSTANTS_OPPONENTS_TIER_H\n\n")
+        for c, i in consts:
+            f.write("#define %-44s %d\n" % (c, i))
+        f.write("#define %-44s %d\n\n#endif\n" % ("TRAINER_TIER_END_ID", FIRST_ID + n))
+
+    gt = gym_trainers(entries)
+    with open(os.path.join(ROOT, "src/data/tier_tables.h"), "w") as f:
+        f.write("// Generated by tools/tiers/gen_tiers.py. Do not edit.\n\n")
+        f.write("static const struct TierTrainerMap sTierTrainerMap[] =\n{\n")
+        for b, a, c in mapping:
+            f.write("    { %s, %s, %s },\n" % (b, a, c))
+        f.write("};\n\n")
+        for region in ("johto", "kanto", "hoenn"):
+            f.write("static const u16 sTierReset_%s[] =\n{\n" % region)
+            for t in gt[region]:
+                f.write("    %s,\n" % t)
+            f.write("};\n\n")
+    print("generated %d tier teams, %d mapped base trainers" % (n, len(mapping)))
+
+
+if __name__ == "__main__":
+    main()

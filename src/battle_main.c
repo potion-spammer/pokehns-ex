@@ -1,6 +1,7 @@
 #include "global.h"
 #include "battle.h"
 #include "caps.h"
+#include "tiers.h"
 #include "battle_anim.h"
 #include "challenge_menu.h"
 #include "battle_ai_main.h"
@@ -2193,7 +2194,8 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum, bool8 fir
     if (trainerNum == TRAINER_SECRET_BASE)
         return 0;
 #if IS_HNS
-    sScaleHoennTrainerLevels = (trainerNum >= HNS_HOENN_TRAINER_ID_BASE && trainerNum < TRAINERS_COUNT);
+    sScaleHoennTrainerLevels = (trainerNum >= HNS_HOENN_TRAINER_ID_BASE && trainerNum < TRAINER_TIER_FIRST_ID
+                                && Tier_MapTrainerId(trainerNum) == trainerNum); // tier teams have fixed levels
 #endif
     if (GetTrainerStructFromId(trainerNum)->overrideTrainer)
     {

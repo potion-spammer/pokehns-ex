@@ -689,7 +689,11 @@
 #define TRAINER_ARCHER_FINAL                     1516
 #define TRAINER_GIOVANNI_FINAL_2                 1517
 #define TRAINER_ARIANA_FINAL                     1518
-#define TRAINERS_COUNT_HNS                       1519
+// Tier 2/3 gym, Elite Four and champion teams are generated into opponents_tier.h (ids 1519 and up).
+// They are only ever reached through Tier_MapTrainerId(), never stored in the trainer flag banks.
+#include "constants/opponents_tier.h"
+#define TRAINER_TIER_FIRST_ID                    1519
+#define TRAINERS_COUNT_HNS                       TRAINER_TIER_END_ID
 #define MAX_TRAINERS_COUNT_HNS                   1520
 #define HNS_HOENN_TRAINER_ID_BASE                653
 

@@ -692,6 +692,7 @@ gSpecials::
 	def_special Special_MomOpenDepositInput
 	def_special Special_MomOpenWithdrawInput
 	def_special StartMomDeliveryAnim
+	def_special Tier_StartNext
     def_special PartyMonHasSkyRibbon
 	def_special GivePartyMonSkyRibbon
     def_special PartyMonHasLandRibbon

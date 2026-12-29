@@ -243,7 +243,7 @@ static u64 GetAiFlags(u16 trainerId, enum BattlerId battler)
             flags = GetTrainerAIFlagsFromId(trainerId);
 #if IS_HNS
             // Hoenn trainers get smarter as the player's total badge count rises.
-            if (trainerId >= HNS_HOENN_TRAINER_ID_BASE && trainerId < TRAINERS_COUNT)
+            if (trainerId >= HNS_HOENN_TRAINER_ID_BASE && trainerId < TRAINER_TIER_FIRST_ID)
                 flags |= GetHoennBadgeAiFlags();
 #endif
         }

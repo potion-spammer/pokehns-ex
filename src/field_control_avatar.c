@@ -26,6 +26,7 @@
 #include "match_call.h"
 #include "metatile_behavior.h"
 #include "mom_savings.h"
+#include "tiers.h"
 #include "overworld.h"
 #include "pokemon.h"
 #include "safari_zone.h"
@@ -734,6 +735,8 @@ static bool8 TryStartStepBasedScript(struct MapPosition *position, u16 metatileB
     if (Partner_TryTriggerSoloGiftCall() == TRUE)
         return TRUE;
     if (Mom_TryTriggerMilestoneCall() == TRUE)
+        return TRUE;
+    if (Tier_TryTriggerCall() == TRUE)
         return TRUE;
 #endif
     if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_FORCED_MOVE) && !MetatileBehavior_IsForcedMovementTile(metatileBehavior) && UpdateRepelCounter() == TRUE)

@@ -236,6 +236,7 @@ const struct Trainer gTrainers[DIFFICULTY_COUNT][TRAINERS_COUNT] =
 #elif IS_HNS
 #include "data/trainers_hns.h"
 #include "data/trainers.h" // Hoenn trainers, ids shifted by HNS_HOENN_TRAINER_ID_BASE - 1 (see opponents.h)
+#include "data/trainers_tier.h" // tier 2/3 gym, Elite Four and champion teams (see tools/tiers)
 #else
 #include "data/trainers.h"
 #endif

@@ -1,0 +1,167 @@
+#include "global.h"
+#include "tiers.h"
+#include "event_data.h"
+#include "battle_setup.h"
+#include "script.h"
+#include "fieldmap.h"
+#include "constants/flags.h"
+#include "constants/map_types.h"
+#include "constants/opponents.h"
+
+#if IS_HNS
+
+#include "data/tier_tables.h"
+
+// The eight leaders of each region (their first, flag-carrying trainer id). A region counts as cleared at the
+// current tier once all eight are defeated again.
+static const u16 sRegionLeaders[TIER_REGION_COUNT][8] =
+{
+    [TIER_REGION_JOHTO] =
+    {
+        TRAINER_FALKNER_1_HNS, TRAINER_BUGSY_1_HNS, TRAINER_WHITNEY_1_HNS, TRAINER_MORTY_1_HNS,
+        TRAINER_CHUCK_1_HNS, TRAINER_JASMINE_1_HNS, TRAINER_PRYCE_1_HNS, TRAINER_CLAIR_1_HNS,
+    },
+    [TIER_REGION_KANTO] =
+    {
+        TRAINER_BROCK_HNS, TRAINER_MISTY_HNS, TRAINER_LTSURGE_HNS, TRAINER_ERIKA_HNS,
+        TRAINER_JANINE_HNS, TRAINER_SABRINA_HNS, TRAINER_BLAINE_HNS, TRAINER_BLUE_HNS,
+    },
+    [TIER_REGION_HOENN] =
+    {
+        TRAINER_ROXANNE_1, TRAINER_BRAWLY_1, TRAINER_WATTSON_1, TRAINER_FLANNERY_1,
+        TRAINER_NORMAN_1, TRAINER_WINONA_1, TRAINER_TATE_AND_LIZA_1, TRAINER_JUAN_1,
+    },
+};
+
+static const struct { const u16 *list; u16 count; } sResetLists[TIER_REGION_COUNT] =
+{
+    [TIER_REGION_JOHTO] = { sTierReset_johto, ARRAY_COUNT(sTierReset_johto) },
+    [TIER_REGION_KANTO] = { sTierReset_kanto, ARRAY_COUNT(sTierReset_kanto) },
+    [TIER_REGION_HOENN] = { sTierReset_hoenn, ARRAY_COUNT(sTierReset_hoenn) },
+};
+
+static const u16 sClearFlags[2][TIER_REGION_COUNT] =
+{
+    { FLAG_TIER2_CLEAR_JOHTO, FLAG_TIER2_CLEAR_KANTO, FLAG_TIER2_CLEAR_HOENN },
+    { FLAG_TIER3_CLEAR_JOHTO, FLAG_TIER3_CLEAR_KANTO, FLAG_TIER3_CLEAR_HOENN },
+};
+
+u32 Tier_Get(void)
+{
+    if (FlagGet(FLAG_TIER3_ACTIVE))
+        return 3;
+    if (FlagGet(FLAG_TIER2_ACTIVE))
+        return 2;
+    return 1;
+}
+
+u16 Tier_MapTrainerId(u16 trainerId)
+{
+    u32 tier = Tier_Get();
+    u32 i;
+
+    if (tier == 1)
+        return trainerId;
+    for (i = 0; i < ARRAY_COUNT(sTierTrainerMap); i++)
+    {
+        if (sTierTrainerMap[i].base == trainerId)
+            return tier == 2 ? sTierTrainerMap[i].tier2 : sTierTrainerMap[i].tier3;
+    }
+    return trainerId;
+}
+
+// Sets the clear flag of every region whose eight leaders have been beaten again at this tier.
+static void UpdateRegionClears(u32 tier)
+{
+    u32 region, i;
+
+    for (region = 0; region < TIER_REGION_COUNT; region++)
+    {
+        u16 flag = sClearFlags[tier - 2][region];
+
+        if (FlagGet(flag))
+            continue;
+        for (i = 0; i < 8; i++)
+        {
+            if (!HasTrainerBeenFought(sRegionLeaders[region][i]))
+                break;
+        }
+        if (i == 8)
+            FlagSet(flag);
+    }
+}
+
+bool8 Tier_IsRegionCleared(u32 region)
+{
+    u32 tier = Tier_Get();
+
+    if (tier == 1)
+        return FALSE;
+    return FlagGet(sClearFlags[tier - 2][region]);
+}
+
+void Tier_StartNext(void)
+{
+    u32 region, i;
+
+    if (!FlagGet(FLAG_TIER2_ACTIVE))
+        FlagSet(FLAG_TIER2_ACTIVE);
+    else
+        FlagSet(FLAG_TIER3_ACTIVE);
+
+    for (region = 0; region < TIER_REGION_COUNT; region++)
+    {
+        for (i = 0; i < sResetLists[region].count; i++)
+            ClearTrainerFlag(sResetLists[region].list[i]);
+    }
+}
+
+// Which generation of wild Pokemon a region's routes have unlocked (0 = none yet).
+u32 Tier_GetUnlockedGen(u32 region)
+{
+    static const u8 sGens[TIER_REGION_COUNT][2] =
+    {
+        [TIER_REGION_JOHTO] = { 4, 7 },
+        [TIER_REGION_KANTO] = { 5, 8 },
+        [TIER_REGION_HOENN] = { 6, 9 },
+    };
+
+    if (FlagGet(sClearFlags[1][region]))
+        return sGens[region][1];
+    if (FlagGet(sClearFlags[0][region]))
+        return sGens[region][0];
+    return 0;
+}
+
+extern const u8 TierCall_EventScript_Tier2[];
+extern const u8 TierCall_EventScript_Tier3[];
+
+bool8 Tier_TryTriggerCall(void)
+{
+    u8 mapType = gMapHeader.mapType;
+    u32 tier = Tier_Get();
+
+    if (!FlagGet(FLAG_GIOVANNI_FINAL_DONE))
+        return FALSE;
+    if (tier >= 2)
+        UpdateRegionClears(tier);
+    if (gSaveBlock3Ptr->challengeSettings.disableMatchCall)
+        return FALSE;
+    if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
+     && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
+        return FALSE;
+
+    if (tier == 1)
+    {
+        ScriptContext_SetupScript(TierCall_EventScript_Tier2);
+        return TRUE;
+    }
+    if (tier == 2 && FlagGet(FLAG_TIER2_CLEAR_JOHTO) && FlagGet(FLAG_TIER2_CLEAR_KANTO) && FlagGet(FLAG_TIER2_CLEAR_HOENN))
+    {
+        ScriptContext_SetupScript(TierCall_EventScript_Tier3);
+        return TRUE;
+    }
+    return FALSE;
+}
+
+#endif // IS_HNS

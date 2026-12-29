@@ -37,6 +37,7 @@ EcruteakCity_Gym_EventScript_Grace::
 EcruteakCity_Gym_EventScript_Morty::
 	lock
 	faceplayer
+	goto_if_set FLAG_TIER2_ACTIVE, Tier_Leader_Morty
 	goto_if_set FLAG_DEFEATED_ECRUTEAK_CITY_GYM, EcruteakCity_Gym_EventScript_Morty_Defeated
 	msgbox MortyIntroText, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_MORTY_1_HNS, MortyWinLossText
