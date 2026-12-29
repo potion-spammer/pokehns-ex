@@ -182,6 +182,9 @@ extern const u8 ExRivalCall_EventScript[];
 extern const u8 GreenCall_EventScript_H1[];
 extern const u8 GreenCall_EventScript_H2[];
 extern const u8 GreenCall_EventScript_Hoenn[];
+extern const u8 TrailCall_EventScript_1[];
+extern const u8 TrailCall_EventScript_2[];
+extern const u8 TrailCall_EventScript_3[];
 
 // PokeGear calls from the other New Bark hero, once each scene of the KANTO journey is over and the next badge is in.
 bool8 HeroCall_TryTrigger(void)
@@ -212,6 +215,22 @@ bool8 HeroCall_TryTrigger(void)
     {
         script = ExRivalCall_EventScript;
         flag = FLAG_EXRIVAL_CALL;
+    }
+    // KANTO "trail" calls: GREEN and the other hero chase ROCKET's tracks after each errand.
+    else if (FlagGet(FLAG_RETURNED_MACHINE_PART) && !FlagGet(FLAG_TRAIL_CALL1))
+    {
+        script = TrailCall_EventScript_1;
+        flag = FLAG_TRAIL_CALL1;
+    }
+    else if (FlagGet(FLAG_HIDE_VERMILION_SNORLAX) && FlagGet(FLAG_TRAIL_CALL1) && !FlagGet(FLAG_TRAIL_CALL2))
+    {
+        script = TrailCall_EventScript_2;
+        flag = FLAG_TRAIL_CALL2;
+    }
+    else if (FlagGet(FLAG_DEFEATED_CINNABAR_ISLAND_GYM) && FlagGet(FLAG_TRAIL_CALL2) && !FlagGet(FLAG_TRAIL_CALL3))
+    {
+        script = TrailCall_EventScript_3;
+        flag = FLAG_TRAIL_CALL3;
     }
     else if (FlagGet(FLAG_BADGE19_GET) && !FlagGet(FLAG_GREEN_CALL_H1))
     {

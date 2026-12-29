@@ -792,6 +792,7 @@ HeroCameo_EventScript_Lab::
 	lock
 	faceplayer
 	call HeroCameo_BufferName
+	goto_if_set FLAG_IS_HOENN_CHAMPION, HeroCameo_LabKeeper
 	call HeroCameo_IsEthan
 	goto_if_eq VAR_RESULT, TRUE, HeroCameo_LabEthan
 	goto_if_set FLAG_HERO_LAB_GIFT, HeroCameo_LabLyraAgain
@@ -799,6 +800,7 @@ HeroCameo_EventScript_Lab::
 	goto HeroCameo_LabGift
 
 HeroCameo_LabLyraAgain::
+	goto_if_set FLAG_TRAIL_CALL3, HeroCameo_LabTrail
 	msgbox HeroCameo_Text_LabLyraAgain, MSGBOX_DEFAULT
 	release
 	end
@@ -809,6 +811,7 @@ HeroCameo_LabEthan::
 	goto HeroCameo_LabGift
 
 HeroCameo_LabEthanAgain::
+	goto_if_set FLAG_TRAIL_CALL3, HeroCameo_LabTrail
 	msgbox HeroCameo_Text_LabEthanAgain, MSGBOX_DEFAULT
 	release
 	end
@@ -880,6 +883,127 @@ ExRivalCall_Text:
 
 @ GREEN's PokeGear calls during the HOENN story (she looks after SILVER, Pokemon Adventures): H1 early, H2 after the truce,
 @ and a final one after SILVER leaves with GIOVANNI.
+@ KANTO trail calls (src/tiers.c): GREEN, then the other hero, then GREEN again. ROCKET has left KANTO.
+TrailCall_EventScript_1::
+	lockall
+	goto_if_eq VAR_0x8004, 1, TrailCall_1_Direct
+	pokenavcall TrailCall_Text_1
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+TrailCall_1_Direct::
+	msgbox TrailCall_Text_1, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+TrailCall_EventScript_2::
+	lockall
+	call HeroCameo_BufferName
+	goto_if_eq VAR_0x8004, 1, TrailCall_2_Direct
+	pokenavcall TrailCall_Text_2
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+TrailCall_2_Direct::
+	msgbox TrailCall_Text_2, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+TrailCall_EventScript_3::
+	lockall
+	goto_if_eq VAR_0x8004, 1, TrailCall_3_Direct
+	pokenavcall TrailCall_Text_3
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+TrailCall_3_Direct::
+	msgbox TrailCall_Text_3, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+TrailCall_Text_1:
+	.string "GREEN: {PLAYER}, it's GREEN. The MAGNET\n"
+	.string "TRAIN is running again. Good work.\p"
+	.string "I rode it to SAFFRON. The old ROCKET\n"
+	.string "offices in SILPH CO. are empty, cleared\l"
+	.string "out in a hurry.\p"
+	.string "They left a shipping slip behind.\n"
+	.string "Crates for the port, no destination.\p"
+	.string "I'm following it. Still no sign of\n"
+	.string "SILVER. I hope he's thinking.$"
+
+TrailCall_Text_2:
+	.string "{STR_VAR_2}: {PLAYER}! It's {STR_VAR_2}!\p"
+	.string "You woke the SNORLAX? I just heard.\n"
+	.string "The harbormaster in VERMILION finally\l"
+	.string "talks to people now.\p"
+	.string "He says a ship left in the middle of\n"
+	.string "the night last week. No lights, no\l"
+	.string "manifest. It was heading out to sea.\p"
+	.string "I told GREEN. She said, and I quote,\n"
+	.string "“That's him.” Be careful, okay?$"
+
+TrailCall_Text_3:
+	.string "GREEN: {PLAYER}, it's GREEN again.\p"
+	.string "BLAINE told me ROCKET bought a tanker\n"
+	.string "of fuel before the eruption. Nobody\l"
+	.string "knew why. Now I do.\p"
+	.string "ROCKET is gone from KANTO. I think\n"
+	.string "GIOVANNI took everyone overseas, to\l"
+	.string "somewhere nobody is watching.\p"
+	.string "Those AQUA and MAGMA scouts in the\n"
+	.string "cities are chasing the same rumor.\l"
+	.string "Funny, isn't it? Whatever happens,\l"
+	.string "stay sharp.$"
+
+@ Oak's lab, once the player is HOENN champion: the other hero looks after OAK's private reserve.
+HeroCameo_LabKeeper::
+	msgbox HeroCameo_Text_LabKeeper, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, HeroCameo_LabKeeperNo
+	msgbox HeroCameo_Text_LabKeeperGo, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	warp MAP_SAFARI_ZONE_CENTER, 26, 29
+	waitstate
+	release
+	end
+
+HeroCameo_LabKeeperNo::
+	msgbox HeroCameo_Text_LabKeeperNo, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_LabTrail::
+	msgbox HeroCameo_Text_LabTrail, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_Text_LabKeeper:
+	.string "{STR_VAR_2}: {PLAYER}! PROF. OAK put me\n"
+	.string "in charge of his private reserve.\p"
+	.string "Starters from every region live there.\n"
+	.string "I feed them, watch for strays and take\l"
+	.string "notes. It is the best job I could ask\l"
+	.string "for.\p"
+	.string "Want me to take you in?$"
+
+HeroCameo_Text_LabKeeperGo:
+	.string "{STR_VAR_2}: Come on. Mind where you step.\n"
+	.string "The little ones are shy.$"
+
+HeroCameo_Text_LabKeeperNo:
+	.string "{STR_VAR_2}: No problem. I'll be here,\n"
+	.string "same as always.$"
+
+HeroCameo_Text_LabTrail:
+	.string "{STR_VAR_2}: GREEN and I pinned every clue\n"
+	.string "on OAK's wall map. Every line leads\l"
+	.string "off the edge, out to sea.\p"
+	.string "OAK says whoever is out there must be\n"
+	.string "planning something large.\p"
+	.string "I'll keep working here. Call me if you\n"
+	.string "need anything.$"
+
 GreenCall_EventScript_H1::
 	lockall
 	goto_if_eq VAR_0x8004, 1, GreenCall_H1_Direct
