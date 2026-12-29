@@ -1577,6 +1577,8 @@
 // Light mentions in JOHTO (ELM's aide, the DAY-CARE clerk), then scenes in KANTO.
 #define FLAG_HERO_ELM_AIDE_SAID                    (HOENN_FLAGS_START + 830)
 #define FLAG_HERO_DAYCARE_SAID                     (HOENN_FLAGS_START + 831)
+#define FLAG_HIDE_HERO_GOLDENROD                   (HOENN_FLAGS_START + 832)
+#define FLAG_HERO_GOLDENROD_DONE                   (HOENN_FLAGS_START + 833)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
 #define FLAG_MET_WAILMER_TRAINER                    (HOENN_FLAGS_START + 99)
 #define FLAG_EVIL_LEADER_PLEASE_STOP                (HOENN_FLAGS_START + 100)

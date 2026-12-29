@@ -84,3 +84,71 @@ HeroCameo_Text_DayCareEthan:
 	.string "He left with a POKéMON from PROF.\n"
 	.string "ELM, and he calls us whenever\l"
 	.string "there's a new egg to talk about.$"
+
+@ The other hero's sprite: VAR_OBJ_GFX_ID_D. ETHAN (GOLD sprite) for a female player, LYRA (KRIS sprite) for a male player.
+HeroCameo_SetGfx::
+	checkplayergender
+	goto_if_eq VAR_RESULT, FEMALE, HeroCameo_SetGfxEthan
+	setvar VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_KRIS_NORMAL_HNS
+	return
+
+HeroCameo_SetGfxEthan::
+	setvar VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_GOLD_NORMAL_HNS
+	return
+
+@ ---- GOLDENROD CITY: a short chat in front of the RADIO TOWER, no battle (after the third badge) ----
+HeroCameo_UpdateGoldenrod::
+	call HeroCameo_SetGfx
+	goto_if_set FLAG_HERO_GOLDENROD_DONE, HeroCameo_HideGoldenrod
+	goto_if_unset FLAG_BADGE03_GET, HeroCameo_HideGoldenrod
+	clearflag FLAG_HIDE_HERO_GOLDENROD
+	return
+
+HeroCameo_HideGoldenrod::
+	setflag FLAG_HIDE_HERO_GOLDENROD
+	return
+
+HeroCameo_EventScript_Goldenrod::
+	lock
+	faceplayer
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_GoldenrodEthan
+	msgbox HeroCameo_Text_GoldenrodLyra, MSGBOX_DEFAULT
+	goto HeroCameo_GoldenrodEnd
+
+HeroCameo_GoldenrodEthan::
+	msgbox HeroCameo_Text_GoldenrodEthan, MSGBOX_DEFAULT
+	goto HeroCameo_GoldenrodEnd
+
+HeroCameo_GoldenrodEnd::
+	closemessage
+	setflag FLAG_HERO_GOLDENROD_DONE
+	setflag FLAG_HIDE_HERO_GOLDENROD
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_HERO_GOLDENROD
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+HeroCameo_Text_GoldenrodLyra:
+	.string "LYRA: {PLAYER}! It really is you!\p"
+	.string "Remember I showed you how to catch\n"
+	.string "POKéMON back on ROUTE 29? I think\l"
+	.string "you've gotten the hang of it.\p"
+	.string "I'm just passing through. I can't\n"
+	.string "sit still when there's a POKéMON\l"
+	.string "I haven't caught yet!\p"
+	.string "You're a few steps ahead of me, but\n"
+	.string "I'll catch up. Keep going!$"
+
+HeroCameo_Text_GoldenrodEthan:
+	.string "ETHAN: Hey, {PLAYER}! Look who it\n"
+	.string "is!\p"
+	.string "Remember when I showed you how to\n"
+	.string "catch POKéMON on ROUTE 29? You\l"
+	.string "owe me one!\p"
+	.string "I'm just passing through. Dad says\n"
+	.string "I should call home more, so don't\l"
+	.string "tell him you saw me, okay?\p"
+	.string "You're a few steps ahead of me, but\n"
+	.string "not for long. See you around!$"
