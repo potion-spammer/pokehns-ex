@@ -1,5 +1,5 @@
 === TRAINER_CHAMPION_GOLD_TYPHLOSION ===
-Name: GOLD
+Name: ETHAN
 Class: Champion Hns
 Pic: Gold Hns
 Gender: Male
@@ -76,7 +76,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Flamethrower
 
 === TRAINER_CHAMPION_GOLD_FERALIGATR ===
-Name: GOLD
+Name: ETHAN
 Class: Champion Hns
 Pic: Gold Hns
 Gender: Male
@@ -153,7 +153,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Dragon Dance
 
 === TRAINER_CHAMPION_GOLD_MEGANIUM ===
-Name: GOLD
+Name: ETHAN
 Class: Champion Hns
 Pic: Gold Hns
 Gender: Male
@@ -230,7 +230,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Synthesis
 
 === TRAINER_CHAMPION_KRIS_TYPHLOSION ===
-Name: KRIS
+Name: LYRA
 Class: Champion Hns
 Pic: Kris Hns
 Gender: Female
@@ -307,7 +307,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Flamethrower
 
 === TRAINER_CHAMPION_KRIS_FERALIGATR ===
-Name: KRIS
+Name: LYRA
 Class: Champion Hns
 Pic: Kris Hns
 Gender: Female
@@ -384,7 +384,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Dragon Dance
 
 === TRAINER_CHAMPION_KRIS_MEGANIUM ===
-Name: KRIS
+Name: LYRA
 Class: Champion Hns
 Pic: Kris Hns
 Gender: Female
@@ -461,7 +461,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Synthesis
 
 === TRAINER_TIER2_CHAMPION_GOLD_TYPHLOSION ===
-Name: GOLD
+Name: ETHAN
 Class: Champion Hns
 Pic: Gold Hns
 Gender: Male
@@ -538,7 +538,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Flamethrower
 
 === TRAINER_TIER3_CHAMPION_GOLD_TYPHLOSION ===
-Name: GOLD
+Name: ETHAN
 Class: Champion Hns
 Pic: Gold Hns
 Gender: Male
@@ -615,7 +615,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Flamethrower
 
 === TRAINER_TIER2_CHAMPION_GOLD_FERALIGATR ===
-Name: GOLD
+Name: ETHAN
 Class: Champion Hns
 Pic: Gold Hns
 Gender: Male
@@ -692,7 +692,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Dragon Dance
 
 === TRAINER_TIER3_CHAMPION_GOLD_FERALIGATR ===
-Name: GOLD
+Name: ETHAN
 Class: Champion Hns
 Pic: Gold Hns
 Gender: Male
@@ -769,7 +769,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Dragon Dance
 
 === TRAINER_TIER2_CHAMPION_GOLD_MEGANIUM ===
-Name: GOLD
+Name: ETHAN
 Class: Champion Hns
 Pic: Gold Hns
 Gender: Male
@@ -846,7 +846,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Synthesis
 
 === TRAINER_TIER3_CHAMPION_GOLD_MEGANIUM ===
-Name: GOLD
+Name: ETHAN
 Class: Champion Hns
 Pic: Gold Hns
 Gender: Male
@@ -923,7 +923,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Synthesis
 
 === TRAINER_TIER2_CHAMPION_KRIS_TYPHLOSION ===
-Name: KRIS
+Name: LYRA
 Class: Champion Hns
 Pic: Kris Hns
 Gender: Female
@@ -1000,7 +1000,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Flamethrower
 
 === TRAINER_TIER3_CHAMPION_KRIS_TYPHLOSION ===
-Name: KRIS
+Name: LYRA
 Class: Champion Hns
 Pic: Kris Hns
 Gender: Female
@@ -1077,7 +1077,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Flamethrower
 
 === TRAINER_TIER2_CHAMPION_KRIS_FERALIGATR ===
-Name: KRIS
+Name: LYRA
 Class: Champion Hns
 Pic: Kris Hns
 Gender: Female
@@ -1154,7 +1154,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Dragon Dance
 
 === TRAINER_TIER3_CHAMPION_KRIS_FERALIGATR ===
-Name: KRIS
+Name: LYRA
 Class: Champion Hns
 Pic: Kris Hns
 Gender: Female
@@ -1231,7 +1231,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Dragon Dance
 
 === TRAINER_TIER2_CHAMPION_KRIS_MEGANIUM ===
-Name: KRIS
+Name: LYRA
 Class: Champion Hns
 Pic: Kris Hns
 Gender: Female
@@ -1308,7 +1308,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Synthesis
 
 === TRAINER_TIER3_CHAMPION_KRIS_MEGANIUM ===
-Name: KRIS
+Name: LYRA
 Class: Champion Hns
 Pic: Kris Hns
 Gender: Female

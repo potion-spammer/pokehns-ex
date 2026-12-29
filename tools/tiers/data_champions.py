@@ -26,14 +26,14 @@ HEADERS = {}
 for _who, _pic, _gender, _mug in (("GOLD", "Gold Hns", "Male", "Yellow"), ("KRIS", "Kris Hns", "Female", "Pink")):
     for _a, _ace in ACES.items():
         key = "CHAMPION_%s_%s" % (_who, _a)
-        hdr = ["Name: %s" % _who, "Class: Champion Hns", "Pic: %s" % _pic, "Gender: %s" % _gender,
+        hdr = ["Name: %s" % {"GOLD": "ETHAN", "KRIS": "LYRA"}[_who], "Class: Champion Hns", "Pic: %s" % _pic, "Gender: %s" % _gender,
                "Music: Hg Champion", "Double Battle: No", "AI: Smart Trainer / Prediction",
                "Items: Full Restore / Full Restore", "Mugshot: %s" % _mug]
         t1 = [_TOGEKISS, _AMPHAROS, _SCIZOR, _HERACROSS, _TYRANITAR, _ace]
         DIRECT[key] = (hdr, t1, [70, 70, 71, 71, 72, 74])
         t2 = [_AMPHAROS, _TOGEKISS, _HERACROSS, _SCIZOR, _TYRANITAR, _ace]
         t3 = [_TOGEKISS, _AMPHAROS, _LUCARIO, _SCIZOR, _TYRANITAR, _ace]
-        TEAMS[key] = (_who, t2, t3, ["TRAINER_" + key])
+        TEAMS[key] = ({"GOLD": "ETHAN", "KRIS": "LYRA"}[_who], t2, t3, ["TRAINER_" + key])
 
 # Blue as a rotating champion: reuses his stronger rematch trainer (TRAINER_BLUE_2_HNS) as the tier 1 team.
 TEAMS["BLUE_CHAMP"] = ("BLUE", [

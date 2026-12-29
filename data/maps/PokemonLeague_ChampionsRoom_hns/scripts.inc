@@ -670,10 +670,10 @@ ChampionRotation_NoisyPartner::
 	return
 
 ChampionRotation_Text_NameGold:
-	.string "GOLD$"
+	.string "ETHAN$"
 
 ChampionRotation_Text_NameKris:
-	.string "KRIS$"
+	.string "LYRA$"
 
 ChampionRotation_Text_BlueIntro:
 	.string "BLUE: Heh. Took you long enough to\n"
