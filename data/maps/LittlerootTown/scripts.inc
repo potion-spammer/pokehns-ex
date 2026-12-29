@@ -1132,10 +1132,10 @@ LittlerootTown_EventScript_HomeForSale::
 	msgbox LittlerootTown_Text_TimeSkip1, MSGBOX_DEFAULT
 	call LittlerootTown_EventScript_SayTimeSkip2
 	msgbox LittlerootTown_Text_TimeSkip3, MSGBOX_DEFAULT
-	@ A pet waits at home. YES makes it an ARCANINE, NO a PERSIAN (graphic kept in VAR_OBJ_GFX_ID_D).
+	@ A pet waits at home. YES makes it a GROWLITHE, NO a HOUNDOUR (graphic kept in VAR_OBJ_GFX_ID_D).
 	call LittlerootTown_EventScript_AskPet
-	call_if_eq VAR_RESULT, YES, LittlerootTown_EventScript_SetPetArcanine
-	call_if_eq VAR_RESULT, NO, LittlerootTown_EventScript_SetPetPersian
+	call_if_eq VAR_RESULT, YES, LittlerootTown_EventScript_SetPetGrowlithe
+	call_if_eq VAR_RESULT, NO, LittlerootTown_EventScript_SetPetHoundour
 	closemessage
 	delay 60
 	warp MAP_INSIDE_OF_TRUCK, 2, 2
@@ -1143,19 +1143,19 @@ LittlerootTown_EventScript_HomeForSale::
 	releaseall
 	end
 
-LittlerootTown_EventScript_SetPetArcanine::
-	setvar VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( ARCANINE )
+LittlerootTown_EventScript_SetPetGrowlithe::
+	setvar VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( GROWLITHE )
 	return
 
-LittlerootTown_EventScript_SetPetPersian::
-	setvar VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( PERSIAN )
+LittlerootTown_EventScript_SetPetHoundour::
+	setvar VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( HOUNDOUR )
 	return
 
 LittlerootTown_Text_PetQuestion:
 	.string "Someone is waiting by the door at\n"
 	.string "home, tail swishing.\p"
-	.string "Is your partner's pet an ARCANINE?\n"
-	.string "(NO means a PERSIAN.)$"
+	.string "Is your own pet a GROWLITHE?\n"
+	.string "(NO means a HOUNDOUR.)$"
 
 LittlerootTown_EventScript_SetPartnerGfxGirlfriend::
 	setvar VAR_OBJ_GFX_ID_C, OBJ_EVENT_GFX_MAY_NORMAL
@@ -1269,8 +1269,8 @@ LittlerootTown_Text_TimeSkip2Solo:
 LittlerootTown_Text_PetQuestionSolo:
 	.string "Someone is waiting by the door at\n"
 	.string "home, tail swishing.\p"
-	.string "Is your pet an ARCANINE?\n"
-	.string "(NO means a PERSIAN.)$"
+	.string "Is your pet a GROWLITHE?\n"
+	.string "(NO means a HOUNDOUR.)$"
 
 @ If the player turned the partner down for good, the partner's ex waits outside the new home all the same, but
 @ angry on the partner's behalf instead of suspicious.

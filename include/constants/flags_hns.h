@@ -1602,6 +1602,7 @@
 #define FLAG_LEGEND_GIFT_BASE                      (HOENN_FLAGS_START + 860)  /* 860..897 */
 #define FLAG_PHIONE_GIVEN                          (HOENN_FLAGS_START + 852)
 #define FLAG_KUBFU2_GIVEN                          (HOENN_FLAGS_START + 853)
+#define FLAG_HIDE_HOME_PARTNER_CAT                 (HOENN_FLAGS_START + 854)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
 #define FLAG_MET_WAILMER_TRAINER                    (HOENN_FLAGS_START + 99)

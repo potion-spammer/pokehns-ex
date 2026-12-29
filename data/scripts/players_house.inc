@@ -826,36 +826,154 @@ PlayersHouse_1F_Text_PartnerGiftCapsule:
 	.string "holding on to it for a long time.\p"
 	.string "Something rare, for someone rare.$"
 
-@ The partner's pet, chosen during the time skip (VAR_OBJ_GFX_ID_D holds its overworld graphic).
+@ The player's own dog (GROWLITHE or HOUNDOUR, chosen during the time skip; VAR_OBJ_GFX_ID_D holds its overworld graphic).
+@ After the Hoenn League it is shown evolved (ARCANINE / HOUNDOOM). The partner's cat (SKITTY for MAY, ZIGZAGOON for
+@ BRENDAN, evolved to DELCATTY / LINOONE) uses VAR_OBJ_GFX_ID_F, rebuilt every time the house loads.
+PlayersHouse_1F_EventScript_UpdatePets::
+	goto_if_unset FLAG_IS_HOENN_CHAMPION, PlayersHouse_1F_EventScript_UpdatePets_Cat
+	goto_if_ne VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( GROWLITHE ), PlayersHouse_1F_EventScript_UpdatePets_NotGrowlithe
+	setvar VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( ARCANINE )
+	goto PlayersHouse_1F_EventScript_UpdatePets_Cat
+
+PlayersHouse_1F_EventScript_UpdatePets_NotGrowlithe::
+	goto_if_ne VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( HOUNDOUR ), PlayersHouse_1F_EventScript_UpdatePets_Cat
+	setvar VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( HOUNDOOM )
+
+PlayersHouse_1F_EventScript_UpdatePets_Cat::
+	checkplayergender
+	goto_if_eq VAR_RESULT, FEMALE, PlayersHouse_1F_EventScript_UpdatePets_Zigzagoon
+	setvar VAR_OBJ_GFX_ID_F, OBJ_EVENT_GFX_SPECIES ( SKITTY )
+	goto_if_unset FLAG_IS_HOENN_CHAMPION, PlayersHouse_1F_EventScript_UpdatePets_Done
+	setvar VAR_OBJ_GFX_ID_F, OBJ_EVENT_GFX_SPECIES ( DELCATTY )
+	return
+
+PlayersHouse_1F_EventScript_UpdatePets_Zigzagoon::
+	setvar VAR_OBJ_GFX_ID_F, OBJ_EVENT_GFX_SPECIES ( ZIGZAGOON )
+	goto_if_unset FLAG_IS_HOENN_CHAMPION, PlayersHouse_1F_EventScript_UpdatePets_Done
+	setvar VAR_OBJ_GFX_ID_F, OBJ_EVENT_GFX_SPECIES ( LINOONE )
+
+PlayersHouse_1F_EventScript_UpdatePets_Done::
+	return
+
+@ The cat belongs to the partner, so it is absent on the solo path.
+PlayersHouse_1F_EventScript_HideCat::
+	setflag FLAG_HIDE_HOME_PARTNER_CAT
+	return
+
+PlayersHouse_1F_EventScript_ShowCat::
+	goto_if_set FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_HideCat
+	clearflag FLAG_HIDE_HOME_PARTNER_CAT
+	return
+
 PlayersHouse_1F_EventScript_Pet::
 	lock
 	faceplayer
-	goto_if_eq VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( PERSIAN ), PlayersHouse_1F_EventScript_PetPersian
+	goto_if_eq VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( HOUNDOUR ), PlayersHouse_1F_EventScript_PetHoundour
+	goto_if_eq VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( HOUNDOOM ), PlayersHouse_1F_EventScript_PetHoundoom
+	goto_if_eq VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( ARCANINE ), PlayersHouse_1F_EventScript_PetArcanine
+	playmoncry SPECIES_GROWLITHE, 0
+	msgbox PlayersHouse_1F_Text_PetGrowlithe, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+PlayersHouse_1F_EventScript_PetArcanine::
 	playmoncry SPECIES_ARCANINE, 0
 	msgbox PlayersHouse_1F_Text_PetArcanine, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
-PlayersHouse_1F_EventScript_PetPersian::
-	playmoncry SPECIES_PERSIAN, 0
-	msgbox PlayersHouse_1F_Text_PetPersian, MSGBOX_DEFAULT
+PlayersHouse_1F_EventScript_PetHoundour::
+	playmoncry SPECIES_HOUNDOUR, 0
+	msgbox PlayersHouse_1F_Text_PetHoundour, MSGBOX_DEFAULT
 	waitmoncry
 	release
 	end
 
-PlayersHouse_1F_Text_PetArcanine:
-	.string "Your partner's ARCANINE trots over\n"
-	.string "and presses against your leg.\p"
-	.string "It looks very pleased that you're\n"
-	.string "home.$"
+PlayersHouse_1F_EventScript_PetHoundoom::
+	playmoncry SPECIES_HOUNDOOM, 0
+	msgbox PlayersHouse_1F_Text_PetHoundoom, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
 
-PlayersHouse_1F_Text_PetPersian:
-	.string "Your partner's PERSIAN circles your\n"
-	.string "legs, then settles down with a smug\l"
-	.string "look.\p"
-	.string "It seems to have decided that you\n"
-	.string "can stay.$"
+PlayersHouse_1F_EventScript_PartnerCat::
+	lock
+	faceplayer
+	goto_if_eq VAR_OBJ_GFX_ID_F, OBJ_EVENT_GFX_SPECIES ( ZIGZAGOON ), PlayersHouse_1F_EventScript_CatZigzagoon
+	goto_if_eq VAR_OBJ_GFX_ID_F, OBJ_EVENT_GFX_SPECIES ( LINOONE ), PlayersHouse_1F_EventScript_CatLinoone
+	goto_if_eq VAR_OBJ_GFX_ID_F, OBJ_EVENT_GFX_SPECIES ( DELCATTY ), PlayersHouse_1F_EventScript_CatDelcatty
+	playmoncry SPECIES_SKITTY, 0
+	msgbox PlayersHouse_1F_Text_CatSkitty, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+PlayersHouse_1F_EventScript_CatDelcatty::
+	playmoncry SPECIES_DELCATTY, 0
+	msgbox PlayersHouse_1F_Text_CatDelcatty, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+PlayersHouse_1F_EventScript_CatZigzagoon::
+	playmoncry SPECIES_ZIGZAGOON, 0
+	msgbox PlayersHouse_1F_Text_CatZigzagoon, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+PlayersHouse_1F_EventScript_CatLinoone::
+	playmoncry SPECIES_LINOONE, 0
+	msgbox PlayersHouse_1F_Text_CatLinoone, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+PlayersHouse_1F_Text_PetGrowlithe:
+	.string "Your GROWLITHE bounds over, tail\n"
+	.string "going a mile a minute.\p"
+	.string "It has been waiting by the door\n"
+	.string "all day.$"
+
+PlayersHouse_1F_Text_PetArcanine:
+	.string "Your ARCANINE trots over and presses\n"
+	.string "against your leg.\p"
+	.string "It has grown so much since the\n"
+	.string "days of the long journey.$"
+
+PlayersHouse_1F_Text_PetHoundour:
+	.string "Your HOUNDOUR circles you, then\n"
+	.string "gives a sharp, happy bark.\p"
+	.string "It guards the house like it owns\n"
+	.string "the place.$"
+
+PlayersHouse_1F_Text_PetHoundoom:
+	.string "Your HOUNDOOM leans against you,\n"
+	.string "warm as a hearth.\p"
+	.string "It has grown so much since the\n"
+	.string "days of the long journey.$"
+
+PlayersHouse_1F_Text_CatSkitty:
+	.string "Your partner's SKITTY chases its own\n"
+	.string "tail, then flops at your feet.$"
+
+PlayersHouse_1F_Text_CatDelcatty:
+	.string "Your partner's DELCATTY glides over\n"
+	.string "and rubs against your leg.\p"
+	.string "It has grown into quite the\n"
+	.string "elegant housecat.$"
+
+PlayersHouse_1F_Text_CatZigzagoon:
+	.string "Your partner's ZIGZAGOON zigzags\n"
+	.string "around your ankles.$"
+
+PlayersHouse_1F_Text_CatLinoone:
+	.string "Your partner's LINOONE streaks past\n"
+	.string "and skids to a stop at your feet.\p"
+	.string "It has grown fast since the\n"
+	.string "long journey began.$"
 
 @ Solo path (FLAG_PARTNER_DECLINED): the partner is a friend helping with moving day, so the spouse-style lines
 @ are swapped for friendly ones. Each helper picks the right text and returns to the calling script.
