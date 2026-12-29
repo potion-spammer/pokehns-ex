@@ -163,19 +163,24 @@ MomMilestone_EventScript_Gift8::
 
 MomMilestone_Text_Call1:
 	.string "MOM: Hi, sweetie!\p"
-	.string "I heard you earned your second BADGE!\p"
-	.string "I packed some supplies for the road.\n"
-	.string "It's on its way. Take care!$"
+	.string "Guess what? I discovered POKéZON!\n"
+	.string "You order anything, and a flying\l"
+	.string "POKéMON brings it to your door.\p"
+	.string "I heard you earned your second BADGE,\n"
+	.string "so I may have gone a little\l"
+	.string "overboard. Free shipping, too!$"
 
 MomMilestone_Text_Delivery1:
-	.string "A PIDGEOTTO fluttered down with a\n"
-	.string "package from MOM!$"
+	.string "A PIDGEOTTO in a tiny POKéZON cap\n"
+	.string "fluttered down with a package from\l"
+	.string "MOM!$"
 
 MomMilestone_Text_Call2:
 	.string "MOM: Hi, sweetie!\p"
 	.string "Four BADGES already! Your room at home\n"
 	.string "is starting to look like a trophy room.\p"
-	.string "I sent some BALLS and REVIVES.\n"
+	.string "I placed another POKéZON order for\n"
+	.string "you: BALLS and REVIVES.\p"
 	.string "Don't forget to eat!$"
 
 MomMilestone_Text_Delivery2:

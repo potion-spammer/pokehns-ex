@@ -3138,6 +3138,17 @@ MatchCall_Text_PartnerFriendHns4::
 	.string "Let's meet up somewhere quiet and\n"
 	.string "swap stories.$"
 
+MatchCall_Text_PartnerFriendFinale::
+	.string "{PARTNER}: {PLAYER}! I saw the news.\n"
+	.string "You and the whole region, saved.\p"
+	.string "Dad called me afterwards. He said he\n"
+	.string "was wrong to be cold with you. Even\l"
+	.string "{EXRIVAL} grumbled something kind.\p"
+	.string "For the record, we're fine, you and\n"
+	.string "me. We're better as friends, and I'm\l"
+	.string "glad we are. Call me anytime.\p"
+	.string "Let's get lunch when the dust settles.$"
+
 MatchCall_Text_PartnerHnsRumor1::
 	.string "{PARTNER}: Hey, {PLAYER}. Two BADGES\n"
 	.string "already, nice!\p"

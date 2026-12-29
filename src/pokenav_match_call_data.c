@@ -288,6 +288,7 @@ static const match_call_text_data_t sPartnerFriendTextScripts[] = {
     { MatchCall_Text_PartnerHnsRumor2, FLAG_BADGE20_GET,                 NO_FLAG_TO_SET },
     { MatchCall_Text_PartnerFriendHns3, FLAG_BADGE22_GET,                NO_FLAG_TO_SET },
     { MatchCall_Text_PartnerFriendHns4, FLAG_BADGE24_GET,                NO_FLAG_TO_SET },
+    { MatchCall_Text_PartnerFriendFinale, FLAG_GIOVANNI_FINAL_DONE,      NO_FLAG_TO_SET },
     MATCH_CALL_TEXT_END
 };
 

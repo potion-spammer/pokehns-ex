@@ -717,7 +717,7 @@ PartnerSolo_Text_DeliverySkarmory:
 @ The partner stays a friend and ally; it is the people around them who are cold, and they thaw at the finale.
 PartnerGrudge_Norman::
 	goto_if_unset FLAG_PARTNER_DECLINED, PartnerGrudge_Return
-	goto_if_set FLAG_GIOVANNI_FINAL_DONE, PartnerGrudge_Return
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, PartnerGrudge_NormanThaw
 	goto_if_set FLAG_GRUDGE_NORMAN_SAID, PartnerGrudge_Return
 	setflag FLAG_GRUDGE_NORMAN_SAID
 	msgbox PartnerGrudge_Text_Norman, MSGBOX_DEFAULT
@@ -739,8 +739,22 @@ PartnerGrudge_WallyVictoryRoad::
 	msgbox PartnerGrudge_Text_WallyVictoryRoad, MSGBOX_DEFAULT
 	return
 
+PartnerGrudge_NormanThaw::
+	goto_if_set FLAG_GRUDGE_NORMAN_THAWED, PartnerGrudge_Return
+	setflag FLAG_GRUDGE_NORMAN_THAWED
+	msgbox PartnerGrudge_Text_NormanThaw, MSGBOX_DEFAULT
+	return
+
 PartnerGrudge_Return::
 	return
+
+PartnerGrudge_Text_NormanThaw:
+	.string "NORMAN: {PLAYER}.\p"
+	.string "I owe you an apology. I was cold to\n"
+	.string "you, and my kid told me off for it.\p"
+	.string "Whatever happened between you two,\n"
+	.string "you stood up when HOENN needed you.\p"
+	.string "You're always welcome in PETALBURG.$"
 
 PartnerGrudge_Text_Norman:
 	.string "NORMAN: Hm. {PLAYER}.\p"

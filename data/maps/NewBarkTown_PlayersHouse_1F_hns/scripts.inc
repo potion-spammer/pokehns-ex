@@ -41,6 +41,7 @@ NewBarkTown_PlayersHouse_1F_EventScript_MomsFriend::
 NewBarkTown_PlayersHouse_1F_MomEventScript_GoodLuck::
 	playbgm MUS_HG_FOLLOW_ME_1, FALSE
 	msgbox NewBarkTown_PlayersHouse_1F_Text_MomLeaving, MSGBOX_DEFAULT
+	call NewBarkTown_PlayersHouse_1F_EventScript_MomOfferSaving
 	setflag FLAG_MOM_VISITED
 	clearflag FLAG_HIDE_ROUTE_30_NPCS
 	setvar VAR_NEWBARK_TOWN_STATE, 5
@@ -48,6 +49,18 @@ NewBarkTown_PlayersHouse_1F_MomEventScript_GoodLuck::
 	release
 	end
 
+
+@ As the player leaves, Mom offers to save part of their earnings (it can be changed later in her menu).
+NewBarkTown_PlayersHouse_1F_EventScript_MomOfferSaving::
+	special Special_MomEnsureInitialized
+	msgbox NewBarkTown_PlayersHouse_1F_Text_EnableSaving, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, NewBarkTown_PlayersHouse_1F_EventScript_MomOfferSavingYes
+	return
+
+NewBarkTown_PlayersHouse_1F_EventScript_MomOfferSavingYes::
+	special Special_MomEnableSaving
+	msgbox NewBarkTown_PlayersHouse_1F_Text_SavingEnabled, MSGBOX_DEFAULT
+	return
 
 NewBarkTown_PlayersHouse_1F_EventScript_Mom_Regular::
 	goto_if_ge VAR_NEWBARKTOWN_LABSTATE, 10, NewBarkTown_PlayersHouse_1F_EventScript_MomMegaRingCheck
