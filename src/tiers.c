@@ -141,21 +141,27 @@ u32 Tier_GetUnlockedGen(u32 region)
 
 #define TIER_WILD_GEN_CHANCE 30 // percent of encounters that come from the unlocked newer generations
 
+static bool8 GetRegionOfMapSec(u32 mapSec, u32 *region)
+{
+    if (mapSec >= MAPSEC_LITTLEROOT_TOWN && mapSec <= MAPSEC_SECRET_BASE)
+        *region = TIER_REGION_HOENN;
+    else if (mapSec >= KANTO_MAPSEC_START && mapSec <= KANTO_MAPSEC_END)
+        *region = TIER_REGION_KANTO;
+    else if (mapSec >= JOHTO_MAPSEC_START && mapSec <= JOHTO_MAPSEC_END)
+        *region = TIER_REGION_JOHTO;
+    else
+        return FALSE;
+    return TRUE;
+}
+
 // Tiered wild encounters: once a region has been cleared again, its routes ADD every newer-generation evolution
 // family (base stages) on top of the normal table by swapping a share of the encounters.
 void Tier_TryAddWildGen(u16 *species, bool8 water)
 {
     u32 region, unlocked, gen, idx, count;
     const u16 *pool;
-    u32 mapSec = gMapHeader.regionMapSectionId;
 
-    if (IsInHoennMap())
-        region = TIER_REGION_HOENN;
-    else if (mapSec >= KANTO_MAPSEC_START && mapSec <= KANTO_MAPSEC_END)
-        region = TIER_REGION_KANTO;
-    else if (mapSec >= JOHTO_MAPSEC_START && mapSec <= JOHTO_MAPSEC_END)
-        region = TIER_REGION_JOHTO;
-    else
+    if (!GetRegionOfMapSec(gMapHeader.regionMapSectionId, &region))
         return;
 
     unlocked = Tier_GetUnlockedGen(region);
@@ -173,6 +179,44 @@ void Tier_TryAddWildGen(u16 *species, bool8 water)
     if (count == 0)
         return;
     *species = pool[Random() % count];
+}
+
+static bool8 PoolHasSpecies(const u16 *pool, u32 count, u16 species)
+{
+    u32 i;
+
+    for (i = 0; i < count; i++)
+    {
+        if (pool[i] == species)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// For the Pokedex area map: can this species turn up on a map of this region section right now through the
+// tier wild pools? Only the generations the region has already unlocked count, so nothing shows before then.
+bool8 Tier_SpeciesInUnlockedWildPool(u16 species, u32 mapSec, bool8 water)
+{
+    u32 region, unlocked, idx;
+
+    if (!GetRegionOfMapSec(mapSec, &region))
+        return FALSE;
+    unlocked = Tier_GetUnlockedGen(region);
+    if (unlocked == 0)
+        return FALSE;
+
+    idx = unlocked - 4;
+    if (PoolHasSpecies(water ? sTierPools[idx].water : sTierPools[idx].land,
+                       water ? sTierPools[idx].waterCount : sTierPools[idx].landCount, species))
+        return TRUE;
+    if (unlocked >= 7)
+    {
+        idx -= 3;
+        if (PoolHasSpecies(water ? sTierPools[idx].water : sTierPools[idx].land,
+                           water ? sTierPools[idx].waterCount : sTierPools[idx].landCount, species))
+            return TRUE;
+    }
+    return FALSE;
 }
 
 extern const u8 HeroCall_EventScript_1[];

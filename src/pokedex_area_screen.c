@@ -1,4 +1,5 @@
 #include "global.h"
+#include "tiers.h"
 #include "bg.h"
 #include "decompress.h"
 #include "event_data.h"
@@ -126,6 +127,9 @@ static void SetSpecialMapHasMon(u16, u16);
 static mapsec_u16_t GetRegionMapSectionId(u8, u8);
 static bool8 MapHasSpecies(const struct WildEncounterTypes *, u32, u16);
 static bool8 MonListHasSpecies(const struct WildPokemonInfo *, u16, u16);
+#if IS_HNS
+static bool8 MapHasTierSpecies(const struct WildEncounterTypes *, u32, u16);
+#endif
 static void DoAreaGlow(void);
 static void Task_ShowPokedexAreaScreen(u8 taskId);
 static void Task_UpdatePokedexAreaScreen(u8 taskId);
@@ -360,7 +364,11 @@ static void FindMapsWithMon(u16 species)
             continue;
 #endif
 
-        if (MapHasSpecies(&gWildMonHeaders[i].encounterTypes[gAreaTimeOfDay], headerSectionId, species))
+        if (MapHasSpecies(&gWildMonHeaders[i].encounterTypes[gAreaTimeOfDay], headerSectionId, species)
+#if IS_HNS
+            || MapHasTierSpecies(&gWildMonHeaders[i].encounterTypes[gAreaTimeOfDay], headerSectionId, species)
+#endif
+            )
         {
             switch (gWildMonHeaders[i].mapGroup)
             {
@@ -478,6 +486,21 @@ static bool8 MapHasSpecies(const struct WildEncounterTypes *info, u32 headerSect
         return TRUE;
     return FALSE;
 }
+
+#if IS_HNS
+// Newer-generation species that the tiers add to a region's routes are not in the static encounter tables.
+// They show on the map only once the region has unlocked them, and only where the map has land or water encounters.
+static bool8 MapHasTierSpecies(const struct WildEncounterTypes *info, u32 headerSectionId, u16 species)
+{
+    if ((info->landMonsInfo != NULL || info->rockSmashMonsInfo != NULL)
+     && Tier_SpeciesInUnlockedWildPool(species, headerSectionId, FALSE))
+        return TRUE;
+    if ((info->waterMonsInfo != NULL || info->fishingMonsInfo != NULL)
+     && Tier_SpeciesInUnlockedWildPool(species, headerSectionId, TRUE))
+        return TRUE;
+    return FALSE;
+}
+#endif
 
 static bool8 MonListHasSpecies(const struct WildPokemonInfo *info, u16 species, u16 size)
 {

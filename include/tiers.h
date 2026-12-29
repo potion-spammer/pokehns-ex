@@ -31,6 +31,7 @@ bool8 HeroCall_TryTrigger(void);
 bool8 FriendCall_TryTrigger(void);
 u16 MomDelivery_PickSpecies(void);
 void Tier_TryAddWildGen(u16 *species, bool8 water);
+bool8 Tier_SpeciesInUnlockedWildPool(u16 species, u32 mapSec, bool8 water); // Pokedex area map
 u32 Tier_GetUnlockedGen(u32 region);          // 0 = none, otherwise the generation unlocked for that region's routes
 
 #endif // GUARD_TIERS_H

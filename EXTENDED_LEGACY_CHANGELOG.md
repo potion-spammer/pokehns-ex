@@ -48,3 +48,6 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - The Viridian Contest Hall is closed ("OPENING SOON!") until you first visit the Lilycove Contest Lobby in Hoenn. May's intro there sets the flag and an announcement says the Kanto hall is open. Ribbons are not region-specific, so no separate ribbon storage is needed.
 - Kanto trail: three PokeGear calls give the Kanto errands a purpose. After the Magnet Train repair, Green reports Rocket's emptied Silph offices and a shipping slip. After the Snorlax, the other hero reports a night ship out of Vermilion. After Blaine's gym, Green concludes Rocket has left Kanto for overseas and mentions the Aqua/Magma scouts. In Oak's lab the other hero then points to the clue map. Silver does not appear.
 - After you become Hoenn champion, the other hero keeps Oak's private reserve (the starter zone) and offers to take you in, as Oak does.
+
+## Pokedex area map and tier unlocks
+- Newer-generation Pokemon that a region's tier unlocks (for example Starly after the Johto tier 2 clear) now appear on the Pokedex area map, on the routes and caves of that region that have land or water encounters. Before the unlock they show no location, and they follow the same Johto/Kanto/Hoenn split as the wild encounters themselves. (Not playtested.)
