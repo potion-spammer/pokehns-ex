@@ -696,6 +696,8 @@ gSpecials::
 	def_special LegendHub_IsGenUnlocked
 	def_special LegendHub_NextUncaught
 	def_special LegendHub_PrepareBattle
+	def_special LegendHub_GiveCaughtGifts
+	def_special LegendHub_HasCaught
     def_special PartyMonHasSkyRibbon
 	def_special GivePartyMonSkyRibbon
     def_special PartyMonHasLandRibbon

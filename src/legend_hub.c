@@ -6,6 +6,7 @@
 #include "constants/flags.h"
 #include "constants/species.h"
 #include "constants/items.h"
+#include "item.h"
 
 #if IS_HNS
 
@@ -129,6 +130,49 @@ static u16 GetGenUnlockFlag(u32 generation)
     return 0;
 }
 
+// Items the KEEPER hands over once the matching legend is in the POKeDEX as caught. One flag per row.
+static const struct { u16 species; u16 item; } sGifts[] =
+{
+    { SPECIES_KYUREM, ITEM_DNA_SPLICERS },
+    { SPECIES_NECROZMA, ITEM_N_SOLARIZER },
+    { SPECIES_NECROZMA, ITEM_N_LUNARIZER },
+    { SPECIES_CALYREX, ITEM_REINS_OF_UNITY },
+    { SPECIES_ZYGARDE, ITEM_ZYGARDE_CUBE },
+    { SPECIES_HOOPA, ITEM_PRISON_BOTTLE },
+    { SPECIES_SHAYMIN, ITEM_GRACIDEA },
+    { SPECIES_TORNADUS, ITEM_REVEAL_GLASS },
+    { SPECIES_ZACIAN, ITEM_RUSTED_SWORD },
+    { SPECIES_ZAMAZENTA, ITEM_RUSTED_SHIELD },
+    { SPECIES_DIANCIE, ITEM_DIANCITE },
+    { SPECIES_GENESECT, ITEM_SHOCK_DRIVE },
+    { SPECIES_GENESECT, ITEM_BURN_DRIVE },
+    { SPECIES_GENESECT, ITEM_CHILL_DRIVE },
+    { SPECIES_GENESECT, ITEM_DOUSE_DRIVE },
+    { SPECIES_DIALGA, ITEM_ADAMANT_ORB },
+    { SPECIES_DIALGA, ITEM_ADAMANT_CRYSTAL },
+    { SPECIES_PALKIA, ITEM_LUSTROUS_ORB },
+    { SPECIES_PALKIA, ITEM_LUSTROUS_GLOBE },
+    { SPECIES_GIRATINA, ITEM_GRISEOUS_ORB },
+    { SPECIES_GIRATINA, ITEM_GRISEOUS_CORE },
+    { SPECIES_TYPE_NULL, ITEM_FIRE_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_WATER_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_ELECTRIC_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_GRASS_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_ICE_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_FIGHTING_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_POISON_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_GROUND_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_FLYING_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_PSYCHIC_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_BUG_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_ROCK_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_GHOST_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_DRAGON_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_DARK_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_STEEL_MEMORY },
+    { SPECIES_TYPE_NULL, ITEM_FAIRY_MEMORY },
+};
+
 void LegendHub_IsGenUnlocked(void)
 {
     u16 flag = GetGenUnlockFlag(VarGet(VAR_0x8004));
@@ -161,6 +205,33 @@ void LegendHub_NextUncaught(void)
 void LegendHub_PrepareBattle(void)
 {
     CreateScriptedWildMon(VarGet(VAR_0x8006), VarGet(VAR_0x8007), ITEM_NONE);
+}
+
+// Gives every gift whose legend is caught and which has not been handed out yet. Result = number of items given.
+void LegendHub_GiveCaughtGifts(void)
+{
+    u32 i, given = 0;
+
+    for (i = 0; i < ARRAY_COUNT(sGifts); i++)
+    {
+        u16 flag = FLAG_LEGEND_GIFT_BASE + i;
+
+        if (FlagGet(flag))
+            continue;
+        if (!GetSetPokedexFlag(SpeciesToNationalPokedexNum(sGifts[i].species), FLAG_GET_CAUGHT))
+            continue;
+        if (!CheckBagHasSpace(sGifts[i].item, 1))
+            continue;
+        AddBagItem(sGifts[i].item, 1);
+        FlagSet(flag);
+        given++;
+    }
+    gSpecialVar_Result = given;
+}
+
+void LegendHub_HasCaught(void)
+{
+    gSpecialVar_Result = GetSetPokedexFlag(SpeciesToNationalPokedexNum(VarGet(VAR_0x8004)), FLAG_GET_CAUGHT);
 }
 
 #endif // IS_HNS

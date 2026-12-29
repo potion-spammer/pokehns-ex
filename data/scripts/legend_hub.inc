@@ -12,6 +12,48 @@ LegendHub_EventScript_Keeper::
 	setflag FLAG_LEGEND_KEEPER_MET
 
 LegendHub_Menu::
+	special LegendHub_GiveCaughtGifts
+	goto_if_eq VAR_RESULT, 0, LegendHub_NoGifts
+	buffernumberstring STR_VAR_1, VAR_RESULT
+	playfanfare MUS_OBTAIN_ITEM
+	msgbox LegendHub_Text_Gifts, MSGBOX_DEFAULT
+	waitfanfare
+
+LegendHub_NoGifts::
+	setvar VAR_0x8004, SPECIES_MANAPHY
+	special LegendHub_HasCaught
+	goto_if_eq VAR_RESULT, FALSE, LegendHub_NoPhione
+	goto_if_set FLAG_PHIONE_GIVEN, LegendHub_NoPhione
+	givemon SPECIES_PHIONE, 20
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, LegendHub_PhioneOk
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, LegendHub_PhioneOk
+	msgbox LegendHub_Text_NoRoomMon, MSGBOX_DEFAULT
+	goto LegendHub_NoPhione
+
+LegendHub_PhioneOk::
+	setflag FLAG_PHIONE_GIVEN
+	playfanfare MUS_OBTAIN_ITEM
+	msgbox LegendHub_Text_Phione, MSGBOX_DEFAULT
+	waitfanfare
+
+LegendHub_NoPhione::
+	setvar VAR_0x8004, SPECIES_KUBFU
+	special LegendHub_HasCaught
+	goto_if_eq VAR_RESULT, FALSE, LegendHub_AfterGifts
+	goto_if_set FLAG_KUBFU2_GIVEN, LegendHub_AfterGifts
+	givemon SPECIES_KUBFU, 70
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, LegendHub_KubfuOk
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, LegendHub_KubfuOk
+	msgbox LegendHub_Text_NoRoomMon, MSGBOX_DEFAULT
+	goto LegendHub_AfterGifts
+
+LegendHub_KubfuOk::
+	setflag FLAG_KUBFU2_GIVEN
+	playfanfare MUS_OBTAIN_ITEM
+	msgbox LegendHub_Text_Kubfu, MSGBOX_DEFAULT
+	waitfanfare
+
+LegendHub_AfterGifts::
 	message LegendHub_Text_WhichRealm
 	waitmessage
 	multichoice 17, 0, MULTI_LEGEND_REALMS_HNS, FALSE
@@ -202,3 +244,25 @@ LegendHub_Text_Caught:
 LegendHub_Text_Farewell:
 	.string "Return whenever you wish to face\n"
 	.string "the legends of other lands.$"
+
+LegendHub_Text_Gifts:
+	.string "The KEEPER presses {STR_VAR_1} sacred\n"
+	.string "relic(s) into your hands.\p"
+	.string "Treasures bound to the legends you\n"
+	.string "have met. Use them wisely.$"
+
+LegendHub_Text_Phione:
+	.string "A tiny PHIONE drifts out of the\n"
+	.string "temple mist and joins you.\p"
+	.string "The offspring of the sea\n"
+	.string "wanderer you befriended.$"
+
+LegendHub_Text_Kubfu:
+	.string "A second KUBFU trains in the shadows.\p"
+	.string "One may follow the Tower of Darkness,\n"
+	.string "the other the Tower of Waters.\p"
+	.string "Choose a different path for each.$"
+
+LegendHub_Text_NoRoomMon:
+	.string "You have no room for another\n"
+	.string "POKéMON. Come back to me later.$"
