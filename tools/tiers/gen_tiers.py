@@ -125,12 +125,16 @@ def main():
             out.append(l)
         return out
 
-    for key, (leader, t2, t3) in teams.items():
+    for key, spec in teams.items():
+        leader, t2, t3 = spec[:3]
+        explicit = spec[3] if len(spec) > 3 else None
         # every base trainer constant that shares this leader's Name and class gets mapped
         bases = [c for c, ls in entries.items()
                  if any(l == "Name: %s" % leader for l in ls)
                  and any(l.startswith("Class: Leader") or l.startswith("Class: Elite") or l.startswith("Class: Champion")
                          for l in ls) is True]
+        if explicit:
+            bases = explicit
         assert bases, "no base trainer for " + leader
         ids = {}
         for tier, mons in ((2, t2), (3, t3)):
