@@ -1213,6 +1213,7 @@ EventScript_BackupMrBrineyLocation::
 	.include "data/scripts/defenders.inc"
 	.include "data/scripts/tiers.inc"
 	.include "data/scripts/hero_cameo.inc"
+	.include "data/scripts/green.inc"
 	.include "data/scripts/legend_hub.inc"
 	.include "data/scripts/elite_swap.inc"
 	.include "data/scripts/elite_tier_lines.inc"

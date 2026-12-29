@@ -4,6 +4,7 @@ LavenderTown_hns_MapScripts::
 
 LavenderTown_EventScript_CityEnter::
 	setflag FLAG_VISITED_LAVENDER_TOWN
+	call Green_UpdateLavender
 	end
 
 LavenderTown_EventScript_PokefanM::

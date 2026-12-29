@@ -4,6 +4,7 @@ PalletTown_hns_MapScripts::
 
 PalletTown_EventScript_CityEnter::
 	setflag FLAG_VISITED_PALLET_TOWN
+	call Green_UpdatePallet
 	end
 
 PalletTown_EventScript_Woman::
