@@ -878,17 +878,30 @@ ExRivalCall_Text:
 	.string "I'm still going to beat you someday.\n"
 	.string "But I'll do it as a friend. Deal?$"
 
-@ GREEN's PokeGear calls: she looks after SILVER (Pokemon Adventures). One after the Radio Tower in JOHTO, one after the HOENN league.
-GreenCall_EventScript_Johto::
+@ GREEN's PokeGear calls during the HOENN story (she looks after SILVER, Pokemon Adventures): H1 early, H2 after the truce,
+@ and a final one after SILVER leaves with GIOVANNI.
+GreenCall_EventScript_H1::
 	lockall
-	goto_if_eq VAR_0x8004, 1, GreenCall_Johto_Direct
-	pokenavcall GreenCall_Text_Johto
+	goto_if_eq VAR_0x8004, 1, GreenCall_H1_Direct
+	pokenavcall GreenCall_Text_H1
 	waitmessage
 	delay 30
 	goto HeroCall_End
 
-GreenCall_Johto_Direct::
-	msgbox GreenCall_Text_Johto, MSGBOX_DEFAULT
+GreenCall_H1_Direct::
+	msgbox GreenCall_Text_H1, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+GreenCall_EventScript_H2::
+	lockall
+	goto_if_eq VAR_0x8004, 1, GreenCall_H2_Direct
+	pokenavcall GreenCall_Text_H2
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+GreenCall_H2_Direct::
+	msgbox GreenCall_Text_H2, MSGBOX_DEFAULT
 	goto HeroCall_End
 
 GreenCall_EventScript_Hoenn::
@@ -903,24 +916,30 @@ GreenCall_Hoenn_Direct::
 	msgbox GreenCall_Text_Hoenn, MSGBOX_DEFAULT
 	goto HeroCall_End
 
-GreenCall_Text_Johto:
-	.string "GREEN: Hi, {PLAYER}! It's GREEN, from\n"
-	.string "PALLET TOWN.\p"
-	.string "I heard about the RADIO TOWER. That\n"
-	.string "kid with the red hair, SILVER: have\l"
-	.string "you run into him?\p"
-	.string "He acts tough, but he's had a hard\n"
-	.string "life. We got out of a bad place\l"
-	.string "together once.\p"
-	.string "If he snaps at you, don't take it\n"
-	.string "personally. Just be patient with him.\p"
-	.string "Thanks. I owe you one!$"
+GreenCall_Text_H1:
+	.string "GREEN: {PLAYER}, it's GREEN. Is it true\n"
+	.string "TEAM ROCKET is in HOENN?\p"
+	.string "If you run into SILVER, please keep an\n"
+	.string "eye on him. He doesn't know how to ask\l"
+	.string "for help.\p"
+	.string "Thanks. I'll be here, worrying.$"
+
+GreenCall_Text_H2:
+	.string "GREEN: {PLAYER}! I heard about the\n"
+	.string "truce. That's wonderful news.\p"
+	.string "Still no word from SILVER. I keep\n"
+	.string "telling myself that's a good sign.\p"
+	.string "Take care of yourself. I mean it.$"
 
 GreenCall_Text_Hoenn:
-	.string "GREEN: {PLAYER}! I heard you won the\n"
-	.string "HOENN LEAGUE. Congratulations!\p"
-	.string "SILVER told me. He pretended he\n"
-	.string "didn't care, but he's been telling\l"
-	.string "everybody.\p"
-	.string "Keep going. You're doing great.\n"
-	.string "I'll see you in the champion's room!$"
+	.string "GREEN: {PLAYER}… I just heard.\p"
+	.string "SILVER left with GIOVANNI. His own\n"
+	.string "father. After everything.\p"
+	.string "I'm not angry. I'm scared for him. I\n"
+	.string "know what it's like to want to run\l"
+	.string "toward the one person who hurt you.\p"
+	.string "I'm going to find him, {PLAYER}. Maybe\n"
+	.string "I can't change his mind, but I can be\l"
+	.string "there when he's ready.\p"
+	.string "Thank you for being kind to him. It\n"
+	.string "mattered more than you know.$"

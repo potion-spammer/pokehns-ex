@@ -5,6 +5,7 @@ MtMoon_Cave_hns_MapScripts::
 	.byte 0
 
 MtMoon_Cave_OnTransition: 
+	call Green_UpdateMtMoon
 	callnative SetTimeBasedEncounters
 	end
 

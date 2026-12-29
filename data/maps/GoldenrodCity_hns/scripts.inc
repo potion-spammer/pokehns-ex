@@ -3,6 +3,7 @@ GoldenrodCity_hns_MapScripts::
 	.byte 0
 
 GoldenrodCity_MapScript_OnTransition::
+	call Green_UpdateGoldenrod
 	call HeroCameo_UpdateGoldenrod
 	end
 
