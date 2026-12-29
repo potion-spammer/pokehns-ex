@@ -334,17 +334,20 @@ PartnerJohto_Text_Vermilion:
 	.string "You beat the JOHTO LEAGUE, and now\n"
 	.string "you're taking on KANTO. I'm so\l"
 	.string "proud of you.\p"
-	.string "I'll be taking the boat home soon.\n"
-	.string "{PLAYER}… when you come to HOENN, look\l"
-	.string "me up in PETALBURG.\p"
-	.string "I'd really like to show you around.\n"
-	.string "Will you come? Promise?$"
+	.string "I told Dad I'd stay in JOHTO a while\n"
+	.string "longer. Your mom said I could use\l"
+	.string "the spare room in NEW BARK.\p"
+	.string "{PLAYER}… whenever you pass through,\n"
+	.string "stop by? I'd love to hear about\l"
+	.string "every GYM.\p"
+	.string "Will you? Promise?$"
 
 PartnerJohto_Text_VermilionYes:
 	.string "{PARTNER}: …Thank you. I'll be\n"
-	.string "waiting.\p"
-	.string "Dad will want to meet you, too.\n"
-	.string "Try not to be nervous.$"
+	.string "waiting at your place.\p"
+	.string "Your mom has already found me an\n"
+	.string "apron. I'm not sure how to feel\l"
+	.string "about that.$"
 
 PartnerJohto_Text_VermilionNo:
 	.string "{PARTNER}: Oh. That's okay.\p"
@@ -403,7 +406,7 @@ PartnerJohto_UpdateHome::
 	call PartnerJohto_SetGfx
 	setflag FLAG_HIDE_PARTNER_HOME
 	goto_if_set FLAG_PARTNER_HOME_SCENE_DONE, PartnerJohto_UpdateHome_End
-	goto_if_unset FLAG_PARTNER_HOME_CALL_DONE, PartnerJohto_UpdateHome_End
+	goto_if_unset FLAG_PARTNER_SCENE_VERMILION_DONE, PartnerJohto_UpdateHome_End
 	clearflag FLAG_HIDE_PARTNER_HOME
 	setobjectxyperm LOCALID_MOM, 8, 4
 	setobjectmovementtype LOCALID_MOM, MOVEMENT_TYPE_FACE_LEFT
@@ -413,6 +416,24 @@ PartnerJohto_UpdateHome_End::
 PartnerJohto_EventScript_HomeScene::
 	lock
 	faceplayer
+	goto_if_set FLAG_BADGE16_GET, PartnerJohto_HomeProposal
+	goto_if_set FLAG_BADGE14_GET, PartnerJohto_HomeChat3
+	goto_if_set FLAG_BADGE12_GET, PartnerJohto_HomeChat2
+	msgbox PartnerJohto_Text_HomeChat1, MSGBOX_DEFAULT
+	release
+	end
+
+PartnerJohto_HomeChat2::
+	msgbox PartnerJohto_Text_HomeChat2, MSGBOX_DEFAULT
+	release
+	end
+
+PartnerJohto_HomeChat3::
+	msgbox PartnerJohto_Text_HomeChat3, MSGBOX_DEFAULT
+	release
+	end
+
+PartnerJohto_HomeProposal::
 	msgbox PartnerJohto_Text_HomeGreet, MSGBOX_DEFAULT
 	msgbox PartnerJohto_Text_HomeAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, PartnerJohto_HomeNo
@@ -436,22 +457,45 @@ PartnerJohto_HomeNo::
 
 PartnerJohto_Text_HomeCall:
 	.string "{PLAYER}! It's {PARTNER}.\p"
-	.string "I took the ferry back to JOHTO. Dad\n"
-	.string "wanted to hear all about KANTO, and\l"
-	.string "I wanted to be somewhere you'd\l"
-	.string "come home to.\p"
-	.string "Your mom found out I was in NEW BARK\n"
-	.string "and practically dragged me inside\l"
-	.string "for dinner. She's a lot. In the best\l"
-	.string "way.\p"
-	.string "You've beaten every GYM in KANTO by\n"
-	.string "now, haven't you? The whole region\l"
-	.string "is talking about it.\p"
+	.string "You beat the last GYM in KANTO,\n"
+	.string "didn't you? Your mom turned the news\l"
+	.string "up so loud I heard it from the\l"
+	.string "kitchen.\p"
 	.string "Come home when you can. There's\n"
 	.string "something I'd rather say to you in\l"
 	.string "person than over a POKéGEAR.\p"
 	.string "If the MAGNET TRAIN isn't running\n"
-	.string "yet, that's the way back. I'll wait.$"
+	.string "yet, that's the way back. I'll be\l"
+	.string "here.$"
+
+PartnerJohto_Text_HomeChat1:
+	.string "{PARTNER}: Oh, hi, {PLAYER}! Your mom lets\n"
+	.string "me use the spare room. I think she\l"
+	.string "likes having someone to feed.\p"
+	.string "KANTO sounds so different from\n"
+	.string "JOHTO. Tell me about the new GYMs.\l"
+	.string "Don't skip the funny parts.$"
+
+PartnerJohto_Text_HomeChat2:
+	.string "{PARTNER}: Your mom keeps a tally of\n"
+	.string "your badges on the fridge. She\l"
+	.string "redraws it every time the news says\l"
+	.string "your name.\p"
+	.string "She has opinions about which GYM\n"
+	.string "should have been easier. I stay out\l"
+	.string "of it.$"
+
+PartnerJohto_Text_HomeChat3:
+	.string "{PARTNER}: Mom wrote. She says the\n"
+	.string "house in LITTLEROOT is far too big\l"
+	.string "for one person, and she's thinking\l"
+	.string "of moving back in with Dad in\l"
+	.string "PETALBURG.\p"
+	.string "Once somebody has a place of their\n"
+	.string "own, she says. I wonder who she\l"
+	.string "means.\p"
+	.string "Almost there, {PLAYER}. One GYM left,\n"
+	.string "and then the LEAGUE.$"
 
 PartnerJohto_Text_HomeGreet:
 	.string "MOM: There you are, {PLAYER}!\p"
