@@ -12,6 +12,34 @@ HeroCameo_IsEthanYes::
 	setvar VAR_RESULT, TRUE
 	return
 
+@ STR_VAR_2 = the other hero's name (ETHAN for a female player, LYRA for a male player).
+HeroCameo_BufferName::
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_BufferNameEthan
+	bufferstring STR_VAR_2, HeroCameo_Text_NameLyra
+	return
+
+HeroCameo_BufferNameEthan::
+	bufferstring STR_VAR_2, HeroCameo_Text_NameEthan
+	return
+
+HeroCameo_Text_NameEthan:
+	.string "ETHAN$"
+
+HeroCameo_Text_NameLyra:
+	.string "LYRA$"
+
+@ ---- NEW BARK TOWN: the neighbor stands at the west exit until the journey is under way ----
+HeroCameo_UpdateNewBark::
+	call HeroCameo_SetGfx
+	goto_if_ge VAR_NEWBARK_TOWN_STATE, 5, HeroCameo_HideNewBark
+	clearflag FLAG_HIDE_HERO_NEWBARK
+	return
+
+HeroCameo_HideNewBark::
+	setflag FLAG_HIDE_HERO_NEWBARK
+	return
+
 @ ---- ELM's aide in the lab: the neighbor left on a journey too ----
 HeroCameo_ElmAideLine::
 	goto_if_set FLAG_HERO_ELM_AIDE_SAID, HeroCameo_Return

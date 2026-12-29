@@ -23,6 +23,7 @@ NewBarkTown_Text_ElmName:
 	.string "PROF.ELM$"
 
 NewBarkTown_OnTransition::
+	call HeroCameo_UpdateNewBark
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 2, NewBarkTown_Set_TalkToElm
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 4, NewBarkTown_Set_TalkToMom
 	end
@@ -51,6 +52,7 @@ NewBarkTown_EventScript_TownSign::
 NewBarkTown_EventScript_Lass::
 	lock
 	faceplayer
+	call HeroCameo_BufferName
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 2, NewBarkTown_EventScript_LassState2
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 3, NewBarkTown_EventScript_LassState3
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 4, NewBarkTown_EventScript_LassState4
@@ -109,6 +111,7 @@ NewBarkTown_EventScript_LeaveTrigger::
 	end
 
 NewBarkTown_EventScript_LeaveTriggersState2::
+	call HeroCameo_BufferName
 	playse SE_PIN
 	applymovement LOCALID_LASS, Common_Movement_ExclamationMark
 	delay 55
@@ -120,6 +123,7 @@ NewBarkTown_EventScript_LeaveTriggersState2::
 	return
 
 NewBarkTown_EventScript_LeaveTriggersState4::
+	call HeroCameo_BufferName
 	playse SE_PIN
 	applymovement LOCALID_LASS, Common_Movement_ExclamationMark
 	delay 55
@@ -243,24 +247,32 @@ NewBarkTown_Text_FatManState3:
 	.string "some new POKéMON.$"
 
 NewBarkTown_Text_LassState2:
-	.string "Wait, {PLAYER}!\p"
-	.string "It's dangerous to go out\n"
-	.string "without a POKéMON!\p"
-	.string "Wild POKéMON jump out of the grass\n"
-	.string "on the way to the next town.$"
+	.string "{STR_VAR_2}: Wait, {PLAYER}!\p"
+	.string "It's dangerous to go out without a\n"
+	.string "POKéMON! Wild POKéMON jump out of\l"
+	.string "the grass on the way to the next\l"
+	.string "town.\p"
+	.string "PROF. ELM wanted to see you first,\n"
+	.string "remember? Go on, he's waiting.$"
 
 NewBarkTown_Text_LassState3:
-	.string "Oh! Your POKéMON is adorable!\n"
-	.string "I wish I had one!$"
+	.string "{STR_VAR_2}: Oh! Is that the POKéMON\n"
+	.string "you picked? It's adorable!\p"
+	.string "PROF. ELM hasn't given me one yet.\n"
+	.string "Maybe if I ask nicely!$"
 
 NewBarkTown_Text_LassState4:
-	.string "Hi, {PLAYER}! Leaving again?\p"
-	.string "You should tell your mom if\n"
-	.string "you are leaving.$"
+	.string "{STR_VAR_2}: Hi, {PLAYER}! Leaving\n"
+	.string "again?\p"
+	.string "You should tell your mom if you're\n"
+	.string "leaving, and call her on your\l"
+	.string "POKéGEAR every so often to let her\l"
+	.string "know how you're doing.$"
 
 NewBarkTown_Text_LassState5:
-	.string "Call your mom on your POKéGEAR\n"
-	.string "to let her know how you're doing.$\p"
+	.string "{STR_VAR_2}: PROF. ELM was asking\n"
+	.string "about you earlier. His LAB is right\l"
+	.string "over there, so go say hi!$"
 
 NewBarkTown_Text_Silver1:
 	.string ". . .\p"
