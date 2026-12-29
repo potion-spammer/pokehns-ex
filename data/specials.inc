@@ -177,6 +177,7 @@ gSpecials::
 	def_special ChooseStarter
 	def_special ChooseHoennGift
 	def_special GiveHoennGiftMon
+	def_special SetBirchTyrantrumBattle
 	def_special StartWallyTutorialBattle
 	def_special ChangePokemonNickname
 	def_special ChoosePartyMon

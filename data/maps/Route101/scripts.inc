@@ -245,7 +245,7 @@ Route101_EventScript_BirchsBag::
 	call Common_EventScript_GiftMon
 	fadescreen FADE_FROM_BLACK
 	setflag FLAG_NO_WILD_CATCHING
-	setwildbattle SPECIES_TYRANTRUM, 60
+	special SetBirchTyrantrumBattle
 	dowildbattle
 	clearflag FLAG_NO_WILD_CATCHING
 	specialvar VAR_RESULT, GetBattleOutcome

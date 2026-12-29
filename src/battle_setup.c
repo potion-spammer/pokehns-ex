@@ -18,6 +18,7 @@
 #include "roamer.h"
 #include "starter_choose.h"
 #include "script_pokemon_util.h"
+#include "caps.h"
 #include "palette.h"
 #include "window.h"
 #include "event_object_movement.h"
@@ -1297,6 +1298,14 @@ static void CB2_GiveHoennGift(void)
     VarSet(VAR_TEMP_TRANSFERRED_SPECIES, sHoennGiftSpecies);
     ResetTasks();
     SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
+}
+
+// Birch's Tyrantrum: level = the current level cap rounded to the nearest multiple of 5. Followed by dowildbattle.
+void SetBirchTyrantrumBattle(void)
+{
+    u32 level = ((GetCurrentLevelCap() + 2) / 5) * 5;
+
+    CreateScriptedWildMon(SPECIES_TYRANTRUM, level, ITEM_NONE);
 }
 
 // VAR_0x8004: 0 = add to the team (box if the team is full), 1 = send straight to the box.

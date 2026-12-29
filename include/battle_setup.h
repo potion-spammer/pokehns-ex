@@ -68,6 +68,7 @@ enum BattleTransition GetSpecialBattleTransition(enum BattleTransitionGroup id);
 void ChooseStarter(void);
 void ChooseHoennGift(void);
 void GiveHoennGiftMon(void);
+void SetBirchTyrantrumBattle(void);
 void ResetTrainerOpponentIds(void);
 void SetMapVarsToTrainerA(void);
 void SetMapVarsToTrainerB(void);

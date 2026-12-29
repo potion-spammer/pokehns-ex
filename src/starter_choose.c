@@ -461,10 +461,7 @@ void SetHoennGiftMode(bool8 on)
 
 u32 GetHoennGiftLevel(void)
 {
-    u32 cap = GetCurrentLevelCap();
-    u32 level = (cap > 45) ? cap - 5 : 40;
-
-    return (level > 100) ? 100 : level;
+    return 5; // a fresh hatchling-level gift: the player raises it from the beginning
 }
 
 u16 GetHoennGiftSpecies(u16 choice)
