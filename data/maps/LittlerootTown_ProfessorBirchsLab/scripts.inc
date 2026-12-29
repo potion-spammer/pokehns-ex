@@ -269,6 +269,7 @@ LittlerootTown_ProfessorBirchsLab_Movement_PlayerEnterLabForJohtoStarter:
 LittlerootTown_ProfessorBirchsLab_EventScript_Aide::
 	lock
 	faceplayer
+	goto_if_set FLAG_IS_HOENN_CHAMPION, LittlerootTown_ProfessorBirchsLab_EventScript_AideChampion
 	goto_if_ge VAR_BIRCH_LAB_STATE, 3, LittlerootTown_ProfessorBirchsLab_EventScript_AideReceivedStarter
 	goto_if_set FLAG_BIRCH_AIDE_MET, LittlerootTown_ProfessorBirchsLab_EventScript_AideAlreadyMet
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_BirchAwayOnFieldwork, MSGBOX_DEFAULT
@@ -992,3 +993,62 @@ LittlerootTown_ProfessorBirchsLab_Text_ScottAboardSSTidalCall:
 	.string "we meet. I'll be waiting!\p"
 	.string "… … … … … …\n"
 	.string "… … … … … Click!$"
+
+LittlerootTown_ProfessorBirchsLab_EventScript_AideChampion::
+	goto_if_set FLAG_AIDE_GIFT_CHAMPION, LittlerootTown_ProfessorBirchsLab_EventScript_AideChampionDone
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_AideChampion, MSGBOX_DEFAULT
+	giveitem ITEM_RARE_CANDY, 3
+	goto_if_eq VAR_RESULT, FALSE, LittlerootTown_ProfessorBirchsLab_EventScript_AideNoRoom
+	setflag FLAG_AIDE_GIFT_CHAMPION
+	goto LittlerootTown_ProfessorBirchsLab_EventScript_AideChampionDone
+
+LittlerootTown_ProfessorBirchsLab_EventScript_AideChampionDone::
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, LittlerootTown_ProfessorBirchsLab_EventScript_AideFinale
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_AideChampionDone, MSGBOX_DEFAULT
+	release
+	end
+
+LittlerootTown_ProfessorBirchsLab_EventScript_AideFinale::
+	goto_if_set FLAG_AIDE_GIFT_FINALE, LittlerootTown_ProfessorBirchsLab_EventScript_AideFinaleDone
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_AideFinale, MSGBOX_DEFAULT
+	giveitem ITEM_PP_UP, 2
+	goto_if_eq VAR_RESULT, FALSE, LittlerootTown_ProfessorBirchsLab_EventScript_AideNoRoom
+	setflag FLAG_AIDE_GIFT_FINALE
+LittlerootTown_ProfessorBirchsLab_EventScript_AideFinaleDone::
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_AideFinaleDone, MSGBOX_DEFAULT
+	release
+	end
+
+LittlerootTown_ProfessorBirchsLab_EventScript_AideNoRoom::
+	msgbox LittlerootTown_ProfessorBirchsLab_Text_AideNoRoom, MSGBOX_DEFAULT
+	release
+	end
+
+LittlerootTown_ProfessorBirchsLab_Text_AideChampion:
+	.string "Oh! You're the new HOENN CHAMPION!\p"
+	.string "The PROFESSOR has been reading about\n"
+	.string "you in every paper that reaches the lab.\p"
+	.string "He left these for you. He said the\n"
+	.string "champion should never be short on\l"
+	.string "ways to grow.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_AideChampionDone:
+	.string "Fieldwork has been so busy since the\n"
+	.string "League. Everyone wants to study\l"
+	.string "how a champion trains!$"
+
+LittlerootTown_ProfessorBirchsLab_Text_AideFinale:
+	.string "I heard what happened at the SPACE\n"
+	.string "CENTER. The whole lab went quiet.\p"
+	.string "The PROFESSOR asked me to give you\n"
+	.string "this. Thank you for keeping HOENN\l"
+	.string "safe.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_AideFinaleDone:
+	.string "The PROFESSOR says it's a good day\n"
+	.string "for fieldwork. I think he means it's\l"
+	.string "a good day, period.$"
+
+LittlerootTown_ProfessorBirchsLab_Text_AideNoRoom:
+	.string "Your BAG is full! Come back after you\n"
+	.string "make some room.$"
