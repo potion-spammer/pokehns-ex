@@ -18,10 +18,31 @@ Route101_EventScript_HideMapNamePopup::
 
 Route101_EventScript_StartBirchRescue::
 	lockall
-	applymovement LOCALID_ROUTE101_KID, Common_Movement_ExclamationMark
+	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
 	waitmovement 0
-	applymovement LOCALID_ROUTE101_KID, Common_Movement_FacePlayer
+	msgbox Route101_Text_KidShout, MSGBOX_DEFAULT
+	closemessage
+	@ The kid runs in from the west edge, off screen, down whichever column of the 2-wide path the player is NOT in.
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_eq VAR_0x8004, 10, Route101_EventScript_KidArrivesRight
+	applymovement LOCALID_ROUTE101_KID, Route101_Movement_KidRunToPlayersLeft
 	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_FaceLeft
+	applymovement LOCALID_ROUTE101_KID, Common_Movement_FaceRight
+	waitmovement 0
+	goto Route101_EventScript_KidTalks
+	end
+
+Route101_EventScript_KidArrivesRight::
+	applymovement LOCALID_ROUTE101_KID, Route101_Movement_KidRunToPlayersRight
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
+	applymovement LOCALID_ROUTE101_KID, Common_Movement_FaceLeft
+	waitmovement 0
+	goto Route101_EventScript_KidTalks
+	end
+
+Route101_EventScript_KidTalks::
 	msgbox Route101_Text_KidTyrantrum, MSGBOX_DEFAULT
 	closemessage
 	playbgm MUS_HELP, TRUE
@@ -294,6 +315,39 @@ Route101_EventScript_HideBrendanInBedroom::
 	setflag FLAG_HIDE_LITTLEROOT_TOWN_BRENDANS_HOUSE_RIVAL_BEDROOM
 	return
 
+Route101_Movement_KidRunToPlayersLeft:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+Route101_Movement_KidRunToPlayersRight:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
+
 Route101_Movement_BirchApproachPlayer:
 	walk_right
 	step_end
@@ -319,9 +373,12 @@ Route101_Text_UseTheBag:
 	.string "POKéMON. Choose one to help you, then\l"
 	.string "keep that TYRANTRUM off me!$"
 
+Route101_Text_KidShout:
+	.string "KID: Hey! Hey, you! Wait!$"
+
 Route101_Text_KidTyrantrum:
 	.string "KID: I can't believe it!\p"
-	.string "A TYRANTRUM got loose from the POKéZON\n"
+	.string "A TYRANTRUM got loose from the\n"
 	.string "FOSSIL PARK, and it's chasing\l"
 	.string "PROF. BIRCH!\p"
 	.string "You've got to help him!$"

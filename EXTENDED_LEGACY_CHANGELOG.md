@@ -51,3 +51,7 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 
 ## Pokedex area map and tier unlocks
 - Newer-generation Pokemon that a region's tier unlocks (for example Starly after the Johto tier 2 clear) now appear on the Pokedex area map, on the routes and caves of that region that have land or water encounters. Before the unlock they show no location, and they follow the same Johto/Kanto/Hoenn split as the wild encounters themselves. (Not playtested.)
+
+## Cutscene movement pass
+- Route 101: the kid now shouts, then runs in from the west edge (off screen) along the free column of the two-wide path and stops right beside you (left or right depending on your column). The player and kid turn to face each other before he speaks. His old spot was inside the tree line; it is gone. Text fixed to plain FOSSIL PARK.
+- Lilycove: May steps out of the CONTEST HALL door (door sound), calls out, and walks down the column beside the door, across row 5 and down to the tile right of you. The player is first stepped to a known tile so the path is always clear, and the route avoids every wandering NPC's range. After the explanation she walks back to the door and leaves (new flag FLAG_HIDE_LILYCOVE_LOBBY_MAY, 965). (Not playtested.)

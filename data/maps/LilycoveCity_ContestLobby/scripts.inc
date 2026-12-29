@@ -6,6 +6,7 @@ LilycoveCity_ContestLobby_MapScripts::
 @ Some scripts for this room are split into data/scripts/contest_hall and data/scripts/berry_blender
 
 LilycoveCity_ContestLobby_OnTransition:
+	setflag FLAG_HIDE_LILYCOVE_LOBBY_MAY
 	call LilycoveCity_ContestLobby_EventScript_TryShowContestReporter
 	call LilycoveCity_ContestLobby_EventScript_TryShowBlendMaster
 	end
@@ -34,14 +35,44 @@ LilycoveCity_ContestLobby_EventScript_MayIntro::
 	goto_if_set FLAG_MAY_CONTEST_INTRO, LilycoveCity_ContestLobby_EventScript_MayIntroDone
 	lockall
 	setflag FLAG_MAY_CONTEST_INTRO
-	applymovement LOCALID_CONTEST_LOBBY_MAY, Common_Movement_ExclamationMark
+	@ Stand the player on (14, 10), just inside the doors, so MAY's path across the room is always clear.
+	getplayerxy VAR_0x8004, VAR_0x8005
+	call_if_eq VAR_0x8004, 15, LilycoveCity_ContestLobby_EventScript_PlayerStepLeft
+	call_if_eq VAR_0x8005, 11, LilycoveCity_ContestLobby_EventScript_PlayerStepUp
+	delay 30
+	@ MAY comes out of the CONTEST HALL door at the north wall.
+	playse SE_DOOR
+	clearflag FLAG_HIDE_LILYCOVE_LOBBY_MAY
+	addobject LOCALID_CONTEST_LOBBY_MAY
+	delay 20
+	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
 	waitmovement 0
-	applymovement LOCALID_CONTEST_LOBBY_MAY, Common_Movement_FacePlayer
+	checkplayergender
+	call_if_eq VAR_RESULT, MALE, LilycoveCity_ContestLobby_EventScript_MayCallsOut
+	applymovement LOCALID_CONTEST_LOBBY_MAY, LilycoveCity_ContestLobby_Movement_MayApproach
+	waitmovement LOCALID_CONTEST_LOBBY_MAY
+	applymovement LOCALID_PLAYER, Common_Movement_FaceRight
+	applymovement LOCALID_CONTEST_LOBBY_MAY, Common_Movement_FaceLeft
 	waitmovement 0
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, LilycoveCity_ContestLobby_EventScript_MayIntroPartner
 	msgbox LilycoveCity_ContestLobby_Text_MayIntroExRival, MSGBOX_DEFAULT
 	goto LilycoveCity_ContestLobby_EventScript_MayGivePass
+
+LilycoveCity_ContestLobby_EventScript_PlayerStepLeft::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkLeft
+	waitmovement 0
+	return
+
+LilycoveCity_ContestLobby_EventScript_PlayerStepUp::
+	applymovement LOCALID_PLAYER, Common_Movement_WalkUp
+	waitmovement 0
+	return
+
+LilycoveCity_ContestLobby_EventScript_MayCallsOut::
+	msgbox LilycoveCity_ContestLobby_Text_MayCallsOut, MSGBOX_DEFAULT
+	closemessage
+	return
 
 LilycoveCity_ContestLobby_EventScript_MayIntroPartner::
 	goto_if_set FLAG_PARTNER_DECLINED, LilycoveCity_ContestLobby_EventScript_MayIntroPartnerSolo
@@ -56,9 +87,54 @@ LilycoveCity_ContestLobby_EventScript_MayGivePass::
 	giveitem ITEM_CONTEST_PASS
 	setflag FLAG_KANTO_CONTESTS_OPEN
 	msgbox LilycoveCity_ContestLobby_Text_MayExplainContests, MSGBOX_DEFAULT
+	closemessage
+	@ MAY heads back to the hall the way she came; the announcement plays as she leaves.
+	applymovement LOCALID_CONTEST_LOBBY_MAY, LilycoveCity_ContestLobby_Movement_MayLeave
 	msgbox LilycoveCity_ContestLobby_Text_KantoOpenAnnouncement, MSGBOX_DEFAULT
+	closemessage
+	waitmovement LOCALID_CONTEST_LOBBY_MAY
+	playse SE_DOOR
+	removeobject LOCALID_CONTEST_LOBBY_MAY
+	setflag FLAG_HIDE_LILYCOVE_LOBBY_MAY
 	releaseall
 	end
+
+@ The path avoids every wandering NPC's range: down the column beside the door, across row 5, down column 15.
+LilycoveCity_ContestLobby_Movement_MayApproach:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+LilycoveCity_ContestLobby_Movement_MayLeave:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	step_end
 
 LilycoveCity_ContestLobby_EventScript_MayIntroDone::
 	end
@@ -77,17 +153,18 @@ LilycoveCity_ContestLobby_EventScript_MayChatPartner::
 	release
 	end
 
+LilycoveCity_ContestLobby_Text_MayCallsOut:
+	.string "MAY: {PLAYER}{KUN}! Over here!$"
+
 LilycoveCity_ContestLobby_Text_MayIntroPartner:
-	.string "MAY: {PLAYER}{KUN}! Over here!\p"
-	.string "I was hoping you'd come through\n"
+	.string "MAY: I was hoping you'd come through\n"
 	.string "LILYCOVE. This is the CONTEST HALL.\p"
 	.string "Back home, my mom always said battles\n"
 	.string "show how strong a POKéMON is. CONTESTS\l"
 	.string "show how well you know it.$"
 
 LilycoveCity_ContestLobby_Text_MayIntroPartnerSolo:
-	.string "MAY: {PLAYER}{KUN}! Over here!\p"
-	.string "I know you're traveling on your own,\n"
+	.string "MAY: I know you're traveling alone,\n"
 	.string "but I couldn't let you walk past the\l"
 	.string "CONTEST HALL without telling you\l"
 	.string "about it.\p"

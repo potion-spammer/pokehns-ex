@@ -1651,6 +1651,7 @@
 #define FLAG_TRAIL_CALL1                           (HOENN_FLAGS_START + 962)
 #define FLAG_TRAIL_CALL2                           (HOENN_FLAGS_START + 963)
 #define FLAG_TRAIL_CALL3                           (HOENN_FLAGS_START + 964)
+#define FLAG_HIDE_LILYCOVE_LOBBY_MAY               (HOENN_FLAGS_START + 965)
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
