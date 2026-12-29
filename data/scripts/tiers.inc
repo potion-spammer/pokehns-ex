@@ -2,9 +2,16 @@
 
 TierCall_EventScript_Tier2::
 	lockall
+	goto_if_eq VAR_0x8004, 1, TierCall_EventScript_Tier2_Direct
 	pokenavcall TierCall_Text_Tier2
 	waitmessage
 	delay 30
+	goto TierCall_EventScript_Tier2_Common
+
+TierCall_EventScript_Tier2_Direct::
+	msgbox TierCall_Text_Tier2, MSGBOX_DEFAULT
+
+TierCall_EventScript_Tier2_Common::
 	special Tier_StartNext
 	playfanfare MUS_OBTAIN_ITEM
 	msgbox TierCall_Text_Tier2Notice, MSGBOX_DEFAULT
@@ -15,9 +22,16 @@ TierCall_EventScript_Tier2::
 
 TierCall_EventScript_Tier3::
 	lockall
+	goto_if_eq VAR_0x8004, 1, TierCall_EventScript_Tier3_Direct
 	pokenavcall TierCall_Text_Tier3
 	waitmessage
 	delay 30
+	goto TierCall_EventScript_Tier3_Common
+
+TierCall_EventScript_Tier3_Direct::
+	msgbox TierCall_Text_Tier3, MSGBOX_DEFAULT
+
+TierCall_EventScript_Tier3_Common::
 	special Tier_StartNext
 	playfanfare MUS_OBTAIN_ITEM
 	msgbox TierCall_Text_Tier3Notice, MSGBOX_DEFAULT
@@ -138,3 +152,168 @@ LeagueGrind_Text_Money2:
 LeagueGrind_Text_Money3:
 	.string "The LEAGUE pays a prize of ¥50,000\n"
 	.string "for another victory!$"
+
+@ Professor calls after a region is cleared again (one per region per tier). VAR_0x8004 = 1 when match calls are
+@ disabled: the same words are shown as a plain message.
+
+TierProf_Johto2::
+	lockall
+	goto_if_eq VAR_0x8004, 1, TierProf_Johto2_Direct
+	pokenavcall TierProf_Johto2_Text
+	waitmessage
+	delay 30
+	closemessage
+	releaseall
+	end
+
+TierProf_Johto2_Direct::
+	msgbox TierProf_Johto2_Text, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+TierProf_Johto2_Text:
+	.string "PROF. ELM: {PLAYER}!\n"
+	.string "I heard you took on the JOHTO\n"
+	.string "challenge again!\p"
+	.string "I saw a POKéMON from SINNOH\n"
+	.string "recently, near ROUTE 29.\p"
+	.string "I wonder why it is so far away\n"
+	.string "from home.\p"
+	.string "Keep an eye on the grass and\n"
+	.string "the water out there.$"
+
+TierProf_Johto3::
+	lockall
+	goto_if_eq VAR_0x8004, 1, TierProf_Johto3_Direct
+	pokenavcall TierProf_Johto3_Text
+	waitmessage
+	delay 30
+	closemessage
+	releaseall
+	end
+
+TierProf_Johto3_Direct::
+	msgbox TierProf_Johto3_Text, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+TierProf_Johto3_Text:
+	.string "PROF. ELM: {PLAYER}!\n"
+	.string "I heard you swept the JOHTO\n"
+	.string "GYMS yet again!\p"
+	.string "I saw a POKéMON from ALOLA\n"
+	.string "recently, near ROUTE 29.\p"
+	.string "I wonder why it is so far away\n"
+	.string "from home.\p"
+	.string "The routes are livelier than\n"
+	.string "ever. Be careful out there!$"
+
+TierProf_Kanto2::
+	lockall
+	goto_if_eq VAR_0x8004, 1, TierProf_Kanto2_Direct
+	pokenavcall TierProf_Kanto2_Text
+	waitmessage
+	delay 30
+	closemessage
+	releaseall
+	end
+
+TierProf_Kanto2_Direct::
+	msgbox TierProf_Kanto2_Text, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+TierProf_Kanto2_Text:
+	.string "PROF. OAK: {PLAYER}!\n"
+	.string "I heard you took on the KANTO\n"
+	.string "challenge again!\p"
+	.string "I saw a POKéMON from UNOVA\n"
+	.string "recently, near ROUTE 1.\p"
+	.string "I wonder why it is so far away\n"
+	.string "from home.\p"
+	.string "Keep an eye on the grass and\n"
+	.string "the water out there.$"
+
+TierProf_Kanto3::
+	lockall
+	goto_if_eq VAR_0x8004, 1, TierProf_Kanto3_Direct
+	pokenavcall TierProf_Kanto3_Text
+	waitmessage
+	delay 30
+	closemessage
+	releaseall
+	end
+
+TierProf_Kanto3_Direct::
+	msgbox TierProf_Kanto3_Text, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+TierProf_Kanto3_Text:
+	.string "PROF. OAK: {PLAYER}!\n"
+	.string "I heard you swept the KANTO\n"
+	.string "GYMS yet again!\p"
+	.string "I saw a POKéMON from GALAR\n"
+	.string "recently, near ROUTE 1.\p"
+	.string "I wonder why it is so far away\n"
+	.string "from home.\p"
+	.string "The routes are livelier than\n"
+	.string "ever. Be careful out there!$"
+
+TierProf_Hoenn2::
+	lockall
+	goto_if_eq VAR_0x8004, 1, TierProf_Hoenn2_Direct
+	pokenavcall TierProf_Hoenn2_Text
+	waitmessage
+	delay 30
+	closemessage
+	releaseall
+	end
+
+TierProf_Hoenn2_Direct::
+	msgbox TierProf_Hoenn2_Text, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+TierProf_Hoenn2_Text:
+	.string "PROF. BIRCH: {PLAYER}!\n"
+	.string "I heard you took on the HOENN\n"
+	.string "challenge again!\p"
+	.string "I saw a POKéMON from KALOS\n"
+	.string "recently, near ROUTE 101.\p"
+	.string "I wonder why it is so far away\n"
+	.string "from home.\p"
+	.string "Keep an eye on the grass and\n"
+	.string "the water out there.$"
+
+TierProf_Hoenn3::
+	lockall
+	goto_if_eq VAR_0x8004, 1, TierProf_Hoenn3_Direct
+	pokenavcall TierProf_Hoenn3_Text
+	waitmessage
+	delay 30
+	closemessage
+	releaseall
+	end
+
+TierProf_Hoenn3_Direct::
+	msgbox TierProf_Hoenn3_Text, MSGBOX_DEFAULT
+	closemessage
+	releaseall
+	end
+
+TierProf_Hoenn3_Text:
+	.string "PROF. BIRCH: {PLAYER}!\n"
+	.string "I heard you swept the HOENN\n"
+	.string "GYMS yet again!\p"
+	.string "I saw a POKéMON from PALDEA\n"
+	.string "recently, near ROUTE 101.\p"
+	.string "I wonder why it is so far away\n"
+	.string "from home.\p"
+	.string "The routes are livelier than\n"
+	.string "ever. Be careful out there!$"

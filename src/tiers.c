@@ -178,6 +178,40 @@ void Tier_TryAddWildGen(u16 *species, bool8 water)
 extern const u8 TierCall_EventScript_Tier2[];
 extern const u8 TierCall_EventScript_Tier3[];
 
+extern const u8 TierProf_Johto2[];
+extern const u8 TierProf_Johto3[];
+extern const u8 TierProf_Kanto2[];
+extern const u8 TierProf_Kanto3[];
+extern const u8 TierProf_Hoenn2[];
+extern const u8 TierProf_Hoenn3[];
+
+static const struct { u8 region; u8 tier; u16 flag; const u8 *script; } sProfCalls[] =
+{
+    { TIER_REGION_JOHTO, 2, FLAG_PROF_CALL_J2, TierProf_Johto2 },
+    { TIER_REGION_JOHTO, 3, FLAG_PROF_CALL_J3, TierProf_Johto3 },
+    { TIER_REGION_KANTO, 2, FLAG_PROF_CALL_K2, TierProf_Kanto2 },
+    { TIER_REGION_KANTO, 3, FLAG_PROF_CALL_K3, TierProf_Kanto3 },
+    { TIER_REGION_HOENN, 2, FLAG_PROF_CALL_H2, TierProf_Hoenn2 },
+    { TIER_REGION_HOENN, 3, FLAG_PROF_CALL_H3, TierProf_Hoenn3 },
+};
+
+// One professor call the first time a region has been cleared at a tier.
+static bool8 TryTriggerProfessorCall(void)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sProfCalls); i++)
+    {
+        if (FlagGet(sProfCalls[i].flag) || !FlagGet(sClearFlags[sProfCalls[i].tier - 2][sProfCalls[i].region]))
+            continue;
+        FlagSet(sProfCalls[i].flag);
+        VarSet(VAR_0x8004, gSaveBlock3Ptr->challengeSettings.disableMatchCall);
+        ScriptContext_SetupScript(sProfCalls[i].script);
+        return TRUE;
+    }
+    return FALSE;
+}
+
 bool8 Tier_TryTriggerCall(void)
 {
     u8 mapType = gMapHeader.mapType;
@@ -187,23 +221,23 @@ bool8 Tier_TryTriggerCall(void)
         return FALSE;
     if (tier >= 2)
         UpdateRegionClears(tier);
-    if (gSaveBlock3Ptr->challengeSettings.disableMatchCall)
-        return FALSE;
     if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
      && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
         return FALSE;
 
     if (tier == 1)
     {
+        VarSet(VAR_0x8004, gSaveBlock3Ptr->challengeSettings.disableMatchCall);
         ScriptContext_SetupScript(TierCall_EventScript_Tier2);
         return TRUE;
     }
     if (tier == 2 && FlagGet(FLAG_TIER2_CLEAR_JOHTO) && FlagGet(FLAG_TIER2_CLEAR_KANTO) && FlagGet(FLAG_TIER2_CLEAR_HOENN))
     {
+        VarSet(VAR_0x8004, gSaveBlock3Ptr->challengeSettings.disableMatchCall);
         ScriptContext_SetupScript(TierCall_EventScript_Tier3);
         return TRUE;
     }
-    return FALSE;
+    return TryTriggerProfessorCall();
 }
 
 #endif // IS_HNS
