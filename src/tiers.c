@@ -236,6 +236,79 @@ bool8 HeroCall_TryTrigger(void)
     return TRUE;
 }
 
+extern const u8 FriendCall_Silver_0[];
+extern const u8 FriendCall_Silver_1[];
+extern const u8 FriendCall_Silver_2[];
+extern const u8 FriendCall_Green_0[];
+extern const u8 FriendCall_Green_1[];
+extern const u8 FriendCall_Green_2[];
+extern const u8 FriendCall_Wally_0[];
+extern const u8 FriendCall_Wally_1[];
+extern const u8 FriendCall_Wally_2[];
+extern const u8 FriendCall_Partner_0[];
+extern const u8 FriendCall_Partner_1[];
+extern const u8 FriendCall_Partner_2[];
+
+#define FRIEND_CALL_COOLDOWN_STEPS 3000
+
+static const u8 *const sFriendScripts[4][3] =
+{
+    { FriendCall_Silver_0, FriendCall_Silver_1, FriendCall_Silver_2 },
+    { FriendCall_Green_0, FriendCall_Green_1, FriendCall_Green_2 },
+    { FriendCall_Wally_0, FriendCall_Wally_1, FriendCall_Wally_2 },
+    { FriendCall_Partner_0, FriendCall_Partner_1, FriendCall_Partner_2 },
+};
+
+static bool8 FriendCall_MilestoneMet(u32 line)
+{
+    switch (line)
+    {
+    case 0:
+        return TRUE;
+    case 1:
+        return FlagGet(FLAG_TIER2_CLEAR_JOHTO) || FlagGet(FLAG_TIER2_CLEAR_KANTO) || FlagGet(FLAG_TIER2_CLEAR_HOENN);
+    default:
+        return FlagGet(FLAG_TIER3_CLEAR_JOHTO) || FlagGet(FLAG_TIER3_CLEAR_KANTO) || FlagGet(FLAG_TIER3_CLEAR_HOENN);
+    }
+}
+
+// Occasional friend calls once the Giovanni finale is over: contacts take turns, at most one call per cooldown, and each has only 3 lines.
+bool8 FriendCall_TryTrigger(void)
+{
+    u8 mapType = gMapHeader.mapType;
+    u32 steps, turn, progress, i;
+
+    if (!FlagGet(FLAG_GIOVANNI_FINAL_DONE))
+        return FALSE;
+    steps = VarGet(VAR_FRIEND_CALL_STEPS);
+    if (steps < FRIEND_CALL_COOLDOWN_STEPS)
+    {
+        VarSet(VAR_FRIEND_CALL_STEPS, steps + 1);
+        return FALSE;
+    }
+    if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
+     && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
+        return FALSE;
+
+    turn = VarGet(VAR_FRIEND_CALL_TURN) & 3;
+    progress = VarGet(VAR_FRIEND_CALL_PROGRESS);
+    for (i = 0; i < 4; i++)
+    {
+        u32 who = (turn + i) & 3;
+        u32 line = (progress >> (who * 4)) & 0xF;
+
+        if (line >= 3 || (who == 3 && FlagGet(FLAG_PARTNER_DECLINED)) || !FriendCall_MilestoneMet(line))
+            continue;
+        VarSet(VAR_FRIEND_CALL_PROGRESS, progress + (1 << (who * 4)));
+        VarSet(VAR_FRIEND_CALL_TURN, (who + 1) & 3);
+        VarSet(VAR_FRIEND_CALL_STEPS, 0);
+        VarSet(VAR_0x8004, gSaveBlock3Ptr->challengeSettings.disableMatchCall);
+        ScriptContext_SetupScript(sFriendScripts[who][line]);
+        return TRUE;
+    }
+    return FALSE;
+}
+
 extern const u8 TierCall_EventScript_Tier2[];
 extern const u8 TierCall_EventScript_Tier3[];
 
