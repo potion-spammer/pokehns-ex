@@ -1,7 +1,7 @@
 @ The player's partner is NORMAN's child, the "new kid in town" of the original HOENN story ({PARTNER}: MAY for a male
 @ player, BRENDAN for a female player). They arrive by ferry in OLIVINE CITY, the only way into JOHTO until the
 @ MAGNET TRAIN is repaired, and are met there after the lighthouse AMPHAROS is healed. Later one-time scenes follow
-@ in Cianwood, Mahogany, Blackthorn and Vermilion. The partner's sprite is VAR_OBJ_GFX_ID_C (the same one the
+@ in Cianwood, Mahogany and Blackthorn. The partner never appears in KANTO: they stay in JOHTO for a journey of their own. The partner's sprite is VAR_OBJ_GFX_ID_C (the same one the
 @ Littleroot home uses after the time skip).
 @
 @ Visibility (object flag = FLAG_HIDE_PARTNER_x): shown while the town's requirement is met and its scene is not done.
@@ -63,18 +63,6 @@ PartnerJohto_UpdateBlackthorn::
 
 PartnerJohto_HideBlackthorn::
 	setflag FLAG_HIDE_PARTNER_BLACKTHORN
-	return
-
-PartnerJohto_UpdateVermilion::
-	call PartnerJohto_SetGfx
-	goto_if_set FLAG_PARTNER_SCENE_VERMILION_DONE, PartnerJohto_HideVermilion
-	goto_if_unset FLAG_PARTNER_MET, PartnerJohto_HideVermilion
-	goto_if_unset FLAG_DEFEATED_VERMILION_GYM, PartnerJohto_HideVermilion
-	clearflag FLAG_HIDE_PARTNER_VERMILION
-	return
-
-PartnerJohto_HideVermilion::
-	setflag FLAG_HIDE_PARTNER_VERMILION
 	return
 
 @ The partner's starter matches the type of the player's JOHTO starter: Cyndaquil -> Torchic, Totodile -> Mudkip,
@@ -171,32 +159,11 @@ PartnerJohto_EventScript_Blackthorn::
 	msgbox PartnerJohto_Text_BlackthornAfter, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_PARTNER_SCENE_BLACKTHORN_DONE
+	@ The partner's JOHTO journey starts here. The old VERMILION flag now means "has moved into the New Bark spare room".
+	setflag FLAG_PARTNER_SCENE_VERMILION_DONE
 	setflag FLAG_HIDE_PARTNER_BLACKTHORN
 	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_PARTNER_BLACKTHORN
-	fadescreen FADE_FROM_BLACK
-	release
-	end
-
-@ ---- VERMILION CITY (after the Vermilion GYM): the invitation to HOENN ----
-PartnerJohto_EventScript_Vermilion::
-	lock
-	faceplayer
-	msgbox PartnerJohto_Text_Vermilion, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, PartnerJohto_VermilionNo
-	msgbox PartnerJohto_Text_VermilionYes, MSGBOX_DEFAULT
-	goto PartnerJohto_VermilionEnd
-
-PartnerJohto_VermilionNo::
-	msgbox PartnerJohto_Text_VermilionNo, MSGBOX_DEFAULT
-	goto PartnerJohto_VermilionEnd
-
-PartnerJohto_VermilionEnd::
-	closemessage
-	setflag FLAG_PARTNER_SCENE_VERMILION_DONE
-	setflag FLAG_HIDE_PARTNER_VERMILION
-	fadescreen FADE_TO_BLACK
-	removeobject LOCALID_PARTNER_VERMILION
 	fadescreen FADE_FROM_BLACK
 	release
 	end
@@ -325,36 +292,17 @@ PartnerJohto_Text_Blackthorn:
 PartnerJohto_Text_BlackthornAfter:
 	.string "{PARTNER}: It's a little embarrassing\n"
 	.string "to hand over, so just take it, okay?\p"
+	.string "Watching you do this made me want a\n"
+	.string "JOHTO journey of my own. I'm going to\l"
+	.string "take on the GYMs here while you're at\l"
+	.string "the LEAGUE and in KANTO.\p"
+	.string "Your mom said I can use the spare room\n"
+	.string "in NEW BARK as a base. She has already\l"
+	.string "found me an apron. I'm not sure how to\l"
+	.string "feel about that.\p"
+	.string "Stop by when you pass through? I'd love\n"
+	.string "to hear about every GYM.\p"
 	.string "Good luck at the LEAGUE, {PLAYER}!$"
-
-PartnerJohto_Text_Vermilion:
-	.string "{PARTNER}: The harbor smells like salt\n"
-	.string "and engine oil. It reminds me of\l"
-	.string "HOENN.\p"
-	.string "You beat the JOHTO LEAGUE, and now\n"
-	.string "you're taking on KANTO. I'm so\l"
-	.string "proud of you.\p"
-	.string "Watching you made me want a JOHTO\n"
-	.string "journey of my own. I told Dad I'd\l"
-	.string "stay a while and take on the GYMs\l"
-	.string "here. Your mom said I could use the\l"
-	.string "spare room in NEW BARK as a base.\p"
-	.string "{PLAYER}… whenever you pass through,\n"
-	.string "stop by? I'd love to hear about\l"
-	.string "every GYM.\p"
-	.string "Will you? Promise?$"
-
-PartnerJohto_Text_VermilionYes:
-	.string "{PARTNER}: …Thank you. I'll be\n"
-	.string "waiting at your place.\p"
-	.string "Your mom has already found me an\n"
-	.string "apron. I'm not sure how to feel\l"
-	.string "about that.$"
-
-PartnerJohto_Text_VermilionNo:
-	.string "{PARTNER}: Oh. That's okay.\p"
-	.string "Still call me, alright? I'll be\n"
-	.string "hoping.$"
 
 @ ---- INDIGO PLATEAU (before the first JOHTO LEAGUE run): a supportive POKeGEAR call ----
 PartnerJohto_EventScript_PlateauCall::
@@ -374,23 +322,22 @@ PartnerJohto_Text_PlateauName:
 
 PartnerJohto_Text_PlateauCall:
 	.string "{PLAYER}! It's {PARTNER}.\p"
-	.string "I saw you made it to the INDIGO\n"
-	.string "PLATEAU. Of course you did.\p"
-	.string "I'm in KANTO, training for my own\n"
-	.string "LEAGUE. Funny, we're climbing the\l"
-	.string "same mountain from opposite sides.\p"
+	.string "I saw on the news that you made it to\n"
+	.string "the INDIGO PLATEAU. Of course you did.\p"
+	.string "I'm back in NEW BARK, training for my\n"
+	.string "own JOHTO GYM run. Your mom's cooking\l"
+	.string "is dangerous. I've had thirds.\p"
 	.string "Don't let the ELITE FOUR rattle you.\n"
-	.string "And don't hold anything back for\l"
-	.string "my sake. I'd never forgive you.\p"
+	.string "And don't hold anything back for my\l"
+	.string "sake. I'd never forgive you.\p"
 	.string "Whatever happens in there, call me\n"
 	.string "after. Win or lose, I want to hear\l"
 	.string "every bit of it.\p"
-	.string "I'll be waiting at the other end.\n"
 	.string "Go get them, {PLAYER}!$"
 
 
 @ ---- After the 8th KANTO badge: a PokeGEAR call, then the scene in the player's New Bark home ----
-@ Tail of the VIRIDIAN gym trip: the partner (who sailed home from VERMILION) is back in JOHTO and calls.
+@ Tail of the VIRIDIAN gym trip: the partner (who has been in JOHTO all along) calls.
 PartnerJohto_EventScript_HomeCall::
 	lock
 	call PartnerJohto_SetGfx
@@ -409,6 +356,7 @@ PartnerJohto_UpdateHome::
 	setflag FLAG_HIDE_PARTNER_HOME
 	goto_if_set FLAG_PARTNER_HOME_SCENE_DONE, PartnerJohto_UpdateHome_End
 	goto_if_unset FLAG_PARTNER_SCENE_VERMILION_DONE, PartnerJohto_UpdateHome_End
+	goto_if_unset FLAG_IS_CHAMPION, PartnerJohto_UpdateHome_End
 	clearflag FLAG_HIDE_PARTNER_HOME
 	setobjectxyperm LOCALID_MOM, 8, 4
 	setobjectmovementtype LOCALID_MOM, MOVEMENT_TYPE_FACE_LEFT
@@ -483,9 +431,8 @@ PartnerJohto_Text_HomeCall:
 	.string "Come home when you can. There's\n"
 	.string "something I'd rather say to you in\l"
 	.string "person than over a POKéGEAR.\p"
-	.string "If the MAGNET TRAIN isn't running\n"
-	.string "yet, that's the way back. I'll be\l"
-	.string "here.$"
+	.string "The MAGNET TRAIN or the ferry will\n"
+	.string "bring you back. I'll be here.$"
 
 PartnerJohto_Text_HomeChat1:
 	.string "{PARTNER}: Oh, hi, {PLAYER}! I'm using your\n"

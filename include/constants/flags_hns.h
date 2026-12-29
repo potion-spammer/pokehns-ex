@@ -1641,6 +1641,11 @@
 
 #define FLAG_HIDE_ROUTE_101_KID                    (HOENN_FLAGS_START + 956)
 
+#define FLAG_HIDE_KANTO_SCOUT_VIRIDIAN                            (HOENN_FLAGS_START + 957)
+#define FLAG_HIDE_KANTO_SCOUT_SAFFRON                             (HOENN_FLAGS_START + 958)
+#define FLAG_HIDE_KANTO_SCOUT_LAVENDER                            (HOENN_FLAGS_START + 959)
+#define FLAG_HIDE_KANTO_SCOUT_CELADON                             (HOENN_FLAGS_START + 960)
+
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)

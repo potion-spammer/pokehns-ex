@@ -4,6 +4,7 @@ SaffronCity_hns_MapScripts::
 
 SaffronCity_EventScript_CityEnter::
 	setflag FLAG_VISITED_SAFFRON_CITY
+	call KantoScout_UpdateSaffron
 	end
 
 SaffronCity_Text_BaobaName:

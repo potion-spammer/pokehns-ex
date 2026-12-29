@@ -3049,13 +3049,11 @@ MatchCall_Text_PartnerJ5::
 	.string "Now rest. You earned it.$"
 
 MatchCall_Text_PartnerJ6::
-	.string "{PARTNER}: The boat to HOENN leaves\n"
-	.string "soon.\p"
-	.string "The sea air always reminds me of\n"
-	.string "home. Lately it reminds me of you,\l"
-	.string "too.\p"
-	.string "Come visit PETALBURG. Dad is already\n"
-	.string "practicing his serious face.$"
+	.string "{PARTNER}: I'm settled into your mom's\n"
+	.string "spare room in NEW BARK. She says I'm\l"
+	.string "practically family already.\p"
+	.string "My first JOHTO GYM is tomorrow. Call me\n"
+	.string "after every BADGE you win, okay?$"
 
 MatchCall_Text_PartnerK1::
 	.string "{PARTNER}: Guess who just got flattened\n"

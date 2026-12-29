@@ -41,3 +41,7 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Birch's rescue on Route 101 is now a Jurassic Park moment: a kid runs up shouting that a TYRANTRUM escaped from the POKéZON FOSSIL PARK and is chasing Birch. After the fight a Fossil Park truck hauls it away ("life finds a way"); if you catch it, Birch is just stunned.
 - Birch's bag is back in the Route 101 scene: during the Tyrantrum chase you take a Poké Ball from it (Gible, Goomy or Deino line, at level 5), then choose to add it to your team or send it to a box before the fight.
 - Wild TM pickups in Hoenn no longer duplicate Johto/Kanto ones: ten TM item balls were swapped for held items, PP items or the two unused TMs (Swords Dance, Substitute).
+
+### Kanto: no partner, Aqua and Magma scouts
+- The partner no longer appears in Kanto. The Vermilion scene and the phone call inviting you to Hoenn are gone. The partner announces their own Johto gym journey and the move into the New Bark spare room at Blackthorn, and the Plateau call and the New Bark home scene now match (the partner appears at home only once you are champion).
+- One Aqua or Magma scout now stands in each of Viridian, Saffron, Lavender and Celadon after your 2nd Kanto badge. They hint at the rumors about Rocket and leave after the Hoenn finale.
