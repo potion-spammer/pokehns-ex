@@ -77,6 +77,13 @@ static void LoadSurfOverworldPalette(bool8 isShiny)
     UpdateSpritePaletteWithWeather(palette, TRUE);
 }
 
+// TRUE if the party Pokémon the player last used Surf with has a rideable overworld sprite. Diving uses the same
+// Pokémon, so the player keeps riding it underwater and surfaces on it again.
+bool8 IsSurfMonRideable(void)
+{
+    return GetSurfablePokemonSprite() != 0xFFFF;
+}
+
 u32 CreateSurfablePokemonSprite(void)
 {
     u8 spriteId;
@@ -176,7 +183,7 @@ static void UpdateSurfMonOverlay(struct Sprite *sprite)
         sprite->y = linkedSprite->y + 8;
         sprite->y2 = linkedSprite->y2;
     }
-    if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_SURFING))
+    if (!(gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_SURFING | PLAYER_AVATAR_FLAG_UNDERWATER)))
         DestroySprite(sprite);
 }
 
