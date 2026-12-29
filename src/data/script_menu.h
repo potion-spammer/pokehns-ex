@@ -636,6 +636,17 @@ static const struct MenuAction MultichoiceList_FossilHns[] =
     {gText_Exit},
 };
 
+static const struct MenuAction MultichoiceList_LegendRealmsHns[] =
+{
+    {COMPOUND_STRING("SINNOH")},
+    {COMPOUND_STRING("UNOVA")},
+    {COMPOUND_STRING("KALOS")},
+    {COMPOUND_STRING("ALOLA")},
+    {COMPOUND_STRING("GALAR")},
+    {COMPOUND_STRING("PALDEA")},
+    {gText_Exit},
+};
+
 static const struct MenuAction MultichoiceList_YesNo[] =
 {
     {gText_Yes},
@@ -1443,6 +1454,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_BATTLE_MODE_HNS]            = MULTICHOICE(MultichoiceList_BattleModeHns),
     [MULTI_FOSSIL_HNS]                = MULTICHOICE(MultichoiceList_FossilHns),
     [MULTI_GAME_CORNER_DOLLS2]         = MULTICHOICE(MultichoiceList_GameCornerDolls2),
+    [MULTI_LEGEND_REALMS_HNS]          = MULTICHOICE(MultichoiceList_LegendRealmsHns),
 };
 
 const u8 *const gStdStrings[] =

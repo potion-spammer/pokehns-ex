@@ -1591,6 +1591,8 @@
 #define FLAG_HERO_S3_DONE                          (HOENN_FLAGS_START + 842)
 // The neighbor at the NEW BARK exit (replaces the old LASS); gone once the journey is under way (state 5).
 #define FLAG_HIDE_HERO_NEWBARK                     (HOENN_FLAGS_START + 843)
+// The Keeper of the Legends in the SINJOH RUINS temple has been met.
+#define FLAG_LEGEND_KEEPER_MET                     (HOENN_FLAGS_START + 844)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
 #define FLAG_MET_WAILMER_TRAINER                    (HOENN_FLAGS_START + 99)
 #define FLAG_EVIL_LEADER_PLEASE_STOP                (HOENN_FLAGS_START + 100)

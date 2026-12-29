@@ -693,6 +693,9 @@ gSpecials::
 	def_special Special_MomOpenWithdrawInput
 	def_special StartMomDeliveryAnim
 	def_special Tier_StartNext
+	def_special LegendHub_IsGenUnlocked
+	def_special LegendHub_NextUncaught
+	def_special LegendHub_PrepareBattle
     def_special PartyMonHasSkyRibbon
 	def_special GivePartyMonSkyRibbon
     def_special PartyMonHasLandRibbon
