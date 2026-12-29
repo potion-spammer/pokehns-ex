@@ -53,10 +53,11 @@ PokemonLeague_WillsRoom_EventScript_Lance::
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatJohto
 
 PokemonLeague_WillsRoom_EventScript_LanceRematch::
-	@ KANTO LEAGUE rematches rotate the champion: Lance -> Steven -> the partner. The first KANTO LEAGUE run is the partner.
+	@ KANTO LEAGUE rematches rotate the champion: Lance -> the partner -> BLUE -> the other GOLD/SILVER hero. The first KANTO LEAGUE run is the partner.
 	call ChampionRotation_Select
-	goto_if_eq VAR_RESULT, 1, ChampionRotation_Steven
-	goto_if_eq VAR_RESULT, 2, ChampionRotation_Partner
+	goto_if_eq VAR_RESULT, 1, ChampionRotation_Partner
+	goto_if_eq VAR_RESULT, 2, ChampionRotation_Blue
+	goto_if_eq VAR_RESULT, 3, ChampionRotation_Hero
 	goto_if_unset FLAG_IS_KANTO_CHAMPION, PokemonLeague_WillsRoom_EventScript_LanceRematchStandard
 	goto_if_ge VAR_SINJOH_STORYLINE, 13, PokemonLeague_WillsRoom_EventScript_LanceRematchPostOBC
 
@@ -436,17 +437,28 @@ PokemonLeague_ChampionsRoom_Text_RematchMaryNoInterview:
     .string "the interview AGAIN!$"
 
 @ ---- Champion rotation (HnS Extended Legacy) ----
-@ VAR_RESULT after ChampionRotation_Select: 0 = Lance, 1 = Steven, 2 = the partner.
-@ VAR_TEMP_1 remembers the champion of this visit (0/1/2) for the after-battle text.
+@ VAR_RESULT after ChampionRotation_Select: 0 = Lance, 1 = the partner, 2 = BLUE, 3 = the other GOLD/SILVER hero
+@ (GOLD for a female player, KRIS for a male player). VAR_TEMP_1 remembers the champion of this visit.
 PokemonLeague_ChampionsRoom_OnTransition::
 	call ChampionRotation_Select
-	goto_if_eq VAR_RESULT, 1, ChampionRotation_GfxSteven
-	goto_if_eq VAR_RESULT, 2, ChampionRotation_GfxPartner
+	goto_if_eq VAR_RESULT, 1, ChampionRotation_GfxPartner
+	goto_if_eq VAR_RESULT, 2, ChampionRotation_GfxBlue
+	goto_if_eq VAR_RESULT, 3, ChampionRotation_GfxHero
 	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_LANCE_HNS
 	end
 
-ChampionRotation_GfxSteven::
-	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_STEVEN_HNS
+ChampionRotation_GfxBlue::
+	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_BLUE_HNS
+	end
+
+ChampionRotation_GfxHero::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, ChampionRotation_GfxKris
+	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_GOLD_NORMAL_HNS
+	end
+
+ChampionRotation_GfxKris::
+	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_KRIS_NORMAL_HNS
 	end
 
 ChampionRotation_GfxPartner::
@@ -462,24 +474,29 @@ ChampionRotation_GfxMay::
 ChampionRotation_Select::
 	goto_if_unset FLAG_IS_CHAMPION, ChampionRotation_SelectLance
 	goto_if_unset FLAG_IS_KANTO_CHAMPION, ChampionRotation_SelectPartner
-	goto_if_set FLAG_CHAMPION_ROTATION_BIT1, ChampionRotation_SelectPartner
-	goto_if_set FLAG_CHAMPION_ROTATION_BIT0, ChampionRotation_SelectSteven
+	goto_if_set FLAG_CHAMPION_ROTATION_BIT1, ChampionRotation_SelectUpper
+	goto_if_set FLAG_CHAMPION_ROTATION_BIT0, ChampionRotation_SelectPartner
 ChampionRotation_SelectLance::
 	setvar VAR_RESULT, 0
 	return
 
-ChampionRotation_SelectSteven::
+ChampionRotation_SelectPartner::
 	setvar VAR_RESULT, 1
 	return
 
-ChampionRotation_SelectPartner::
+ChampionRotation_SelectUpper::
+	goto_if_set FLAG_CHAMPION_ROTATION_BIT0, ChampionRotation_SelectHero
 	setvar VAR_RESULT, 2
 	return
 
-@ Rotation state 0 (Lance) -> 1 (Steven) -> 2 (partner) -> 0. Only advances once the KANTO LEAGUE has been won.
+ChampionRotation_SelectHero::
+	setvar VAR_RESULT, 3
+	return
+
+@ Rotation state 0 (Lance) -> 1 (partner) -> 2 (Blue) -> 3 (hero) -> 0. Only advances once the KANTO LEAGUE has been won.
 ChampionRotation_Advance::
 	goto_if_unset FLAG_IS_KANTO_CHAMPION, ChampionRotation_AdvanceDone
-	goto_if_set FLAG_CHAMPION_ROTATION_BIT1, ChampionRotation_AdvanceFrom2
+	goto_if_set FLAG_CHAMPION_ROTATION_BIT1, ChampionRotation_AdvanceFromUpper
 	goto_if_set FLAG_CHAMPION_ROTATION_BIT0, ChampionRotation_AdvanceFrom1
 	setflag FLAG_CHAMPION_ROTATION_BIT0
 	return
@@ -489,21 +506,27 @@ ChampionRotation_AdvanceFrom1::
 	setflag FLAG_CHAMPION_ROTATION_BIT1
 	return
 
-ChampionRotation_AdvanceFrom2::
+ChampionRotation_AdvanceFromUpper::
+	goto_if_set FLAG_CHAMPION_ROTATION_BIT0, ChampionRotation_AdvanceFrom3
+	setflag FLAG_CHAMPION_ROTATION_BIT0
+	return
+
+ChampionRotation_AdvanceFrom3::
+	clearflag FLAG_CHAMPION_ROTATION_BIT0
 	clearflag FLAG_CHAMPION_ROTATION_BIT1
 ChampionRotation_AdvanceDone::
 	return
 
-ChampionRotation_Steven::
-	setvar VAR_TEMP_1, 1
-	msgbox ChampionRotation_Text_StevenIntro, MSGBOX_DEFAULT
+ChampionRotation_Blue::
+	setvar VAR_TEMP_1, 2
+	msgbox ChampionRotation_Text_BlueIntro, MSGBOX_DEFAULT
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
-	trainerbattle_no_intro TRAINER_STEVEN_HNS, ChampionRotation_Text_StevenWin
+	trainerbattle_no_intro TRAINER_BLUE_2_HNS, ChampionRotation_Text_BlueWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
 ChampionRotation_Partner::
-	setvar VAR_TEMP_1, 2
+	setvar VAR_TEMP_1, 1
 	call PartnerJohto_BufferStarter
 	goto_if_unset FLAG_IS_KANTO_CHAMPION, ChampionRotation_PartnerFirstIntro
 	msgbox ChampionRotation_Text_PartnerRematchIntro, MSGBOX_DEFAULT
@@ -547,14 +570,74 @@ ChampionRotation_PartnerMayWater::
 	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_MAY_WATER, ChampionRotation_Text_PartnerWin
 	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
 
+@ The other GOLD/SILVER hero. Their ace is the next JOHTO starter in the cycle after the player's own:
+@ Chikorita -> Typhlosion, Cyndaquil -> Feraligatr, Totodile -> Meganium.
+ChampionRotation_BufferHeroName::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, ChampionRotation_BufferKris
+	bufferstring STR_VAR_2, ChampionRotation_Text_NameGold
+	return
+
+ChampionRotation_BufferKris::
+	bufferstring STR_VAR_2, ChampionRotation_Text_NameKris
+	return
+
+ChampionRotation_Hero::
+	setvar VAR_TEMP_1, 3
+	call ChampionRotation_BufferHeroName
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, ChampionRotation_HeroFeraligatr
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, ChampionRotation_HeroMeganium
+	bufferspeciesname STR_VAR_1, SPECIES_TYPHLOSION
+	msgbox ChampionRotation_Text_HeroIntro, MSGBOX_DEFAULT
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, ChampionRotation_HeroKrisTyphlosion
+	trainerbattle_no_intro TRAINER_CHAMPION_GOLD_TYPHLOSION, ChampionRotation_Text_HeroWin
+	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
+
+ChampionRotation_HeroKrisTyphlosion::
+	trainerbattle_no_intro TRAINER_CHAMPION_KRIS_TYPHLOSION, ChampionRotation_Text_HeroWin
+	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
+
+ChampionRotation_HeroFeraligatr::
+	bufferspeciesname STR_VAR_1, SPECIES_FERALIGATR
+	msgbox ChampionRotation_Text_HeroIntro, MSGBOX_DEFAULT
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, ChampionRotation_HeroKrisFeraligatr
+	trainerbattle_no_intro TRAINER_CHAMPION_GOLD_FERALIGATR, ChampionRotation_Text_HeroWin
+	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
+
+ChampionRotation_HeroKrisFeraligatr::
+	trainerbattle_no_intro TRAINER_CHAMPION_KRIS_FERALIGATR, ChampionRotation_Text_HeroWin
+	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
+
+ChampionRotation_HeroMeganium::
+	bufferspeciesname STR_VAR_1, SPECIES_MEGANIUM
+	msgbox ChampionRotation_Text_HeroIntro, MSGBOX_DEFAULT
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, ChampionRotation_HeroKrisMeganium
+	trainerbattle_no_intro TRAINER_CHAMPION_GOLD_MEGANIUM, ChampionRotation_Text_HeroWin
+	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
+
+ChampionRotation_HeroKrisMeganium::
+	trainerbattle_no_intro TRAINER_CHAMPION_KRIS_MEGANIUM, ChampionRotation_Text_HeroWin
+	goto PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto
+
 ChampionRotation_AfterText::
-	goto_if_eq VAR_TEMP_1, 1, ChampionRotation_AfterSteven
-	goto_if_eq VAR_TEMP_1, 2, ChampionRotation_AfterPartner
+	goto_if_eq VAR_TEMP_1, 1, ChampionRotation_AfterPartner
+	goto_if_eq VAR_TEMP_1, 2, ChampionRotation_AfterBlue
+	goto_if_eq VAR_TEMP_1, 3, ChampionRotation_AfterHero
 	msgbox PokemonLeague_ChampionsRoom_Text_BattleAfter, MSGBOX_DEFAULT
 	return
 
-ChampionRotation_AfterSteven::
-	msgbox ChampionRotation_Text_StevenAfter, MSGBOX_DEFAULT
+ChampionRotation_AfterBlue::
+	msgbox ChampionRotation_Text_BlueAfter, MSGBOX_DEFAULT
+	return
+
+ChampionRotation_AfterHero::
+	call ChampionRotation_BufferHeroName
+	msgbox ChampionRotation_Text_HeroAfter, MSGBOX_DEFAULT
 	return
 
 ChampionRotation_AfterPartner::
@@ -567,18 +650,78 @@ ChampionRotation_AfterPartnerFirst::
 	return
 
 ChampionRotation_NoisyText::
-	goto_if_eq VAR_TEMP_1, 1, ChampionRotation_NoisySteven
-	goto_if_eq VAR_TEMP_1, 2, ChampionRotation_NoisyPartner
+	goto_if_eq VAR_TEMP_1, 1, ChampionRotation_NoisyPartner
+	goto_if_eq VAR_TEMP_1, 2, ChampionRotation_NoisyBlue
+	goto_if_eq VAR_TEMP_1, 3, ChampionRotation_NoisyHero
 	msgbox PokemonLeague_ChampionsRoom_Text_Noisy, MSGBOX_DEFAULT
 	return
 
-ChampionRotation_NoisySteven::
-	msgbox ChampionRotation_Text_StevenNoisy, MSGBOX_DEFAULT
+ChampionRotation_NoisyBlue::
+	msgbox ChampionRotation_Text_BlueNoisy, MSGBOX_DEFAULT
+	return
+
+ChampionRotation_NoisyHero::
+	call ChampionRotation_BufferHeroName
+	msgbox ChampionRotation_Text_HeroNoisy, MSGBOX_DEFAULT
 	return
 
 ChampionRotation_NoisyPartner::
 	msgbox ChampionRotation_Text_PartnerNoisy, MSGBOX_DEFAULT
 	return
+
+ChampionRotation_Text_NameGold:
+	.string "GOLD$"
+
+ChampionRotation_Text_NameKris:
+	.string "KRIS$"
+
+ChampionRotation_Text_BlueIntro:
+	.string "BLUE: Heh. Took you long enough to\n"
+	.string "get here, {PLAYER}.\p"
+	.string "I got tired of losing to you in the\n"
+	.string "gym, so I climbed the ranks to meet\l"
+	.string "you in this room.\p"
+	.string "No more excuses. This time I'm the\n"
+	.string "one standing in your way!$"
+
+ChampionRotation_Text_BlueWin:
+	.string "BLUE: …Tch. Beaten, again.\p"
+	.string "Fine. You win. Don't let it go to\n"
+	.string "your head.$"
+
+ChampionRotation_Text_BlueAfter:
+	.string "BLUE: You know, {PLAYER}, I'm kind of\n"
+	.string "glad it's you who keeps beating me.\p"
+	.string "Go on. The HALL OF FAME's waiting.\n"
+	.string "Don't make me wait for the next one.$"
+
+ChampionRotation_Text_BlueNoisy:
+	.string "BLUE: Man, it's loud in here.\p"
+	.string "{PLAYER}, let's get out of the\n"
+	.string "spotlight.$"
+
+ChampionRotation_Text_HeroIntro:
+	.string "{STR_VAR_2}: {PLAYER}! I wondered when\n"
+	.string "we'd meet in here.\p"
+	.string "We started in the same lab with the\n"
+	.string "same choice of POKéMON. I took\l"
+	.string "{STR_VAR_1}, and I've been training\l"
+	.string "for this ever since.\p"
+	.string "Let's see who's the better trainer!$"
+
+ChampionRotation_Text_HeroWin:
+	.string "{STR_VAR_2}: Wow. You really are the\n"
+	.string "best.\p"
+	.string "I can't wait for the next one!$"
+
+ChampionRotation_Text_HeroAfter:
+	.string "{STR_VAR_2}: Thanks, {PLAYER}. That was\n"
+	.string "the best battle I've ever had.\p"
+	.string "Go on. The HALL OF FAME's waiting.$"
+
+ChampionRotation_Text_HeroNoisy:
+	.string "{STR_VAR_2}: It's so loud in here!\p"
+	.string "Come on, {PLAYER}, let's go.$"
 
 ChampionRotation_Text_StevenIntro:
 	.string "STEVEN: Welcome to the champion's\n"

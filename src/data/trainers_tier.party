@@ -1,3 +1,1821 @@
+=== TRAINER_CHAMPION_GOLD_TYPHLOSION ===
+Name: GOLD
+Class: Champion Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore
+Mugshot: Yellow
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 70
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 70
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 71
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 71
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 72
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 74
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_CHAMPION_GOLD_FERALIGATR ===
+Name: GOLD
+Class: Champion Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore
+Mugshot: Yellow
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 70
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 70
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 71
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 71
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 72
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 74
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_CHAMPION_GOLD_MEGANIUM ===
+Name: GOLD
+Class: Champion Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore
+Mugshot: Yellow
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 70
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 70
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 71
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 71
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 72
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 74
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_CHAMPION_KRIS_TYPHLOSION ===
+Name: KRIS
+Class: Champion Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore
+Mugshot: Pink
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 70
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 70
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 71
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 71
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 72
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 74
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_CHAMPION_KRIS_FERALIGATR ===
+Name: KRIS
+Class: Champion Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore
+Mugshot: Pink
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 70
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 70
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 71
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 71
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 72
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 74
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_CHAMPION_KRIS_MEGANIUM ===
+Name: KRIS
+Class: Champion Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore
+Mugshot: Pink
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 70
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 70
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 71
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 71
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 72
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 74
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_TIER2_CHAMPION_GOLD_TYPHLOSION ===
+Name: GOLD
+Class: Champion Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Items: Full Restore / Full Restore
+Mugshot: Yellow
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 85
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 88
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 90
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_TIER3_CHAMPION_GOLD_TYPHLOSION ===
+Name: GOLD
+Class: Champion Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Mugshot: Yellow
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Lucario @ Life Orb
+Ability: Justified
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Swords Dance
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_TIER2_CHAMPION_GOLD_FERALIGATR ===
+Name: GOLD
+Class: Champion Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Items: Full Restore / Full Restore
+Mugshot: Yellow
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 85
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 88
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 90
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_TIER3_CHAMPION_GOLD_FERALIGATR ===
+Name: GOLD
+Class: Champion Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Mugshot: Yellow
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Lucario @ Life Orb
+Ability: Justified
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Swords Dance
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_TIER2_CHAMPION_GOLD_MEGANIUM ===
+Name: GOLD
+Class: Champion Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Items: Full Restore / Full Restore
+Mugshot: Yellow
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 85
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 88
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 90
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_TIER3_CHAMPION_GOLD_MEGANIUM ===
+Name: GOLD
+Class: Champion Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Mugshot: Yellow
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Lucario @ Life Orb
+Ability: Justified
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Swords Dance
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_TIER2_CHAMPION_KRIS_TYPHLOSION ===
+Name: KRIS
+Class: Champion Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Items: Full Restore / Full Restore
+Mugshot: Pink
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 85
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 88
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 90
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_TIER3_CHAMPION_KRIS_TYPHLOSION ===
+Name: KRIS
+Class: Champion Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Mugshot: Pink
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Lucario @ Life Orb
+Ability: Justified
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Swords Dance
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_TIER2_CHAMPION_KRIS_FERALIGATR ===
+Name: KRIS
+Class: Champion Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Items: Full Restore / Full Restore
+Mugshot: Pink
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 85
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 88
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 90
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_TIER3_CHAMPION_KRIS_FERALIGATR ===
+Name: KRIS
+Class: Champion Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Mugshot: Pink
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Lucario @ Life Orb
+Ability: Justified
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Swords Dance
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_TIER2_CHAMPION_KRIS_MEGANIUM ===
+Name: KRIS
+Class: Champion Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Items: Full Restore / Full Restore
+Mugshot: Pink
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 85
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Heracross @ Choice Scarf
+Ability: Moxie
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Megahorn
+- Close Combat
+- Knock Off
+- Stone Edge
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 88
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 90
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_TIER3_CHAMPION_KRIS_MEGANIUM ===
+Name: KRIS
+Class: Champion Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Mugshot: Pink
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Lucario @ Life Orb
+Ability: Justified
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Swords Dance
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Crunch
+- Stone Edge
+- Earthquake
+- Dragon Dance
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_TIER2_BLUE_CHAMP ===
+Name: BLUE
+Class: Champion Hns
+Pic: Leader Blue Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Blue
+Items: Full Restore / Full Restore
+
+Pidgeot @ Sharp Beak
+Ability: Keen Eye
+Level: 85
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hurricane
+- Heat Wave
+- Roost
+- U-turn
+
+Alakazam @ Focus Sash
+Ability: Magic Guard
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Dazzling Gleam
+
+Rhyperior @ Eviolite
+Ability: Solid Rock
+Level: 87
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Earthquake
+- Stone Edge
+- Megahorn
+- Rock Polish
+
+Exeggutor @ Sitrus Berry
+Ability: Harvest
+Level: 88
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Giga Drain
+- Psychic
+- Sleep Powder
+- Substitute
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 89
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Blastoise @ White Herb
+Ability: Torrent
+Level: 90
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Shell Smash
+- Hydro Pump
+- Ice Beam
+- Aura Sphere
+
+=== TRAINER_TIER3_BLUE_CHAMP ===
+Name: BLUE
+Class: Champion Hns
+Pic: Leader Blue Hns
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Blue
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+
+Pidgeot @ Sharp Beak
+Ability: Keen Eye
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hurricane
+- Heat Wave
+- Roost
+- U-turn
+
+Alakazam @ Focus Sash
+Ability: Magic Guard
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Shadow Ball
+- Focus Blast
+- Dazzling Gleam
+
+Exeggutor-Alola @ Life Orb
+Ability: Frisk
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Draco Meteor
+- Flamethrower
+- Giga Drain
+- Moonblast
+
+Rhyperior @ Eviolite
+Ability: Solid Rock
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Earthquake
+- Stone Edge
+- Megahorn
+- Rock Polish
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Blastoise @ White Herb
+Ability: Torrent
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Shell Smash
+- Hydro Pump
+- Ice Beam
+- Aura Sphere
+
+=== TRAINER_TIER2_EXRIVAL_BRENDAN ===
+Name: BRENDAN
+Class: Champion Hns
+Pic: Brendan
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Pelipper @ Damp Rock
+Ability: Drizzle
+Level: 86
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hurricane
+- Hydro Pump
+- U-turn
+- Roost
+
+Magcargo @ Leftovers
+Ability: Flame Body
+Level: 87
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Lava Plume
+- Recover
+- Stealth Rock
+- Earth Power
+
+Ludicolo @ Life Orb
+Ability: Swift Swim
+Level: 88
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hydro Pump
+- Giga Drain
+- Ice Beam
+- Rain Dance
+
+Sceptile @ Life Orb
+Ability: Overgrow
+Level: 89
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Leaf Storm
+- Dragon Pulse
+- Focus Blast
+- Giga Drain
+
+Swampert @ Leftovers
+Ability: Torrent
+Level: 90
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Waterfall
+- Earthquake
+- Ice Punch
+- Stealth Rock
+
+=== TRAINER_TIER3_EXRIVAL_BRENDAN ===
+Name: BRENDAN
+Class: Champion Hns
+Pic: Brendan
+Gender: Male
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+
+Pelipper @ Damp Rock
+Ability: Drizzle
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hurricane
+- Hydro Pump
+- U-turn
+- Roost
+
+Magcargo @ Leftovers
+Ability: Flame Body
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Lava Plume
+- Recover
+- Stealth Rock
+- Earth Power
+
+Ludicolo @ Life Orb
+Ability: Swift Swim
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hydro Pump
+- Giga Drain
+- Ice Beam
+- Rain Dance
+
+Breloom @ Focus Sash
+Ability: Technician
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Seed Bomb
+- Spore
+- Rock Tomb
+
+Sceptile @ Life Orb
+Ability: Overgrow
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Leaf Storm
+- Dragon Pulse
+- Focus Blast
+- Giga Drain
+
+Swampert @ Leftovers
+Ability: Torrent
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Waterfall
+- Earthquake
+- Ice Punch
+- Stealth Rock
+
+=== TRAINER_TIER2_EXRIVAL_MAY ===
+Name: MAY
+Class: Champion Hns
+Pic: May
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+
+Pelipper @ Damp Rock
+Ability: Drizzle
+Level: 86
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hurricane
+- Hydro Pump
+- U-turn
+- Roost
+
+Magcargo @ Leftovers
+Ability: Flame Body
+Level: 87
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Lava Plume
+- Recover
+- Stealth Rock
+- Earth Power
+
+Ludicolo @ Life Orb
+Ability: Swift Swim
+Level: 88
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hydro Pump
+- Giga Drain
+- Ice Beam
+- Rain Dance
+
+Sceptile @ Life Orb
+Ability: Overgrow
+Level: 89
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Leaf Storm
+- Dragon Pulse
+- Focus Blast
+- Giga Drain
+
+Blaziken @ Life Orb
+Ability: Speed Boost
+Level: 90
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Flare Blitz
+- Close Combat
+- Swords Dance
+- Stone Edge
+
+=== TRAINER_TIER3_EXRIVAL_MAY ===
+Name: MAY
+Class: Champion Hns
+Pic: May
+Gender: Female
+Music: Hg Champion
+Double Battle: No
+AI: Smart Trainer / Prediction
+
+Pelipper @ Damp Rock
+Ability: Drizzle
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hurricane
+- Hydro Pump
+- U-turn
+- Roost
+
+Magcargo @ Leftovers
+Ability: Flame Body
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Lava Plume
+- Recover
+- Stealth Rock
+- Earth Power
+
+Ludicolo @ Life Orb
+Ability: Swift Swim
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hydro Pump
+- Giga Drain
+- Ice Beam
+- Rain Dance
+
+Breloom @ Focus Sash
+Ability: Technician
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Seed Bomb
+- Spore
+- Rock Tomb
+
+Sceptile @ Life Orb
+Ability: Overgrow
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Leaf Storm
+- Dragon Pulse
+- Focus Blast
+- Giga Drain
+
+Blaziken @ Life Orb
+Ability: Speed Boost
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Close Combat
+- Swords Dance
+- Stone Edge
+
 === TRAINER_TIER2_ROXANNE ===
 Name: ROXANNE
 Class: Leader

@@ -694,7 +694,7 @@
 #include "constants/opponents_tier.h"
 #define TRAINER_TIER_FIRST_ID                    1519
 #define TRAINERS_COUNT_HNS                       TRAINER_TIER_END_ID
-#define MAX_TRAINERS_COUNT_HNS                   1520
+#define MAX_TRAINERS_COUNT_HNS                   TRAINER_TIER_DIRECT_END // directly fought tier trainers must stay below the partner id range
 #define HNS_HOENN_TRAINER_ID_BASE                653
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_HNS_H

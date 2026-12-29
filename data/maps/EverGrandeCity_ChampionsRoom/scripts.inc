@@ -6,6 +6,11 @@ EverGrandeCity_ChampionsRoom_MapScripts::
 
 EverGrandeCity_ChampionsRoom_OnTransition:
 	call Common_EventScript_SetupRivalGfxId
+	call HoennChampion_Select
+	goto_if_eq VAR_RESULT, 1, HoennChampion_GfxSteven
+	goto_if_eq VAR_RESULT, 2, HoennChampion_GfxPartner
+	goto_if_eq VAR_RESULT, 3, HoennChampion_GfxExRival
+	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_WALLACE
 	end
 
 EverGrandeCity_ChampionsRoom_OnWarp:
@@ -39,12 +44,17 @@ EverGrandeCity_ChampionsRoom_Movement_PlayerApproachWallace:
 
 EverGrandeCity_ChampionsRoom_EventScript_Wallace::
 	playbgm MUS_ENCOUNTER_CHAMPION, FALSE
+	call HoennChampion_Select
+	goto_if_eq VAR_RESULT, 1, HoennChampion_Steven
+	goto_if_eq VAR_RESULT, 2, HoennChampion_Partner
+	goto_if_eq VAR_RESULT, 3, HoennChampion_ExRival
 	msgbox EverGrandeCity_ChampionsRoom_Text_IntroSpeech, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_WALLACE, EverGrandeCity_ChampionsRoom_Text_Defeat
 	goto EverGrandeCity_ChampionsRoom_EventScript_Defeated
 	end
 
 EverGrandeCity_ChampionsRoom_EventScript_Defeated::
+	call HoennChampion_Advance
 	playse SE_DOOR
 	setmetatile 6, 1, METATILE_EliteFour_OpenDoorChampion_Frame, FALSE
 	setmetatile 6, 2, METATILE_EliteFour_OpenDoorChampion_Opening, FALSE
@@ -338,3 +348,206 @@ EverGrandeCity_ChampionsRoom_Text_BrendanCongratulations:
 	.string "{PLAYER}, way to go!\n"
 	.string "Congratulations!$"
 
+@ ---- HOENN champion rotation (HnS Extended Legacy) ----
+@ The first run is always WALLACE. After that the champion rotates: WALLACE -> STEVEN -> the partner -> the HOENN rival.
+HoennChampion_Select::
+	goto_if_unset FLAG_IS_HOENN_CHAMPION, HoennChampion_SelectWallace
+	goto_if_set FLAG_HOENN_CHAMPION_ROTATION_BIT1, HoennChampion_SelectUpper
+	goto_if_set FLAG_HOENN_CHAMPION_ROTATION_BIT0, HoennChampion_SelectSteven
+HoennChampion_SelectWallace::
+	setvar VAR_RESULT, 0
+	return
+
+HoennChampion_SelectSteven::
+	setvar VAR_RESULT, 1
+	return
+
+HoennChampion_SelectUpper::
+	goto_if_set FLAG_HOENN_CHAMPION_ROTATION_BIT0, HoennChampion_SelectExRival
+	setvar VAR_RESULT, 2
+	return
+
+HoennChampion_SelectExRival::
+	setvar VAR_RESULT, 3
+	return
+
+HoennChampion_Advance::
+	goto_if_set FLAG_HOENN_CHAMPION_ROTATION_BIT1, HoennChampion_AdvanceUpper
+	goto_if_set FLAG_HOENN_CHAMPION_ROTATION_BIT0, HoennChampion_AdvanceFrom1
+	setflag FLAG_HOENN_CHAMPION_ROTATION_BIT0
+	return
+
+HoennChampion_AdvanceFrom1::
+	clearflag FLAG_HOENN_CHAMPION_ROTATION_BIT0
+	setflag FLAG_HOENN_CHAMPION_ROTATION_BIT1
+	return
+
+HoennChampion_AdvanceUpper::
+	goto_if_set FLAG_HOENN_CHAMPION_ROTATION_BIT0, HoennChampion_AdvanceFrom3
+	setflag FLAG_HOENN_CHAMPION_ROTATION_BIT0
+	return
+
+HoennChampion_AdvanceFrom3::
+	clearflag FLAG_HOENN_CHAMPION_ROTATION_BIT0
+	clearflag FLAG_HOENN_CHAMPION_ROTATION_BIT1
+	return
+
+HoennChampion_GfxSteven::
+	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_STEVEN_HNS
+	end
+
+HoennChampion_GfxPartner::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, HoennChampion_GfxMay
+	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_BRENDAN_NORMAL
+	end
+
+HoennChampion_GfxMay::
+	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_MAY_NORMAL
+	end
+
+@ The rival is the other HOENN hero, the same gender as the player.
+HoennChampion_GfxExRival::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, HoennChampion_GfxBrendan
+	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_MAY_NORMAL
+	end
+
+HoennChampion_GfxBrendan::
+	setvar VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_BRENDAN_NORMAL
+	end
+
+HoennChampion_Steven::
+	setvar VAR_TEMP_2, 1
+	msgbox HoennChampion_Text_StevenIntro, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_STEVEN_HNS, HoennChampion_Text_StevenWin
+	goto HoennChampion_RotationDefeated
+
+HoennChampion_ExRival::
+	setvar VAR_TEMP_2, 3
+	msgbox HoennChampion_Text_ExRivalIntro, MSGBOX_DEFAULT
+	checkplayergender
+	goto_if_eq VAR_RESULT, FEMALE, HoennChampion_ExRivalMay
+	trainerbattle_no_intro TRAINER_EX_RIVAL_BRENDAN, HoennChampion_Text_ExRivalWin
+	goto HoennChampion_RotationDefeated
+
+HoennChampion_ExRivalMay::
+	trainerbattle_no_intro TRAINER_EX_RIVAL_MAY, HoennChampion_Text_ExRivalWin
+	goto HoennChampion_RotationDefeated
+
+HoennChampion_Partner::
+	setvar VAR_TEMP_2, 2
+	call PartnerJohto_BufferStarter
+	msgbox HoennChampion_Text_PartnerIntro, MSGBOX_DEFAULT
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, HoennChampion_PartnerMay
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, HoennChampion_PartnerBrendanFire
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, HoennChampion_PartnerBrendanWater
+	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_BRENDAN_GRASS, HoennChampion_Text_PartnerWin
+	goto HoennChampion_RotationDefeated
+
+HoennChampion_PartnerBrendanFire::
+	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_BRENDAN_FIRE, HoennChampion_Text_PartnerWin
+	goto HoennChampion_RotationDefeated
+
+HoennChampion_PartnerBrendanWater::
+	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_BRENDAN_WATER, HoennChampion_Text_PartnerWin
+	goto HoennChampion_RotationDefeated
+
+HoennChampion_PartnerMay::
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, HoennChampion_PartnerMayFire
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, HoennChampion_PartnerMayWater
+	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_MAY_GRASS, HoennChampion_Text_PartnerWin
+	goto HoennChampion_RotationDefeated
+
+HoennChampion_PartnerMayFire::
+	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_MAY_FIRE, HoennChampion_Text_PartnerWin
+	goto HoennChampion_RotationDefeated
+
+HoennChampion_PartnerMayWater::
+	trainerbattle_no_intro TRAINER_PARTNER_CHAMPION_MAY_WATER, HoennChampion_Text_PartnerWin
+	goto HoennChampion_RotationDefeated
+
+@ A visiting champion has been beaten: open the door, a last word, then straight to the HALL OF FAME.
+HoennChampion_RotationDefeated::
+	call HoennChampion_Advance
+	playse SE_DOOR
+	setmetatile 6, 1, METATILE_EliteFour_OpenDoorChampion_Frame, FALSE
+	setmetatile 6, 2, METATILE_EliteFour_OpenDoorChampion_Opening, FALSE
+	special DrawWholeMapView
+	goto_if_eq VAR_TEMP_2, 2, HoennChampion_AfterPartner
+	goto_if_eq VAR_TEMP_2, 3, HoennChampion_AfterExRival
+	msgbox HoennChampion_Text_StevenAfter, MSGBOX_DEFAULT
+	goto HoennChampion_ToHallOfFame
+
+HoennChampion_AfterPartner::
+	msgbox HoennChampion_Text_PartnerAfter, MSGBOX_DEFAULT
+	goto HoennChampion_ToHallOfFame
+
+HoennChampion_AfterExRival::
+	msgbox HoennChampion_Text_ExRivalAfter, MSGBOX_DEFAULT
+	goto HoennChampion_ToHallOfFame
+
+HoennChampion_ToHallOfFame::
+	closemessage
+	playse SE_DOOR
+	setflag FLAG_HIDE_PETALBURG_GYM_GREETER
+	warp MAP_EVER_GRANDE_CITY_HALL_OF_FAME, 7, 16
+	waitstate
+	releaseall
+	end
+
+HoennChampion_Text_StevenIntro:
+	.string "STEVEN: Welcome to the champion's\n"
+	.string "chair, {PLAYER}.\p"
+	.string "WALLACE and I take turns holding\n"
+	.string "this seat, and today it is mine.\p"
+	.string "I have collected stones from every\n"
+	.string "corner of the world, but none as\l"
+	.string "rare as a TRAINER like you.\p"
+	.string "Show me your bond. I will not hold\n"
+	.string "back!$"
+
+HoennChampion_Text_StevenWin:
+	.string "STEVEN: Magnificent.\p"
+	.string "You and your POKéMON move as one.\n"
+	.string "I am glad I took the seat today.$"
+
+HoennChampion_Text_StevenAfter:
+	.string "STEVEN: …A fine battle, {PLAYER}.\p"
+	.string "A bond like yours is rarer than any\n"
+	.string "stone I have ever found.\p"
+	.string "The HALL OF FAME awaits.$"
+
+HoennChampion_Text_PartnerIntro:
+	.string "{PARTNER}: Surprised? I told you I'd\n"
+	.string "stay in the rotation here too.\p"
+	.string "My {STR_VAR_1} and I trained all the\n"
+	.string "way up to this chair.\p"
+	.string "I'm not holding back, {PLAYER}. You\n"
+	.string "wouldn't want me to.$"
+
+HoennChampion_Text_PartnerWin:
+	.string "{PARTNER}: …Ha. Of course.\p"
+	.string "You really are the best I know.$"
+
+HoennChampion_Text_PartnerAfter:
+	.string "{PARTNER}: Every time I think I've\n"
+	.string "caught up, you pull ahead again.\p"
+	.string "Go on. I'll be right behind you.$"
+
+HoennChampion_Text_ExRivalIntro:
+	.string "{EXRIVAL}: Hey, {PLAYER}! Surprised?\p"
+	.string "I told you I'd get stronger. I'm in\n"
+	.string "the champion's rotation now!\p"
+	.string "My team's been training harder than\n"
+	.string "ever. Let's see who's better!$"
+
+HoennChampion_Text_ExRivalWin:
+	.string "{EXRIVAL}: Argh! Beaten again!\p"
+	.string "…But that was fun.$"
+
+HoennChampion_Text_ExRivalAfter:
+	.string "{EXRIVAL}: Next time I'll win. I mean\n"
+	.string "it!\p"
+	.string "Go on, enjoy the HALL OF FAME.$"
