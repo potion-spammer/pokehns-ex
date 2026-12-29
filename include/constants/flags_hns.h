@@ -1550,6 +1550,9 @@
 #define FLAG_PARTNER_HOME_SCENE_DONE               (HOENN_FLAGS_START + 805)
 // The player turned the partner down for good: the partner stays a friend and ally, and the player moves to Littleroot alone.
 #define FLAG_PARTNER_DECLINED                      (HOENN_FLAGS_START + 806)
+#define FLAG_GRUDGE_NORMAN_SAID                    (HOENN_FLAGS_START + 807)
+#define FLAG_GRUDGE_WALLY_MAUVILLE_SAID            (HOENN_FLAGS_START + 808)
+#define FLAG_GRUDGE_WALLY_VICTORY_ROAD_SAID        (HOENN_FLAGS_START + 809)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
 #define FLAG_MET_WAILMER_TRAINER                    (HOENN_FLAGS_START + 99)
 #define FLAG_EVIL_LEADER_PLEASE_STOP                (HOENN_FLAGS_START + 100)

@@ -711,3 +711,57 @@ PartnerSolo_Text_DeliveryPidgeot:
 PartnerSolo_Text_DeliverySkarmory:
 	.string "A SKARMORY landed with a clang and\n"
 	.string "handed over a package from MOM!$"
+
+@ Grudges while the player has turned the partner down (FLAG_PARTNER_DECLINED) and the story has not reached the
+@ finale (FLAG_GIOVANNI_FINAL_DONE). Each person says their piece once, then returns to the scene that called.
+@ The partner stays a friend and ally; it is the people around them who are cold, and they thaw at the finale.
+PartnerGrudge_Norman::
+	goto_if_unset FLAG_PARTNER_DECLINED, PartnerGrudge_Return
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, PartnerGrudge_Return
+	goto_if_set FLAG_GRUDGE_NORMAN_SAID, PartnerGrudge_Return
+	setflag FLAG_GRUDGE_NORMAN_SAID
+	msgbox PartnerGrudge_Text_Norman, MSGBOX_DEFAULT
+	return
+
+PartnerGrudge_WallyMauville::
+	goto_if_unset FLAG_PARTNER_DECLINED, PartnerGrudge_Return
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, PartnerGrudge_Return
+	goto_if_set FLAG_GRUDGE_WALLY_MAUVILLE_SAID, PartnerGrudge_Return
+	setflag FLAG_GRUDGE_WALLY_MAUVILLE_SAID
+	msgbox PartnerGrudge_Text_WallyMauville, MSGBOX_DEFAULT
+	return
+
+PartnerGrudge_WallyVictoryRoad::
+	goto_if_unset FLAG_PARTNER_DECLINED, PartnerGrudge_Return
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, PartnerGrudge_Return
+	goto_if_set FLAG_GRUDGE_WALLY_VICTORY_ROAD_SAID, PartnerGrudge_Return
+	setflag FLAG_GRUDGE_WALLY_VICTORY_ROAD_SAID
+	msgbox PartnerGrudge_Text_WallyVictoryRoad, MSGBOX_DEFAULT
+	return
+
+PartnerGrudge_Return::
+	return
+
+PartnerGrudge_Text_Norman:
+	.string "NORMAN: Hm. {PLAYER}.\p"
+	.string "My kid told me what happened between\n"
+	.string "the two of you.\p"
+	.string "I won't let it cloud my judgment as a\n"
+	.string "GYM LEADER. A battle is a battle.\p"
+	.string "But as a father, I'm not smiling.\n"
+	.string "Let's get on with it.$"
+
+PartnerGrudge_Text_WallyMauville:
+	.string "WALLY: {PLAYER}…\p"
+	.string "I heard about you and {PARTNER}.\p"
+	.string "I'm sure you had your reasons. But I\n"
+	.string "don't know how to talk to you right\l"
+	.string "now.\p"
+	.string "…A battle is still a battle, though.$"
+
+PartnerGrudge_Text_WallyVictoryRoad:
+	.string "WALLY: {PLAYER}. I've been thinking\n"
+	.string "about you and {PARTNER}.\p"
+	.string "I still don't understand it. But I'm\n"
+	.string "not going to let that get in the way\l"
+	.string "of this battle.$"

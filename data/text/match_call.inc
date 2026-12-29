@@ -3057,6 +3057,31 @@ MatchCall_Text_PartnerJ6::
 	.string "Come visit PETALBURG. Dad is already\n"
 	.string "practicing his serious face.$"
 
+MatchCall_Text_PartnerK1::
+	.string "{PARTNER}: Guess who just got flattened\n"
+	.string "by WHITNEY's MILTANK. Twice.\p"
+	.string "That ROLLOUT is no joke. I cried a\n"
+	.string "little. She cried a little too, but\l"
+	.string "I still got the BADGE.\p"
+	.string "How are the KANTO gyms treating you?$"
+
+MatchCall_Text_PartnerK2::
+	.string "{PARTNER}: I beat CHUCK in CIANWOOD!\p"
+	.string "He was so happy about the fight that\n"
+	.string "he stood under the waterfall and\l"
+	.string "yelled for ten minutes.\p"
+	.string "His wife brought me towels and told\n"
+	.string "him to stop showing off. She's my\l"
+	.string "favorite person in JOHTO.$"
+
+MatchCall_Text_PartnerK3::
+	.string "{PARTNER}: I finally got the BADGE from\n"
+	.string "CLAIR in BLACKTHORN.\p"
+	.string "She's the worst loser I've ever met.\n"
+	.string "She told me it was a fluke and sent\l"
+	.string "me to the DRAGON'S DEN to prove it.\p"
+	.string "I proved it. Keep going, {PLAYER}.$"
+
 MatchCall_Text_PartnerHns1::
 	.string "{PARTNER}: Hey, {PLAYER}. It's me.\p"
 	.string "I just wanted to hear your voice.\p"

@@ -39,6 +39,7 @@ LittlerootTown_OnTransition:
 	call Common_EventScript_SetupRivalGfxId
 	call_if_eq VAR_LITTLEROOT_INTRO_STATE, 2, LittlerootTown_EventScript_MoveMomToMaysDoor
 	call_if_set FLAG_PARTNER_MOVED_IN, LittlerootTown_EventScript_CheckExRival
+	call_if_set FLAG_PARTNER_DECLINED, LittlerootTown_EventScript_CheckExRival
 	call_if_unset FLAG_RESCUED_BIRCH, LittlerootTown_EventScript_SetTwinPos
 	call_if_eq VAR_LITTLEROOT_TOWN_STATE, 3, LittlerootTown_EventScript_SetMomStandingInFrontOfDoorPos
 	call_if_eq VAR_LITTLEROOT_HOUSES_STATE_MAY, 4, LittlerootTown_EventScript_SetExitedHouseAfterLatiSSTicketEvent
@@ -1034,7 +1035,7 @@ LittlerootTown_EventScript_ExRival::
 	goto_if_unset FLAG_ENABLE_MOM_MATCH_CALL, LittlerootTown_EventScript_ExRivalNothing
 	goto_if_set FLAG_EX_RIVAL_CONFRONTED, LittlerootTown_EventScript_ExRivalNothing
 	faceplayer
-	msgbox LittlerootTown_Text_ExRivalIntro, MSGBOX_DEFAULT
+	call LittlerootTown_EventScript_SayExRivalIntro
 	closemessage
 	checkplayergender
 	goto_if_eq VAR_RESULT, FEMALE, LittlerootTown_EventScript_ExRivalBattleMay
@@ -1052,7 +1053,7 @@ LittlerootTown_EventScript_ExRivalNothing::
 	end
 
 LittlerootTown_EventScript_ExRivalAfterBattle::
-	msgbox LittlerootTown_Text_ExRivalAfter, MSGBOX_DEFAULT
+	call LittlerootTown_EventScript_SayExRivalAfter
 	closemessage
 	setflag FLAG_EX_RIVAL_CONFRONTED
 	setflag FLAG_HIDE_LITTLEROOT_TOWN_RIVAL
@@ -1270,3 +1271,44 @@ LittlerootTown_Text_PetQuestionSolo:
 	.string "home, tail swishing.\p"
 	.string "Is your pet an ARCANINE?\n"
 	.string "(NO means a PERSIAN.)$"
+
+@ If the player turned the partner down for good, the partner's ex waits outside the new home all the same, but
+@ angry on the partner's behalf instead of suspicious.
+LittlerootTown_EventScript_SayExRivalIntro::
+	goto_if_set FLAG_PARTNER_DECLINED, LittlerootTown_EventScript_SayExRivalIntro_Declined
+	msgbox LittlerootTown_Text_ExRivalIntro, MSGBOX_DEFAULT
+	return
+
+LittlerootTown_EventScript_SayExRivalIntro_Declined::
+	msgbox LittlerootTown_Text_ExRivalIntroDeclined, MSGBOX_DEFAULT
+	return
+
+LittlerootTown_EventScript_SayExRivalAfter::
+	goto_if_set FLAG_PARTNER_DECLINED, LittlerootTown_EventScript_SayExRivalAfter_Declined
+	msgbox LittlerootTown_Text_ExRivalAfter, MSGBOX_DEFAULT
+	return
+
+LittlerootTown_EventScript_SayExRivalAfter_Declined::
+	msgbox LittlerootTown_Text_ExRivalAfterDeclined, MSGBOX_DEFAULT
+	return
+
+LittlerootTown_Text_ExRivalIntroDeclined:
+	.string "{EXRIVAL}: Oh. It's you, {PLAYER}.\p"
+	.string "So you're the one who said no to my\n"
+	.string "ex. I heard the whole story.\p"
+	.string "Don't give me that look. I'm not\n"
+	.string "gloating. They're my friend, and\l"
+	.string "you hurt them.\p"
+	.string "You can have the whole LEAGUE\n"
+	.string "bow to you. That doesn't excuse it.\p"
+	.string "Battle me. Let's see if you can back\n"
+	.string "up that smug face!$"
+
+LittlerootTown_Text_ExRivalAfterDeclined:
+	.string "{EXRIVAL}: Fine. You win.\p"
+	.string "…I'm not going to pretend I forgive\n"
+	.string "you. Not yet.\p"
+	.string "But they'd still want you to do well.\n"
+	.string "Don't make me regret saying that.\p"
+	.string "And don't think I'll stop trying to\n"
+	.string "beat you. This isn't over!$"
