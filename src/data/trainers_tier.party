@@ -2851,7 +2851,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Focus Blast
 - Dazzling Gleam
 
-Rhyperior @ Eviolite
+Rhyperior @ Life Orb
 Ability: Solid Rock
 Level: 87
 Nature: Adamant
@@ -2937,9 +2937,9 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Draco Meteor
 - Flamethrower
 - Giga Drain
-- Moonblast
+- Dragon Pulse
 
-Rhyperior @ Eviolite
+Rhyperior @ Life Orb
 Ability: Solid Rock
 Level: 100
 Nature: Adamant
@@ -3445,7 +3445,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Spore
 - Rock Tomb
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 88
 Nature: Jolly
@@ -3510,7 +3510,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Swords Dance
 - Leaf Blade
 
-Pangoro @ Assault Vest
+Pangoro @ Life Orb
 Ability: Iron Fist
 Level: 100
 Nature: Adamant
@@ -3521,7 +3521,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Parting Shot
 - Bullet Punch
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -3651,7 +3651,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Taunt
 - Foul Play
 
-Kilowattrel @ Choice Specs
+Kilowattrel @ Life Orb
 Ability: Volt Absorb
 Level: 100
 Nature: Timid
@@ -3863,7 +3863,7 @@ Level: 85
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Superpower
+- Drain Punch
 - Fake Out
 - Sucker Punch
 - Return
@@ -3887,7 +3887,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Stoutland @ Choice Band
@@ -3896,7 +3896,7 @@ Level: 88
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -3952,7 +3952,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Stoutland @ Choice Band
@@ -3961,7 +3961,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -4216,7 +4216,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Moonblast
 - Rock Slide
 
-Solrock @ Choice Band
+Solrock @ Life Orb
 Ability: Levitate
 Level: 90
 Nature: Adamant
@@ -4292,7 +4292,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Moonblast
 - Rock Slide
 
-Solrock @ Choice Band
+Solrock @ Life Orb
 Ability: Levitate
 Level: 100
 Nature: Adamant
@@ -5498,7 +5498,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Ice Shard
 - Stone Edge
 
-Baxcalibur @ Loaded Dice
+Baxcalibur @ Life Orb
 Ability: Thermal Exchange
 Level: 100
 Nature: Adamant
@@ -5707,7 +5707,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Ice Beam
 - Earth Power
 
-Rhyperior @ Eviolite
+Rhyperior @ Life Orb
 Ability: Solid Rock
 Level: 89
 Nature: Adamant
@@ -5759,7 +5759,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Stone Edge
 - Earthquake
-- Wild Charge
+- Rock Slide
 - Stealth Rock
 
 Aerodactyl @ Focus Sash
@@ -6026,7 +6026,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Ice Punch
 - Earthquake
 
-Raichu @ Light Ball
+Raichu @ Life Orb
 Ability: Lightning Rod
 Level: 90
 Nature: Timid
@@ -6068,7 +6068,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Overdrive
 - Sludge Wave
 - Boomburst
-- Nasty Plot
+- Hyper Voice
 
 Jolteon @ Life Orb
 Ability: Volt Absorb
@@ -6103,7 +6103,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Ice Punch
 - Earthquake
 
-Raichu-Alola @ Light Ball
+Raichu-Alola @ Life Orb
 Ability: Surge Surfer
 Level: 100
 Nature: Timid
@@ -6136,7 +6136,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Sleep Powder
 - Swords Dance
 
-Tangrowth @ Assault Vest
+Tangrowth @ Leftovers
 Ability: Regenerator
 Level: 87
 Nature: Adamant
@@ -6345,7 +6345,7 @@ AI: Smart Trainer / Prediction
 Mugshot: Purple
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 
-Crobat @ Choice Band
+Crobat @ Life Orb
 Ability: Inner Focus
 Level: 100
 Nature: Jolly
@@ -6444,7 +6444,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Slack Off
 - Toxic
 
-Mr. Mime @ Light Clay
+Mr. Mime @ Life Orb
 Ability: Filter
 Level: 87
 Nature: Timid
@@ -6587,7 +6587,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Superpower
 - Quick Attack
 
-Houndoom @ Choice Specs
+Houndoom @ Life Orb
 Ability: Flash Fire
 Level: 86
 Nature: Timid
@@ -6653,7 +6653,7 @@ AI: Smart Trainer / Prediction
 Mugshot: Dark Red
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 
-Houndoom @ Choice Specs
+Houndoom @ Life Orb
 Ability: Flash Fire
 Level: 100
 Nature: Timid
@@ -6741,7 +6741,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Sleep Powder
 - Substitute
 
-Rhyperior @ Eviolite
+Rhyperior @ Life Orb
 Ability: Solid Rock
 Level: 86
 Nature: Adamant
@@ -6816,9 +6816,9 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Draco Meteor
 - Flamethrower
 - Giga Drain
-- Moonblast
+- Dragon Pulse
 
-Rhyperior @ Eviolite
+Rhyperior @ Life Orb
 Ability: Solid Rock
 Level: 100
 Nature: Adamant
@@ -6983,7 +6983,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Slack Off
 - Fire Blast
 
-Farigiraf @ Choice Specs
+Farigiraf @ Life Orb
 Ability: Armor Tail
 Level: 100
 Nature: Modest
@@ -7236,7 +7236,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Earthquake
 - Dragon Dance
 
-Houndoom @ Choice Specs
+Houndoom @ Life Orb
 Ability: Flash Fire
 Level: 90
 Nature: Timid
@@ -7313,7 +7313,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Earthquake
 - Dragon Dance
 
-Houndoom @ Choice Specs
+Houndoom @ Life Orb
 Ability: Flash Fire
 Level: 100
 Nature: Timid
@@ -7379,7 +7379,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Ice Beam
 - Thunderbolt
 
-Crobat @ Choice Band
+Crobat @ Life Orb
 Ability: Inner Focus
 Level: 89
 Nature: Jolly
@@ -7456,7 +7456,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Ice Beam
 - Thunderbolt
 
-Crobat @ Choice Band
+Crobat @ Life Orb
 Ability: Inner Focus
 Level: 100
 Nature: Jolly
@@ -7991,7 +7991,7 @@ Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Shadow Ball
-- Hurricane
+- Air Slash
 - Will-O-Wisp
 - Strength Sap
 
@@ -8127,7 +8127,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Spikes
 - Destiny Bond
 
-Beartic @ Choice Band
+Beartic @ Life Orb
 Ability: Slush Rush
 Level: 87
 Nature: Adamant
@@ -8204,7 +8204,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Spikes
 - Destiny Bond
 
-Cetitan @ Choice Band
+Cetitan @ Life Orb
 Ability: Slush Rush
 Level: 100
 Nature: Adamant
@@ -8369,7 +8369,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - U-turn
 - Dragon Dance
 
-Drampa @ Choice Specs
+Drampa @ Life Orb
 Ability: Berserk
 Level: 100
 Nature: Modest
@@ -9022,7 +9022,7 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Items: Full Restore / Full Restore
 
-Gallade @ Choice Band
+Gallade @ Life Orb
 Ability: Justified
 Level: 85
 Nature: Jolly
@@ -9098,7 +9098,7 @@ Double Battle: No
 AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 
-Gallade @ Choice Band
+Gallade @ Life Orb
 Ability: Justified
 Level: 100
 Nature: Jolly
@@ -9174,7 +9174,7 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Items: Full Restore / Full Restore
 
-Gallade @ Choice Band
+Gallade @ Life Orb
 Ability: Justified
 Level: 85
 Nature: Jolly
@@ -9250,7 +9250,7 @@ Double Battle: No
 AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 
-Gallade @ Choice Band
+Gallade @ Life Orb
 Ability: Justified
 Level: 100
 Nature: Jolly
@@ -9326,7 +9326,7 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Items: Full Restore / Full Restore
 
-Gallade @ Choice Band
+Gallade @ Life Orb
 Ability: Justified
 Level: 85
 Nature: Jolly
@@ -9402,7 +9402,7 @@ Double Battle: No
 AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 
-Gallade @ Choice Band
+Gallade @ Life Orb
 Ability: Justified
 Level: 100
 Nature: Jolly
@@ -9743,7 +9743,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Lovely Kiss
 - Nasty Plot
 
-Baxcalibur @ Loaded Dice
+Baxcalibur @ Life Orb
 Ability: Thermal Exchange
 Level: 100
 Nature: Adamant
@@ -10920,7 +10920,7 @@ Level: 85
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Superpower
+- Drain Punch
 - Fake Out
 - Sucker Punch
 - Return
@@ -10931,7 +10931,7 @@ Level: 86
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -10975,7 +10975,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Braviary @ Life Orb
@@ -11039,7 +11039,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Spinda @ Focus Sash
@@ -11048,7 +11048,7 @@ Level: 84
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Superpower
+- Drain Punch
 - Fake Out
 - Sucker Punch
 - Return
@@ -11145,7 +11145,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -11158,7 +11158,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 === TRAINER_TIER2_GT_VICTORIA_HNS ===
@@ -11200,7 +11200,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Braviary @ Life Orb
@@ -11315,7 +11315,7 @@ Level: 83
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Superpower
+- Drain Punch
 - Fake Out
 - Sucker Punch
 - Return
@@ -11350,7 +11350,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Stoutland @ Choice Band
@@ -11359,7 +11359,7 @@ Level: 87
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -11403,7 +11403,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Stoutland @ Choice Band
@@ -11412,7 +11412,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -11458,7 +11458,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Linoone @ Silk Scarf
@@ -11489,7 +11489,7 @@ Level: 86
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -11555,7 +11555,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -11568,7 +11568,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Blissey @ Leftovers
@@ -12358,7 +12358,7 @@ AI: Smart Trainer / Prediction
 Mugshot: Orange
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 
-Pangoro @ Assault Vest
+Pangoro @ Life Orb
 Ability: Iron Fist
 Level: 100
 Nature: Adamant
@@ -12380,7 +12380,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Bulk Up
 - Gunk Shot
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -12435,7 +12435,7 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Orange
 Items: Full Restore / Full Restore
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 83
 Nature: Jolly
@@ -12523,7 +12523,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Knock Off
 - Stone Edge
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -12600,7 +12600,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Knock Off
 - Bullet Punch
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 85
 Nature: Jolly
@@ -12677,7 +12677,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Knock Off
 - Stone Edge
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -12688,7 +12688,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Close Combat
 - Swords Dance
 
-Pangoro @ Assault Vest
+Pangoro @ Life Orb
 Ability: Iron Fist
 Level: 100
 Nature: Adamant
@@ -12752,7 +12752,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Spore
 - Rock Tomb
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 86
 Nature: Jolly
@@ -12816,7 +12816,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Meteor Mash
 - Extreme Speed
 
-Pangoro @ Assault Vest
+Pangoro @ Life Orb
 Ability: Iron Fist
 Level: 100
 Nature: Adamant
@@ -12955,7 +12955,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Bulk Up
 - Gunk Shot
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -13030,7 +13030,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Night Slash
 - Leaf Blade
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 86
 Nature: Jolly
@@ -13061,7 +13061,7 @@ Music: Hg Suspicious 2
 Double Battle: No
 AI: Smart Trainer / Prediction
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -13169,7 +13169,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Knock Off
 - Ice Punch
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 86
 Nature: Jolly
@@ -13211,7 +13211,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Swords Dance
 - Leaf Blade
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -13244,7 +13244,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Knock Off
 - Stone Edge
 
-Pangoro @ Assault Vest
+Pangoro @ Life Orb
 Ability: Iron Fist
 Level: 100
 Nature: Adamant
@@ -13823,7 +13823,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Spikes
 - Destiny Bond
 
-Baxcalibur @ Loaded Dice
+Baxcalibur @ Life Orb
 Ability: Thermal Exchange
 Level: 100
 Nature: Adamant
@@ -13962,7 +13962,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Shell Smash
 - Hydro Pump
 
-Baxcalibur @ Loaded Dice
+Baxcalibur @ Life Orb
 Ability: Thermal Exchange
 Level: 100
 Nature: Adamant
@@ -14101,7 +14101,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Ice Shard
 - Swords Dance
 
-Baxcalibur @ Loaded Dice
+Baxcalibur @ Life Orb
 Ability: Thermal Exchange
 Level: 100
 Nature: Adamant
@@ -14240,7 +14240,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Ice Shard
 - Swords Dance
 
-Baxcalibur @ Loaded Dice
+Baxcalibur @ Life Orb
 Ability: Thermal Exchange
 Level: 100
 Nature: Adamant
@@ -14379,7 +14379,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Ice Shard
 - Stone Edge
 
-Baxcalibur @ Loaded Dice
+Baxcalibur @ Life Orb
 Ability: Thermal Exchange
 Level: 100
 Nature: Adamant
@@ -14522,7 +14522,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Aurora Veil
 - Freeze-Dry
 
-Baxcalibur @ Loaded Dice
+Baxcalibur @ Life Orb
 Ability: Thermal Exchange
 Level: 100
 Nature: Adamant
@@ -14665,7 +14665,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Aurora Veil
 - Freeze-Dry
 
-Baxcalibur @ Loaded Dice
+Baxcalibur @ Life Orb
 Ability: Thermal Exchange
 Level: 100
 Nature: Adamant
@@ -14808,7 +14808,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Spikes
 - Destiny Bond
 
-Baxcalibur @ Loaded Dice
+Baxcalibur @ Life Orb
 Ability: Thermal Exchange
 Level: 100
 Nature: Adamant
@@ -15666,7 +15666,7 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Rhyperior @ Eviolite
+Rhyperior @ Life Orb
 Ability: Solid Rock
 Level: 83
 Nature: Adamant
@@ -15936,7 +15936,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Stone Edge
 - Earthquake
-- Wild Charge
+- Rock Slide
 - Stealth Rock
 
 === TRAINER_TIER2_GT_DIANA_HNS ===
@@ -16722,7 +16722,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Thunder Punch
 - Ice Punch
 
-Kilowattrel @ Choice Specs
+Kilowattrel @ Life Orb
 Ability: Volt Absorb
 Level: 100
 Nature: Timid
@@ -16742,7 +16742,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Overdrive
 - Sludge Wave
 - Boomburst
-- Nasty Plot
+- Hyper Voice
 
 Electrode @ Focus Sash
 Ability: Static
@@ -16881,7 +16881,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Overdrive
 - Sludge Wave
 - Boomburst
-- Nasty Plot
+- Hyper Voice
 
 Pawmot @ Life Orb
 Ability: Natural Cure
@@ -17046,7 +17046,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Overdrive
 - Sludge Wave
 - Boomburst
-- Nasty Plot
+- Hyper Voice
 
 Electrode @ Focus Sash
 Ability: Static
@@ -17070,7 +17070,7 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Green
 Items: Full Restore / Full Restore
 
-Tangrowth @ Assault Vest
+Tangrowth @ Leftovers
 Ability: Regenerator
 Level: 83
 Nature: Adamant
@@ -17233,7 +17233,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Sleep Powder
 - Swords Dance
 
-Tangrowth @ Assault Vest
+Tangrowth @ Leftovers
 Ability: Regenerator
 Level: 85
 Nature: Adamant
@@ -17350,7 +17350,7 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Tangrowth @ Assault Vest
+Tangrowth @ Leftovers
 Ability: Regenerator
 Level: 83
 Nature: Adamant
@@ -17522,7 +17522,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Sleep Powder
 - Swords Dance
 
-Tangrowth @ Assault Vest
+Tangrowth @ Leftovers
 Ability: Regenerator
 Level: 86
 Nature: Adamant
@@ -17650,7 +17650,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Sleep Powder
 - Growth
 
-Tangrowth @ Assault Vest
+Tangrowth @ Leftovers
 Ability: Regenerator
 Level: 85
 Nature: Adamant
@@ -17846,7 +17846,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Toxic Spikes
 - Spikes
 
-Crobat @ Choice Band
+Crobat @ Life Orb
 Ability: Inner Focus
 Level: 100
 Nature: Jolly
@@ -18007,7 +18007,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Nasty Plot
 - Dragon Pulse
 
-Crobat @ Choice Band
+Crobat @ Life Orb
 Ability: Inner Focus
 Level: 100
 Nature: Jolly
@@ -18113,7 +18113,7 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Smart Trainer / Prediction
 
-Crobat @ Choice Band
+Crobat @ Life Orb
 Ability: Inner Focus
 Level: 100
 Nature: Jolly
@@ -18252,7 +18252,7 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Smart Trainer / Prediction
 
-Crobat @ Choice Band
+Crobat @ Life Orb
 Ability: Inner Focus
 Level: 100
 Nature: Jolly
@@ -18413,7 +18413,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Toxic Spikes
 - Spikes
 
-Crobat @ Choice Band
+Crobat @ Life Orb
 Ability: Inner Focus
 Level: 100
 Nature: Jolly
@@ -18649,7 +18649,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Roost
 - Thunder Wave
 
-Mr. Mime @ Light Clay
+Mr. Mime @ Life Orb
 Ability: Filter
 Level: 87
 Nature: Timid
@@ -18744,7 +18744,7 @@ Music: Hg Girl 2
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Mr. Mime @ Light Clay
+Mr. Mime @ Life Orb
 Ability: Filter
 Level: 83
 Nature: Timid
@@ -19233,7 +19233,7 @@ AI: Smart Trainer / Prediction
 Mugshot: Dark Red
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 
-Houndoom @ Choice Specs
+Houndoom @ Life Orb
 Ability: Flash Fire
 Level: 100
 Nature: Timid
@@ -19310,7 +19310,7 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Blue
 Items: Full Restore / Full Restore
 
-Rhyperior @ Eviolite
+Rhyperior @ Life Orb
 Ability: Solid Rock
 Level: 83
 Nature: Adamant
@@ -19396,9 +19396,9 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Draco Meteor
 - Flamethrower
 - Giga Drain
-- Moonblast
+- Dragon Pulse
 
-Rhyperior @ Eviolite
+Rhyperior @ Life Orb
 Ability: Solid Rock
 Level: 100
 Nature: Adamant
@@ -19485,7 +19485,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Stone Edge
 - Earthquake
 
-Rhyperior @ Eviolite
+Rhyperior @ Life Orb
 Ability: Solid Rock
 Level: 86
 Nature: Adamant
@@ -19558,7 +19558,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Stone Edge
 - Earthquake
-- Wild Charge
+- Rock Slide
 - Stealth Rock
 
 Garganacl @ Leftovers
@@ -19731,7 +19731,7 @@ Music: Male
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Rhyperior @ Eviolite
+Rhyperior @ Life Orb
 Ability: Solid Rock
 Level: 83
 Nature: Adamant
@@ -19814,7 +19814,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Stone Edge
 - Earthquake
-- Wild Charge
+- Rock Slide
 - Stealth Rock
 
 Aerodactyl @ Focus Sash
@@ -19997,7 +19997,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Stone Edge
 - Earthquake
-- Wild Charge
+- Rock Slide
 - Stealth Rock
 
 === TRAINER_TIER2_GT_BRAWLY_1 ===
@@ -20043,7 +20043,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Meteor Mash
 - Extreme Speed
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 86
 Nature: Jolly
@@ -20108,7 +20108,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Knock Off
 - Stone Edge
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -20225,7 +20225,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Iron Head
 - Knock Off
 
-Pangoro @ Assault Vest
+Pangoro @ Life Orb
 Ability: Iron Fist
 Level: 100
 Nature: Adamant
@@ -20269,7 +20269,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Poison Jab
 - Dragon Dance
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -20353,7 +20353,7 @@ Music: Intense
 Double Battle: No
 AI: Smart Trainer / Prediction
 
-Pangoro @ Assault Vest
+Pangoro @ Life Orb
 Ability: Iron Fist
 Level: 100
 Nature: Adamant
@@ -20408,7 +20408,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Knock Off
 - Stone Edge
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -20439,7 +20439,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Night Slash
 - Leaf Blade
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 84
 Nature: Jolly
@@ -20525,7 +20525,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Iron Head
 - Knock Off
 
-Pangoro @ Assault Vest
+Pangoro @ Life Orb
 Ability: Iron Fist
 Level: 100
 Nature: Adamant
@@ -20536,7 +20536,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Parting Shot
 - Bullet Punch
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -20589,7 +20589,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Spore
 - Rock Tomb
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 85
 Nature: Jolly
@@ -20686,7 +20686,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Knock Off
 - Stone Edge
 
-Pangoro @ Assault Vest
+Pangoro @ Life Orb
 Ability: Iron Fist
 Level: 100
 Nature: Adamant
@@ -20750,7 +20750,7 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Night Slash
 - Leaf Blade
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 87
 Nature: Jolly
@@ -20781,7 +20781,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Ice Punch
 - Bullet Punch
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -20920,7 +20920,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Bulk Up
 - Gunk Shot
 
-Hawlucha @ Choice Scarf
+Hawlucha @ Life Orb
 Ability: Unburden
 Level: 100
 Nature: Jolly
@@ -21061,7 +21061,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Ice Punch
 - Earthquake
 
-Kilowattrel @ Choice Specs
+Kilowattrel @ Life Orb
 Ability: Volt Absorb
 Level: 100
 Nature: Timid
@@ -21103,7 +21103,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Overdrive
 - Sludge Wave
 - Boomburst
-- Nasty Plot
+- Hyper Voice
 
 Electrode @ Focus Sash
 Ability: Static
@@ -21209,9 +21209,9 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Overdrive
 - Sludge Wave
 - Boomburst
-- Nasty Plot
+- Hyper Voice
 
-Kilowattrel @ Choice Specs
+Kilowattrel @ Life Orb
 Ability: Volt Absorb
 Level: 100
 Nature: Timid
@@ -21339,7 +21339,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Ice Fang
 - Superpower
 
-Kilowattrel @ Choice Specs
+Kilowattrel @ Life Orb
 Ability: Volt Absorb
 Level: 100
 Nature: Timid
@@ -21359,7 +21359,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Overdrive
 - Sludge Wave
 - Boomburst
-- Nasty Plot
+- Hyper Voice
 
 Rotom-Wash @ Leftovers
 Ability: Levitate
@@ -21478,7 +21478,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Volt Switch
 - Hyper Voice
 
-Kilowattrel @ Choice Specs
+Kilowattrel @ Life Orb
 Ability: Volt Absorb
 Level: 100
 Nature: Timid
@@ -21509,7 +21509,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Overdrive
 - Sludge Wave
 - Boomburst
-- Nasty Plot
+- Hyper Voice
 
 Rotom-Wash @ Leftovers
 Ability: Levitate
@@ -21617,7 +21617,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Thunder Punch
 - Ice Punch
 
-Kilowattrel @ Choice Specs
+Kilowattrel @ Life Orb
 Ability: Volt Absorb
 Level: 100
 Nature: Timid
@@ -21778,7 +21778,7 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Ice Fang
 - Superpower
 
-Kilowattrel @ Choice Specs
+Kilowattrel @ Life Orb
 Ability: Volt Absorb
 Level: 100
 Nature: Timid
@@ -21821,7 +21821,7 @@ Items: Full Restore / Full Restore
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Houndoom @ Choice Specs
+Houndoom @ Life Orb
 Ability: Flash Fire
 Level: 83
 Nature: Timid
@@ -21941,7 +21941,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Dark Pulse
 - Solar Beam
 
-Houndoom @ Choice Specs
+Houndoom @ Life Orb
 Ability: Flash Fire
 Level: 100
 Nature: Timid
@@ -21990,7 +21990,7 @@ Level: 85
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Superpower
+- Drain Punch
 - Fake Out
 - Sucker Punch
 - Return
@@ -22001,7 +22001,7 @@ Level: 86
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22014,7 +22014,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 === TRAINER_TIER3_GT_NORMAN_1 ===
@@ -22120,7 +22120,7 @@ Level: 84
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Superpower
+- Drain Punch
 - Fake Out
 - Sucker Punch
 - Return
@@ -22142,7 +22142,7 @@ Level: 86
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22174,7 +22174,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22209,7 +22209,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Obstagoon @ Flame Orb
@@ -22272,7 +22272,7 @@ Level: 85
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22328,7 +22328,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Porygon-Z @ Choice Specs
@@ -22348,7 +22348,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22404,7 +22404,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Braviary @ Life Orb
@@ -22424,7 +22424,7 @@ Level: 86
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Superpower
+- Drain Punch
 - Fake Out
 - Sucker Punch
 - Return
@@ -22511,7 +22511,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22554,7 +22554,7 @@ Level: 85
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Superpower
+- Drain Punch
 - Fake Out
 - Sucker Punch
 - Return
@@ -22578,7 +22578,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 === TRAINER_TIER3_GT_BERKE ===
@@ -22630,7 +22630,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22695,7 +22695,7 @@ Level: 85
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Superpower
+- Drain Punch
 - Fake Out
 - Sucker Punch
 - Return
@@ -22706,7 +22706,7 @@ Level: 86
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22771,7 +22771,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22784,7 +22784,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Blissey @ Leftovers
@@ -22825,7 +22825,7 @@ Level: 84
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22836,7 +22836,7 @@ Level: 85
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Superpower
+- Drain Punch
 - Fake Out
 - Sucker Punch
 - Return
@@ -22914,7 +22914,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Obstagoon @ Flame Orb
@@ -22934,7 +22934,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -22977,7 +22977,7 @@ Level: 85
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -23031,7 +23031,7 @@ Level: 100
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Double-Edge
+- Giga Impact
 - Crunch
 - Wild Charge
 - Superpower
@@ -23055,7 +23055,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Fake Out
 - Double-Edge
-- Close Combat
+- Drain Punch
 - Earthquake
 
 Snorlax @ Assault Vest
@@ -24065,7 +24065,7 @@ Items: Full Restore / Full Restore
 Double Battle: Yes
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Mr. Mime @ Light Clay
+Mr. Mime @ Life Orb
 Ability: Filter
 Level: 83
 Nature: Timid
@@ -24227,7 +24227,7 @@ EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
 - Reflect
 - Light Screen
 
-Mr. Mime @ Light Clay
+Mr. Mime @ Life Orb
 Ability: Filter
 Level: 85
 Nature: Timid
@@ -24377,7 +24377,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Signal Beam
 - Trick Room
 
-Mr. Mime @ Light Clay
+Mr. Mime @ Life Orb
 Ability: Filter
 Level: 86
 Nature: Timid
@@ -24911,7 +24911,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Shadow Ball
 - Focus Blast
 
-Mr. Mime @ Light Clay
+Mr. Mime @ Life Orb
 Ability: Filter
 Level: 84
 Nature: Timid
@@ -25039,7 +25039,7 @@ Music: Suspicious
 Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 
-Mr. Mime @ Light Clay
+Mr. Mime @ Life Orb
 Ability: Filter
 Level: 83
 Nature: Timid
@@ -25628,7 +25628,7 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Shadow Ball
 - Focus Blast
 
-Mr. Mime @ Light Clay
+Mr. Mime @ Life Orb
 Ability: Filter
 Level: 86
 Nature: Timid

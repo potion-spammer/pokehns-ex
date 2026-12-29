@@ -16,7 +16,7 @@ def _partner(who, gen2, gen3, ace2, ace3, flavor2, flavor3):
     return core2, core3
 
 _GARDEVOIR = ("Gardevoir", "Choice Scarf", "Trace", "Timid", ["Moonblast", "Psychic", "Shadow Ball", "Focus Blast"], "spec")
-_GALLADE = ("Gallade", "Choice Band", "Justified", "Jolly", ["Sacred Sword", "Psycho Cut", "Night Slash", "Swords Dance"], "phys")
+_GALLADE = ("Gallade", "Life Orb", "Justified", "Jolly", ["Sacred Sword", "Psycho Cut", "Night Slash", "Swords Dance"], "phys")
 _MILOTIC = ("Milotic", "Leftovers", "Marvel Scale", "Calm", ["Scald", "Recover", "Ice Beam", "Toxic"], "bulk")
 _ABSOL = ("Absol", "Life Orb", "Super Luck", "Adamant", ["Swords Dance", "Knock Off", "Play Rough", "Psycho Cut"], "phys")
 _BLAZIKEN = ("Blaziken", "Life Orb", "Speed Boost", "Jolly", ["Flare Blitz", "Close Combat", "Swords Dance", "Stone Edge"], "phys")
@@ -34,7 +34,7 @@ TEAMS = {
    ("Jynx", "Focus Sash", "Dry Skin", "Timid", ["Ice Beam", "Psychic", "Lovely Kiss", "Focus Blast"], "spec"),
    ("Grumpig", "Leftovers", "Thick Fat", "Calm", ["Psychic", "Focus Blast", "Shadow Ball", "Thunder Wave"], "bulk"),
    ("Slowking-Galar", "Black Sludge", "Regenerator", "Bold", ["Sludge Bomb", "Psyshock", "Slack Off", "Fire Blast"], "bulk"),
-   ("Farigiraf", "Choice Specs", "Armor Tail", "Modest", ["Psychic", "Hyper Voice", "Shadow Ball", "Nasty Plot"], "spec"),
+   ("Farigiraf", "Life Orb", "Armor Tail", "Modest", ["Psychic", "Hyper Voice", "Shadow Ball", "Nasty Plot"], "spec"),
    ("Gardevoir", "Choice Scarf", "Trace", "Timid", ["Moonblast", "Psychic", "Shadow Ball", "Focus Blast"], "spec"),
    ("Xatu", "Leftovers", "Magic Bounce", "Timid", ["Psychic", "Heat Wave", "Roost", "Thunder Wave"], "bulk"),
  ]),
@@ -59,28 +59,28 @@ TEAMS = {
    ("Bisharp", "Life Orb", "Defiant", "Adamant", ["Sucker Punch", "Knock Off", "Iron Head", "Swords Dance"], "phys"),
    ("Umbreon", "Leftovers", "Synchronize", "Calm", ["Foul Play", "Wish", "Protect", "Toxic"], "bulk"),
    ("Tyranitar", "Leftovers", "Sand Stream", "Adamant", ["Crunch", "Stone Edge", "Earthquake", "Dragon Dance"], "phys"),
-   ("Houndoom", "Choice Specs", "Flash Fire", "Timid", ["Flamethrower", "Dark Pulse", "Sludge Bomb", "Nasty Plot"], "spec"),
+   ("Houndoom", "Life Orb", "Flash Fire", "Timid", ["Flamethrower", "Dark Pulse", "Sludge Bomb", "Nasty Plot"], "spec"),
  ], [
    ("Umbreon", "Leftovers", "Synchronize", "Calm", ["Foul Play", "Wish", "Protect", "Toxic"], "bulk"),
    ("Persian-Alola", "Silk Scarf", "Fur Coat", "Jolly", ["Knock Off", "Fake Out", "Taunt", "Parting Shot"], "phys"),
    ("Grimmsnarl", "Light Clay", "Prankster", "Impish", ["Spirit Break", "Thunder Wave", "Reflect", "Light Screen"], "bulk"),
    ("Kingambit", "Assault Vest", "Supreme Overlord", "Adamant", ["Kowtow Cleave", "Sucker Punch", "Iron Head", "Low Kick"], "bulk"),
    ("Tyranitar", "Leftovers", "Sand Stream", "Adamant", ["Crunch", "Stone Edge", "Earthquake", "Dragon Dance"], "phys"),
-   ("Houndoom", "Choice Specs", "Flash Fire", "Timid", ["Flamethrower", "Dark Pulse", "Sludge Bomb", "Nasty Plot"], "spec"),
+   ("Houndoom", "Life Orb", "Flash Fire", "Timid", ["Flamethrower", "Dark Pulse", "Sludge Bomb", "Nasty Plot"], "spec"),
  ]),
  "KOGA": ("KOGA", [
    ("Qwilfish", "Black Sludge", "Intimidate", "Impish", ["Waterfall", "Gunk Shot", "Spikes", "Thunder Wave"], "bulk"),
    ("Ariados", "Focus Sash", "Sniper", "Jolly", ["Toxic Spikes", "Sticky Web", "Megahorn", "Poison Jab"], "phys"),
    ("Dragalge", "Black Sludge", "Adaptability", "Modest", ["Draco Meteor", "Sludge Bomb", "Focus Blast", "Toxic Spikes"], "spec"),
    ("Nidoking", "Life Orb", "Sheer Force", "Modest", ["Sludge Wave", "Earth Power", "Ice Beam", "Thunderbolt"], "spec"),
-   ("Crobat", "Choice Band", "Inner Focus", "Jolly", ["Brave Bird", "Cross Poison", "U-turn", "Taunt"], "phys"),
+   ("Crobat", "Life Orb", "Inner Focus", "Jolly", ["Brave Bird", "Cross Poison", "U-turn", "Taunt"], "phys"),
    ("Venomoth", "Leftovers", "Tinted Lens", "Timid", ["Bug Buzz", "Sludge Bomb", "Quiver Dance", "Sleep Powder"], "spec"),
  ], [
    ("Muk", "Black Sludge", "Poison Touch", "Impish", ["Poison Jab", "Knock Off", "Drain Punch", "Shadow Sneak"], "bulk"),
    ("Clodsire", "Black Sludge", "Water Absorb", "Impish", ["Earthquake", "Toxic Spikes", "Recover", "Poison Jab"], "bulk"),
    ("Ariados", "Focus Sash", "Sniper", "Jolly", ["Toxic Spikes", "Sticky Web", "Megahorn", "Poison Jab"], "phys"),
    ("Nidoking", "Life Orb", "Sheer Force", "Modest", ["Sludge Wave", "Earth Power", "Ice Beam", "Thunderbolt"], "spec"),
-   ("Crobat", "Choice Band", "Inner Focus", "Jolly", ["Brave Bird", "Cross Poison", "U-turn", "Taunt"], "phys"),
+   ("Crobat", "Life Orb", "Inner Focus", "Jolly", ["Brave Bird", "Cross Poison", "U-turn", "Taunt"], "phys"),
    ("Venomoth", "Heavy-Duty Boots", "Tinted Lens", "Timid", ["Bug Buzz", "Sludge Bomb", "Quiver Dance", "Sleep Powder"], "spec"),
  ]),
  "LANCE": ("LANCE", [
@@ -132,7 +132,7 @@ TEAMS = {
    ("Sableye", "Leftovers", "Prankster", "Calm", ["Will-O-Wisp", "Recover", "Knock Off", "Foul Play"], "bulk"),
    ("Spiritomb", "Leftovers", "Pressure", "Impish", ["Foul Play", "Pursuit", "Shadow Sneak", "Sucker Punch"], "bulk"),
    ("Jellicent", "Leftovers", "Water Absorb", "Bold", ["Scald", "Shadow Ball", "Recover", "Will-O-Wisp"], "bulk"),
-   ("Drifblim", "Sitrus Berry", "Unburden", "Timid", ["Shadow Ball", "Hurricane", "Will-O-Wisp", "Strength Sap"], "spec"),
+   ("Drifblim", "Sitrus Berry", "Unburden", "Timid", ["Shadow Ball", "Air Slash", "Will-O-Wisp", "Strength Sap"], "spec"),
    ("Trevenant", "Life Orb", "Harvest", "Adamant", ["Wood Hammer", "Shadow Claw", "Horn Leech", "Trick Room"], "phys"),
    ("Dusknoir", "Leftovers", "Frisk", "Impish", ["Shadow Sneak", "Earthquake", "Will-O-Wisp", "Pain Split"], "bulk"),
  ], [
@@ -146,14 +146,14 @@ TEAMS = {
  "GLACIA": ("GLACIA", [
    ("Glalie", "Focus Sash", "Moody", "Jolly", ["Freeze-Dry", "Earthquake", "Explosion", "Spikes"], "phys"),
    ("Froslass", "Leftovers", "Cursed Body", "Timid", ["Ice Beam", "Shadow Ball", "Spikes", "Destiny Bond"], "spec"),
-   ("Beartic", "Choice Band", "Slush Rush", "Adamant", ["Icicle Crash", "Superpower", "Aqua Jet", "Swords Dance"], "phys"),
+   ("Beartic", "Life Orb", "Slush Rush", "Adamant", ["Icicle Crash", "Superpower", "Aqua Jet", "Swords Dance"], "phys"),
    ("Vanilluxe", "Life Orb", "Snow Warning", "Modest", ["Blizzard", "Freeze-Dry", "Flash Cannon", "Explosion"], "spec"),
    ("Avalugg", "Leftovers", "Sturdy", "Impish", ["Avalanche", "Earthquake", "Recover", "Rapid Spin"], "bulk"),
    ("Walrein", "Sitrus Berry", "Thick Fat", "Calm", ["Surf", "Ice Beam", "Protect", "Toxic"], "bulk"),
  ], [
    ("Glalie", "Focus Sash", "Moody", "Jolly", ["Freeze-Dry", "Earthquake", "Explosion", "Spikes"], "phys"),
    ("Froslass", "Leftovers", "Cursed Body", "Timid", ["Ice Beam", "Shadow Ball", "Spikes", "Destiny Bond"], "spec"),
-   ("Cetitan", "Choice Band", "Slush Rush", "Adamant", ["Ice Shard", "Icicle Crash", "Earthquake", "Belly Drum"], "phys"),
+   ("Cetitan", "Life Orb", "Slush Rush", "Adamant", ["Ice Shard", "Icicle Crash", "Earthquake", "Belly Drum"], "phys"),
    ("Frosmoth", "Life Orb", "Ice Scales", "Timid", ["Ice Beam", "Quiver Dance", "Bug Buzz", "Hurricane"], "spec"),
    ("Glaceon", "Leftovers", "Ice Body", "Bold", ["Ice Beam", "Freeze-Dry", "Wish", "Protect"], "bulk"),
    ("Walrein", "Sitrus Berry", "Thick Fat", "Calm", ["Surf", "Ice Beam", "Protect", "Toxic"], "bulk"),
@@ -169,7 +169,7 @@ TEAMS = {
    ("Altaria", "Lum Berry", "Natural Cure", "Adamant", ["Dragon Dance", "Dragon Claw", "Roost", "Earthquake"], "phys"),
    ("Kingdra", "King's Rock", "Sniper", "Modest", ["Draco Meteor", "Hydro Pump", "Ice Beam", "Dragon Pulse"], "spec"),
    ("Flygon", "Life Orb", "Levitate", "Jolly", ["Earthquake", "Outrage", "U-turn", "Dragon Dance"], "phys"),
-   ("Drampa", "Choice Specs", "Berserk", "Modest", ["Draco Meteor", "Hyper Voice", "Fire Blast", "Roost"], "spec"),
+   ("Drampa", "Life Orb", "Berserk", "Modest", ["Draco Meteor", "Hyper Voice", "Fire Blast", "Roost"], "spec"),
    ("Hydreigon", "Choice Specs", "Levitate", "Timid", ["Draco Meteor", "Dark Pulse", "Flamethrower", "Earth Power"], "spec"),
    ("Salamence", "Life Orb", "Intimidate", "Jolly", ["Dragon Dance", "Outrage", "Earthquake", "Fire Fang"], "phys"),
  ]),

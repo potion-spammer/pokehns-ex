@@ -51,7 +51,7 @@ TEAMS = {
    ("Slowbro", "Leftovers", "Regenerator", "Bold", ["Surf", "Psychic", "Slack Off", "Thunder Wave"], "bulk"),
    ("Cloyster", "Focus Sash", "Skill Link", "Jolly", ["Icicle Spear", "Rock Blast", "Shell Smash", "Hydro Pump"], "phys"),
    ("Jynx", "Focus Sash", "Dry Skin", "Timid", ["Ice Beam", "Psychic", "Lovely Kiss", "Nasty Plot"], "spec"),
-   ("Baxcalibur", "Loaded Dice", "Thermal Exchange", "Adamant", ["Glaive Rush", "Icicle Crash", "Earthquake", "Swords Dance"], "phys"),
+   ("Baxcalibur", "Life Orb", "Thermal Exchange", "Adamant", ["Glaive Rush", "Icicle Crash", "Earthquake", "Swords Dance"], "phys"),
    ("Lapras", "Leftovers", "Water Absorb", "Modest", ["Surf", "Freeze-Dry", "Thunderbolt", "Rest"], "spec"),
  ], ["TRAINER_SWAP_LORELEI"]),
 }

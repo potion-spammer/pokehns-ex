@@ -7238,7 +7238,7 @@ Level: 65
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - TailWind
 - Aerial Ace
-- Extreme Speed
+- Brave Bird
 - Sand Attack
 
 Pelipper
@@ -7266,7 +7266,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Pin Missile
 - Headbutt
 - Rollout
-- Harden
+- Iron Defense
 
 Ledian
 Level: 15
@@ -7421,7 +7421,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Rage
 - Giga Impact
 
-Miltank @ Silk Scarf
+Miltank @ Leftovers
 Level: 65
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Iron Tail
@@ -7429,7 +7429,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Milk Drink
 - Zen Headbutt
 
-Lickilicky @ Silk Scarf
+Lickilicky @ Leftovers
 Level: 65
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Defense Curl
@@ -7846,7 +7846,7 @@ Level: 65
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Rock Slide
 - Metal Burst
-- Swords Dance
+- Iron Defense
 - Earthquake
 
 Steelix @ Quick Claw
@@ -8225,7 +8225,7 @@ AI: Basic Trainer
 Mugshot: Blue
 Items: Full Restore / Full Restore
 
-Dragonair @ Metal Coat
+Dragonair @ Dragon Fang
 Level: 64
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Thunder Wave
@@ -8252,7 +8252,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Shelgon @ Sitrus Berry
 Level: 64
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Thunder Wave
+- Dragon Dance
 - Zen Headbutt
 - Flamethrower
 - Dragon Claw
@@ -8321,8 +8321,8 @@ Level: 66
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Hydro Pump
 - Rock Slide
-- Curse
-- Thunderbolt
+- Rest
+- Muddy Water
 
 Kleavor @ Quick Claw
 Level: 66
@@ -8585,7 +8585,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Sludge Bomb
 - Flamethrower
 - Belch
-- Amnesia
+- Will O Wisp
 
 Muk
 Level: 62
@@ -8654,7 +8654,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Psychic
 - Confuse Ray
 
-Houndoom @ Miracle Seed
+Houndoom @ Charcoal
 Level: 66
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Fire Blast
@@ -8668,7 +8668,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Flamethrower
 - Recover
 - Amnesia
-- Hypnosis
+- Will O Wisp
 
 Torkoal @ White Herb
 Level: 67
@@ -8767,10 +8767,10 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 Alakazam @ Twisted Spoon
 Level: 68
 IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
-- Thunderbolt
+- Shadow Ball
 - Recover
 - Psychic
-- Shadow Ball
+- Focus Blast
 
 Rhydon @ Quick Claw
 Level: 67
@@ -8794,7 +8794,7 @@ IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
 - Hydro Pump
 - Double Team
 - Body Slam
-- Reversal
+- Waterfall
 
 Arcanine @ Silk Scarf
 Level: 69
@@ -8851,7 +8851,7 @@ Xatu @ Twisted Spoon
 Level: 50
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Air Slash
-- Recover
+- Roost
 - Confuse Ray
 - Psychic
 
@@ -8888,7 +8888,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Ancient Power
 - Sleep Powder
 - Dream Eater
-- Soft Boiled
+- Psychic
 
 Grumpig
 Level: 67
@@ -8901,7 +8901,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Slowbro @ Quick Claw
 Level: 66
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fire Punch
+- Ice Punch
 - Curse
 - Earthquake
 - Zen Headbutt
@@ -8941,7 +8941,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Take Down
 - Earthquake
 
-Hitmonlee @ Silk Scarf
+Hitmonlee @ Black Belt
 Level: 53
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Blaze Kick
@@ -9012,7 +9012,7 @@ Hitmontop @ Scope Lens
 Level: 67
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Triple Kick
-- Double Kick
+- Mach Punch
 - Dig
 - Pursuit
 
@@ -9089,7 +9089,7 @@ Items: Full Restore / Full Restore
 Umbreon @ Sitrus Berry
 Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Growth
+- Calm Mind
 - Shadow Ball
 - Hidden Power
 - Baton Pass
@@ -9223,7 +9223,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Nidoking @ Quick Claw
 Level: 67
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Lovely Kiss
+- Substitute
 - Fire Blast
 - Surf
 - Earthquake
@@ -9282,7 +9282,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Dragonite
 Level: 55
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bounce
+- Fly
 - Dragon Claw
 - Waterfall
 - Dragon Dance
@@ -9320,7 +9320,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Claw
 - Air Slash
 - Double Edge
-- Thunderbolt
+- Dragon Pulse
 
 Dragonite @ Sitrus Berry
 Level: 68
@@ -9354,7 +9354,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Earthquake
 - Iron Tail
 
-Altaria @ Silk Scarf
+Altaria @ Dragon Fang
 Level: 70
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Dance
@@ -9644,7 +9644,7 @@ Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hammer Arm
 - Moonblast
-- Ancient Power
+- Earth Power
 - Rest
 
 Crobat @ Leftovers
@@ -9703,7 +9703,7 @@ Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hammer Arm
 - Moonblast
-- Ancient Power
+- Earth Power
 - Rest
 
 Crobat @ Leftovers
@@ -9860,7 +9860,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Victreebel
 Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Sludge
+- Sludge Bomb
 - Razor Leaf
 - Sleep Powder
 - Growth
@@ -9964,7 +9964,7 @@ Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hammer Arm
 - Moonblast
-- Ancient Power
+- Earth Power
 - Rest
 
 Crobat @ Leftovers
@@ -10023,7 +10023,7 @@ Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hammer Arm
 - Moonblast
-- Ancient Power
+- Earth Power
 - Rest
 
 Crobat @ Leftovers
@@ -10180,7 +10180,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Victreebel
 Level: 39
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Sludge
+- Sludge Bomb
 - Razor Leaf
 - Sleep Powder
 - Growth
@@ -10284,7 +10284,7 @@ Level: 64
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hammer Arm
 - Moonblast
-- Ancient Power
+- Earth Power
 - Rest
 
 Crobat @ Leftovers
@@ -10343,7 +10343,7 @@ Level: 68
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Hammer Arm
 - Moonblast
-- Ancient Power
+- Earth Power
 - Rest
 
 Crobat @ Leftovers
@@ -10476,7 +10476,7 @@ Level: 27
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 - Thunder Wave
 - Sonic Boom
-- Body Slam
+- Take Down
 - Thunderbolt
 
 === TRAINER_GIOVANNI_HNS ===
@@ -10526,7 +10526,7 @@ Ursaluna
 Level: 60
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Headlong Rush
-- Sandstorm
+- Facade
 - Play Rough
 - Double Edge
 
@@ -10627,7 +10627,7 @@ Level: 39
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tri Attack
 - Zap Cannon
-- Flamethrower
+- Thunderbolt
 - Ice Beam
 
 Tauros
@@ -10713,7 +10713,7 @@ Level: 39
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tri Attack
 - Zap Cannon
-- Flamethrower
+- Thunderbolt
 - Ice Beam
 
 Tauros
@@ -10729,7 +10729,7 @@ Level: 39
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bite
 - Strength
-- Gust
+- Water Pulse
 - Surf
 
 Houndoom
@@ -10764,7 +10764,7 @@ Level: 39
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Tri Attack
 - Zap Cannon
-- Flamethrower
+- Thunderbolt
 - Ice Beam
 
 Tauros
@@ -10780,7 +10780,7 @@ Level: 39
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bite
 - Strength
-- Gust
+- Water Pulse
 - Surf
 
 Houndoom
@@ -10816,7 +10816,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Pin Missile
 - Explosion
 - Spikes
-- Spike Cannon
+- Gyro Ball
 
 Larvitar
 Level: 30
@@ -10859,7 +10859,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Pin Missile
 - Explosion
 - Spikes
-- Spike Cannon
+- Gyro Ball
 
 Pupitar
 Level: 38
@@ -11260,7 +11260,7 @@ Level: 48
 - Waterfall
 - Megahorn
 - Rain Dance
-- Drill Peck
+- Surf
 
 Tentacruel
 Level: 45
@@ -11290,7 +11290,7 @@ Level: 58
 - Waterfall
 - Megahorn
 - Rain Dance
-- Drill Peck
+- Surf
 
 Tentacruel
 Level: 55
@@ -14065,10 +14065,10 @@ Swellow
 Ability: Scrappy  
 Level: 61  
 IVs: 0 Atk  
-- Heat Wave  
-- Air Cutter  
-- Feather Dance  
-- Supersonic  
+- Heat Wave
+- Air Cutter
+- Agility
+- Supersonic
 
 Tangela @ Eviolite  
 Ability: Chlorophyll  
@@ -14318,16 +14318,16 @@ Double Battle: No
 AI: Check Bad Move / Try To Faint / Check Viability
 Mugshot: Pink
 
-Sylveon @ Pixie Plate  
+Sylveon @ Silk Scarf  
 Ability: Pixilate  
 Level: 70
 Happiness: 254   
 EVs: 124 HP / 252 Atk / 132 Def  
 Adamant Nature  
-- Skull Bash  
-- Iron Tail  
-- Curse  
-- Sing  
+- Double-Edge
+- Iron Tail
+- Curse
+- Calm Mind
 
 === TRAINER_STEVEN_HNS ===
 Name: STEVEN
@@ -14471,15 +14471,15 @@ IVs: 0 Atk
 - Seismic Toss  
 - Ice Beam  
 
-Whiscash @ Black Sludge    
+Whiscash @ Leftovers
 Level: 70 
 EVs: 252 HP / 92 Def / 72 SpA / 92 SpD  
 Quiet Nature  
 IVs: 0 Atk  
-- Clear Smog  
-- Scald  
+- Ice Beam
+- Scald
 - Earth Power
-- Recover  
+- Rest
 
 Lanturn @ Assault Vest  
 Ability: Volt Absorb  
@@ -14689,10 +14689,10 @@ Level: 69
 Pidgeot  
 Ability: Keen Eye  
 Level: 69  
-- Extreme Speed  
-- Fly  
-- Tailwind  
-- Sand Attack  
+- Brave Bird
+- Fly
+- Tailwind
+- Sand Attack
 
 Pelipper  
 Ability: Drizzle  
@@ -14805,18 +14805,18 @@ Ursaluna-Bloodmoon
 Ability: Mind's Eye  
 Level: 69  
 IVs: 0 Atk  
-- Blood Moon  
-- Lunar Blessing  
-- Earth Power  
-- Calm Mind  
+- Blood Moon
+- Swords Dance
+- Earth Power
+- Calm Mind
 
-Miltank @ Silk Scarf  
+Miltank @ Leftovers
 Ability: Thick Fat  
 Level: 70  
-- Milk Drink  
-- Defense Curl  
-- Rollout  
-- Iron Head  
+- Milk Drink
+- Defense Curl
+- Rollout
+- Iron Head
 
 Obstagoon  
 Ability: Reckless  
@@ -15182,12 +15182,12 @@ IVs: 0 Atk
 Relicanth @ Hard Stone  
 Ability: Rock Head  
 Level: 70 
-- Wave Crash  
-- Head Smash  
-- Calm Mind  
-- Thunderbolt  
+- Waterfall
+- Head Smash
+- Calm Mind
+- Muddy Water
 
-Golem-Alola @ Magnet  
+Golem-Alola @ Hard Stone  
 Ability: Galvanize  
 Level: 72  
 - Stone Edge  
@@ -15315,10 +15315,10 @@ Raichu-Alola @ Electric Seed
 Ability: Surge Surfer  
 Level: 71  
 IVs: 0 Atk  
-- Rising Voltage  
-- Electric Terrain  
-- Psyshock  
-- Calm Mind  
+- Volt Switch
+- Electric Terrain
+- Psyshock
+- Calm Mind
 
 === TRAINER_ERIKA_POSTOBC_HNS ===
 Name: ERIKA
@@ -15682,10 +15682,10 @@ IVs: 0 Atk
 Slowbro  
 Ability: Oblivious  
 Level: 77  
-- Fire Punch  
-- Curse  
-- Earthquake  
-- Zen Headbutt  
+- Ice Punch
+- Curse
+- Earthquake
+- Zen Headbutt
 
 Xatu  
 Ability: Magic Bounce  
@@ -15737,10 +15737,10 @@ Nidoking @ Life Orb
 Ability: Sheer Force  
 Level: 77   
 IVs: 0 Atk  
-- Fire Blast  
-- Ice Beam  
-- Earth Power  
-- Noble Roar  
+- Fire Blast
+- Ice Beam
+- Earth Power
+- Toxic
 
 Venomoth @ Bright Powder  
 Ability: Shield Dust  
@@ -15807,10 +15807,10 @@ Level: 77
 Hitmontop @ Expert Belt  
 Ability: Technician  
 Level: 77 
-- Triple Kick  
-- Victory Dance  
-- Bullet Punch  
-- Pursuit  
+- Triple Kick
+- Bulk Up
+- Bullet Punch
+- Pursuit
 
 Machamp @ Flame Orb  
 Ability: Guts  
@@ -15835,10 +15835,10 @@ Umbreon @ Black Glasses
 Ability: Synchronize  
 Level: 74  
 IVs: 0 Atk  
-- Lunar Blessing  
-- Foul Play  
-- Shadow Ball  
-- Calm Mind  
+- Rest
+- Foul Play
+- Shadow Ball
+- Calm Mind
 
 Weavile @ Razor Claw  
 Ability: Pressure  

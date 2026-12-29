@@ -51,15 +51,15 @@ for _who, _pic, _gender, _mug in (("GOLD", "Gold Hns", "Male", "Yellow"), ("KRIS
 TEAMS["BLUE_CHAMP"] = ("BLUE", [
    ("Pidgeot", "Sharp Beak", "Keen Eye", "Timid", ["Hurricane", "Heat Wave", "Roost", "U-turn"], "spec"),
    ("Alakazam", "Focus Sash", "Magic Guard", "Timid", ["Psychic", "Shadow Ball", "Focus Blast", "Dazzling Gleam"], "spec"),
-   ("Rhyperior", "Eviolite", "Solid Rock", "Adamant", ["Earthquake", "Stone Edge", "Megahorn", "Rock Polish"], "bulk"),
+   ("Rhyperior", "Life Orb", "Solid Rock", "Adamant", ["Earthquake", "Stone Edge", "Megahorn", "Rock Polish"], "bulk"),
    ("Exeggutor", "Sitrus Berry", "Harvest", "Modest", ["Giga Drain", "Psychic", "Sleep Powder", "Substitute"], "spec"),
    ("Arcanine", "Life Orb", "Intimidate", "Jolly", ["Flare Blitz", "Extreme Speed", "Close Combat", "Wild Charge"], "phys"),
    ("Blastoise", "White Herb", "Torrent", "Modest", ["Shell Smash", "Hydro Pump", "Ice Beam", "Aura Sphere"], "spec"),
  ], [
    ("Pidgeot", "Sharp Beak", "Keen Eye", "Timid", ["Hurricane", "Heat Wave", "Roost", "U-turn"], "spec"),
    ("Alakazam", "Focus Sash", "Magic Guard", "Timid", ["Psychic", "Shadow Ball", "Focus Blast", "Dazzling Gleam"], "spec"),
-   ("Exeggutor-Alola", "Life Orb", "Frisk", "Modest", ["Draco Meteor", "Flamethrower", "Giga Drain", "Moonblast"], "spec"),
-   ("Rhyperior", "Eviolite", "Solid Rock", "Adamant", ["Earthquake", "Stone Edge", "Megahorn", "Rock Polish"], "bulk"),
+   ("Exeggutor-Alola", "Life Orb", "Frisk", "Modest", ["Draco Meteor", "Flamethrower", "Giga Drain", "Dragon Pulse"], "spec"),
+   ("Rhyperior", "Life Orb", "Solid Rock", "Adamant", ["Earthquake", "Stone Edge", "Megahorn", "Rock Polish"], "bulk"),
    ("Arcanine", "Life Orb", "Intimidate", "Jolly", ["Flare Blitz", "Extreme Speed", "Close Combat", "Wild Charge"], "phys"),
    ("Blastoise", "White Herb", "Torrent", "Modest", ["Shell Smash", "Hydro Pump", "Ice Beam", "Aura Sphere"], "spec"),
  ], ["TRAINER_BLUE_2_HNS"])

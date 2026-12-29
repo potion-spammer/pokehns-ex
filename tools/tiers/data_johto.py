@@ -103,7 +103,7 @@ TEAMS = {
    ("Ninetales-Alola", "Light Clay", "Snow Warning", "Timid", ["Blizzard", "Moonblast", "Aurora Veil", "Freeze-Dry"], "spec"),
    ("Froslass", "Leftovers", "Cursed Body", "Timid", ["Ice Beam", "Shadow Ball", "Spikes", "Destiny Bond"], "spec"),
    ("Mamoswine", "Choice Band", "Thick Fat", "Adamant", ["Icicle Crash", "Earthquake", "Ice Shard", "Stone Edge"], "phys"),
-   ("Baxcalibur", "Loaded Dice", "Thermal Exchange", "Adamant", ["Icicle Crash", "Glaive Rush", "Dragon Dance", "Earthquake"], "phys"),
+   ("Baxcalibur", "Life Orb", "Thermal Exchange", "Adamant", ["Icicle Crash", "Glaive Rush", "Dragon Dance", "Earthquake"], "phys"),
  ]),
  "CLAIR": ("CLAIR", [
    ("Haxorus", "Choice Band", "Mold Breaker", "Jolly", ["Outrage", "Earthquake", "Poison Jab", "Close Combat"], "phys"),
