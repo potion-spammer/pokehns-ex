@@ -5,6 +5,7 @@ IndigoPlateau_hns_MapScripts::
 
 @ Before the player's first run at the JOHTO LEAGUE, the partner (met in OLIVINE) calls on the POKeGEAR to cheer them on.
 IndigoPlateau_OnTransition::
+	call HeroCameo_UpdatePlateau
 	goto_if_set FLAG_IS_CHAMPION, IndigoPlateau_OnTransition_End
 	goto_if_unset FLAG_PARTNER_MET, IndigoPlateau_OnTransition_End
 	goto_if_set FLAG_PARTNER_PLATEAU_CALL_DONE, IndigoPlateau_OnTransition_End

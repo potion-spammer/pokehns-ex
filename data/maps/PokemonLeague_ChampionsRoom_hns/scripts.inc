@@ -703,10 +703,12 @@ ChampionRotation_Text_BlueNoisy:
 ChampionRotation_Text_HeroIntro:
 	.string "{STR_VAR_2}: {PLAYER}! I wondered when\n"
 	.string "we'd meet in here.\p"
-	.string "We started in the same lab with the\n"
-	.string "same choice of POKéMON. I took\l"
-	.string "{STR_VAR_1}, and I've been training\l"
-	.string "for this ever since.\p"
+	.string "I've been right behind you since\n"
+	.string "NEW BARK TOWN, remember? PROF. ELM\l"
+	.string "gave me one of the POKéMON you\l"
+	.string "left behind, and my {STR_VAR_1} and I\l"
+	.string "have trained for this seat ever\l"
+	.string "since.\p"
 	.string "Let's see who's the better trainer!$"
 
 ChampionRotation_Text_HeroWin:

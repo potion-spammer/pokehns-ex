@@ -4,6 +4,7 @@ CeladonCity_hns_MapScripts::
 
 CeladonCity_EventScript_CityEnter::
 	setflag FLAG_VISITED_CELADON_CITY
+	call HeroCameo_UpdateCeladon
 	end
 
 CeladonCity_EventScript_Erika::

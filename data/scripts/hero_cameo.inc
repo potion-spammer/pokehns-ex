@@ -355,14 +355,237 @@ HeroCameo_Text_After1Lyra:
 	.string "Use those on something rare!\p"
 	.string "I'll see you again soon!$"
 
+@ ---- Scene 2: CELADON CITY, around the 12th badge. A tip and a present. ----
+HeroCameo_UpdateCeladon::
+	call HeroCameo_SetGfx
+	goto_if_set FLAG_HERO_S2_DONE, HeroCameo_HideCeladon
+	goto_if_unset FLAG_BADGE12_GET, HeroCameo_HideCeladon
+	clearflag FLAG_HIDE_HERO_CELADON
+	return
+
+HeroCameo_HideCeladon::
+	setflag FLAG_HIDE_HERO_CELADON
+	return
+
+HeroCameo_EventScript_Celadon::
+	lock
+	faceplayer
+	goto_if_set FLAG_HERO_S2_BATTLED, HeroCameo_Scene2Gift
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_Scene2IntroEthan
+	msgbox HeroCameo_Text_Intro2Lyra, MSGBOX_DEFAULT
+	goto HeroCameo_Scene2Fight
+
+HeroCameo_Scene2IntroEthan::
+	msgbox HeroCameo_Text_Intro2Ethan, MSGBOX_DEFAULT
+	goto HeroCameo_Scene2Fight
+
+HeroCameo_Scene2Fight::
+	setvar VAR_0x8004, 2
+	call HeroCameo_Battle
+	setflag FLAG_HERO_S2_BATTLED
+	goto HeroCameo_Scene2Gift
+
+HeroCameo_Scene2Gift::
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_Scene2GiftEthan
+	giveitem ITEM_QUICK_BALL, 10
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox HeroCameo_Text_After2Lyra, MSGBOX_DEFAULT
+	goto HeroCameo_Scene2End
+
+HeroCameo_Scene2GiftEthan::
+	giveitem ITEM_LUCKY_EGG
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	msgbox HeroCameo_Text_After2Ethan, MSGBOX_DEFAULT
+	goto HeroCameo_Scene2End
+
+HeroCameo_Scene2End::
+	closemessage
+	setflag FLAG_HERO_S2_DONE
+	setflag FLAG_HIDE_HERO_CELADON
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_HERO_CELADON
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+HeroCameo_Text_Intro2Ethan:
+	.string "ETHAN: {PLAYER}! Of all places!\p"
+	.string "I only came to CELADON for the\n"
+	.string "GAME CORNER, but a breeder has\l"
+	.string "principles. I'm leaving with\l"
+	.string "nothing but a good rematch.\p"
+	.string "I've been raising a new batch since\n"
+	.string "VERMILION. Let's see who's ahead!$"
+
 HeroCameo_Text_Win2Ethan:
-	.string "ETHAN: Ha! Still no luck.$"
+	.string "ETHAN: Hah! Still a step behind you!\p"
+	.string "That's what I get for gambling on\n"
+	.string "VOLTORB FLIP.$"
+
+HeroCameo_Text_After2Ethan:
+	.string "ETHAN: Here, a LUCKY EGG! One of my\n"
+	.string "baby POKéMON's favorites.\p"
+	.string "A breeder's tip: moves pass down\n"
+	.string "from parents to their EGGS at the\l"
+	.string "DAY-CARE. Pick the parents wisely!\p"
+	.string "Take care, {PLAYER}. I'll see you\n"
+	.string "at the top!$"
+
+HeroCameo_Text_Intro2Lyra:
+	.string "LYRA: {PLAYER}! Over here!\p"
+	.string "I just caught the rarest thing in\n"
+	.string "CELADON: a decent haircut.\p"
+	.string "Okay, not really. But I'm in the\n"
+	.string "mood for a battle. My team's ready\l"
+	.string "for yours!$"
 
 HeroCameo_Text_Win2Lyra:
-	.string "LYRA: Still no luck.$"
+	.string "LYRA: Ooh! You've gotten really\n"
+	.string "good at this!$"
+
+HeroCameo_Text_After2Lyra:
+	.string "LYRA: Here, take these QUICK BALLS!\p"
+	.string "A catcher's tip: throw a QUICK BALL\n"
+	.string "first thing in battle, and weaken\l"
+	.string "them to just a sliver of HP before\l"
+	.string "any other BALL!\p"
+	.string "Every POKéMON has a weak spot, and\n"
+	.string "so does every BALL. Good luck,\l"
+	.string "{PLAYER}!$"
+
+@ ---- Scene 3: INDIGO PLATEAU, before the KANTO LEAGUE. The send-off, and the partner calls. ----
+HeroCameo_UpdatePlateau::
+	call HeroCameo_SetGfx
+	goto_if_set FLAG_HERO_S3_DONE, HeroCameo_HidePlateau
+	goto_if_set FLAG_IS_KANTO_CHAMPION, HeroCameo_HidePlateau
+	goto_if_unset FLAG_BADGE16_GET, HeroCameo_HidePlateau
+	clearflag FLAG_HIDE_HERO_PLATEAU
+	return
+
+HeroCameo_HidePlateau::
+	setflag FLAG_HIDE_HERO_PLATEAU
+	return
+
+HeroCameo_EventScript_Plateau::
+	lock
+	faceplayer
+	goto_if_set FLAG_HERO_S3_BATTLED, HeroCameo_Scene3Gift
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_Scene3IntroEthan
+	msgbox HeroCameo_Text_Intro3Lyra, MSGBOX_DEFAULT
+	goto HeroCameo_Scene3Fight
+
+HeroCameo_Scene3IntroEthan::
+	msgbox HeroCameo_Text_Intro3Ethan, MSGBOX_DEFAULT
+	goto HeroCameo_Scene3Fight
+
+HeroCameo_Scene3Fight::
+	setvar VAR_0x8004, 3
+	call HeroCameo_Battle
+	setflag FLAG_HERO_S3_BATTLED
+	goto HeroCameo_Scene3Gift
+
+HeroCameo_Scene3Gift::
+	giveitem ITEM_RARE_CANDY, 3
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_Scene3AfterEthan
+	msgbox HeroCameo_Text_After3Lyra, MSGBOX_DEFAULT
+	goto HeroCameo_Scene3Call
+
+HeroCameo_Scene3AfterEthan::
+	msgbox HeroCameo_Text_After3Ethan, MSGBOX_DEFAULT
+	goto HeroCameo_Scene3Call
+
+HeroCameo_Scene3Call::
+	goto_if_unset FLAG_PARTNER_MET, HeroCameo_Scene3End
+	closemessage
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_Scene3CallEthan
+	pokenavcall HeroCameo_Text_Call3Lyra
+	waitmessage
+	delay 30
+	msgbox HeroCameo_Text_Reply3Lyra, MSGBOX_DEFAULT
+	goto HeroCameo_Scene3End
+
+HeroCameo_Scene3CallEthan::
+	pokenavcall HeroCameo_Text_Call3Ethan
+	waitmessage
+	delay 30
+	msgbox HeroCameo_Text_Reply3Ethan, MSGBOX_DEFAULT
+	goto HeroCameo_Scene3End
+
+HeroCameo_Scene3End::
+	closemessage
+	setflag FLAG_HERO_S3_DONE
+	setflag FLAG_HIDE_HERO_PLATEAU
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_HERO_PLATEAU
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+HeroCameo_Text_Intro3Ethan:
+	.string "ETHAN: {PLAYER}! You made it to the\n"
+	.string "KANTO LEAGUE!\p"
+	.string "Win or lose, I just love watching\n"
+	.string "you battle. You always look like\l"
+	.string "you're having the time of your life.\p"
+	.string "One last warm-up before the big one.\n"
+	.string "Don't hold back!$"
 
 HeroCameo_Text_Win3Ethan:
-	.string "ETHAN: Ha! Still no luck.$"
+	.string "ETHAN: Ha! That's my friend!\p"
+	.string "Now go win this thing!$"
+
+HeroCameo_Text_After3Ethan:
+	.string "ETHAN: Take these RARE CANDIES. A\n"
+	.string "little something for the finish\l"
+	.string "line.\p"
+	.string "I'll be cheering from the stands,\n"
+	.string "and probably lost in the hallway.$"
+
+HeroCameo_Text_Call3Ethan:
+	.string "{PARTNER}: {PLAYER}, I'm cheering for\n"
+	.string "you at the KANTO LEAGUE!\p"
+	.string "Is that ETHAN with you? Tell him hi,\n"
+	.string "and don't let him distract you!$"
+
+HeroCameo_Text_Reply3Ethan:
+	.string "ETHAN: Is that {PARTNER}? Hi! I'm\n"
+	.string "distracting no one, I swear!\p"
+	.string "You've got great friends, {PLAYER}.\n"
+	.string "Now go show them how it's done!$"
+
+HeroCameo_Text_Intro3Lyra:
+	.string "LYRA: {PLAYER}! You made it to the\n"
+	.string "KANTO LEAGUE!\p"
+	.string "Win or lose, I love watching you\n"
+	.string "battle. You always look like you're\l"
+	.string "having the time of your life.\p"
+	.string "One last warm-up before the big one.\n"
+	.string "Don't hold back!$"
 
 HeroCameo_Text_Win3Lyra:
-	.string "LYRA: Still no luck.$"
+	.string "LYRA: That's my friend!\p"
+	.string "Now go win this thing!$"
+
+HeroCameo_Text_After3Lyra:
+	.string "LYRA: Take these RARE CANDIES. A\n"
+	.string "little something for the finish\l"
+	.string "line.\p"
+	.string "I'll be cheering from the stands!$"
+
+HeroCameo_Text_Call3Lyra:
+	.string "{PARTNER}: {PLAYER}, I'm cheering for\n"
+	.string "you at the KANTO LEAGUE!\p"
+	.string "Is that LYRA with you? Tell her hi,\n"
+	.string "and don't let her distract you!$"
+
+HeroCameo_Text_Reply3Lyra:
+	.string "LYRA: Is that {PARTNER}? Hi! I'm\n"
+	.string "not distracting anyone, I promise!\p"
+	.string "You've got great friends, {PLAYER}.\n"
+	.string "Now go show them how it's done!$"
