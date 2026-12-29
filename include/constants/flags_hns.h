@@ -1599,7 +1599,7 @@
 #define FLAG_FOSSIL_GIFT_J3                        (HOENN_FLAGS_START + 848)
 #define FLAG_FOSSIL_GIFT_K3                        (HOENN_FLAGS_START + 849)
 #define FLAG_FOSSIL_GIFT_H3                        (HOENN_FLAGS_START + 850)
-#define FLAG_LEGEND_GIFT_BASE                      (HOENN_FLAGS_START + 860)  /* 860..897 */
+#define FLAG_LEGEND_GIFT_BASE                      (HOENN_FLAGS_START + 860)  /* 860..906 */
 #define FLAG_PHIONE_GIVEN                          (HOENN_FLAGS_START + 852)
 #define FLAG_KUBFU2_GIVEN                          (HOENN_FLAGS_START + 853)
 #define FLAG_HIDE_HOME_PARTNER_CAT                 (HOENN_FLAGS_START + 854)

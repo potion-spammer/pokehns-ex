@@ -1,5 +1,6 @@
 #include "global.h"
 #include "caps.h"
+#include "tiers.h"
 #include "battle_setup.h"
 #include "battle_pike.h"
 #include "battle_pyramid.h"
@@ -752,6 +753,7 @@ static bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum 
         species = RandomizeWildEncounter(species, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, area, wildMonIndex);
         #endif
         #if IS_HNS
+        Tier_TryAddWildGen(&species, area == WILD_AREA_WATER);
         TryMakeHoennRouteBoss(&species, &level);
         #endif
         CreateWildMon(species, level);
@@ -770,6 +772,7 @@ static u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8 
     #endif
 
     #if IS_HNS
+    Tier_TryAddWildGen(&wildMonSpecies, TRUE);
     TryMakeHoennRouteBoss(&wildMonSpecies, &level);
     #endif
     UpdateChainFishingStreak();

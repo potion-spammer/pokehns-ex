@@ -7,6 +7,10 @@
 #include "constants/flags.h"
 #include "constants/map_types.h"
 #include "constants/opponents.h"
+#include "constants/region_map_sections.h"
+#include "caps.h"
+#include "random.h"
+#include "constants/species.h"
 
 #if IS_HNS
 
@@ -131,6 +135,44 @@ u32 Tier_GetUnlockedGen(u32 region)
     if (FlagGet(sClearFlags[0][region]))
         return sGens[region][0];
     return 0;
+}
+
+#include "data/tier_wild_pool.h"
+
+#define TIER_WILD_GEN_CHANCE 30 // percent of encounters that come from the unlocked newer generations
+
+// Tiered wild encounters: once a region has been cleared again, its routes ADD every newer-generation evolution
+// family (base stages) on top of the normal table by swapping a share of the encounters.
+void Tier_TryAddWildGen(u16 *species, bool8 water)
+{
+    u32 region, unlocked, gen, idx, count;
+    const u16 *pool;
+    u32 mapSec = gMapHeader.regionMapSectionId;
+
+    if (IsInHoennMap())
+        region = TIER_REGION_HOENN;
+    else if (mapSec >= KANTO_MAPSEC_START && mapSec <= KANTO_MAPSEC_END)
+        region = TIER_REGION_KANTO;
+    else if (mapSec >= JOHTO_MAPSEC_START && mapSec <= JOHTO_MAPSEC_END)
+        region = TIER_REGION_JOHTO;
+    else
+        return;
+
+    unlocked = Tier_GetUnlockedGen(region);
+    if (unlocked == 0 || Random() % 100 >= TIER_WILD_GEN_CHANCE)
+        return;
+
+    // Tier 3 unlocks a second generation (3 later) on top of the tier 2 one.
+    gen = unlocked;
+    if (unlocked >= 7 && (Random() & 1))
+        gen = unlocked - 3;
+
+    idx = gen - 4;
+    pool = water ? sTierPools[idx].water : sTierPools[idx].land;
+    count = water ? sTierPools[idx].waterCount : sTierPools[idx].landCount;
+    if (count == 0)
+        return;
+    *species = pool[Random() % count];
 }
 
 extern const u8 TierCall_EventScript_Tier2[];
