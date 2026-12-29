@@ -1619,6 +1619,7 @@
 #define FLAG_HERO_CALL3                            (HOENN_FLAGS_START + 932)
 #define FLAG_HERO_LAB_GIFT                         (HOENN_FLAGS_START + 933)
 #define FLAG_HIDE_HERO_LAB                         (HOENN_FLAGS_START + 934)
+#define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
 #define FLAG_MET_WAILMER_TRAINER                    (HOENN_FLAGS_START + 99)

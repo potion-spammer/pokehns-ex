@@ -830,6 +830,7 @@ PlayersHouse_1F_Text_PartnerGiftCapsule:
 @ After the Hoenn League it is shown evolved (ARCANINE / HOUNDOOM). The partner's cat (SKITTY for MAY, ZIGZAGOON for
 @ BRENDAN, evolved to DELCATTY / LINOONE) uses VAR_OBJ_GFX_ID_F, rebuilt every time the house loads.
 PlayersHouse_1F_EventScript_UpdatePets::
+	call PlayersHouse_1F_EventScript_UpdatePetVisibility
 	goto_if_unset FLAG_IS_HOENN_CHAMPION, PlayersHouse_1F_EventScript_UpdatePets_Cat
 	goto_if_ne VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( GROWLITHE ), PlayersHouse_1F_EventScript_UpdatePets_NotGrowlithe
 	setvar VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( ARCANINE )
@@ -838,6 +839,19 @@ PlayersHouse_1F_EventScript_UpdatePets::
 PlayersHouse_1F_EventScript_UpdatePets_NotGrowlithe::
 	goto_if_ne VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( HOUNDOUR ), PlayersHouse_1F_EventScript_UpdatePets_Cat
 	setvar VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( HOUNDOOM )
+
+@ The dog is the player's own: it is there once the time skip has chosen it, partner or not.
+PlayersHouse_1F_EventScript_UpdatePetVisibility::
+	setflag FLAG_HIDE_HOME_PET
+	goto_if_eq VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( GROWLITHE ), PlayersHouse_1F_EventScript_ShowPet
+	goto_if_eq VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( ARCANINE ), PlayersHouse_1F_EventScript_ShowPet
+	goto_if_eq VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( HOUNDOUR ), PlayersHouse_1F_EventScript_ShowPet
+	goto_if_eq VAR_OBJ_GFX_ID_D, OBJ_EVENT_GFX_SPECIES ( HOUNDOOM ), PlayersHouse_1F_EventScript_ShowPet
+	return
+
+PlayersHouse_1F_EventScript_ShowPet::
+	clearflag FLAG_HIDE_HOME_PET
+	return
 
 PlayersHouse_1F_EventScript_UpdatePets_Cat::
 	checkplayergender
@@ -874,29 +888,49 @@ PlayersHouse_1F_EventScript_Pet::
 	playmoncry SPECIES_GROWLITHE, 0
 	msgbox PlayersHouse_1F_Text_PetGrowlithe, MSGBOX_DEFAULT
 	waitmoncry
-	release
-	end
+	goto PlayersHouse_1F_EventScript_PetRest
 
 PlayersHouse_1F_EventScript_PetArcanine::
 	playmoncry SPECIES_ARCANINE, 0
 	msgbox PlayersHouse_1F_Text_PetArcanine, MSGBOX_DEFAULT
 	waitmoncry
-	release
-	end
+	goto PlayersHouse_1F_EventScript_PetRest
 
 PlayersHouse_1F_EventScript_PetHoundour::
 	playmoncry SPECIES_HOUNDOUR, 0
 	msgbox PlayersHouse_1F_Text_PetHoundour, MSGBOX_DEFAULT
 	waitmoncry
-	release
-	end
+	goto PlayersHouse_1F_EventScript_PetRest
 
 PlayersHouse_1F_EventScript_PetHoundoom::
 	playmoncry SPECIES_HOUNDOOM, 0
 	msgbox PlayersHouse_1F_Text_PetHoundoom, MSGBOX_DEFAULT
 	waitmoncry
+	goto PlayersHouse_1F_EventScript_PetRest
+
+@ On the solo path nobody at home heals the party, so the player's own dog stands in for it.
+PlayersHouse_1F_EventScript_PetRest::
+	goto_if_unset FLAG_PARTNER_DECLINED, PlayersHouse_1F_EventScript_PetRestDone
+	specialvar VAR_RESULT, IsPokecenterChallengeActivated
+	goto_if_eq VAR_RESULT, TRUE, PlayersHouse_1F_EventScript_PetRestDone
+	msgbox PlayersHouse_1F_Text_PetRest, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	incrementgamestat GAME_STAT_RESTED_AT_HOME
+	msgbox PlayersHouse_1F_Text_PetRested, MSGBOX_DEFAULT
+
+PlayersHouse_1F_EventScript_PetRestDone::
 	release
 	end
+
+PlayersHouse_1F_Text_PetRest:
+	.string "Curling up by the fire with your pet\n"
+	.string "is the best way to rest.\p"
+	.string "You and your POKéMON take a long,\n"
+	.string "quiet break.$"
+
+PlayersHouse_1F_Text_PetRested:
+	.string "Your POKéMON look fully rested!$"
 
 PlayersHouse_1F_EventScript_PartnerCat::
 	lock
