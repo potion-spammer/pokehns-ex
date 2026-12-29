@@ -2,6 +2,7 @@ PokemonLeague_KarensRoom_hns_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, EliteFourRoom_OnFrame
 	map_script MAP_SCRIPT_ON_RESUME, PokemonLeague_KarensRoom_OnResume
 	map_script MAP_SCRIPT_ON_LOAD, EliteFourRoom_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, EliteSwap_KAREN_OnTransition
 	.byte 0
 
 PokemonLeague_KarensRoom_OnResume::
@@ -14,10 +15,10 @@ PokemonLeague_KarensRoom_EventScript_Karen::
 	faceplayer
 	goto_if_ge VAR_LEAGUE_STATE, 5, PokemonLeague_KarensRoom_EventScript_KarenDefeated
 	goto_if_set FLAG_IS_CHAMPION, PokemonLeague_KarensRoom_EventScript_KarenRematch
-	msgbox PokemonLeague_KarensRoom_Text_Before, MSGBOX_DEFAULT
+	call EliteSwap_KAREN_Site1
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
-	trainerbattle_no_intro TRAINER_KAREN_1_HNS, PokemonLeague_KarensRoom_Text_Beaten
+	call EliteSwap_KAREN_Site2
 	goto PokemonLeague_KarensRoom_EventScript_KarenOnDefeat
 
 PokemonLeague_KarensRoom_EventScript_KarenRematch::
@@ -25,22 +26,22 @@ PokemonLeague_KarensRoom_EventScript_KarenRematch::
 	goto_if_ge VAR_SINJOH_STORYLINE, 13, PokemonLeague_KarensRoom_EventScript_KarenRematchPostOBC
 
 PokemonLeague_KarensRoom_EventScript_KarenRematchStandard::
-	msgbox PokemonLeague_KarensRoom_Text_RematchBefore, MSGBOX_DEFAULT
+	call EliteSwap_KAREN_Site3
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
-	trainerbattle_no_intro TRAINER_KAREN_2_HNS, PokemonLeague_KarensRoom_Text_Beaten
+	call EliteSwap_KAREN_Site4
 	goto PokemonLeague_KarensRoom_EventScript_KarenOnDefeat
 
 PokemonLeague_KarensRoom_EventScript_KarenRematchPostOBC::
-	msgbox PokemonLeague_KarensRoom_Text_RematchBefore, MSGBOX_DEFAULT
+	call EliteSwap_KAREN_Site5
 	setflag FLAG_TEMP_3
 	setflag FLAG_TEMP_5
-	trainerbattle_no_intro TRAINER_KAREN_POSTOBC_HNS, PokemonLeague_KarensRoom_Text_Beaten
+	call EliteSwap_KAREN_Site6
 	goto PokemonLeague_KarensRoom_EventScript_KarenOnDefeat
 
 PokemonLeague_KarensRoom_EventScript_KarenOnDefeat::
     clearflag FLAG_TEMP_5
-	msgbox PokemonLeague_KarensRoom_Text_Defeat, MSGBOX_DEFAULT
+	call EliteSwap_KAREN_Site7
 	closemessage
 	setmetatile 6, 1, 0x28E, FALSE
 	setmetatile 6, 2, 0x296, FALSE	
@@ -57,7 +58,7 @@ PokemonLeague_KarensRoom_EventScript_KarenOnDefeat::
 	end
 
 PokemonLeague_KarensRoom_EventScript_KarenDefeated::
-	msgbox PokemonLeague_KarensRoom_Text_Defeat, MSGBOX_DEFAULT
+	call EliteSwap_KAREN_Site8
 	closemessage
 	release
 	end

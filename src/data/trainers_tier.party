@@ -1762,6 +1762,138 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 - Leech Seed
 - Synthesis
 
+=== TRAINER_SWAP_AGATHA ===
+Name: AGATHA
+Class: Elite Four
+Pic: Elite Four Agatha Frlg
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Purple
+
+Gengar @ Black Sludge
+Ability: Cursed Body
+Level: 50
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Shadow Ball
+- Sludge Bomb
+- Thunderbolt
+- Destiny Bond
+
+Crobat @ Sitrus Berry
+Ability: Inner Focus
+Level: 50
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Cross Poison
+- Brave Bird
+- Taunt
+- Toxic
+
+Arbok @ Leftovers
+Ability: Intimidate
+Level: 51
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Gunk Shot
+- Earthquake
+- Glare
+- Sucker Punch
+
+Banette @ Life Orb
+Ability: Insomnia
+Level: 52
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Shadow Claw
+- Knock Off
+- Will-O-Wisp
+- Gunk Shot
+
+Dusknoir @ Leftovers
+Ability: Pressure
+Level: 54
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Shadow Sneak
+- Pain Split
+- Will-O-Wisp
+- Earthquake
+
+=== TRAINER_SWAP_LORELEI ===
+Name: LORELEI
+Class: Elite Four
+Pic: Elite Four Lorelei Frlg
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Blue
+
+Dewgong @ Leftovers
+Ability: Thick Fat
+Level: 50
+Nature: Calm
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Surf
+- Ice Beam
+- Rest
+- Sleep Talk
+
+Jynx @ Sitrus Berry
+Ability: Dry Skin
+Level: 50
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Ice Beam
+- Psychic
+- Lovely Kiss
+- Nasty Plot
+
+Cloyster @ Focus Sash
+Ability: Skill Link
+Level: 51
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Icicle Spear
+- Rock Blast
+- Shell Smash
+- Hydro Pump
+
+Slowbro @ Leftovers
+Ability: Regenerator
+Level: 52
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Surf
+- Psychic
+- Slack Off
+- Thunder Wave
+
+Lapras @ Life Orb
+Ability: Water Absorb
+Level: 54
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Surf
+- Ice Beam
+- Thunderbolt
+- Perish Song
+
 === TRAINER_TIER2_CHAMPION_GOLD_TYPHLOSION ===
 Name: ETHAN
 Class: Champion Hns
@@ -9335,6 +9467,292 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Dragon Pulse
 - Focus Blast
 - Giga Drain
+
+=== TRAINER_TIER2_SWAP_AGATHA ===
+Name: AGATHA
+Class: Elite Four
+Pic: Elite Four Agatha Frlg
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Purple
+
+Gengar @ Black Sludge
+Ability: Cursed Body
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Shadow Ball
+- Sludge Bomb
+- Focus Blast
+- Destiny Bond
+
+Crobat @ Sitrus Berry
+Ability: Inner Focus
+Level: 87
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Cross Poison
+- Brave Bird
+- Taunt
+- Toxic
+
+Mismagius @ Spell Tag
+Ability: Levitate
+Level: 88
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Shadow Ball
+- Dazzling Gleam
+- Nasty Plot
+- Thunderbolt
+
+Toxicroak @ Black Sludge
+Ability: Dry Skin
+Level: 89
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Drain Punch
+- Gunk Shot
+- Sucker Punch
+- Swords Dance
+
+Dusknoir @ Leftovers
+Ability: Pressure
+Level: 90
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Shadow Sneak
+- Pain Split
+- Will-O-Wisp
+- Earthquake
+
+=== TRAINER_TIER3_SWAP_AGATHA ===
+Name: AGATHA
+Class: Elite Four
+Pic: Elite Four Agatha Frlg
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Purple
+
+Gengar @ Focus Sash
+Ability: Cursed Body
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Shadow Ball
+- Sludge Wave
+- Focus Blast
+- Destiny Bond
+
+Crobat @ Heavy-Duty Boots
+Ability: Infiltrator
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Cross Poison
+- Brave Bird
+- Defog
+- Roost
+
+Gholdengo @ Air Balloon
+Ability: Good as Gold
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Make It Rain
+- Shadow Ball
+- Nasty Plot
+- Trick
+
+Toxapex @ Black Sludge
+Ability: Regenerator
+Level: 100
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Toxic Spikes
+- Recover
+- Scald
+- Haze
+
+Dusknoir @ Leftovers
+Ability: Pressure
+Level: 100
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Shadow Sneak
+- Pain Split
+- Will-O-Wisp
+- Earthquake
+
+Dragapult @ Choice Specs
+Ability: Infiltrator
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Shadow Ball
+- Draco Meteor
+- Flamethrower
+- U-turn
+
+=== TRAINER_TIER2_SWAP_LORELEI ===
+Name: LORELEI
+Class: Elite Four
+Pic: Elite Four Lorelei Frlg
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Blue
+
+Lapras @ Life Orb
+Ability: Water Absorb
+Level: 86
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Surf
+- Ice Beam
+- Thunderbolt
+- Freeze-Dry
+
+Jynx @ Sitrus Berry
+Ability: Dry Skin
+Level: 87
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Ice Beam
+- Psychic
+- Lovely Kiss
+- Nasty Plot
+
+Cloyster @ Focus Sash
+Ability: Skill Link
+Level: 88
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Icicle Spear
+- Rock Blast
+- Shell Smash
+- Hydro Pump
+
+Weavile @ Choice Band
+Ability: Pressure
+Level: 89
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Triple Axel
+- Knock Off
+- Ice Shard
+- Low Kick
+
+Mamoswine @ Leftovers
+Ability: Thick Fat
+Level: 90
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Icicle Crash
+- Earthquake
+- Ice Shard
+- Stealth Rock
+
+=== TRAINER_TIER3_SWAP_LORELEI ===
+Name: LORELEI
+Class: Elite Four
+Pic: Elite Four Lorelei Frlg
+Gender: Female
+Music: Elite Four
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Blue
+
+Lapras @ Leftovers
+Ability: Water Absorb
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Surf
+- Freeze-Dry
+- Thunderbolt
+- Rest
+
+Jynx @ Focus Sash
+Ability: Dry Skin
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Ice Beam
+- Psychic
+- Lovely Kiss
+- Nasty Plot
+
+Cloyster @ Focus Sash
+Ability: Skill Link
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Icicle Spear
+- Rock Blast
+- Shell Smash
+- Hydro Pump
+
+Weavile @ Choice Band
+Ability: Pressure
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Triple Axel
+- Knock Off
+- Ice Shard
+- Low Kick
+
+Baxcalibur @ Loaded Dice
+Ability: Thermal Exchange
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Glaive Rush
+- Icicle Crash
+- Earthquake
+- Swords Dance
+
+Glaceon @ Choice Specs
+Ability: Ice Body
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Ice Beam
+- Freeze-Dry
+- Shadow Ball
+- Mud Shot
 
 === TRAINER_TIER2_GT_ROD_HNS ===
 Name: ROD
