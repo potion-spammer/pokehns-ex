@@ -11,6 +11,13 @@ _AMPHAROS = ("Ampharos", "Sitrus Berry", "Static", "Modest", ["Thunderbolt", "Dr
 _SCIZOR = ("Scizor", "Choice Band", "Technician", "Adamant", ["Bullet Punch", "U-turn", "Superpower", "Knock Off"], "phys")
 _HERACROSS = ("Heracross", "Choice Scarf", "Moxie", "Jolly", ["Megahorn", "Close Combat", "Knock Off", "Stone Edge"], "phys")
 _TYRANITAR = ("Tyranitar", "Leftovers", "Sand Stream", "Adamant", ["Crunch", "Stone Edge", "Earthquake", "Dragon Dance"], "phys")
+_AMBIPOM = ("Ambipom", "Silk Scarf", "Technician", "Jolly", ["Fake Out", "Double Hit", "Knock Off", "U-turn"], "phys")
+_POLITOED = ("Politoed", "Leftovers", "Drizzle", "Bold", ["Scald", "Ice Beam", "Encore", "Toxic"], "bulk")
+_ARCANINE = ("Arcanine", "Life Orb", "Intimidate", "Jolly", ["Flare Blitz", "Extreme Speed", "Close Combat", "Wild Charge"], "phys")
+_XATU = ("Xatu", "Sitrus Berry", "Magic Bounce", "Timid", ["Psychic", "Roost", "U-turn", "Heat Wave"], "spec")
+_PARASECT = ("Parasect", "Focus Sash", "Dry Skin", "Impish", ["Spore", "Leech Life", "Seed Bomb", "Swords Dance"], "phys")
+_MRMIME = ("Mr. Mime", "Light Clay", "Filter", "Timid", ["Psychic", "Dazzling Gleam", "Focus Blast", "Reflect"], "spec")
+_HITMONCHAN = ("Hitmonchan", "Life Orb", "Iron Fist", "Jolly", ["Mach Punch", "Close Combat", "Ice Punch", "Thunder Punch"], "phys")
 _LUCARIO = ("Lucario", "Life Orb", "Justified", "Jolly", ["Swords Dance", "Close Combat", "Meteor Mash", "Extreme Speed"], "phys")
 
 ACES = {
@@ -29,10 +36,15 @@ for _who, _pic, _gender, _mug in (("GOLD", "Gold Hns", "Male", "Yellow"), ("KRIS
         hdr = ["Name: %s" % {"GOLD": "ETHAN", "KRIS": "LYRA"}[_who], "Class: Champion Hns", "Pic: %s" % _pic, "Gender: %s" % _gender,
                "Music: Hg Champion", "Double Battle: No", "AI: Smart Trainer / Prediction",
                "Items: Full Restore / Full Restore", "Mugshot: %s" % _mug]
-        t1 = [_TOGEKISS, _AMPHAROS, _SCIZOR, _HERACROSS, _TYRANITAR, _ace]
+        if _who == "GOLD":      # Ethan: breeder with baby-POKeMON evolutions
+            t1 = [_TOGEKISS, _AMPHAROS, _SCIZOR, _AMBIPOM, _POLITOED, _ace]
+            t2 = [_AMPHAROS, _TOGEKISS, _AMBIPOM, _SCIZOR, _POLITOED, _ace]
+            t3 = [_TOGEKISS, _AMPHAROS, _AMBIPOM, _SCIZOR, _POLITOED, _ace]
+        else:                   # Lyra: capture specialist
+            t1 = [_ARCANINE, _XATU, _MRMIME, _PARASECT, _HITMONCHAN, _ace]
+            t2 = [_XATU, _ARCANINE, _PARASECT, _MRMIME, _HITMONCHAN, _ace]
+            t3 = [_ARCANINE, _XATU, _MRMIME, _PARASECT, _HITMONCHAN, _ace]
         DIRECT[key] = (hdr, t1, [70, 70, 71, 71, 72, 74])
-        t2 = [_AMPHAROS, _TOGEKISS, _HERACROSS, _SCIZOR, _TYRANITAR, _ace]
-        t3 = [_TOGEKISS, _AMPHAROS, _LUCARIO, _SCIZOR, _TYRANITAR, _ace]
         TEAMS[key] = ({"GOLD": "ETHAN", "KRIS": "LYRA"}[_who], t2, t3, ["TRAINER_" + key])
 
 # Blue as a rotating champion: reuses his stronger rematch trainer (TRAINER_BLUE_2_HNS) as the tier 1 team.

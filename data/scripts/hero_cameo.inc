@@ -152,3 +152,217 @@ HeroCameo_Text_GoldenrodEthan:
 	.string "tell him you saw me, okay?\p"
 	.string "You're a few steps ahead of me, but\n"
 	.string "not for long. See you around!$"
+
+@ ---- Battle dispatch: VAR_0x8004 = scene (1..3). One trainer per scene, hero and ace. ----
+@ The ace is the next JOHTO starter in the cycle after the player's own: Chikorita -> Typhlosion,
+@ Cyndaquil -> Feraligatr, Totodile -> Meganium.
+HeroCameo_Battle::
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_BattleEthan
+	goto HeroCameo_BattleLyra
+
+HeroCameo_BattleEthan::
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, HeroCameo_BattleEthanFeraligatr
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, HeroCameo_BattleEthanMeganium
+	goto HeroCameo_BattleEthanTyphlosion
+
+HeroCameo_BattleEthanTyphlosion::
+	goto_if_eq VAR_0x8004, 2, HeroCameo_BattleEthanTyphlosion2
+	goto_if_eq VAR_0x8004, 3, HeroCameo_BattleEthanTyphlosion3
+	trainerbattle_no_intro TRAINER_HERO_S1_ETHAN_TYPHLOSION, HeroCameo_Text_Win1Ethan
+	return
+
+HeroCameo_BattleEthanTyphlosion2::
+	trainerbattle_no_intro TRAINER_HERO_S2_ETHAN_TYPHLOSION, HeroCameo_Text_Win2Ethan
+	return
+
+HeroCameo_BattleEthanTyphlosion3::
+	trainerbattle_no_intro TRAINER_HERO_S3_ETHAN_TYPHLOSION, HeroCameo_Text_Win3Ethan
+	return
+
+HeroCameo_BattleEthanFeraligatr::
+	goto_if_eq VAR_0x8004, 2, HeroCameo_BattleEthanFeraligatr2
+	goto_if_eq VAR_0x8004, 3, HeroCameo_BattleEthanFeraligatr3
+	trainerbattle_no_intro TRAINER_HERO_S1_ETHAN_FERALIGATR, HeroCameo_Text_Win1Ethan
+	return
+
+HeroCameo_BattleEthanFeraligatr2::
+	trainerbattle_no_intro TRAINER_HERO_S2_ETHAN_FERALIGATR, HeroCameo_Text_Win2Ethan
+	return
+
+HeroCameo_BattleEthanFeraligatr3::
+	trainerbattle_no_intro TRAINER_HERO_S3_ETHAN_FERALIGATR, HeroCameo_Text_Win3Ethan
+	return
+
+HeroCameo_BattleEthanMeganium::
+	goto_if_eq VAR_0x8004, 2, HeroCameo_BattleEthanMeganium2
+	goto_if_eq VAR_0x8004, 3, HeroCameo_BattleEthanMeganium3
+	trainerbattle_no_intro TRAINER_HERO_S1_ETHAN_MEGANIUM, HeroCameo_Text_Win1Ethan
+	return
+
+HeroCameo_BattleEthanMeganium2::
+	trainerbattle_no_intro TRAINER_HERO_S2_ETHAN_MEGANIUM, HeroCameo_Text_Win2Ethan
+	return
+
+HeroCameo_BattleEthanMeganium3::
+	trainerbattle_no_intro TRAINER_HERO_S3_ETHAN_MEGANIUM, HeroCameo_Text_Win3Ethan
+	return
+
+HeroCameo_BattleLyra::
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_CYNDAQUIL, HeroCameo_BattleLyraFeraligatr
+	goto_if_eq PLAYER_STARTER_SPECIES, SPECIES_TOTODILE, HeroCameo_BattleLyraMeganium
+	goto HeroCameo_BattleLyraTyphlosion
+
+HeroCameo_BattleLyraTyphlosion::
+	goto_if_eq VAR_0x8004, 2, HeroCameo_BattleLyraTyphlosion2
+	goto_if_eq VAR_0x8004, 3, HeroCameo_BattleLyraTyphlosion3
+	trainerbattle_no_intro TRAINER_HERO_S1_LYRA_TYPHLOSION, HeroCameo_Text_Win1Lyra
+	return
+
+HeroCameo_BattleLyraTyphlosion2::
+	trainerbattle_no_intro TRAINER_HERO_S2_LYRA_TYPHLOSION, HeroCameo_Text_Win2Lyra
+	return
+
+HeroCameo_BattleLyraTyphlosion3::
+	trainerbattle_no_intro TRAINER_HERO_S3_LYRA_TYPHLOSION, HeroCameo_Text_Win3Lyra
+	return
+
+HeroCameo_BattleLyraFeraligatr::
+	goto_if_eq VAR_0x8004, 2, HeroCameo_BattleLyraFeraligatr2
+	goto_if_eq VAR_0x8004, 3, HeroCameo_BattleLyraFeraligatr3
+	trainerbattle_no_intro TRAINER_HERO_S1_LYRA_FERALIGATR, HeroCameo_Text_Win1Lyra
+	return
+
+HeroCameo_BattleLyraFeraligatr2::
+	trainerbattle_no_intro TRAINER_HERO_S2_LYRA_FERALIGATR, HeroCameo_Text_Win2Lyra
+	return
+
+HeroCameo_BattleLyraFeraligatr3::
+	trainerbattle_no_intro TRAINER_HERO_S3_LYRA_FERALIGATR, HeroCameo_Text_Win3Lyra
+	return
+
+HeroCameo_BattleLyraMeganium::
+	goto_if_eq VAR_0x8004, 2, HeroCameo_BattleLyraMeganium2
+	goto_if_eq VAR_0x8004, 3, HeroCameo_BattleLyraMeganium3
+	trainerbattle_no_intro TRAINER_HERO_S1_LYRA_MEGANIUM, HeroCameo_Text_Win1Lyra
+	return
+
+HeroCameo_BattleLyraMeganium2::
+	trainerbattle_no_intro TRAINER_HERO_S2_LYRA_MEGANIUM, HeroCameo_Text_Win2Lyra
+	return
+
+HeroCameo_BattleLyraMeganium3::
+	trainerbattle_no_intro TRAINER_HERO_S3_LYRA_MEGANIUM, HeroCameo_Text_Win3Lyra
+	return
+
+
+@ ---- Scene 1: VERMILION CITY, on arrival in KANTO. A friendly first battle. ----
+HeroCameo_UpdateVermilion::
+	call HeroCameo_SetGfx
+	goto_if_set FLAG_HERO_S1_DONE, HeroCameo_HideVermilion
+	goto_if_unset FLAG_BADGE08_GET, HeroCameo_HideVermilion
+	clearflag FLAG_HIDE_HERO_VERMILION
+	return
+
+HeroCameo_HideVermilion::
+	setflag FLAG_HIDE_HERO_VERMILION
+	return
+
+HeroCameo_EventScript_Vermilion::
+	lock
+	faceplayer
+	goto_if_set FLAG_HERO_S1_BATTLED, HeroCameo_Scene1Gift
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_Scene1IntroEthan
+	msgbox HeroCameo_Text_Intro1Lyra, MSGBOX_DEFAULT
+	goto HeroCameo_Scene1Fight
+
+HeroCameo_Scene1IntroEthan::
+	msgbox HeroCameo_Text_Intro1Ethan, MSGBOX_DEFAULT
+	goto HeroCameo_Scene1Fight
+
+HeroCameo_Scene1Fight::
+	setvar VAR_0x8004, 1
+	call HeroCameo_Battle
+	setflag FLAG_HERO_S1_BATTLED
+	goto HeroCameo_Scene1Gift
+
+HeroCameo_Scene1Gift::
+	giveitem ITEM_ULTRA_BALL, 5
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_Scene1AfterEthan
+	msgbox HeroCameo_Text_After1Lyra, MSGBOX_DEFAULT
+	goto HeroCameo_Scene1End
+
+HeroCameo_Scene1AfterEthan::
+	msgbox HeroCameo_Text_After1Ethan, MSGBOX_DEFAULT
+	goto HeroCameo_Scene1End
+
+HeroCameo_Scene1End::
+	closemessage
+	setflag FLAG_HERO_S1_DONE
+	setflag FLAG_HIDE_HERO_VERMILION
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_HERO_VERMILION
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+HeroCameo_Text_Intro1Ethan:
+	.string "ETHAN: {PLAYER}! Over here!\p"
+	.string "You made it all the way to KANTO!\n"
+	.string "I was starting to think I'd have to\l"
+	.string "teach you how to catch POKéMON all\l"
+	.string "over again.\p"
+	.string "PROF. ELM gave me one of the\n"
+	.string "POKéMON you left behind, and my\l"
+	.string "whole team has been raised with\l"
+	.string "lots of love.\p"
+	.string "Let's see how yours stacks up!$"
+
+HeroCameo_Text_Win1Ethan:
+	.string "ETHAN: Whoa! You really are strong,\n"
+	.string "{PLAYER}!\p"
+	.string "I guess the student has become the\n"
+	.string "teacher.$"
+
+HeroCameo_Text_After1Ethan:
+	.string "ETHAN: A breeder always shares.\n"
+	.string "Those BALLS are for you!\p"
+	.string "I won't be behind for long, so keep\n"
+	.string "moving. See you down the road!$"
+
+HeroCameo_Text_Intro1Lyra:
+	.string "LYRA: {PLAYER}! You're in KANTO\n"
+	.string "already!\p"
+	.string "I've caught more POKéMON on the way\n"
+	.string "here than I can count, and every one\l"
+	.string "is a friend.\p"
+	.string "PROF. ELM gave me one of the\n"
+	.string "POKéMON you didn't pick. We've been\l"
+	.string "inseparable ever since.\p"
+	.string "Show me what you've learned since\n"
+	.string "ROUTE 29!$"
+
+HeroCameo_Text_Win1Lyra:
+	.string "LYRA: Wow! You really have learned a\n"
+	.string "lot, {PLAYER}!\p"
+	.string "That was a great battle.$"
+
+HeroCameo_Text_After1Lyra:
+	.string "LYRA: A catcher always keeps spares.\n"
+	.string "Use those on something rare!\p"
+	.string "I'll see you again soon!$"
+
+HeroCameo_Text_Win2Ethan:
+	.string "ETHAN: Ha! Still no luck.$"
+
+HeroCameo_Text_Win2Lyra:
+	.string "LYRA: Still no luck.$"
+
+HeroCameo_Text_Win3Ethan:
+	.string "ETHAN: Ha! Still no luck.$"
+
+HeroCameo_Text_Win3Lyra:
+	.string "LYRA: Still no luck.$"

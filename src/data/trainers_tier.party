@@ -42,27 +42,27 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Superpower
 - Knock Off
 
-Heracross @ Choice Scarf
-Ability: Moxie
+Ambipom @ Silk Scarf
+Ability: Technician
 Level: 71
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Megahorn
-- Close Combat
+- Fake Out
+- Double Hit
 - Knock Off
-- Stone Edge
+- U-turn
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Politoed @ Leftovers
+Ability: Drizzle
 Level: 72
-Nature: Adamant
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
 
 Typhlosion @ Choice Specs
 Ability: Blaze
@@ -119,27 +119,27 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Superpower
 - Knock Off
 
-Heracross @ Choice Scarf
-Ability: Moxie
+Ambipom @ Silk Scarf
+Ability: Technician
 Level: 71
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Megahorn
-- Close Combat
+- Fake Out
+- Double Hit
 - Knock Off
-- Stone Edge
+- U-turn
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Politoed @ Leftovers
+Ability: Drizzle
 Level: 72
-Nature: Adamant
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
 
 Feraligatr @ Life Orb
 Ability: Sheer Force
@@ -196,27 +196,27 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Superpower
 - Knock Off
 
-Heracross @ Choice Scarf
-Ability: Moxie
+Ambipom @ Silk Scarf
+Ability: Technician
 Level: 71
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Megahorn
-- Close Combat
+- Fake Out
+- Double Hit
 - Knock Off
-- Stone Edge
+- U-turn
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Politoed @ Leftovers
+Ability: Drizzle
 Level: 72
-Nature: Adamant
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
 
 Meganium @ Leftovers
 Ability: Overgrow
@@ -240,60 +240,60 @@ AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore
 Mugshot: Pink
 
-Togekiss @ Leftovers
-Ability: Serene Grace
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 70
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
 Level: 70
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Air Slash
-- Aura Sphere
+- Psychic
 - Roost
-- Nasty Plot
+- U-turn
+- Heat Wave
 
-Ampharos @ Sitrus Berry
-Ability: Static
-Level: 70
-Nature: Modest
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 71
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Thunderbolt
-- Dragon Pulse
+- Psychic
+- Dazzling Gleam
 - Focus Blast
-- Power Gem
+- Reflect
 
-Scizor @ Choice Band
-Ability: Technician
+Parasect @ Focus Sash
+Ability: Dry Skin
 Level: 71
-Nature: Adamant
+Nature: Impish
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Bullet Punch
-- U-turn
-- Superpower
-- Knock Off
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
 
-Heracross @ Choice Scarf
-Ability: Moxie
-Level: 71
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 72
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Megahorn
+- Mach Punch
 - Close Combat
-- Knock Off
-- Stone Edge
-
-Tyranitar @ Leftovers
-Ability: Sand Stream
-Level: 72
-Nature: Adamant
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+- Ice Punch
+- Thunder Punch
 
 Typhlosion @ Choice Specs
 Ability: Blaze
@@ -317,60 +317,60 @@ AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore
 Mugshot: Pink
 
-Togekiss @ Leftovers
-Ability: Serene Grace
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 70
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
 Level: 70
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Air Slash
-- Aura Sphere
+- Psychic
 - Roost
-- Nasty Plot
+- U-turn
+- Heat Wave
 
-Ampharos @ Sitrus Berry
-Ability: Static
-Level: 70
-Nature: Modest
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 71
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Thunderbolt
-- Dragon Pulse
+- Psychic
+- Dazzling Gleam
 - Focus Blast
-- Power Gem
+- Reflect
 
-Scizor @ Choice Band
-Ability: Technician
+Parasect @ Focus Sash
+Ability: Dry Skin
 Level: 71
-Nature: Adamant
+Nature: Impish
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Bullet Punch
-- U-turn
-- Superpower
-- Knock Off
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
 
-Heracross @ Choice Scarf
-Ability: Moxie
-Level: 71
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 72
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Megahorn
+- Mach Punch
 - Close Combat
-- Knock Off
-- Stone Edge
-
-Tyranitar @ Leftovers
-Ability: Sand Stream
-Level: 72
-Nature: Adamant
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+- Ice Punch
+- Thunder Punch
 
 Feraligatr @ Life Orb
 Ability: Sheer Force
@@ -394,20 +394,107 @@ AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore
 Mugshot: Pink
 
-Togekiss @ Leftovers
-Ability: Serene Grace
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 70
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
 Level: 70
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Air Slash
-- Aura Sphere
+- Psychic
 - Roost
-- Nasty Plot
+- U-turn
+- Heat Wave
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 71
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 71
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 72
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 74
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_HERO_S1_ETHAN_TYPHLOSION ===
+Name: ETHAN
+Class: Pkmn Trainer 1 Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Ambipom @ Silk Scarf
+Ability: Technician
+Level: 54
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
+
+Politoed @ Leftovers
+Ability: Drizzle
+Level: 54
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
 
 Ampharos @ Sitrus Berry
 Ability: Static
-Level: 70
+Level: 55
 Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
@@ -416,9 +503,410 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Focus Blast
 - Power Gem
 
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 55
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 57
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_HERO_S1_ETHAN_FERALIGATR ===
+Name: ETHAN
+Class: Pkmn Trainer 1 Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Ambipom @ Silk Scarf
+Ability: Technician
+Level: 54
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
+
+Politoed @ Leftovers
+Ability: Drizzle
+Level: 54
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 55
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 55
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 57
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_HERO_S1_ETHAN_MEGANIUM ===
+Name: ETHAN
+Class: Pkmn Trainer 1 Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Ambipom @ Silk Scarf
+Ability: Technician
+Level: 54
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
+
+Politoed @ Leftovers
+Ability: Drizzle
+Level: 54
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 55
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 55
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 57
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_HERO_S1_LYRA_TYPHLOSION ===
+Name: LYRA
+Class: Pkmn Trainer 1 Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 54
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
+Level: 54
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
+- U-turn
+- Heat Wave
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 55
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 55
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 57
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_HERO_S1_LYRA_FERALIGATR ===
+Name: LYRA
+Class: Pkmn Trainer 1 Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 54
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
+Level: 54
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
+- U-turn
+- Heat Wave
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 55
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 55
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 57
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_HERO_S1_LYRA_MEGANIUM ===
+Name: LYRA
+Class: Pkmn Trainer 1 Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 54
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
+Level: 54
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
+- U-turn
+- Heat Wave
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 55
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 55
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 57
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_HERO_S2_ETHAN_TYPHLOSION ===
+Name: ETHAN
+Class: Pkmn Trainer 1 Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Ambipom @ Silk Scarf
+Ability: Technician
+Level: 62
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
+
+Politoed @ Leftovers
+Ability: Drizzle
+Level: 62
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 63
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 63
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
 Scizor @ Choice Band
 Ability: Technician
-Level: 71
+Level: 64
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
@@ -427,31 +915,845 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Superpower
 - Knock Off
 
-Heracross @ Choice Scarf
-Ability: Moxie
-Level: 71
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 65
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_HERO_S2_ETHAN_FERALIGATR ===
+Name: ETHAN
+Class: Pkmn Trainer 1 Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Ambipom @ Silk Scarf
+Ability: Technician
+Level: 62
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Megahorn
-- Close Combat
+- Fake Out
+- Double Hit
 - Knock Off
-- Stone Edge
+- U-turn
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
-Level: 72
+Politoed @ Leftovers
+Ability: Drizzle
+Level: 62
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 63
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 63
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 64
 Nature: Adamant
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 65
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
 - Crunch
-- Stone Edge
-- Earthquake
+- Ice Punch
 - Dragon Dance
+
+=== TRAINER_HERO_S2_ETHAN_MEGANIUM ===
+Name: ETHAN
+Class: Pkmn Trainer 1 Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Ambipom @ Silk Scarf
+Ability: Technician
+Level: 62
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
+
+Politoed @ Leftovers
+Ability: Drizzle
+Level: 62
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 63
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 63
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 64
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
 
 Meganium @ Leftovers
 Ability: Overgrow
-Level: 74
+Level: 65
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_HERO_S2_LYRA_TYPHLOSION ===
+Name: LYRA
+Class: Pkmn Trainer 1 Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 62
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
+Level: 62
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
+- U-turn
+- Heat Wave
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 63
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 63
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 64
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 65
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_HERO_S2_LYRA_FERALIGATR ===
+Name: LYRA
+Class: Pkmn Trainer 1 Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 62
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
+Level: 62
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
+- U-turn
+- Heat Wave
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 63
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 63
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 64
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 65
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_HERO_S2_LYRA_MEGANIUM ===
+Name: LYRA
+Class: Pkmn Trainer 1 Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 62
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
+Level: 62
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
+- U-turn
+- Heat Wave
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 63
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 63
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 64
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 65
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_HERO_S3_ETHAN_TYPHLOSION ===
+Name: ETHAN
+Class: Pkmn Trainer 1 Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Ambipom @ Silk Scarf
+Ability: Technician
+Level: 66
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
+
+Politoed @ Leftovers
+Ability: Drizzle
+Level: 66
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 67
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 67
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 68
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 69
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_HERO_S3_ETHAN_FERALIGATR ===
+Name: ETHAN
+Class: Pkmn Trainer 1 Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Ambipom @ Silk Scarf
+Ability: Technician
+Level: 66
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
+
+Politoed @ Leftovers
+Ability: Drizzle
+Level: 66
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 67
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 67
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 68
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 69
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_HERO_S3_ETHAN_MEGANIUM ===
+Name: ETHAN
+Class: Pkmn Trainer 1 Hns
+Pic: Gold Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Ambipom @ Silk Scarf
+Ability: Technician
+Level: 66
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
+
+Politoed @ Leftovers
+Ability: Drizzle
+Level: 66
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
+
+Ampharos @ Sitrus Berry
+Ability: Static
+Level: 67
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Thunderbolt
+- Dragon Pulse
+- Focus Blast
+- Power Gem
+
+Togekiss @ Leftovers
+Ability: Serene Grace
+Level: 67
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Air Slash
+- Aura Sphere
+- Roost
+- Nasty Plot
+
+Scizor @ Choice Band
+Ability: Technician
+Level: 68
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Bullet Punch
+- U-turn
+- Superpower
+- Knock Off
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 69
+Nature: Bold
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Giga Drain
+- Earthquake
+- Leech Seed
+- Synthesis
+
+=== TRAINER_HERO_S3_LYRA_TYPHLOSION ===
+Name: LYRA
+Class: Pkmn Trainer 1 Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 66
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
+Level: 66
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
+- U-turn
+- Heat Wave
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 67
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 67
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 68
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
+
+Typhlosion @ Choice Specs
+Ability: Blaze
+Level: 69
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Eruption
+- Focus Blast
+- Extrasensory
+- Flamethrower
+
+=== TRAINER_HERO_S3_LYRA_FERALIGATR ===
+Name: LYRA
+Class: Pkmn Trainer 1 Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 66
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
+Level: 66
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
+- U-turn
+- Heat Wave
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 67
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 67
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 68
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
+
+Feraligatr @ Life Orb
+Ability: Sheer Force
+Level: 69
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Waterfall
+- Crunch
+- Ice Punch
+- Dragon Dance
+
+=== TRAINER_HERO_S3_LYRA_MEGANIUM ===
+Name: LYRA
+Class: Pkmn Trainer 1 Hns
+Pic: Kris Hns
+Gender: Female
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Items: Hyper Potion / Hyper Potion
+
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 66
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Flare Blitz
+- Extreme Speed
+- Close Combat
+- Wild Charge
+
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
+Level: 66
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
+- U-turn
+- Heat Wave
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 67
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
+Level: 67
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 68
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
+
+Meganium @ Leftovers
+Ability: Overgrow
+Level: 69
 Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
@@ -493,16 +1795,16 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Roost
 - Nasty Plot
 
-Heracross @ Choice Scarf
-Ability: Moxie
+Ambipom @ Silk Scarf
+Ability: Technician
 Level: 87
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Megahorn
-- Close Combat
+- Fake Out
+- Double Hit
 - Knock Off
-- Stone Edge
+- U-turn
 
 Scizor @ Choice Band
 Ability: Technician
@@ -515,16 +1817,16 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Superpower
 - Knock Off
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Politoed @ Leftovers
+Ability: Drizzle
 Level: 89
-Nature: Adamant
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
 
 Typhlosion @ Choice Specs
 Ability: Blaze
@@ -570,16 +1872,16 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Focus Blast
 - Power Gem
 
-Lucario @ Life Orb
-Ability: Justified
+Ambipom @ Silk Scarf
+Ability: Technician
 Level: 100
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Swords Dance
-- Close Combat
-- Meteor Mash
-- Extreme Speed
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
 
 Scizor @ Choice Band
 Ability: Technician
@@ -592,16 +1894,16 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Superpower
 - Knock Off
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Politoed @ Leftovers
+Ability: Drizzle
 Level: 100
-Nature: Adamant
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
 
 Typhlosion @ Choice Specs
 Ability: Blaze
@@ -647,16 +1949,16 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Roost
 - Nasty Plot
 
-Heracross @ Choice Scarf
-Ability: Moxie
+Ambipom @ Silk Scarf
+Ability: Technician
 Level: 87
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Megahorn
-- Close Combat
+- Fake Out
+- Double Hit
 - Knock Off
-- Stone Edge
+- U-turn
 
 Scizor @ Choice Band
 Ability: Technician
@@ -669,16 +1971,16 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Superpower
 - Knock Off
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Politoed @ Leftovers
+Ability: Drizzle
 Level: 89
-Nature: Adamant
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
 
 Feraligatr @ Life Orb
 Ability: Sheer Force
@@ -724,16 +2026,16 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Focus Blast
 - Power Gem
 
-Lucario @ Life Orb
-Ability: Justified
+Ambipom @ Silk Scarf
+Ability: Technician
 Level: 100
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Swords Dance
-- Close Combat
-- Meteor Mash
-- Extreme Speed
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
 
 Scizor @ Choice Band
 Ability: Technician
@@ -746,16 +2048,16 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Superpower
 - Knock Off
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Politoed @ Leftovers
+Ability: Drizzle
 Level: 100
-Nature: Adamant
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
 
 Feraligatr @ Life Orb
 Ability: Sheer Force
@@ -801,16 +2103,16 @@ EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
 - Roost
 - Nasty Plot
 
-Heracross @ Choice Scarf
-Ability: Moxie
+Ambipom @ Silk Scarf
+Ability: Technician
 Level: 87
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Megahorn
-- Close Combat
+- Fake Out
+- Double Hit
 - Knock Off
-- Stone Edge
+- U-turn
 
 Scizor @ Choice Band
 Ability: Technician
@@ -823,16 +2125,16 @@ EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
 - Superpower
 - Knock Off
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Politoed @ Leftovers
+Ability: Drizzle
 Level: 89
-Nature: Adamant
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
 
 Meganium @ Leftovers
 Ability: Overgrow
@@ -878,16 +2180,16 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 - Focus Blast
 - Power Gem
 
-Lucario @ Life Orb
-Ability: Justified
+Ambipom @ Silk Scarf
+Ability: Technician
 Level: 100
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Swords Dance
-- Close Combat
-- Meteor Mash
-- Extreme Speed
+- Fake Out
+- Double Hit
+- Knock Off
+- U-turn
 
 Scizor @ Choice Band
 Ability: Technician
@@ -900,16 +2202,16 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Superpower
 - Knock Off
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Politoed @ Leftovers
+Ability: Drizzle
 Level: 100
-Nature: Adamant
+Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Scald
+- Ice Beam
+- Encore
+- Toxic
 
 Meganium @ Leftovers
 Ability: Overgrow
@@ -933,60 +2235,60 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Items: Full Restore / Full Restore
 Mugshot: Pink
 
-Ampharos @ Sitrus Berry
-Ability: Static
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
 Level: 85
-Nature: Modest
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Thunderbolt
-- Dragon Pulse
-- Focus Blast
-- Power Gem
-
-Togekiss @ Leftovers
-Ability: Serene Grace
-Level: 86
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Air Slash
-- Aura Sphere
+- Psychic
 - Roost
-- Nasty Plot
+- U-turn
+- Heat Wave
 
-Heracross @ Choice Scarf
-Ability: Moxie
-Level: 87
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 86
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Megahorn
+- Flare Blitz
+- Extreme Speed
 - Close Combat
-- Knock Off
-- Stone Edge
+- Wild Charge
 
-Scizor @ Choice Band
-Ability: Technician
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 87
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
 Level: 88
-Nature: Adamant
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Bullet Punch
-- U-turn
-- Superpower
-- Knock Off
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Hitmonchan @ Life Orb
+Ability: Iron Fist
 Level: 89
-Nature: Adamant
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
 
 Typhlosion @ Choice Specs
 Ability: Blaze
@@ -1010,60 +2312,60 @@ AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Mugshot: Pink
 
-Togekiss @ Leftovers
-Ability: Serene Grace
-Level: 100
-Nature: Timid
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Air Slash
-- Aura Sphere
-- Roost
-- Nasty Plot
-
-Ampharos @ Sitrus Berry
-Ability: Static
-Level: 100
-Nature: Modest
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Thunderbolt
-- Dragon Pulse
-- Focus Blast
-- Power Gem
-
-Lucario @ Life Orb
-Ability: Justified
+Arcanine @ Life Orb
+Ability: Intimidate
 Level: 100
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Swords Dance
-- Close Combat
-- Meteor Mash
+- Flare Blitz
 - Extreme Speed
+- Close Combat
+- Wild Charge
 
-Scizor @ Choice Band
-Ability: Technician
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
 Level: 100
-Nature: Adamant
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Bullet Punch
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
 - U-turn
-- Superpower
-- Knock Off
+- Heat Wave
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Mr. Mime @ Light Clay
+Ability: Filter
 Level: 100
-Nature: Adamant
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 100
+Nature: Impish
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
 
 Typhlosion @ Choice Specs
 Ability: Blaze
@@ -1087,60 +2389,60 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Items: Full Restore / Full Restore
 Mugshot: Pink
 
-Ampharos @ Sitrus Berry
-Ability: Static
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
 Level: 85
-Nature: Modest
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Thunderbolt
-- Dragon Pulse
-- Focus Blast
-- Power Gem
-
-Togekiss @ Leftovers
-Ability: Serene Grace
-Level: 86
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Air Slash
-- Aura Sphere
+- Psychic
 - Roost
-- Nasty Plot
+- U-turn
+- Heat Wave
 
-Heracross @ Choice Scarf
-Ability: Moxie
-Level: 87
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 86
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Megahorn
+- Flare Blitz
+- Extreme Speed
 - Close Combat
-- Knock Off
-- Stone Edge
+- Wild Charge
 
-Scizor @ Choice Band
-Ability: Technician
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 87
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
 Level: 88
-Nature: Adamant
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Bullet Punch
-- U-turn
-- Superpower
-- Knock Off
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Hitmonchan @ Life Orb
+Ability: Iron Fist
 Level: 89
-Nature: Adamant
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
 
 Feraligatr @ Life Orb
 Ability: Sheer Force
@@ -1164,60 +2466,60 @@ AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Mugshot: Pink
 
-Togekiss @ Leftovers
-Ability: Serene Grace
-Level: 100
-Nature: Timid
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Air Slash
-- Aura Sphere
-- Roost
-- Nasty Plot
-
-Ampharos @ Sitrus Berry
-Ability: Static
-Level: 100
-Nature: Modest
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Thunderbolt
-- Dragon Pulse
-- Focus Blast
-- Power Gem
-
-Lucario @ Life Orb
-Ability: Justified
+Arcanine @ Life Orb
+Ability: Intimidate
 Level: 100
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Swords Dance
-- Close Combat
-- Meteor Mash
+- Flare Blitz
 - Extreme Speed
+- Close Combat
+- Wild Charge
 
-Scizor @ Choice Band
-Ability: Technician
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
 Level: 100
-Nature: Adamant
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Bullet Punch
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
 - U-turn
-- Superpower
-- Knock Off
+- Heat Wave
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Mr. Mime @ Light Clay
+Ability: Filter
 Level: 100
-Nature: Adamant
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 100
+Nature: Impish
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
 
 Feraligatr @ Life Orb
 Ability: Sheer Force
@@ -1241,60 +2543,60 @@ AI: Check Bad Move / Try To Faint / Check Viability
 Items: Full Restore / Full Restore
 Mugshot: Pink
 
-Ampharos @ Sitrus Berry
-Ability: Static
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
 Level: 85
-Nature: Modest
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Thunderbolt
-- Dragon Pulse
-- Focus Blast
-- Power Gem
-
-Togekiss @ Leftovers
-Ability: Serene Grace
-Level: 86
 Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
-- Air Slash
-- Aura Sphere
+- Psychic
 - Roost
-- Nasty Plot
+- U-turn
+- Heat Wave
 
-Heracross @ Choice Scarf
-Ability: Moxie
-Level: 87
+Arcanine @ Life Orb
+Ability: Intimidate
+Level: 86
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Megahorn
+- Flare Blitz
+- Extreme Speed
 - Close Combat
-- Knock Off
-- Stone Edge
+- Wild Charge
 
-Scizor @ Choice Band
-Ability: Technician
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 87
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Mr. Mime @ Light Clay
+Ability: Filter
 Level: 88
-Nature: Adamant
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Bullet Punch
-- U-turn
-- Superpower
-- Knock Off
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Hitmonchan @ Life Orb
+Ability: Iron Fist
 Level: 89
-Nature: Adamant
+Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
 
 Meganium @ Leftovers
 Ability: Overgrow
@@ -1318,60 +2620,60 @@ AI: Smart Trainer / Prediction
 Items: Full Restore / Full Restore / Full Restore / Full Restore
 Mugshot: Pink
 
-Togekiss @ Leftovers
-Ability: Serene Grace
-Level: 100
-Nature: Timid
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Air Slash
-- Aura Sphere
-- Roost
-- Nasty Plot
-
-Ampharos @ Sitrus Berry
-Ability: Static
-Level: 100
-Nature: Modest
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
-- Thunderbolt
-- Dragon Pulse
-- Focus Blast
-- Power Gem
-
-Lucario @ Life Orb
-Ability: Justified
+Arcanine @ Life Orb
+Ability: Intimidate
 Level: 100
 Nature: Jolly
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Swords Dance
-- Close Combat
-- Meteor Mash
+- Flare Blitz
 - Extreme Speed
+- Close Combat
+- Wild Charge
 
-Scizor @ Choice Band
-Ability: Technician
+Xatu @ Sitrus Berry
+Ability: Magic Bounce
 Level: 100
-Nature: Adamant
+Nature: Timid
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Bullet Punch
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Roost
 - U-turn
-- Superpower
-- Knock Off
+- Heat Wave
 
-Tyranitar @ Leftovers
-Ability: Sand Stream
+Mr. Mime @ Light Clay
+Ability: Filter
 Level: 100
-Nature: Adamant
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Reflect
+
+Parasect @ Focus Sash
+Ability: Dry Skin
+Level: 100
+Nature: Impish
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
-- Crunch
-- Stone Edge
-- Earthquake
-- Dragon Dance
+- Spore
+- Leech Life
+- Seed Bomb
+- Swords Dance
+
+Hitmonchan @ Life Orb
+Ability: Iron Fist
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Mach Punch
+- Close Combat
+- Ice Punch
+- Thunder Punch
 
 Meganium @ Leftovers
 Ability: Overgrow
