@@ -29,6 +29,7 @@ void Tier_StartNext(void);                    // special: begin the next tier an
 bool8 Tier_TryTriggerCall(void);              // step hook: Mr. Pokemon calls when the next tier is ready
 bool8 HeroCall_TryTrigger(void);
 bool8 FriendCall_TryTrigger(void);
+u16 MomDelivery_PickSpecies(void);
 void Tier_TryAddWildGen(u16 *species, bool8 water);
 u32 Tier_GetUnlockedGen(u32 region);          // 0 = none, otherwise the generation unlocked for that region's routes
 

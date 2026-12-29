@@ -55,11 +55,12 @@ MomMilestone_EventScript_Gift1::
 	waitmessage
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_1
-	playmoncry SPECIES_PIDGEOTTO, CRY_MODE_NORMAL
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_SUPER_POTION, 5
 	mom_deliver ITEM_REPEL, 5
+	special FinishMomDeliveryAnim
+	waitstate
 	releaseall
 	end
 
@@ -69,11 +70,12 @@ MomMilestone_EventScript_Gift2::
 	waitmessage
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_2
-	playmoncry SPECIES_NOCTOWL, CRY_MODE_NORMAL
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_GREAT_BALL, 10
 	mom_deliver ITEM_REVIVE, 2
+	special FinishMomDeliveryAnim
+	waitstate
 	releaseall
 	end
 
@@ -83,11 +85,12 @@ MomMilestone_EventScript_Gift3::
 	waitmessage
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_3
-	playmoncry SPECIES_XATU, CRY_MODE_NORMAL
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_HYPER_POTION, 5
 	mom_deliver ITEM_FULL_HEAL, 5
+	special FinishMomDeliveryAnim
+	waitstate
 	releaseall
 	end
 
@@ -97,11 +100,12 @@ MomMilestone_EventScript_Gift4::
 	waitmessage
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_4
-	playmoncry SPECIES_CROBAT, CRY_MODE_NORMAL
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_MAX_REVIVE, 2
 	mom_deliver ITEM_RARE_CANDY, 2
+	special FinishMomDeliveryAnim
+	waitstate
 	releaseall
 	end
 
@@ -111,11 +115,12 @@ MomMilestone_EventScript_Gift5::
 	waitmessage
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_5
-	playmoncry SPECIES_FEAROW, CRY_MODE_NORMAL
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_ULTRA_BALL, 10
 	mom_deliver ITEM_MAX_REPEL, 5
+	special FinishMomDeliveryAnim
+	waitstate
 	releaseall
 	end
 
@@ -125,11 +130,12 @@ MomMilestone_EventScript_Gift6::
 	waitmessage
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_6
-	playmoncry SPECIES_PIDGEOT, CRY_MODE_NORMAL
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_FULL_RESTORE, 3
 	mom_deliver ITEM_MAX_REVIVE, 2
+	special FinishMomDeliveryAnim
+	waitstate
 	releaseall
 	end
 
@@ -139,11 +145,12 @@ MomMilestone_EventScript_Gift7::
 	waitmessage
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_7
-	playmoncry SPECIES_AERODACTYL, CRY_MODE_NORMAL
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_RARE_CANDY, 3
 	mom_deliver ITEM_PP_UP, 3
+	special FinishMomDeliveryAnim
+	waitstate
 	releaseall
 	end
 
@@ -153,11 +160,12 @@ MomMilestone_EventScript_Gift8::
 	waitmessage
 	delay 30
 	setflag FLAG_MOM_MILESTONE_GIFT_8
-	playmoncry SPECIES_DRAGONITE, CRY_MODE_NORMAL
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_RARE_CANDY, 3
 	mom_deliver ITEM_PP_MAX
+	special FinishMomDeliveryAnim
+	waitstate
 	releaseall
 	end
 
@@ -227,5 +235,6 @@ MomMilestone_Text_Call8:
 
 
 MomDelivery_Text_Sent:
-	.string "POKéZON delivery:\n"
+	.string "POKéZON delivery!\n"
+	.string "{STR_VAR_3} brought a package.\p"
 	.string "MOM has sent you {STR_VAR_1} {STR_VAR_2}!$"

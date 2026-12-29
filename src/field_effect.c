@@ -6,6 +6,11 @@
 #include "field_camera.h"
 #include "field_control_avatar.h"
 #include "field_effect.h"
+#include "tiers.h"
+#include "string_util.h"
+#include "sound.h"
+#include "trig.h"
+#include "random.h"
 #include "field_effect_helpers.h"
 #include "field_player_avatar.h"
 #include "field_screen_effect.h"
@@ -3875,41 +3880,76 @@ static void StartFlyBirdReturnToBall(u8 spriteId)
 }
 
 #if IS_HNS
-// POKéZON delivery: the Fly bird swoops across the screen over the player and flies away, then the script goes on.
-// Used by Mom's present calls (data/scripts/mom_savings.inc). Start with `special StartMomDeliveryAnim` + `waitstate`.
+// POKéZON delivery: a flying POKéMON picked by region (MomDelivery_PickSpecies in tiers.c) swoops in from a top corner at an
+// angle and hovers over the player while the script shows the message, then takes off toward the opposite corner.
+// Used by Mom's present calls (data/scripts/mom_savings.inc):
+//   special StartMomDeliveryAnim + waitstate   (returns once the POKéMON hovers)
+//   ... mom_deliver ...
+//   special FinishMomDeliveryAnim + waitstate  (returns once it has left)
 #define tDeliveryState data[0]
-#define tDeliveryBird  data[1]
+#define tDeliverySide  data[1]
+#define tDeliveryFrame data[2]
+#define tDeliveryLeave data[3]
+#define tDeliverySprite data[4]
+
+#define DELIVERY_FRAMES_IN   44
+#define DELIVERY_FRAMES_OUT  40
+#define DELIVERY_LAND_X      (DISPLAY_WIDTH / 2)
+#define DELIVERY_LAND_Y      52
+#define DELIVERY_EDGE_Y      (-24)
+#define DELIVERY_EDGE_LEFT   (-24)
+#define DELIVERY_EDGE_RIGHT  (DISPLAY_WIDTH + 24)
+
+static void DeliverySetFacing(struct Sprite *sprite, bool32 east)
+{
+    StartSpriteAnim(sprite, east ? ANIM_STD_GO_EAST : ANIM_STD_GO_WEST);
+}
 
 static void Task_MomDelivery(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
+    struct Sprite *sprite = &gSprites[tDeliverySprite];
+    s32 startX = tDeliverySide ? DELIVERY_EDGE_RIGHT : DELIVERY_EDGE_LEFT;
+    s32 endX = tDeliverySide ? DELIVERY_EDGE_LEFT : DELIVERY_EDGE_RIGHT;
 
     switch (tDeliveryState)
     {
-    case 0:
-        tDeliveryBird = CreateFlyBirdSprite(); // leaves the "ball" first
-        PlaySE(SE_M_FLY);
-        tDeliveryState++;
-        break;
-    case 1:
-        if (GetFlyBirdAnimCompleted(tDeliveryBird))
+    case 0: // fly in at an angle
+        tDeliveryFrame++;
+        sprite->x = startX + (DELIVERY_LAND_X - startX) * tDeliveryFrame / DELIVERY_FRAMES_IN;
+        sprite->y = DELIVERY_EDGE_Y + (DELIVERY_LAND_Y - DELIVERY_EDGE_Y) * tDeliveryFrame / DELIVERY_FRAMES_IN;
+        if (tDeliveryFrame >= DELIVERY_FRAMES_IN)
         {
-            StartFlyBirdSwoopDown(tDeliveryBird);
+            tDeliveryFrame = 0;
+            tDeliveryState++;
+            PlayCry_Normal(sprite->data[7], 0);
+            ScriptContext_Enable();
+        }
+        break;
+    case 1: // hover while the message is shown
+        tDeliveryFrame++;
+        sprite->y2 = gSineTable[(tDeliveryFrame * 6) & 0xFF] / 48;
+        if (tDeliveryLeave)
+        {
+            tDeliveryFrame = 0;
+            sprite->y2 = 0;
+            DeliverySetFacing(sprite, !tDeliverySide);
             PlaySE(SE_M_FLY);
             tDeliveryState++;
         }
         break;
-    case 2:
-        if (GetFlyBirdAnimCompleted(tDeliveryBird))
+    case 2: // take off toward the opposite corner, speeding up
+        tDeliveryFrame++;
         {
-            StartFlyBirdReturnToBall(tDeliveryBird);
-            tDeliveryState++;
+            s32 t = tDeliveryFrame * tDeliveryFrame / DELIVERY_FRAMES_OUT;
+
+            sprite->x = DELIVERY_LAND_X + (endX - DELIVERY_LAND_X) * t / DELIVERY_FRAMES_OUT;
+            sprite->y = DELIVERY_LAND_Y + (DELIVERY_EDGE_Y - DELIVERY_LAND_Y) * t / DELIVERY_FRAMES_OUT;
         }
-        break;
-    case 3:
-        if (GetFlyBirdAnimCompleted(tDeliveryBird))
+        if (tDeliveryFrame >= DELIVERY_FRAMES_OUT)
         {
-            DestroySprite(&gSprites[tDeliveryBird]);
+            FreeSpriteOamMatrix(sprite);
+            DestroySprite(sprite);
             DestroyTask(taskId);
             ScriptContext_Enable();
         }
@@ -3917,13 +3957,50 @@ static void Task_MomDelivery(u8 taskId)
     }
 }
 
-#undef tDeliveryState
-#undef tDeliveryBird
+static void Task_MomDeliveryNoop(u8 taskId)
+{
+    DestroyTask(taskId);
+    ScriptContext_Enable();
+}
 
 void StartMomDeliveryAnim(void)
 {
-    CreateTask(Task_MomDelivery, 80);
+    u16 species = MomDelivery_PickSpecies();
+    u8 spriteId, taskId;
+    bool32 fromRight = Random() & 1;
+
+    StringCopy(gStringVar3, GetSpeciesName(species));
+    spriteId = CreateObjectGraphicsSprite(OBJ_EVENT_GFX_MON_BASE + species, SpriteCallbackDummy,
+                                          fromRight ? DELIVERY_EDGE_RIGHT : DELIVERY_EDGE_LEFT, DELIVERY_EDGE_Y, 0);
+    if (spriteId == MAX_SPRITES)
+    {
+        CreateTask(Task_MomDeliveryNoop, 80); // no free sprite: skip the animation, the script goes on
+        return;
+    }
+    gSprites[spriteId].oam.priority = 0;
+    gSprites[spriteId].data[7] = species;
+    DeliverySetFacing(&gSprites[spriteId], !fromRight);
+    PlaySE(SE_M_FLY);
+    taskId = CreateTask(Task_MomDelivery, 80);
+    gTasks[taskId].tDeliverySide = fromRight;
+    gTasks[taskId].tDeliverySprite = spriteId;
 }
+
+void FinishMomDeliveryAnim(void)
+{
+    u8 taskId = FindTaskIdByFunc(Task_MomDelivery);
+
+    if (taskId == TASK_NONE)
+        CreateTask(Task_MomDeliveryNoop, 80);
+    else
+        gTasks[taskId].tDeliveryLeave = TRUE;
+}
+
+#undef tDeliveryState
+#undef tDeliverySide
+#undef tDeliveryFrame
+#undef tDeliveryLeave
+#undef tDeliverySprite
 #endif // IS_HNS
 
 u8 FldEff_FlyIn(void)

@@ -249,6 +249,23 @@ extern const u8 FriendCall_Partner_0[];
 extern const u8 FriendCall_Partner_1[];
 extern const u8 FriendCall_Partner_2[];
 
+
+// Flying POKéMON that deliver Mom's POKéZON packages, by region (see Task_MomDelivery in field_effect.c).
+static const u16 sDeliverersJohto[] = { SPECIES_PIDGEOT, SPECIES_NOCTOWL, SPECIES_XATU, SPECIES_CROBAT, SPECIES_TOGETIC, SPECIES_SKARMORY, SPECIES_HONCHKROW, SPECIES_DELIBIRD };
+static const u16 sDeliverersKanto[] = { SPECIES_PIDGEOT, SPECIES_FEAROW, SPECIES_DODRIO, SPECIES_BUTTERFREE, SPECIES_CHARIZARD, SPECIES_AERODACTYL, SPECIES_DRAGONITE };
+static const u16 sDeliverersHoenn[] = { SPECIES_SWELLOW, SPECIES_PELIPPER, SPECIES_ALTARIA, SPECIES_TROPIUS, SPECIES_MASQUERAIN, SPECIES_NINJASK, SPECIES_FLYGON, SPECIES_SALAMENCE };
+
+u16 MomDelivery_PickSpecies(void)
+{
+    u32 mapSec = gMapHeader.regionMapSectionId;
+
+    if (IsInHoennMap())
+        return sDeliverersHoenn[Random() % ARRAY_COUNT(sDeliverersHoenn)];
+    if (mapSec >= KANTO_MAPSEC_START && mapSec <= KANTO_MAPSEC_END)
+        return sDeliverersKanto[Random() % ARRAY_COUNT(sDeliverersKanto)];
+    return sDeliverersJohto[Random() % ARRAY_COUNT(sDeliverersJohto)];
+}
+
 #define FRIEND_CALL_COOLDOWN_STEPS 3000
 
 static const u8 *const sFriendScripts[4][3] =
