@@ -10,7 +10,7 @@ Outputs: src/data/trainers_tier.party        (new trainer entries)
 
 Run from the repo root:  python3 tools/tiers/gen_tiers.py
 """
-import glob, importlib.util, os, re, sys
+import glob, importlib.util, os, random, re, sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 FIRST_ID = 1519
@@ -35,6 +35,66 @@ GYMS = {
               "LavaridgeTown_Gym_B1F", "PetalburgCity_Gym", "FortreeCity_Gym", "MossdeepCity_Gym",
               "SootopolisCity_Gym_1F", "SootopolisCity_Gym_B1F"],
 }
+
+
+# gym map -> the leader whose theme its trainers follow
+GYM_LEADER = {
+    "VioletCity_Gym_hns": "FALKNER", "AzaleaTown_Gym_hns": "BUGSY", "GoldenrodCity_Gym_hns": "WHITNEY",
+    "EcruteakCity_Gym_hns": "MORTY", "CianwoodGym_hns": "CHUCK", "OlivineCity_Gym_hns": "JASMINE",
+    "MahoganyTown_Gym_hns": "PRYCE", "BlackthornCity_Gym_hns": "CLAIR",
+    "PewterCity_Gym_hns": "BROCK", "CeruleanCity_Gym_hns": "MISTY", "VermilionCity_Gym_hns": "LTSURGE",
+    "CeladonCity_Gym_hns": "ERIKA", "FuchsiaCity_Gym_hns": "JANINE", "SaffronCity_Gym_hns": "SABRINA",
+    "SeafoamIslands_Gym_hns": "BLAINE", "ViridianCity_Gym_hns": "BLUE",
+    "RustboroCity_Gym": "ROXANNE", "DewfordTown_Gym": "BRAWLY", "MauvilleCity_Gym": "WATTSON",
+    "LavaridgeTown_Gym_1F": "FLANNERY", "LavaridgeTown_Gym_B1F": "FLANNERY", "PetalburgCity_Gym": "NORMAN",
+    "FortreeCity_Gym": "WINONA", "MossdeepCity_Gym": "TATE&LIZA",
+    "SootopolisCity_Gym_1F": "JUAN", "SootopolisCity_Gym_B1F": "JUAN",
+}
+# leaders of the same type share a pool for their gym trainers (across regions)
+TYPE_POOLS = [["FALKNER", "WINONA"], ["BROCK", "ROXANNE"], ["CHUCK", "BRAWLY"], ["LTSURGE", "WATTSON"],
+              ["BLAINE", "FLANNERY"], ["WHITNEY", "NORMAN"], ["SABRINA", "TATE&LIZA"], ["MISTY", "JUAN"]]
+GT_LEVELS = {2: [83, 84, 85, 86, 87], 3: [100] * 6}
+
+
+def gym_trainer_teams(teams, entries):
+    """Per gym trainer: a themed team drawn from the pool of leader mons of that gym's type (aces last resort)."""
+    pool_of = {}
+    for grp in TYPE_POOLS:
+        for k in grp:
+            pool_of[k] = grp
+    result = {}  # base trainer const -> {2: [mons], 3: [mons]}, plus map
+    for gmap, leader in GYM_LEADER.items():
+        p = os.path.join(ROOT, "data/maps", gmap, "scripts.inc")
+        if not os.path.exists(p):
+            continue
+        keys = pool_of.get(leader, [leader])
+        for t in re.findall(r"trainerbattle\w* (TRAINER_\w+)", open(p, encoding="utf-8").read()):
+            if t.startswith("TRAINER_BATTLE_") or t in result or t not in entries:
+                continue
+            if not any(l.startswith("Class:") for l in entries[t]):
+                continue
+            rng = random.Random(t)
+            team = {}
+            for tier in (2, 3):
+                main_pool, aces = [], []
+                for k in keys:
+                    mons = teams[k][tier - 1]
+                    main_pool += mons[:-1]
+                    aces.append(mons[-1])
+                want = len(GT_LEVELS[tier])
+                rng.shuffle(main_pool)
+                rng.shuffle(aces)
+                picked, seen = [], set()
+                for m in main_pool + aces:
+                    if m[0] in seen:
+                        continue
+                    seen.add(m[0])
+                    picked.append(m)
+                    if len(picked) == want:
+                        break
+                team[tier] = picked
+            result[t] = team
+    return result
 
 
 def load_party_headers():
@@ -185,6 +245,21 @@ def main():
             party.append("\n".join(blk))
         for b in bases:
             mapping.append((b, ids[2], ids[3]))
+
+    # gym trainers: tier 2 / tier 3 teams themed to their gym
+    for base, team in gym_trainer_teams(teams, entries).items():
+        ids = {}
+        for tier in (2, 3):
+            const = "TRAINER_TIER%d_GT_%s" % (tier, base[len("TRAINER_"):])
+            ids[tier] = const
+            consts.append((const, FIRST_ID + n))
+            n += 1
+            blk = ["=== %s ===" % const] + header(base, tier) + [""]
+            for mon, lv in zip(team[tier], GT_LEVELS[tier]):
+                blk.append(mon_block(mon, lv, tier))
+                blk.append("")
+            party.append("\n".join(blk))
+        mapping.append((base, ids[2], ids[3]))
 
     with open(os.path.join(ROOT, "src/data/trainers_tier.party"), "w", encoding="utf-8") as f:
         f.write("\n".join(party) + "\n")
