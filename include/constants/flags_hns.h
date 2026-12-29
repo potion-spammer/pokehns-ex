@@ -1646,6 +1646,8 @@
 #define FLAG_HIDE_KANTO_SCOUT_LAVENDER                            (HOENN_FLAGS_START + 959)
 #define FLAG_HIDE_KANTO_SCOUT_CELADON                             (HOENN_FLAGS_START + 960)
 
+#define FLAG_KANTO_CONTESTS_OPEN                   (HOENN_FLAGS_START + 961)
+
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)

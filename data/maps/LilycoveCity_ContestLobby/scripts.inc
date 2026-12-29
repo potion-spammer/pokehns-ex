@@ -54,7 +54,9 @@ LilycoveCity_ContestLobby_EventScript_MayIntroPartnerSolo::
 
 LilycoveCity_ContestLobby_EventScript_MayGivePass::
 	giveitem ITEM_CONTEST_PASS
+	setflag FLAG_KANTO_CONTESTS_OPEN
 	msgbox LilycoveCity_ContestLobby_Text_MayExplainContests, MSGBOX_DEFAULT
+	msgbox LilycoveCity_ContestLobby_Text_KantoOpenAnnouncement, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -112,6 +114,13 @@ LilycoveCity_ContestLobby_Text_MayExplainContests:
 	.string "contestant performs with its moves.\p"
 	.string "Start at the NORMAL RANK, and work up.\n"
 	.string "Talk to the receptionist to enter!$"
+
+LilycoveCity_ContestLobby_Text_KantoOpenAnnouncement:
+	.string "ATTENTION, all TRAINERS!\p"
+	.string "The CONTEST HALL in VIRIDIAN CITY,\n"
+	.string "KANTO, is now open to all ranks.\p"
+	.string "Ribbons won in any hall are valid\n"
+	.string "everywhere.$"
 
 LilycoveCity_ContestLobby_Text_MayChatPartner:
 	.string "MAY: Don't worry about winning at\n"

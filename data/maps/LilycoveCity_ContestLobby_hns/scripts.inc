@@ -11,7 +11,27 @@ LilycoveCity_ContestLobby_OnTransition_hns:
 LilycoveCity_ContestLobby_OnFrame_hns:
 	map_script_2 VAR_LILYCOVE_CONTEST_LOBBY_STATE, 1, LilycoveCity_ContestLobby_EventScript_TryDoContestArtist_hns
 	map_script_2 VAR_LILYCOVE_CONTEST_LOBBY_STATE, 2, LilycoveCity_ContestLobby_EventScript_TryDoLinkContestArtist_hns
+	map_script_2 VAR_TEMP_1, 0, LilycoveCity_ContestLobby_EventScript_KantoClosed_hns
 	.2byte 0
+
+@ This is the VIRIDIAN CITY contest hall (all ranks). It stays closed until the player has visited the contest hall
+@ in LILYCOVE (HOENN), where MAY introduces contests (FLAG_KANTO_CONTESTS_OPEN is set there).
+LilycoveCity_ContestLobby_EventScript_KantoClosed_hns::
+	setvar VAR_TEMP_1, 1
+	goto_if_set FLAG_KANTO_CONTESTS_OPEN, LilycoveCity_ContestLobby_EventScript_KantoOpen_hns
+	lockall
+	msgbox LilycoveCity_ContestLobby_Text_OpeningSoon_hns, MSGBOX_DEFAULT
+	closemessage
+	warp MAP_VIRIDIAN_CITY_HNS, 33, 28
+	waitstate
+	end
+
+LilycoveCity_ContestLobby_EventScript_KantoOpen_hns::
+	end
+
+LilycoveCity_ContestLobby_Text_OpeningSoon_hns:
+	.string "The CONTEST HALL is getting ready.\p"
+	.string "OPENING SOON!$"
 
 LilycoveCity_ContestLobby_EventScript_TryDoContestArtist_hns::
 	goto_if_set FLAG_HIDE_LILYCOVE_MUSEUM_CURATOR, LilycoveCity_ContestLobby_EventScript_ContestArtist_hns

@@ -45,3 +45,4 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 ### Kanto: no partner, Aqua and Magma scouts
 - The partner no longer appears in Kanto. The Vermilion scene and the phone call inviting you to Hoenn are gone. The partner announces their own Johto gym journey and the move into the New Bark spare room at Blackthorn, and the Plateau call and the New Bark home scene now match (the partner appears at home only once you are champion).
 - One Aqua or Magma scout now stands in each of Viridian, Saffron, Lavender and Celadon after your 2nd Kanto badge. They hint at the rumors about Rocket and leave after the Hoenn finale.
+- The Viridian Contest Hall is closed ("OPENING SOON!") until you first visit the Lilycove Contest Lobby in Hoenn. May's intro there sets the flag and an announcement says the Kanto hall is open. Ribbons are not region-specific, so no separate ribbon storage is needed.
