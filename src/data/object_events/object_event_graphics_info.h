@@ -7558,7 +7558,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GoldSurfing_hns = 
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_GoldUnderwater_hns = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_PLAYER_UNDERWATER,
+    .paletteTag = OBJ_EVENT_PAL_TAG_GOLD_HNS,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 512,
     .width = 32,
@@ -7721,7 +7721,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KrisSurfing_hns = 
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KrisUnderwater_hns = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_PLAYER_UNDERWATER,
+    .paletteTag = OBJ_EVENT_PAL_TAG_KRIS_HNS,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 512,
     .width = 32,
