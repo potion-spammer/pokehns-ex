@@ -70,7 +70,7 @@ static const u8 *const sLeaderSlides_WILL[TRAINER_SLIDE_COUNT] =
     [TRAINER_SLIDE_PLAYER_LANDS_FIRST_DOWN] = COMPOUND_STRING("WILL: Interesting. You didn't flinch. I expected as much.{PAUSE_UNTIL_PRESS}"),
     [TRAINER_SLIDE_PLAYER_LANDS_FIRST_SUPER_EFFECTIVE_HIT] = COMPOUND_STRING("WILL: A clean hit. Do you see it coming, or do you simply trust them?{PAUSE_UNTIL_PRESS}"),
     [TRAINER_SLIDE_LAST_SWITCHIN] = COMPOUND_STRING("WILL: My last partner. I have trained across the world, and this is where I prove it.{PAUSE_UNTIL_PRESS}"),
-    [TRAINER_SLIDE_LAST_LOW_HP] = COMPOUND_STRING("WILL: I wonder if humans were once POKéMON who evolved to guide them. Your bond makes me think so.{PAUSE_UNTIL_PRESS}"),
+    [TRAINER_SLIDE_LAST_LOW_HP] = COMPOUND_STRING("WILL: Remarkable. I have studied bonds across the world, and yours is among the strongest.{PAUSE_UNTIL_PRESS}"),
 };
 
 static const u8 *const sLeaderSlides_KOGA[TRAINER_SLIDE_COUNT] =
