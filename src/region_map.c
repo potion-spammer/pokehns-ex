@@ -2521,7 +2521,7 @@ static void SpriteCB_RematchPin(struct Sprite *sprite)
     sprite->invisible = ((sprite->data[0] >> 4) & 3) == 3;
 }
 
-// Castform weather icons (after the radio card): normal = clouds, rainy = rain and storms, snowy = fog.
+// Castform weather icons (after the radio card): grey Castform = fog, blue rainy Castform = rain and storms (plain clouds get no icon).
 #define TAG_WEATHER_ICON 0x7A60
 #define MAX_WEATHER_ICONS 48
 static const u16 sWeatherIcon_Pal0[] = INCBIN_U16("graphics/pokenav/region_map/weather_castform_normal.gbapal");
@@ -2638,8 +2638,7 @@ static void CreateWeatherIcons(void)
         weather = GetRoamingWeatherForMapSec(mapSec);
         switch (weather)
         {
-        case WEATHER_SUNNY_CLOUDS: form = 0; break;
-        case WEATHER_FOG_HORIZONTAL: form = 2; break;
+        case WEATHER_FOG_HORIZONTAL: form = 0; break;
         case WEATHER_RAIN:
         case WEATHER_RAIN_THUNDERSTORM:
         case WEATHER_DOWNPOUR: form = 1; break;
@@ -2659,7 +2658,7 @@ static void CreateWeatherIcons(void)
 
                 if (ddx < 0) ddx = -ddx;
                 if (ddy < 0) ddy = -ddy;
-                if (ddx < 40 && ddy < 32)
+                if (ddx < 72 && ddy < 56)
                     crowded = TRUE;
             }
             if (crowded)
