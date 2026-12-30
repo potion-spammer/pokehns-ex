@@ -1173,6 +1173,9 @@ static void PlayerAvatarTransition_MachBike(struct ObjectEvent *objEvent)
     else
         SetPlayerAvatarStateMask(PLAYER_AVATAR_FLAG_MACH_BIKE);
     BikeClearState(0, 0);
+#if IS_HNS
+    CreateBikeMountSprite(objEvent);
+#endif
 }
 
 static void PlayerAvatarTransition_AcroBike(struct ObjectEvent *objEvent)
@@ -1185,6 +1188,9 @@ static void PlayerAvatarTransition_AcroBike(struct ObjectEvent *objEvent)
         SetPlayerAvatarStateMask(PLAYER_AVATAR_FLAG_ACRO_BIKE);
     BikeClearState(0, 0);
     Bike_HandleBumpySlopeJump();
+#if IS_HNS
+    CreateBikeMountSprite(objEvent);
+#endif
 }
 
 static void PlayerAvatarTransition_Surfing(struct ObjectEvent *objEvent)

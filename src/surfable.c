@@ -196,6 +196,56 @@ static void UpdateSurfMonOverlay(struct Sprite *sprite)
 
 
 #if IS_HNS
+// Riding: while on a bike gear, the player sits on ARCANINE (RIDE WHISTLE) or RAPIDASH (RIDE WHISTLE+, after the Hoenn
+// bike). The rider uses the seated surf pose; the mount is the Pokémon's own overworld sprite drawn just below it.
+#define BIKE_MOUNT_Y_OFFSET 10
+
+static EWRAM_DATA u8 sBikeMountSpriteId = 0; // sprite id + 1, 0 = none
+
+static void SpriteCB_BikeMount(struct Sprite *sprite)
+{
+    struct ObjectEvent *playerObj = &gObjectEvents[gPlayerAvatar.objectEventId];
+    struct Sprite *player = &gSprites[playerObj->spriteId];
+    u8 animNum;
+
+    if (!(gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE)))
+    {
+        sBikeMountSpriteId = 0;
+        DestroySprite(sprite);
+        return;
+    }
+    sprite->x = player->x;
+    sprite->y = player->y;
+    sprite->x2 = player->x2;
+    sprite->y2 = player->y2 + BIKE_MOUNT_Y_OFFSET;
+    sprite->oam.priority = player->oam.priority;
+    sprite->subpriority = player->subpriority + 1;
+    sprite->invisible = player->invisible;
+
+    if (gPlayerAvatar.tileTransitionState == T_NOT_MOVING)
+        animNum = GetFaceDirectionAnimNum(playerObj->facingDirection);
+    else
+        animNum = GetMoveDirectionFastAnimNum(playerObj->movementDirection);
+    StartSpriteAnimIfDifferent(sprite, animNum);
+}
+
+void CreateBikeMountSprite(struct ObjectEvent *playerObj)
+{
+    u16 species = FlagGet(FLAG_RECEIVED_HOENN_BIKE) ? SPECIES_RAPIDASH : SPECIES_ARCANINE;
+    struct Sprite *player = &gSprites[playerObj->spriteId];
+    u8 id;
+
+    if (sBikeMountSpriteId != 0 && gSprites[sBikeMountSpriteId - 1].inUse
+     && gSprites[sBikeMountSpriteId - 1].callback == SpriteCB_BikeMount)
+        DestroySprite(&gSprites[sBikeMountSpriteId - 1]);
+    id = CreateObjectGraphicsSprite(OBJ_EVENT_MON + species, SpriteCB_BikeMount, player->x, player->y, player->subpriority + 1);
+    if (id < MAX_SPRITES)
+    {
+        gSprites[id].coordOffsetEnabled = TRUE;
+        sBikeMountSpriteId = id + 1;
+    }
+}
+
 // Underwater, the player keeps riding the surf Pokémon, and the whole group (player, mount, overlay) is tinted blue
 // to look submerged. Only the unfaded and faded copies of the palettes are changed; they are reloaded with the map.
 static void TintPaletteBlue(u16 *pal)
