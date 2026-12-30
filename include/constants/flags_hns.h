@@ -1656,6 +1656,14 @@
 #define FLAG_HOENN_ARRIVAL_INIT                    (HOENN_FLAGS_START + 967) // Hoenn story state set up from the Johto/Kanto save
 #define FLAG_VIOLET_RUMOR_TALKED                   (HOENN_FLAGS_START + 968) // Violet City young man has talked to the player
 #define FLAG_HIDE_VIOLET_RUMOR_B                   (HOENN_FLAGS_START + 969) // his "adventure" copy, shown after the first talk
+#define FLAG_PARTNER_DECOR_1                       (HOENN_FLAGS_START + 970) // partner's presents for the player's room, sent via Mom
+#define FLAG_PARTNER_DECOR_2                       (HOENN_FLAGS_START + 971)
+#define FLAG_PARTNER_DECOR_3                       (HOENN_FLAGS_START + 972)
+#define FLAG_PARTNER_DECOR_4                       (HOENN_FLAGS_START + 973)
+#define FLAG_PARTNER_DECOR_5                       (HOENN_FLAGS_START + 974)
+#define FLAG_PARTNER_DECOR_6                       (HOENN_FLAGS_START + 975)
+#define FLAG_PARTNER_DECOR_7                       (HOENN_FLAGS_START + 976)
+#define FLAG_PARTNER_DECOR_8                       (HOENN_FLAGS_START + 977)
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
