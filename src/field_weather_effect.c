@@ -7,6 +7,9 @@
 #include "random.h"
 #include "script.h"
 #include "constants/weather.h"
+#include "constants/map_types.h"
+#include "constants/region_map_sections.h"
+#include "rtc.h"
 #include "constants/songs.h"
 #include "constants/rgb.h"
 #include "sound.h"
@@ -2526,10 +2529,70 @@ u8 GetSavedWeather(void)
     return gSaveBlock1Ptr->weather;
 }
 
+// Roaming weather for outdoor maps that have no weather of their own. The weather is a pure function of the
+// region and the in-game hour, so every map of a region shares it and nothing needs saving.
+// Thresholds are cumulative percentages: SUNNY_CLOUDS, FOG, RAIN, THUNDERSTORM, DOWNPOUR (rest = clear).
+static u8 GetRoamingWeather(void)
+{
+    static const u8 sMix[3][5] = {
+        { 15, 30, 45,  45,  45 }, // Johto: clouds, fog, rain
+        { 10, 10, 22,  30,  30 }, // Kanto: mostly clear, some rain, thunderstorms
+        { 10, 10, 35,  40,  45 }, // Hoenn: sun (its own default) and rain
+    };
+    static const u8 sKinds[5] = { WEATHER_SUNNY_CLOUDS, WEATHER_FOG_HORIZONTAL, WEATHER_RAIN, WEATHER_RAIN_THUNDERSTORM, WEATHER_DOWNPOUR };
+    u32 sec = gMapHeader.regionMapSectionId;
+    u32 region, hour, roll, i;
+    u8 type = gMapHeader.mapType;
+
+    if (gMapHeader.weather != WEATHER_NONE && gMapHeader.weather != WEATHER_SUNNY && gMapHeader.weather != WEATHER_SUNNY_CLOUDS)
+        return WEATHER_NONE;
+    if (type != MAP_TYPE_TOWN && type != MAP_TYPE_CITY && type != MAP_TYPE_ROUTE && type != MAP_TYPE_OCEAN_ROUTE)
+        return WEATHER_NONE;
+    if (sec >= MAPSEC_LITTLEROOT_TOWN && sec <= MAPSEC_SECRET_BASE)
+        region = 2;
+    else if (sec >= KANTO_MAPSEC_START && sec <= KANTO_MAPSEC_END)
+        region = 1;
+    else if (sec >= JOHTO_MAPSEC_START && sec <= JOHTO_MAPSEC_END)
+        region = 0;
+    else
+        return WEATHER_NONE;
+
+    hour = gLocalTime.days * 24 + gLocalTime.hours;
+    roll = ((hour * 2654435761u) ^ (region * 40503u)) >> 7;
+    roll = (roll * 1103515245u + 12345u) >> 8;
+    roll %= 100;
+    for (i = 0; i < 5; i++)
+    {
+        if (roll < sMix[region][i])
+        {
+            u8 w = sKinds[i];
+            if (type != MAP_TYPE_ROUTE && type != MAP_TYPE_OCEAN_ROUTE)
+            {
+                if (w == WEATHER_RAIN_THUNDERSTORM || w == WEATHER_DOWNPOUR)
+                    w = WEATHER_RAIN; // no storms in towns and cities
+            }
+            if (w == WEATHER_SUNNY_CLOUDS && !IsBetweenHours(gLocalTime.hours, 6, 19))
+                return WEATHER_NONE;
+            return w;
+        }
+    }
+    return WEATHER_NONE;
+}
+
 void SetSavedWeatherFromCurrMapHeader(void)
 {
     u8 oldWeather = gSaveBlock1Ptr->weather;
-    gSaveBlock1Ptr->weather = TranslateWeatherNum(gMapHeader.weather);
+    u8 weather = gMapHeader.weather;
+
+    // Hoenn's maps default to sunshine, which counts as "no weather of their own" here; rain, fog etc. stay fixed.
+    if (weather == WEATHER_NONE || weather == WEATHER_SUNNY || weather == WEATHER_SUNNY_CLOUDS)
+    {
+        u8 roaming = GetRoamingWeather();
+
+        if (roaming != WEATHER_NONE)
+            weather = roaming;
+    }
+    gSaveBlock1Ptr->weather = TranslateWeatherNum(weather);
     UpdateRainCounter(gSaveBlock1Ptr->weather, oldWeather);
 }
 

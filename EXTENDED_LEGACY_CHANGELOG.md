@@ -69,3 +69,9 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Moving-in no longer asks you to set the clock; the Birch greeting group and truck no longer appear.
 - Fixed `{RIVAL}` (Johto rival) showing in Hoenn text: now `{PARTNER}`/`{EXRIVAL}`.
 - Headless checks only: warp into Littleroot and May's house shows no truck/Birch/duplicate May. The route-gate kid trigger was not exercised (no party in the test harness).
+
+### Roaming weather
+- Outdoor towns, cities and routes without weather of their own (all Johto/Kanto maps, and Hoenn maps whose default is sunshine) now get weather from the region and the in-game hour (`GetRoamingWeather`, `src/field_weather_effect.c`). Same region + same hour = same weather, so nothing is saved.
+- Johto: clouds, fog, rain. Kanto: mostly clear, some rain and thunderstorms. Hoenn: sun and rain. Storms and downpours only on routes; towns/cities get plain rain. Clouds only in daytime.
+- Maps with fixed weather (Route 119/123, rain/fog/ash/sand maps, Groudon/Kyogre) and caves/interiors are untouched. Weather is chosen when a map loads, so it changes at the next map change, not mid-walk.
+- Checked headless: fog on Johto Route 29 and rain on Route 101 with forced odds; the real odds were not sampled over many hours.
