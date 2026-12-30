@@ -204,9 +204,9 @@ static void TintPaletteBlue(u16 *pal)
 
     for (i = 0; i < 16; i++)
     {
-        u32 r = GET_R(pal[i]) * 13 / 16;
-        u32 g = GET_G(pal[i]) * 15 / 16;
-        u32 b = GET_B(pal[i]) * 18 / 16 + 4;
+        u32 r = GET_R(pal[i]) * 8 / 16;
+        u32 g = GET_G(pal[i]) * 11 / 16;
+        u32 b = GET_B(pal[i]) * 15 / 16 + 5;
 
         if (b > 31)
             b = 31;
