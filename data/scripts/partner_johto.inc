@@ -593,7 +593,7 @@ PartnerSolo_EventScript_GiftCandy::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_RARE_CANDY, 5
-	mom_deliver ITEM_PP_MAX, 3
+	mom_deliver_more ITEM_PP_MAX, 3
 	releaseall
 	end
 
@@ -607,7 +607,7 @@ PartnerSolo_EventScript_GiftCapsule::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_ABILITY_CAPSULE
-	mom_deliver ITEM_GOLD_BOTTLE_CAP
+	mom_deliver_more ITEM_GOLD_BOTTLE_CAP
 	releaseall
 	end
 
