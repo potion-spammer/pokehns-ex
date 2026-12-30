@@ -419,14 +419,12 @@ Text_MonUsedWaterfall:
 
 EventScript_UseDive::
 	lockall
-	checkpartymove MOVE_DIVE
-	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_CantDive
-	bufferpartymonnick STR_VAR_1, VAR_RESULT
-	setfieldeffectargument 0, VAR_RESULT
-	setfieldeffectargument 1, 1
 	msgbox Text_WantToDive, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, EventScript_EndDive
-	msgbox Text_MonUsedDive, MSGBOX_DEFAULT
+	msgbox Text_SquirtleTakesYouDown, MSGBOX_DEFAULT
+	closemessage
+	setfieldeffectargument 0, 0
+	setfieldeffectargument 1, 1
 	dofieldeffect FLDEFF_USE_DIVE
 	goto EventScript_EndDive
 	end
@@ -442,14 +440,12 @@ EventScript_EndDive::
 
 EventScript_UseDiveUnderwater::
 	lockall
-	checkpartymove MOVE_DIVE
-	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_CantSurface
-	bufferpartymonnick STR_VAR_1, VAR_RESULT
-	setfieldeffectargument 0, VAR_RESULT
-	setfieldeffectargument 1, 1
 	msgbox Text_WantToSurface, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, EventScript_EndSurface
-	msgbox Text_MonUsedDive, MSGBOX_DEFAULT
+	msgbox Text_SquirtleTakesYouUp, MSGBOX_DEFAULT
+	closemessage
+	setfieldeffectargument 0, 0
+	setfieldeffectargument 1, 1
 	dofieldeffect FLDEFF_USE_DIVE
 	goto EventScript_EndSurface
 	end
@@ -542,10 +538,15 @@ Text_CantDive:
 
 Text_WantToDive:
 	.string "The sea is deep here.\n"
-	.string "Would you like to use DIVE?$"
+	.string "Dive down with SQUIRTLE?$"
 
-Text_MonUsedDive:
-	.string "{STR_VAR_1} used WHIRLPOOL.$"
+Text_SquirtleTakesYouDown:
+	.string "SQUIRTLE takes {PLAYER}\n"
+	.string "underwater!$"
+
+Text_SquirtleTakesYouUp:
+	.string "SQUIRTLE takes {PLAYER}\n"
+	.string "back to the surface!$"
 
 Text_CantSurface:
 	.string "Light is filtering down from above.\n"
@@ -553,7 +554,7 @@ Text_CantSurface:
 
 Text_WantToSurface:
 	.string "Light is filtering down from above.\n"
-	.string "Would you like to use DIVE?$"
+	.string "Surface with SQUIRTLE?$"
 
 EventScript_FailSweetScent::
 	msgbox Text_FailSweetScent, MSGBOX_SIGN

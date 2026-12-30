@@ -87,6 +87,10 @@ static bool32 IsFieldMoveUnlocked_Fly(void)
 
 static bool32 IsFieldMoveUnlocked_Dive(void)
 {
+    // Heart & Soul: Squirtle takes the player underwater once STEVEN has registered the DIVE RIDE in the POKéGEAR.
+    if (IS_HNS && !FlagGet(FLAG_RECEIVED_HM_DIVE))
+        return FALSE;
+
     // Hoenn maps use the Hoenn badges, in Emerald's original order.
     if (IS_HNS && IsInHoennMap())
         return FlagGet(FLAG_BADGE23_GET);

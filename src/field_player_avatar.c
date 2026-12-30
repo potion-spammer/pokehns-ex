@@ -1191,6 +1191,10 @@ static void PlayerAvatarTransition_Surfing(struct ObjectEvent *objEvent)
 {
     u8 spriteId;
 
+#if IS_HNS
+    SetDiveRiderActive(FALSE);
+#endif
+
     ObjectEventSetGraphicsId(objEvent, GetPlayerAvatarGraphicsIdByStateId(PLAYER_AVATAR_STATE_SURFING));
     ObjectEventTurn(objEvent, objEvent->movementDirection);
     SetPlayerAvatarStateMask(PLAYER_AVATAR_FLAG_SURFING);
@@ -1208,31 +1212,15 @@ static void PlayerAvatarTransition_Underwater(struct ObjectEvent *objEvent)
     ObjectEventTurn(objEvent, objEvent->movementDirection);
     SetPlayerAvatarStateMask(PLAYER_AVATAR_FLAG_UNDERWATER);
 #if IS_HNS
-    // Keep riding the Pokémon the player surfed on while diving. It bobs with the diver like the surf sprite does.
-    if (IsSurfMonRideable() && CanDiveWithSurfMon())
-    {
-        u8 spriteId;
-        bool8 tall = SurfMonIsTallForDive();
-
-        gFieldEffectArguments[0] = objEvent->currentCoords.x;
-        gFieldEffectArguments[1] = objEvent->currentCoords.y;
-        gFieldEffectArguments[2] = gPlayerAvatar.objectEventId;
-        spriteId = FieldEffectStart(FLDEFF_SURF_BLOB);
-        objEvent->fieldEffectSpriteId = spriteId;
-        if (tall)
-        {
-            // Tall Pokémon are drawn full-body from their overworld sprite instead of the waterline-cropped surf art.
-            DestroySprite(&gSprites[spriteId]);
-            objEvent->fieldEffectSpriteId = StartUnderwaterSurfBlobBobbing(objEvent->spriteId);
-            CreateDiveMountSprite(objEvent);
-        }
-        else
-        {
-            SetSurfBlob_BobState(spriteId, BOB_PLAYER_AND_MON);
-        }
-        TintDiveGroupBlue();
-        return;
-    }
+    // Squirtle takes the player underwater: ride its surf art, tinted blue with the diver.
+    SetDiveRiderActive(TRUE);
+    gFieldEffectArguments[0] = objEvent->currentCoords.x;
+    gFieldEffectArguments[1] = objEvent->currentCoords.y;
+    gFieldEffectArguments[2] = gPlayerAvatar.objectEventId;
+    objEvent->fieldEffectSpriteId = FieldEffectStart(FLDEFF_SURF_BLOB);
+    SetSurfBlob_BobState(objEvent->fieldEffectSpriteId, BOB_PLAYER_AND_MON);
+    TintDiveGroupBlue();
+    return;
 #endif
     objEvent->fieldEffectSpriteId = StartUnderwaterSurfBlobBobbing(objEvent->spriteId);
 }

@@ -41,8 +41,12 @@ struct RideablePokemon
 
 static EWRAM_DATA u16 sCurrentSurfMon = {0};
 
+static bool8 IsDiveRiderActive(void);
+
 static u16 GetSurfMonSpecies(void)
 {
+    if (IsDiveRiderActive())
+        return SPECIES_SQUIRTLE;
     u8 i;
 	u16 species;
 	
@@ -93,7 +97,7 @@ u32 CreateSurfablePokemonSprite(void)
     bool8 isShiny;
     struct Sprite *sprite;
 
-    isShiny = IsMonShiny(&gPlayerParty[VarGet(VAR_SURF_MON_SLOT)]);
+    isShiny = IsDiveRiderActive() ? FALSE : IsMonShiny(&gPlayerParty[VarGet(VAR_SURF_MON_SLOT)]);
 
     SetSpritePosToOffsetMapCoords((s16 *)&gFieldEffectArguments[0], (s16 *)&gFieldEffectArguments[1], 8, 8);
 
@@ -210,91 +214,32 @@ static void TintPaletteBlue(u16 *pal)
     }
 }
 
-#include "data/dive_species.h"
+// Dive works like an Alola-style ride: Squirtle always takes the player underwater, whatever is in the party.
+// While diving, the surf mount is Squirtle's surf art instead of the party Pokémon the player surfed on.
+static EWRAM_DATA bool8 sDiveRiderActive = FALSE;
 
-static EWRAM_DATA u8 sDiveMountSpriteId = 0; // sprite id + 1, 0 = none
-
-// Height (in decimeters) from which a Pokémon is drawn full-size underwater.
-#define DIVE_MOUNT_MIN_HEIGHT   20
-#define DIVE_MOUNT_HUGE_HEIGHT  40
-
-bool8 CanDiveWithSurfMon(void)
+void SetDiveRiderActive(bool8 active)
 {
-    u32 i;
-    u16 species = GetSurfMonSpecies();
-
-    for (i = 0; i < ARRAY_COUNT(sDiveSpecies); i++)
-        if (sDiveSpecies[i] == species)
-            return TRUE;
-    return FALSE;
-}
-
-bool8 SurfMonIsTallForDive(void)
-{
-    return gSpeciesInfo[GetSurfMonSpecies()].height >= DIVE_MOUNT_MIN_HEIGHT;
-}
-
-static void SpriteCB_DiveMount(struct Sprite *sprite)
-{
-    struct ObjectEvent *playerObj = &gObjectEvents[gPlayerAvatar.objectEventId];
-    struct Sprite *player = &gSprites[playerObj->spriteId];
-    s16 yOff = gSpeciesInfo[GetSurfMonSpecies()].height >= DIVE_MOUNT_HUGE_HEIGHT ? 12 : 6;
-
-    if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_UNDERWATER))
-    {
-        sDiveMountSpriteId = 0;
-        DestroySprite(sprite);
-        return;
-    }
-    sprite->x = player->x;
-    sprite->y = player->y;
-    sprite->x2 = player->x2;
-    sprite->y2 = player->y2 + yOff;
-    sprite->oam.priority = player->oam.priority;
-    sprite->subpriority = player->subpriority + 1;
-    StartSpriteAnimIfDifferent(sprite, GetFaceDirectionAnimNum(playerObj->facingDirection));
-}
-
-void CreateDiveMountSprite(struct ObjectEvent *playerObj)
-{
-    u16 gfx = OBJ_EVENT_MON + GetSurfMonSpecies();
-    struct Sprite *player = &gSprites[playerObj->spriteId];
-
-    if (IsMonShiny(&gPlayerParty[VarGet(VAR_SURF_MON_SLOT)]))
-        gfx |= OBJ_EVENT_MON_SHINY;
-    u8 id, i;
-
-    for (i = 0; i < MAX_SPRITES; i++)
-    {
-        if (gSprites[i].inUse && gSprites[i].callback == UpdateSurfMonOverlay)
-            DestroySprite(&gSprites[i]);
-    }
-    id = CreateObjectGraphicsSprite(gfx, SpriteCB_DiveMount, player->x, player->y, player->subpriority + 1);
-    if (id < MAX_SPRITES)
-    {
-        gSprites[id].coordOffsetEnabled = TRUE;
-        sDiveMountSpriteId = id + 1;
-    }
+    sDiveRiderActive = active;
 }
 
 void TintDiveGroupBlue(void)
 {
-    u8 slots[4];
+    u8 slots[3];
     u8 count = 0, i, j;
-    u8 ids[4];
+    u8 ids[3];
     struct ObjectEvent *playerObj = &gObjectEvents[gPlayerAvatar.objectEventId];
 
     ids[0] = playerObj->spriteId;
     ids[1] = playerObj->fieldEffectSpriteId;
     ids[2] = MAX_SPRITES;
-    ids[3] = sDiveMountSpriteId ? sDiveMountSpriteId - 1 : MAX_SPRITES;
     for (i = 0; i < MAX_SPRITES; i++)
     {
         if (gSprites[i].inUse && gSprites[i].callback == UpdateSurfMonOverlay)
             ids[2] = i;
     }
 
-    for (i = 0; i < 4; i++)
+    for (i = 0; i < 3; i++)
     {
         u8 slot;
         bool8 dupe = FALSE;
@@ -313,3 +258,8 @@ void TintDiveGroupBlue(void)
     }
 }
 #endif
+
+static bool8 IsDiveRiderActive(void)
+{
+    return sDiveRiderActive;
+}

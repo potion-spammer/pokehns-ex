@@ -2211,8 +2211,16 @@ static bool8 DiveFieldEffect_Init(struct Task *task)
 static bool8 DiveFieldEffect_ShowMon(struct Task *task)
 {
     LockPlayerFieldControls();
+#if IS_HNS
+    // Squirtle is always the dive rider; show it directly instead of looking up a party slot.
+    gFieldEffectArguments[0] = SPECIES_SQUIRTLE;
+    gFieldEffectArguments[1] = FALSE;
+    gFieldEffectArguments[2] = 0;
+    FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON);
+#else
     gFieldEffectArguments[0] = task->data[15];
     FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
+#endif
     task->data[0]++;
     return FALSE;
 }
