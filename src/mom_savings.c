@@ -402,8 +402,8 @@ bool8 Mom_TryTriggerMilestoneCall(void)
     return FALSE;
 }
 
-// Presents from the partner for the player's room: each place visited past OLIVINE (once the partner has been met) makes
-// Mom call to say a decoration arrived from HOENN. It goes straight to the PC; a present waits if the PC has no room.
+// Presents from the partner for the player's room: once AMPHAROS is healed, each place already visited past OLIVINE makes
+// Mom call (one per map change) to say a decoration arrived from HOENN. It goes straight to the PC; a present waits if the PC has no room.
 extern const u8 PartnerDecor_EventScript_Gift1[];
 extern const u8 PartnerDecor_EventScript_Gift2[];
 extern const u8 PartnerDecor_EventScript_Gift3[];
@@ -416,20 +416,21 @@ extern const u8 PartnerDecor_EventScript_Gift8[];
 struct PartnerDecorGift
 {
     u16 mapSec;
+    u16 visitedFlag;
     u16 doneFlag;
     u8 decoration;
     const u8 *script;
 };
 
 static const struct PartnerDecorGift sPartnerDecorGifts[] = {
-    {MAPSEC_CIANWOOD_CITY, FLAG_PARTNER_DECOR_1, DECOR_TORCHIC_DOLL, PartnerDecor_EventScript_Gift1},
-    {MAPSEC_MAHOGANY_TOWN, FLAG_PARTNER_DECOR_2, DECOR_MUDKIP_DOLL, PartnerDecor_EventScript_Gift2},
-    {MAPSEC_BLACKTHORN_CITY, FLAG_PARTNER_DECOR_3, DECOR_TREECKO_DOLL, PartnerDecor_EventScript_Gift3},
-    {MAPSEC_VERMILION_CITY, FLAG_PARTNER_DECOR_4, DECOR_WAILMER_DOLL, PartnerDecor_EventScript_Gift4},
-    {MAPSEC_LAVENDER_TOWN, FLAG_PARTNER_DECOR_5, DECOR_DUSKULL_DOLL, PartnerDecor_EventScript_Gift5},
-    {MAPSEC_CELADON_CITY, FLAG_PARTNER_DECOR_6, DECOR_SKITTY_DOLL, PartnerDecor_EventScript_Gift6},
-    {MAPSEC_FUCHSIA_CITY, FLAG_PARTNER_DECOR_7, DECOR_SWABLU_DOLL, PartnerDecor_EventScript_Gift7},
-    {MAPSEC_CINNABAR_ISLAND, FLAG_PARTNER_DECOR_8, DECOR_LOTAD_DOLL, PartnerDecor_EventScript_Gift8},
+    {MAPSEC_CIANWOOD_CITY, FLAG_VISITED_CIANWOOD_CITY, FLAG_PARTNER_DECOR_1, DECOR_TORCHIC_DOLL, PartnerDecor_EventScript_Gift1},
+    {MAPSEC_MAHOGANY_TOWN, FLAG_VISITED_MAHOGANY_TOWN, FLAG_PARTNER_DECOR_2, DECOR_MUDKIP_DOLL, PartnerDecor_EventScript_Gift2},
+    {MAPSEC_BLACKTHORN_CITY, FLAG_VISITED_BLACKTHORN_CITY, FLAG_PARTNER_DECOR_3, DECOR_TREECKO_DOLL, PartnerDecor_EventScript_Gift3},
+    {MAPSEC_VERMILION_CITY, FLAG_VISITED_VERMILION_CITY, FLAG_PARTNER_DECOR_4, DECOR_WAILMER_DOLL, PartnerDecor_EventScript_Gift4},
+    {MAPSEC_LAVENDER_TOWN, FLAG_VISITED_LAVENDER_TOWN, FLAG_PARTNER_DECOR_5, DECOR_DUSKULL_DOLL, PartnerDecor_EventScript_Gift5},
+    {MAPSEC_CELADON_CITY, FLAG_VISITED_CELADON_CITY, FLAG_PARTNER_DECOR_6, DECOR_SKITTY_DOLL, PartnerDecor_EventScript_Gift6},
+    {MAPSEC_FUCHSIA_CITY, FLAG_VISITED_FUCHSIA_CITY, FLAG_PARTNER_DECOR_7, DECOR_SWABLU_DOLL, PartnerDecor_EventScript_Gift7},
+    {MAPSEC_CINNABAR_ISLAND, FLAG_VISITED_CINNABAR_ISLAND, FLAG_PARTNER_DECOR_8, DECOR_LOTAD_DOLL, PartnerDecor_EventScript_Gift8},
 };
 
 bool8 Partner_TryTriggerDecorCall(void)
@@ -437,18 +438,19 @@ bool8 Partner_TryTriggerDecorCall(void)
     u8 mapType = gMapHeader.mapType;
     u32 i;
 
-    if (!FlagGet(FLAG_PARTNER_MET) || FlagGet(FLAG_PARTNER_DECLINED))
+    if (!FlagGet(FLAG_AMPHAROS_HEALED) || !FlagGet(FLAG_PARTNER_MET) || FlagGet(FLAG_PARTNER_DECLINED))
         return FALSE;
     if (gSaveBlock3Ptr->challengeSettings.disableMatchCall)
         return FALSE;
-    if (mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
+    if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
+     && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
         return FALSE;
 
     for (i = 0; i < ARRAY_COUNT(sPartnerDecorGifts); i++)
     {
         const struct PartnerDecorGift *gift = &sPartnerDecorGifts[i];
 
-        if (gMapHeader.regionMapSectionId != gift->mapSec || FlagGet(gift->doneFlag))
+        if (!FlagGet(gift->visitedFlag) || FlagGet(gift->doneFlag))
             continue;
         if (!DecorationCheckSpace(gift->decoration))
             return FALSE;
