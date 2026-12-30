@@ -24,6 +24,7 @@ enum TierRegion
 
 u32 Tier_Get(void);                           // 1, 2 or 3
 u16 Tier_MapTrainerId(u16 trainerId);         // the tier's team for gym/E4 trainers, otherwise the id unchanged
+u16 Tier_GetBaseTrainerId(u16 trainerId);       // reverse of Tier_MapTrainerId (a tier's id back to its base id)
 bool8 Tier_IsRegionCleared(u32 region);       // gyms of that region cleared again at the current tier
 void Tier_StartNext(void);                    // special: begin the next tier and reopen every gym
 bool8 Tier_TryTriggerCall(void);              // step hook: Mr. Pokemon calls when the next tier is ready

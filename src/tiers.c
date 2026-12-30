@@ -74,6 +74,19 @@ u16 Tier_MapTrainerId(u16 trainerId)
     return trainerId;
 }
 
+// The base trainer id for any tier's id (a base id maps to itself). Used to find trainer slides (battle lines).
+u16 Tier_GetBaseTrainerId(u16 trainerId)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sTierTrainerMap); i++)
+    {
+        if (sTierTrainerMap[i].tier2 == trainerId || sTierTrainerMap[i].tier3 == trainerId)
+            return sTierTrainerMap[i].base;
+    }
+    return trainerId;
+}
+
 // Sets the clear flag of every region whose eight leaders have been beaten again at this tier.
 static void UpdateRegionClears(u32 tier)
 {

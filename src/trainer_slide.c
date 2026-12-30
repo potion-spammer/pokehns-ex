@@ -38,6 +38,7 @@
 #include "constants/vars.h"
 #include "constants/weather.h"
 #include "trainer_slide.h"
+#include "tiers.h"
 #include "battle_message.h"
 
 static u32 BattlerHPPercentage(enum BattlerId battler, u32 operation, u32 threshold);
@@ -144,6 +145,10 @@ static u32 GetPartyMonCount(u32 firstId, u32 lastId, enum BattleSide side, bool3
     return count;
 }
 
+#if IS_HNS
+#include "data/champion_slides.h"
+#endif
+
 static const u8* const *GetTrainerSlideArray(enum DifficultyLevel difficulty, u32 trainerId, u32 slideId)
 {
 #if TESTING
@@ -151,10 +156,15 @@ static const u8* const *GetTrainerSlideArray(enum DifficultyLevel difficulty, u3
 #else
     if (gBattleTypeFlags & BATTLE_TYPE_FRONTIER)
         return sFrontierTrainerSlides[difficulty][trainerId];
+#if IS_HNS
+    else
+        return GetHnsChampionSlides(trainerId);
+#else
     else if (trainerId >= TRAINER_SLIDE_TABLE_SIZE)
         return NULL;
     else
         return sTrainerSlides[difficulty][trainerId];
+#endif // IS_HNS
 #endif // TESTING
 }
 
