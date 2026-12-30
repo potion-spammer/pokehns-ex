@@ -4156,6 +4156,7 @@ BattleScript_LocalBattleWonLoseTexts::
 	waitstate
 	printstring STRINGID_TRAINER2LOSETEXT
 BattleScript_LocalBattleWonReward::
+	jumpifbyte CMP_NOT_EQUAL, gTouristBattle, 0, BattleScript_TouristBattleEnd
 	getmoneyreward
 	printstring STRINGID_PLAYERGOTMONEY
 	waitmessage B_WAIT_TIME_LONG
@@ -4189,7 +4190,11 @@ BattleScript_RivalBattleLostSkipMonRecall::
 	jumpifbyte CMP_EQUAL, cMULTISTRING_CHOOSER, 2, BattleScript_LocalBattleLostPrintWhiteOut
 	end2
 
+BattleScript_TouristBattleEnd::
+	end2
+
 BattleScript_LocalBattleLost::
+	jumpifbyte CMP_NOT_EQUAL, gTouristBattle, 0, BattleScript_TouristBattleEnd
 	jumpifbattletype BATTLE_TYPE_DOME, BattleScript_CheckDomeDrew
 	jumpifbattletype BATTLE_TYPE_FRONTIER, BattleScript_LocalBattleLostPrintTrainersWinText
 	jumpifbattletype BATTLE_TYPE_TRAINER_HILL, BattleScript_LocalBattleLostPrintTrainersWinText

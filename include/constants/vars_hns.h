@@ -109,15 +109,15 @@
 #define VAR_TRIGGER_ELM_ROCKET_CALL                            0x40B3
 // --- Free in the HnS build. Verified: no C in src/ and no script that runs in
 // --- the HnS build reads or writes these addresses. Safe to claim.
-#define VAR_UNUSED_HNS_0x40B4                            0x40B4 // Emerald VAR_SS_TIDAL_STATE - reads gated on FLAG_SYS_CRUISE_MODE / MAP_SS_TIDAL_CORRIDOR
-#define VAR_UNUSED_HNS_0x40C2                            0x40C2 // Emerald VAR_PACIFIDLOG_TM_RECEIVED_DAY - PacifidlogTown_House2 only (Emerald-gated map)
+#define VAR_TOURIST_TOWN_6 0x40B4 // Town Crowds record, was VAR_SS_TIDAL_STATE
+#define VAR_TOURIST_TOWN_0 0x40C2 // Town Crowds record, was VAR_PACIFIDLOG_TM_RECEIVED_DAY
 #define VAR_UNUSED_HNS_0x40C6                            0x40C6 // Emerald VAR_STEVENS_HOUSE_STATE - written in hall_of_fame.inc, reached only from EverGrandeCity_HallOfFame
-#define VAR_UNUSED_HNS_0x40C9                            0x40C9 // Emerald VAR_SCOTT_PETALBURG_ENCOUNTER - PetalburgCity only (Emerald-gated map)
-#define VAR_UNUSED_HNS_0x40CA                            0x40CA // Emerald VAR_SKY_PILLAR_STATE - overworld.c reads only, both behind MAP_GROUP(MAP_SOOTOPOLIS_CITY)
+#define VAR_TOURIST_TOWN_1 0x40C9 // Town Crowds record, was VAR_SCOTT_PETALBURG_ENCOUNTER
+#define VAR_TOURIST_TOWN_7 0x40CA // Town Crowds record, was VAR_SKY_PILLAR_STATE
 
-#define VAR_UNUSED_HNS_0x40D8                           0x40D8 // Emerald VAR_SOOTOPOLIS_WALLACE_STATE - SootopolisCity/scripts.inc, linked for labels, map not in HnS build
-#define VAR_UNUSED_HNS_0x40D9                           0x40D9 // Emerald VAR_HAS_TALKED_TO_SEAFLOOR_CAVERN_ENTRANCE_GRUNT - SeafloorCavern_Entrance only
-#define VAR_UNUSED_HNS_0x40DA                           0x40DA // Emerald VAR_REGISTER_BIRCH_STATE - ProfBirchsLab / Route110, linked for labels, unreachable
+#define VAR_TOURIST_TOWN_2 0x40D8 // Town Crowds record, was VAR_SOOTOPOLIS_WALLACE_STATE
+#define VAR_TOURIST_TOWN_3 0x40D9 // Town Crowds record, was VAR_HAS_TALKED_TO_SEAFLOOR_CAVERN_ENTRANCE_GRUNT
+#define VAR_TOURIST_TOWN_4 0x40DA // Town Crowds record, was VAR_REGISTER_BIRCH_STATE
 #define VAR_VERMILION_CITY_SAMSON                           0x40DB // Emerald VAR_UNUSED_0x40DB - no references in any build
 #define VAR_ROUTE28_SCIENTIST                           0x40DC // Emerald VAR_UNUSED_0x40DC - no references in any build
 
@@ -125,7 +125,7 @@
 // --- in src/event_data.c, which sits inside #if FREE_MYSTERY_GIFT == FALSE.
 // --- include/config/save.h currently has FREE_MYSTERY_GIFT TRUE, so nothing
 // --- writes these. Turning Mystery Gift back on zeroes all 8 on gift clear.
-#define VAR_UNUSED_HNS_0x40DD                           0x40DD // Emerald VAR_GIFT_PICHU_SLOT - also used by data/scripts/gift_pichu.inc (wonder card script, not reachable)
+#define VAR_TOURIST_TOWN_5 0x40DD // Town Crowds record, was VAR_GIFT_PICHU_SLOT
 #define VAR_FRIEND_CALL_STEPS                           0x40DE // post-story friend calls: steps since the last one
 #define VAR_FRIEND_CALL_TURN                            0x40DF // post-story friend calls: whose turn is next (0-3)
 #define VAR_FRIEND_CALL_PROGRESS                        0x40E0 // post-story friend calls: 4 bits per contact = lines already heard

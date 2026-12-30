@@ -96,8 +96,8 @@ PelipperNews_Text_3:
 
 PelipperNews_Text_4:
 	.string "PELIPPER POST\n"
-	.string "MAGNET TRAIN RUNNING AGAIN!\p"
-	.string "JOHTO AND KANTO ARE CONNECTED ONCE\nMORE. COMMUTERS CHEER.$"
+	.string "JOHTO-KANTO TRAIN RUNNING!\p"
+	.string "COMMUTERS REJOICE. VISITORS FROM\nHOENN AND KANTO FILL THE TOWNS.$"
 
 PelipperNews_Text_5:
 	.string "PELIPPER POST\n"
@@ -113,3 +113,35 @@ PelipperNews_Text_7:
 	.string "PELIPPER POST: EXTRA! EXTRA!\n"
 	.string "ROCKET'S BOSS FALLS!\p"
 	.string "THE BOSS OF TEAM ROCKET HAS BEEN\nBEATEN. THE REGIONS BREATHE EASY.$"
+
+PelipperNews_EventScript_8::
+	lockall
+	special StartNewsDeliveryAnim
+	waitstate
+	msgbox PelipperNews_Text_8, MSGBOX_DEFAULT
+	special FinishMomDeliveryAnim
+	waitstate
+	setflag FLAG_PELIPPER_NEWS_8
+	releaseall
+	end
+
+PelipperNews_EventScript_9::
+	lockall
+	special StartNewsDeliveryAnim
+	waitstate
+	msgbox PelipperNews_Text_9, MSGBOX_DEFAULT
+	special FinishMomDeliveryAnim
+	waitstate
+	setflag FLAG_PELIPPER_NEWS_9
+	releaseall
+	end
+
+PelipperNews_Text_8:
+	.string "PELIPPER POST\n"
+	.string "HOENN-JOHTO CRUISES OPEN!\p"
+	.string "FIRST PORT OF CALL: OLIVINE CITY.$"
+
+PelipperNews_Text_9:
+	.string "PELIPPER POST\n"
+	.string "SS ANNE EXPANDS ITS ROUTE!\p"
+	.string "HOENN IS NOW A PORT OF CALL. EVERY\nREGION WELCOMES VISITORS.$"

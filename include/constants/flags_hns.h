@@ -1673,6 +1673,8 @@
 #define FLAG_PELIPPER_NEWS_5                         (HOENN_FLAGS_START + 983)
 #define FLAG_PELIPPER_NEWS_6                         (HOENN_FLAGS_START + 984)
 #define FLAG_PELIPPER_NEWS_7                         (HOENN_FLAGS_START + 985)
+#define FLAG_PELIPPER_NEWS_8                         (HOENN_FLAGS_START + 986) // HOENN-JOHTO cruises open
+#define FLAG_PELIPPER_NEWS_9                         (HOENN_FLAGS_START + 987) // SS ANNE reaches HOENN
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)

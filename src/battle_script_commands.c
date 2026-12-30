@@ -4140,7 +4140,8 @@ static void Cmd_getexp(void)
         if (IsOnPlayerSide(gBattlerFainted)
             || IsAiVsAiBattle()
             || !BattleTypeAllowsExp()
-            || FlagGet(FLAG_DISABLE_EXP_GAIN))
+            || FlagGet(FLAG_DISABLE_EXP_GAIN)
+            || IsTouristBattle())
         {
             gBattleScripting.getexpState = 6; // goto last case
         }

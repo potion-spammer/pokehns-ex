@@ -318,6 +318,17 @@ u32 ScaleHoennLevel(u32 level)
     return scaled;
 }
 
+// Level cap for the player's total badge count (the "difficulty curve"), used to scale town-crowd visitors.
+u32 GetTouristLevelCap(void)
+{
+    u8 challenge = gSaveBlock3Ptr->challengeSettings.tx_Challenges_LevelCap;
+    u32 totalBadges = GetHoennTotalBadges();
+
+    if (totalBadges > NUM_BADGES_TOTAL)
+        totalBadges = NUM_BADGES_TOTAL;
+    return GetLevelCapForBadgeIndex(challenge == 0 ? 1 : challenge, totalBadges);
+}
+
 u64 GetHoennBadgeAiFlags(void)
 {
     u32 totalBadges = GetCurrentBadgeCount() + GetHoennBadgeCount();

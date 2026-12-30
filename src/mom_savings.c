@@ -457,6 +457,8 @@ extern const u8 PelipperNews_EventScript_4[];
 extern const u8 PelipperNews_EventScript_5[];
 extern const u8 PelipperNews_EventScript_6[];
 extern const u8 PelipperNews_EventScript_7[];
+extern const u8 PelipperNews_EventScript_8[];
+extern const u8 PelipperNews_EventScript_9[];
 
 struct PelipperNewsItem
 {
@@ -474,6 +476,8 @@ static const struct PelipperNewsItem sPelipperNews[] = {
     {FLAG_HIDE_VERMILION_SNORLAX,     FLAG_PELIPPER_NEWS_5, PelipperNews_EventScript_5},
     {FLAG_HOENN_TRUCE_DONE,           FLAG_PELIPPER_NEWS_6, PelipperNews_EventScript_6},
     {FLAG_GIOVANNI_FINAL_DONE,        FLAG_PELIPPER_NEWS_7, PelipperNews_EventScript_7},
+    {FLAG_VISITED_ECRUTEAK_CITY,      FLAG_PELIPPER_NEWS_8, PelipperNews_EventScript_8}, // cruises open (stage 1)
+    {FLAG_VISITED_LILYCOVE_CITY,      FLAG_PELIPPER_NEWS_9, PelipperNews_EventScript_9}, // SS ANNE reaches HOENN (stage 4)
 };
 
 bool8 News_TryTrigger(void)

@@ -2006,6 +2006,7 @@ void CustomTrainerPartyAssignMoves(struct Pokemon *mon, const struct TrainerMon 
 #if IS_HNS
 // Set by CreateNPCTrainerParty while building a Hoenn trainer's team, so its levels follow the player's badges.
 static bool8 sScaleHoennTrainerLevels;
+static s32 sTouristLevelDelta;
 #endif
 
 u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer *trainer, bool32 firstTrainer, u32 battleTypeFlags)
@@ -2075,6 +2076,11 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
                 #if IS_HNS
                 if (sScaleHoennTrainerLevels)
                     monLevel = ScaleHoennLevel(monLevel);
+                if (sTouristLevelDelta != 0)
+                {
+                    s32 lv = (s32)monLevel + sTouristLevelDelta;
+                    monLevel = lv < 5 ? 5 : (lv > MAX_LEVEL ? MAX_LEVEL : lv);
+                }
                 #endif
                 CreateMon(&party[i], species, monLevel, personalityValue, otId);
             }
@@ -2196,6 +2202,20 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum, bool8 fir
 #if IS_HNS
     sScaleHoennTrainerLevels = (trainerNum >= HNS_HOENN_TRAINER_ID_BASE && trainerNum < TRAINER_TIER_FIRST_ID
                                 && Tier_MapTrainerId(trainerNum) == trainerNum); // tier teams have fixed levels
+    sTouristLevelDelta = 0;
+    if (gTouristBattle)
+    {
+        // town-crowd visitors: shift the whole team so its best member sits just under the current level cap
+        const struct Trainer *tr = GetTrainerStructFromId(trainerNum);
+        u32 top = 1, k, target = GetTouristLevelCap();
+        for (k = 0; k < tr->partySize; k++)
+            if (tr->party[k].lvl > top)
+                top = tr->party[k].lvl;
+        sScaleHoennTrainerLevels = FALSE;
+        sTouristLevelDelta = (target > top + 1) ? (s32)(target - 1 - top) : 0;
+        if (target <= top)
+            sTouristLevelDelta = -(s32)((top - target) + 1);
+    }
 #endif
     if (GetTrainerStructFromId(trainerNum)->overrideTrainer)
     {
@@ -2217,6 +2237,7 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum, bool8 fir
     }
 #if IS_HNS
     sScaleHoennTrainerLevels = FALSE;
+    sTouristLevelDelta = 0;
 #endif
     return retVal;
 }

@@ -27,6 +27,7 @@ u32 GetCurrentEVCap(void);
 // player who has just entered Hoenn. These raise them so they track the player's TOTAL badges
 // (Johto + Kanto + Hoenn), and give Hoenn trainers a smarter AI as the badge count climbs.
 u32 ScaleHoennLevel(u32 level);
+u32 GetTouristLevelCap(void);
 u32 GetHoennTotalBadges(void); // Johto + Kanto + Hoenn badges held
 bool32 IsInHoennMap(void); // current map belongs to a Hoenn map section
 u64 GetHoennBadgeAiFlags(void);

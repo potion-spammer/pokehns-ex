@@ -5,6 +5,7 @@ OlivineCity_hns_MapScripts::
 	.byte 0
 
 OlivineCity_MapScript_OnTransition::
+	special TouristOnTransition
 	call PartnerJohto_UpdateOlivine
 	call OlivineCity_EventScript_CheckPartnerLighthouse
 	callnative SetTimeBasedEncounters

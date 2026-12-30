@@ -85,6 +85,8 @@ static void CB2_StartFirstBattle(void);
 static void CB2_EndFirstBattle(void);
 static void SaveChangesToPlayerParty(void);
 static void HandleBattleVariantEndParty(void);
+EWRAM_DATA u8 gTouristBattle = FALSE; // friendly Town Crowds battle in progress
+
 static void CB2_EndTrainerBattle(void);
 static bool32 IsPlayerDefeated(u32 battleOutcome);
 #if FREE_MATCH_CALL == FALSE
@@ -570,6 +572,9 @@ static void DoTrainerBattle(void)
     CreateBattleStartTask(GetTrainerBattleTransition(), 0);
     IncrementGameStat(GAME_STAT_TOTAL_BATTLES);
     IncrementGameStat(GAME_STAT_TRAINER_BATTLES);
+#if IS_HNS
+    if (!gTouristBattle)
+#endif
     TryUpdateGymLeaderRematchFromTrainer();
 }
 
@@ -1807,6 +1812,17 @@ static void CB2_EndTrainerBattle(void)
     HandleBattleVariantEndParty();
 
     gIsDebugBattle = FALSE;
+#if IS_HNS
+    if (gTouristBattle)
+    {
+        // friendly town-crowd battle: no whiteout, no flags, no match call; both sides leave healthy
+        gTouristBattle = FALSE;
+        HealPlayerParty();
+        DowngradeBadPoison();
+        SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
+        return;
+    }
+#endif
     if (FollowerNPCIsBattlePartner())
     {
         RestorePartyAfterFollowerNPCBattle();

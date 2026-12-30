@@ -696,6 +696,11 @@ gSpecials::
 	def_special Special_MomOpenWithdrawInput
 	def_special StartMomDeliveryAnim
 	def_special StartNewsDeliveryAnim
+	def_special TouristOnTransition
+	def_special TouristPrepareTalk
+	def_special TouristBufferMon
+	def_special TouristStartBattle
+	def_special TouristAfterBattle
 	def_special FinishMomDeliveryAnim
 	def_special Tier_StartNext
 	def_special LegendHub_IsGenUnlocked
