@@ -83,3 +83,7 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - The Violet City young man wanders, walks up to the player when he spots them and says: "Are you from NEW BARK TOWN? Another trainer from your town just passed by here. I believe the name was LYRA/ETHAN." No battle. After that he is swapped for an identical copy at the same tile that says he wishes he could go on an adventure (`FLAG_VIOLET_RUMOR_TALKED`, `FLAG_HIDE_VIOLET_RUMOR_B`).
 - The Togepi egg assistant in the Violet Pokémon Center now mentions that the other New Bark trainer used to help out in Elm's lab.
 - Headless check: he wanders, spots the player and approaches with the "!" and the first line. The swap and second line were not verified.
+
+### Fog only around the first floor (Goldenrod test)
+- `tools/retexture/unfog_upper.py` (config `unfog_upper.json`): wall tiles of tall buildings that have solid wall below them are redirected to copies with layer type NORMAL, so they draw in front of the fog sprites. Ground-floor tiles keep the original and stay fogged.
+- Applied so far to the Goldenrod Radio Tower and Department Store (61 map positions, 13 new metatiles in the unused ids of the Goldenrod secondary tileset). Checked headless with forced fog.
