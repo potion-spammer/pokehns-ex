@@ -18,6 +18,12 @@ Route101_EventScript_HideMapNamePopup::
 
 Route101_EventScript_StartBirchRescue::
 	lockall
+	@ Breaking news first: a PELIPPER drops the headline right before the TYRANTRUM shows up.
+	special StartNewsDeliveryAnim
+	waitstate
+	msgbox Route101_Text_PelipperTyrantrumNews, MSGBOX_DEFAULT
+	special FinishMomDeliveryAnim
+	waitstate
 	applymovement LOCALID_PLAYER, Common_Movement_ExclamationMark
 	waitmovement 0
 	msgbox Route101_Text_KidShout, MSGBOX_DEFAULT
@@ -108,17 +114,9 @@ Route101_Movement_PreventExitNorth:
 	step_end
 
 Route101_Movement_ZigzagoonChaseInCircles:
+	walk_fast_right
 	walk_fast_up
 	walk_fast_up
-	walk_fast_up
-	walk_fast_right
-	walk_fast_right
-	walk_fast_right
-	walk_fast_down
-	walk_fast_down
-	walk_fast_left
-	walk_fast_left
-	walk_fast_left
 	walk_fast_up
 	walk_fast_up
 	walk_fast_right
@@ -138,15 +136,22 @@ Route101_Movement_ZigzagoonChaseInCircles:
 	walk_fast_down
 	walk_fast_left
 	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
 	step_end
 
 Route101_Movement_ZigzagoonChase1:
+	delay_16
 	walk_fast_up
 	walk_fast_right
 	walk_fast_right
 	walk_fast_right
-	walk_fast_right
-	walk_fast_up
 	step_end
 
 @ Leftover data? This command is unused.
@@ -255,7 +260,7 @@ Route101_EventScript_BirchsBag::
 	closemessage
 	fadescreen FADE_TO_BLACK
 	setobjectxy LOCALID_PLAYER, 6, 13
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
 	special ChooseHoennGift
 	waitstate
@@ -377,11 +382,18 @@ Route101_Text_KidShout:
 	.string "KID: Hey! Hey, you! Wait!$"
 
 Route101_Text_KidTyrantrum:
-	.string "KID: I can't believe it!\p"
-	.string "A TYRANTRUM got loose from the\n"
-	.string "FOSSIL PARK, and it's chasing\l"
+	.string "KID: H-HELP! HELP!!\p"
+	.string "THE TYRANTRUM! IT'S AFTER\n"
 	.string "PROF. BIRCH!\p"
-	.string "You've got to help him!$"
+	.string "Somebody do something!$"
+
+Route101_Text_PelipperTyrantrumNews:
+	.string "PELIPPER POST\n"
+	.string "EXTRA! EXTRA!\p"
+	.string "A TYRANTRUM HAS ESCAPED FROM\n"
+	.string "FOSSIL PARK!\p"
+	.string "LAST SEEN HEADING FOR ROUTE 101.\n"
+	.string "STAY CLEAR!$"
 
 Route101_Text_KidStillShaking:
 	.string "I've never seen a POKéMON that big up\n"
