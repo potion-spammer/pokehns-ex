@@ -308,14 +308,14 @@ PartnerDecor_EventScript_Gift5::
 
 PartnerDecor_Text_Call1:
 	.string "MOM: Hi, sweetie!\p"
-	.string "A package came from HOENN, just\nas you left MAHOGANY. It's from\lsome trainer I don't know.\p"
-	.string "There's an unsigned note: Thank you\nfor taking care of AMPHAROS, and for\lhelping my friend JASMINE.\p"
+	.string "A package came from HOENN, just\nas you left MAHOGANY.\p"
+	.string "There's a note: Thank you for taking\ncare of AMPHAROS, and for helping\lmy friend JASMINE.\p"
 	.string "You must have left quite an\nimpression on them, sweetie!\p"
 	.string "And a {STR_VAR_1},\njust like your first partner.\lI put it in your room.$"
 
 PartnerDecor_Text_Call2:
 	.string "MOM: Hi, sweetie!\p"
-	.string "Another package from {PARTNER}. This\none is a {STR_VAR_1}.\p"
+	.string "Another package from HOENN! This\none is a {STR_VAR_1}.\p"
 	.string "The note says it's the same kind of\nPOKéMON they started out with.\p"
 	.string "I put it next to yours. They look\nlike old friends.$"
 
