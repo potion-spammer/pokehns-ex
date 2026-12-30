@@ -49,11 +49,16 @@ static const struct MomGiftSequential sMomGifts_Sequential[] = {
     {ITEM_HYPER_POTION,      19000,  1200,  FALSE},
     {ITEM_LEFTOVERS,         30000,  1500,  FALSE},
     {ITEM_CHOICE_BAND,       40000,  100,   FALSE},
-    {DECOR_SNORLAX_DOLL,     50000,  22800, TRUE},
+    {DECOR_SWABLU_DOLL,      50000,  22800, TRUE},
     {ITEM_MASTER_BALL,       100000, 50000, FALSE},
 };
 
 #define MOM_ITEMS_SEQUENTIAL_COUNT ARRAY_COUNT(sMomGifts_Sequential)
+
+// Decoration ids share the table's id field with item ids; make sure they never collide.
+STATIC_ASSERT(DECOR_SWABLU_DOLL != ITEM_SUPER_POTION && DECOR_SWABLU_DOLL != ITEM_REPEL && DECOR_SWABLU_DOLL != ITEM_SILK_SCARF
+           && DECOR_SWABLU_DOLL != ITEM_MOON_STONE && DECOR_SWABLU_DOLL != ITEM_HYPER_POTION && DECOR_SWABLU_DOLL != ITEM_LEFTOVERS
+           && DECOR_SWABLU_DOLL != ITEM_CHOICE_BAND && DECOR_SWABLU_DOLL != ITEM_MASTER_BALL, mom_gift_id_clash);
 
 static const u16 sMomGifts_Berries[] = {
     ITEM_PECHA_BERRY,
@@ -158,17 +163,18 @@ bool8 Mom_CheckForGiftPurchase(u32 newBalance, u32 oldBalance, bool8 isAutomatic
     {
         if (purchasedItem == MOM_GIFT_STARTER_DOLL)
         {
-            u16 starterChoice = VarGet(VAR_STARTER_MON);
-            switch (starterChoice)
+            // Mom's own starter doll is the KANTO starter whose type beats the player's starter
+            // (Chikorita -> Charizard, Cyndaquil -> Blastoise, Totodile -> Venusaur).
+            switch (VarGet(VAR_STARTER_MON))
             {
                 case 0:
-                    purchasedItem = DECOR_CHIKORITA_DOLL;
+                    purchasedItem = DECOR_CHARIZARD_DOLL;
                     break;
                 case 1:
-                    purchasedItem = DECOR_CYNDAQUIL_DOLL;
+                    purchasedItem = DECOR_BLASTOISE_DOLL;
                     break;
                 case 2:
-                    purchasedItem = DECOR_TOTODILE_DOLL;
+                    purchasedItem = DECOR_VENUSAUR_DOLL;
                     break;
                 default:
                     purchasedItem = DECOR_TOGEPI_DOLL;
@@ -420,8 +426,9 @@ struct PartnerDecorGift
 };
 
 static const struct PartnerDecorGift sPartnerDecorGifts[] = {
-    {FLAG_AMPHAROS_HEALED,          FLAG_PARTNER_DECOR_1, 0,                  PartnerDecor_EventScript_Gift1}, // thanks for AMPHAROS and JASMINE
-    {FLAG_VISITED_MAHOGANY_TOWN,    FLAG_PARTNER_DECOR_2, 1,                  PartnerDecor_EventScript_Gift2},
+    // 1: as the player sets out from MAHOGANY (ROUTE 44), thanks for AMPHAROS and JASMINE   2: after BLACKTHORN
+    {0,                             FLAG_PARTNER_DECOR_1, 0,                  PartnerDecor_EventScript_Gift1},
+    {FLAG_VISITED_BLACKTHORN_CITY,  FLAG_PARTNER_DECOR_2, 1,                  PartnerDecor_EventScript_Gift2},
     {FLAG_VISITED_VERMILION_CITY,   FLAG_PARTNER_DECOR_3, DECOR_WAILMER_DOLL, PartnerDecor_EventScript_Gift3},
     {FLAG_VISITED_CINNABAR_ISLAND,  FLAG_PARTNER_DECOR_4, DECOR_LAPRAS_DOLL,  PartnerDecor_EventScript_Gift4},
     {FLAG_VISITED_CELADON_CITY,     FLAG_PARTNER_DECOR_5, DECOR_SNORLAX_DOLL, PartnerDecor_EventScript_Gift5},
@@ -461,7 +468,9 @@ bool8 Partner_TryTriggerDecorCall(void)
         const struct PartnerDecorGift *gift = &sPartnerDecorGifts[i];
         u8 decor;
 
-        if (!FlagGet(gift->requireFlag) || FlagGet(gift->doneFlag))
+        if (FlagGet(gift->doneFlag))
+            continue;
+        if (i == 0 ? (gMapHeader.regionMapSectionId != MAPSEC_ROUTE_44 || !FlagGet(FLAG_VISITED_MAHOGANY_TOWN)) : !FlagGet(gift->requireFlag))
             continue;
         decor = GetPartnerDecorGiftDecoration(gift);
         if (!DecorationCheckSpace(decor))

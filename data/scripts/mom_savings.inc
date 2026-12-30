@@ -308,8 +308,9 @@ PartnerDecor_EventScript_Gift5::
 
 PartnerDecor_Text_Call1:
 	.string "MOM: Hi, sweetie!\p"
-	.string "A package came from HOENN. It's\nfrom {PARTNER}!\p"
+	.string "A package came from HOENN. It's\nfrom {PARTNER}! It reached me just\las you left MAHOGANY.\p"
 	.string "There's a note: Thank you for taking\ncare of AMPHAROS, and for helping\lmy friend JASMINE.\p"
+	.string "You must have left quite an\nimpression on them, sweetie!\p"
 	.string "And a {STR_VAR_1},\njust like your first partner.\lI put it in your room.$"
 
 PartnerDecor_Text_Call2:
