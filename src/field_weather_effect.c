@@ -5,6 +5,7 @@
 #include "field_weather.h"
 #include "overworld.h"
 #include "random.h"
+#include "region_map.h"
 #include "script.h"
 #include "constants/weather.h"
 #include "constants/map_types.h"
@@ -2529,54 +2530,128 @@ u8 GetSavedWeather(void)
     return gSaveBlock1Ptr->weather;
 }
 
-// Roaming weather for outdoor maps that have no weather of their own. The weather is a pure function of the
-// region and the in-game hour, so every map of a region shares it and nothing needs saving.
-// Thresholds are cumulative percentages: SUNNY_CLOUDS, FOG, RAIN, THUNDERSTORM, DOWNPOUR (rest = clear).
+// Roaming weather: a few weather fronts drift across each region's map. Every front is a pure function of the
+// region, the lane and the real-time clock, so nothing is saved and the same minute always gives the same sky.
+// Each lane repeats every sLanePeriod[] minutes; each cycle a seeded roll decides whether a front exists, what
+// kind it is, how big, where its middle passes and which way it drifts.
+#define NUM_FRONT_LANES 3
+static const u16 sLanePeriod[NUM_FRONT_LANES] = { 83, 127, 191 };
+// Drift per minute in 1/16 tiles for the 8 compass headings.
+static const s8 sFrontDir[8][2] = { {6, 0}, {4, 4}, {0, 6}, {-4, 4}, {-6, 0}, {-4, -4}, {0, -6}, {4, -4} };
+// Percent chance a lane has a front in a cycle, per region (Johto, Kanto, Hoenn).
+static const u8 sFrontChance[3] = { 85, 70, 80 };
+// Cumulative kind table per region: clouds, fog, rain, thunderstorm, downpour.
+static const u8 sFrontKinds[3][5] = {
+    { 15, 55, 95, 100, 100 }, // Johto: fog and drizzle
+    { 25, 30, 70, 100, 100 }, // Kanto: some rain, real thunderstorms
+    { 20, 20, 65,  85, 100 }, // Hoenn: rain, storms, the odd downpour
+};
+static const u8 sFrontKindWeather[5] = { WEATHER_SUNNY_CLOUDS, WEATHER_FOG_HORIZONTAL, WEATHER_RAIN, WEATHER_RAIN_THUNDERSTORM, WEATHER_DOWNPOUR };
+static const u8 sFrontSeverity[5] = { 1, 2, 3, 4, 5 };
+
+static u32 FrontHash(u32 a, u32 b, u32 c)
+{
+    u32 h = a * 2654435761u ^ (b + 0x9E3779B9u) * 40503u ^ (c + 77u) * 2246822519u;
+    h ^= h >> 15; h *= 2246822519u; h ^= h >> 13; h *= 3266489917u; h ^= h >> 16;
+    return h;
+}
+
+static bool8 IsRoamableMap(u32 *region)
+{
+    u32 sec = gMapHeader.regionMapSectionId;
+    u8 type = gMapHeader.mapType;
+    u8 w = gMapHeader.weather;
+
+    if (w != WEATHER_NONE && w != WEATHER_SUNNY && w != WEATHER_SUNNY_CLOUDS)
+        return FALSE;
+    if (type != MAP_TYPE_TOWN && type != MAP_TYPE_CITY && type != MAP_TYPE_ROUTE && type != MAP_TYPE_OCEAN_ROUTE)
+        return FALSE;
+    if (sec >= MAPSEC_LITTLEROOT_TOWN && sec <= MAPSEC_SECRET_BASE)
+        *region = 2;
+    else if (sec >= KANTO_MAPSEC_START && sec <= KANTO_MAPSEC_END)
+        *region = 1;
+    else if (sec >= JOHTO_MAPSEC_START && sec <= JOHTO_MAPSEC_END)
+        *region = 0;
+    else
+        return FALSE;
+    return TRUE;
+}
+
+// Returns the weather over the current map from the fronts, or WEATHER_NONE for clear skies.
 static u8 GetRoamingWeather(void)
 {
-    static const u8 sMix[3][5] = {
-        { 15, 30, 45,  45,  45 }, // Johto: clouds, fog, rain
-        { 10, 10, 22,  30,  30 }, // Kanto: mostly clear, some rain, thunderstorms
-        { 10, 10, 35,  40,  45 }, // Hoenn: sun (its own default) and rain
-    };
-    static const u8 sKinds[5] = { WEATHER_SUNNY_CLOUDS, WEATHER_FOG_HORIZONTAL, WEATHER_RAIN, WEATHER_RAIN_THUNDERSTORM, WEATHER_DOWNPOUR };
-    u32 sec = gMapHeader.regionMapSectionId;
-    u32 region, hour, roll, i;
-    u8 type = gMapHeader.mapType;
+    u32 region, lane;
+    s32 mapX, mapY;
+    u32 now;
+    u8 best = 0;
+    const struct RegionMapLocation *loc;
 
-    if (gMapHeader.weather != WEATHER_NONE && gMapHeader.weather != WEATHER_SUNNY && gMapHeader.weather != WEATHER_SUNNY_CLOUDS)
+    if (!IsRoamableMap(&region))
         return WEATHER_NONE;
-    if (type != MAP_TYPE_TOWN && type != MAP_TYPE_CITY && type != MAP_TYPE_ROUTE && type != MAP_TYPE_OCEAN_ROUTE)
-        return WEATHER_NONE;
-    if (sec >= MAPSEC_LITTLEROOT_TOWN && sec <= MAPSEC_SECRET_BASE)
-        region = 2;
-    else if (sec >= KANTO_MAPSEC_START && sec <= KANTO_MAPSEC_END)
-        region = 1;
-    else if (sec >= JOHTO_MAPSEC_START && sec <= JOHTO_MAPSEC_END)
-        region = 0;
-    else
-        return WEATHER_NONE;
+    loc = &gRegionMapEntries[gMapHeader.regionMapSectionId];
+    mapX = (loc->x * 2 + loc->width) * 8;   // centre of the section in 1/16 tiles
+    mapY = (loc->y * 2 + loc->height) * 8;
+    now = ((u32)gLocalTime.days * 24 + gLocalTime.hours) * 60 + gLocalTime.minutes;
 
-    hour = gLocalTime.days * 24 + gLocalTime.hours;
-    roll = ((hour * 2654435761u) ^ (region * 40503u)) >> 7;
-    roll = (roll * 1103515245u + 12345u) >> 8;
-    roll %= 100;
-    for (i = 0; i < 5; i++)
+    for (lane = 0; lane < NUM_FRONT_LANES; lane++)
     {
-        if (roll < sMix[region][i])
-        {
-            u8 w = sKinds[i];
-            if (type != MAP_TYPE_ROUTE && type != MAP_TYPE_OCEAN_ROUTE)
-            {
-                if (w == WEATHER_RAIN_THUNDERSTORM || w == WEATHER_DOWNPOUR)
-                    w = WEATHER_RAIN; // no storms in towns and cities
-            }
-            if (w == WEATHER_SUNNY_CLOUDS && !IsBetweenHours(gLocalTime.hours, 6, 19))
-                return WEATHER_NONE;
-            return w;
-        }
+        u32 period = sLanePeriod[lane];
+        u32 cycle = now / period, age = now % period;
+        u32 life = period * 8 / 10;
+        u32 h = FrontHash(region, lane, cycle);
+        u32 roll, kind, dir, radius;
+        s32 midX, midY, fx, fy, dx, dy, t;
+
+        if (age >= life || (h % 100) >= sFrontChance[region])
+            continue;
+        h = FrontHash(h, lane, 1);
+        roll = (h >> 3) % 100;
+        for (kind = 0; kind < 4 && roll >= sFrontKinds[region][kind]; kind++);
+        dir = (h >> 11) & 7;
+        radius = (6 + ((h >> 15) & 3) + (kind >= 3 ? 1 : 0)) * 16;
+        midX = (3 + (h >> 17) % 26) * 16;   // where the front's middle is half-way through its life
+        midY = (2 + (h >> 23) % 17) * 16;
+        t = (s32)age - (s32)(life / 2);
+        fx = midX + sFrontDir[dir][0] * t;
+        fy = midY + sFrontDir[dir][1] * t;
+        dx = mapX - fx;
+        dy = mapY - fy;
+        if (dx * dx + dy * dy > (s32)(radius * radius))
+            continue;
+        // A storm weakens to rain towards the edge of its cloud.
+        if (kind >= 3 && dx * dx + dy * dy > (s32)(radius * radius / 4))
+            kind = 2;
+        if (sFrontSeverity[kind] > best)
+            best = sFrontSeverity[kind];
     }
-    return WEATHER_NONE;
+    if (best == 0)
+        return WEATHER_NONE;
+    {
+        u8 w = sFrontKindWeather[best - 1];
+        u8 type = gMapHeader.mapType;
+
+        if ((type == MAP_TYPE_TOWN || type == MAP_TYPE_CITY) && (w == WEATHER_RAIN_THUNDERSTORM || w == WEATHER_DOWNPOUR))
+            w = WEATHER_RAIN; // no storms in towns and cities
+        if (w == WEATHER_SUNNY_CLOUDS && !IsBetweenHours(gLocalTime.hours, 6, 19))
+            return WEATHER_NONE;
+        return w;
+    }
+}
+
+// Called every so often from the weather task: lets fronts arrive and clear while the player stands still.
+void RoamingWeatherTick(void)
+{
+    u32 region;
+    u8 want;
+
+    if (!IsRoamableMap(&region) || ArePlayerFieldControlsLocked())
+        return;
+    RtcCalcLocalTime();
+    want = GetRoamingWeather();
+    if (want == WEATHER_NONE)
+        want = gMapHeader.weather;
+    if (TranslateWeatherNum(want) != GetSavedWeather())
+        SetWeather(want);
 }
 
 void SetSavedWeatherFromCurrMapHeader(void)

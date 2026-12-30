@@ -70,8 +70,10 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Fixed `{RIVAL}` (Johto rival) showing in Hoenn text: now `{PARTNER}`/`{EXRIVAL}`.
 - Headless checks only: warp into Littleroot and May's house shows no truck/Birch/duplicate May. The route-gate kid trigger was not exercised (no party in the test harness).
 
-### Roaming weather
-- Outdoor towns, cities and routes without weather of their own (all Johto/Kanto maps, and Hoenn maps whose default is sunshine) now get weather from the region and the in-game hour (`GetRoamingWeather`, `src/field_weather_effect.c`). Same region + same hour = same weather, so nothing is saved.
-- Johto: clouds, fog, rain. Kanto: mostly clear, some rain and thunderstorms. Hoenn: sun and rain. Storms and downpours only on routes; towns/cities get plain rain. Clouds only in daytime.
-- Maps with fixed weather (Route 119/123, rain/fog/ash/sand maps, Groudon/Kyogre) and caves/interiors are untouched. Weather is chosen when a map loads, so it changes at the next map change, not mid-walk.
-- Checked headless: fog on Johto Route 29 and rain on Route 101 with forced odds; the real odds were not sampled over many hours.
+### Roaming weather (moving fronts)
+- Each region has three "lanes" of weather fronts (cycles of 83, 127 and 191 minutes of the real clock). A seeded roll per cycle decides whether a front forms, its kind (clouds, fog, rain, thunderstorm, downpour), size, where its middle passes and which of 8 directions it drifts (about 0.4 tiles of the region map per minute).
+- A town or route gets the weather of any front covering its spot on the region map, so a storm can cross Route 29, reach Cherrygrove later and move on. Storms weaken to rain at their edge; towns and cities never get storms or downpours; clouds only in daytime.
+- Weather is recomputed on every map load and about every 30 seconds while you stand on a map (the existing weather fade handles the change). It is a pure function of region and clock, so nothing is saved.
+- Applies to outdoor maps with no weather of their own (all Johto/Kanto, and Hoenn maps whose default is sunshine). Maps with fixed weather, caves, interiors and Groudon/Kyogre weather are untouched.
+- Rough share of time (host simulation, one spot per region): clear about 57-64%, rain 19-29%, fog about 19% in Johto, storms 1-6%.
+- Tuning lives in the tables above `GetRoamingWeather` in `src/field_weather_effect.c`.

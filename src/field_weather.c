@@ -291,6 +291,13 @@ static void Task_WeatherInit(u8 taskId)
 
 static void Task_WeatherMain(u8 taskId)
 {
+    static u16 sRoamTimer;
+
+    if (++sRoamTimer >= 1800) // about every 30 seconds
+    {
+        sRoamTimer = 0;
+        RoamingWeatherTick();
+    }
     if (gWeatherPtr->currWeather != gWeatherPtr->nextWeather)
     {
         if (!sWeatherFuncs[gWeatherPtr->currWeather].finish()

@@ -240,6 +240,7 @@ bool8 Leaves_Finish(void);
 u8 GetSavedWeather(void);
 void SetSavedWeather(u32 weather);
 void SetSavedWeatherFromCurrMapHeader(void);
+void RoamingWeatherTick(void);
 void SetWeather(u32 weather);
 void DoCurrentWeather(void);
 void UpdateWeatherPerDay(u16 increment);
