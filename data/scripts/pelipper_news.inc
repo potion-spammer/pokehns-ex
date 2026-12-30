@@ -1,0 +1,115 @@
+@ PELIPPER POST: world news delivered like a POKéZON package (a PELIPPER drops in, you read a one-line headline,
+@ it flies off). Triggers live in News_TryTrigger (src/mom_savings.c).
+
+PelipperNews_EventScript_1::
+	lockall
+	special StartNewsDeliveryAnim
+	waitstate
+	msgbox PelipperNews_Text_1, MSGBOX_DEFAULT
+	special FinishMomDeliveryAnim
+	waitstate
+	setflag FLAG_PELIPPER_NEWS_1
+	releaseall
+	end
+
+PelipperNews_EventScript_2::
+	lockall
+	call HeroCameo_BufferName
+	special StartNewsDeliveryAnim
+	waitstate
+	msgbox PelipperNews_Text_2, MSGBOX_DEFAULT
+	special FinishMomDeliveryAnim
+	waitstate
+	setflag FLAG_PELIPPER_NEWS_2
+	releaseall
+	end
+
+PelipperNews_EventScript_3::
+	lockall
+	special StartNewsDeliveryAnim
+	waitstate
+	msgbox PelipperNews_Text_3, MSGBOX_DEFAULT
+	special FinishMomDeliveryAnim
+	waitstate
+	setflag FLAG_PELIPPER_NEWS_3
+	releaseall
+	end
+
+PelipperNews_EventScript_4::
+	lockall
+	special StartNewsDeliveryAnim
+	waitstate
+	msgbox PelipperNews_Text_4, MSGBOX_DEFAULT
+	special FinishMomDeliveryAnim
+	waitstate
+	setflag FLAG_PELIPPER_NEWS_4
+	releaseall
+	end
+
+PelipperNews_EventScript_5::
+	lockall
+	special StartNewsDeliveryAnim
+	waitstate
+	msgbox PelipperNews_Text_5, MSGBOX_DEFAULT
+	special FinishMomDeliveryAnim
+	waitstate
+	setflag FLAG_PELIPPER_NEWS_5
+	releaseall
+	end
+
+PelipperNews_EventScript_6::
+	lockall
+	special StartNewsDeliveryAnim
+	waitstate
+	msgbox PelipperNews_Text_6, MSGBOX_DEFAULT
+	special FinishMomDeliveryAnim
+	waitstate
+	setflag FLAG_PELIPPER_NEWS_6
+	releaseall
+	end
+
+PelipperNews_EventScript_7::
+	lockall
+	special StartNewsDeliveryAnim
+	waitstate
+	msgbox PelipperNews_Text_7, MSGBOX_DEFAULT
+	special FinishMomDeliveryAnim
+	waitstate
+	setflag FLAG_PELIPPER_NEWS_7
+	releaseall
+	end
+
+PelipperNews_Text_1:
+	.string "PELIPPER POST: EXTRA! EXTRA!\n"
+	.string "GOLDENROD RADIO ROCKET CRASH!\p"
+	.string "TEAM ROCKET BEATEN BACK! A YOUNG\nTRAINER SAVED THE RADIO TOWER.$"
+
+PelipperNews_Text_2:
+	.string "PELIPPER POST\n"
+	.string "{STR_VAR_2}, JOHTO'S GYM SWEEPER!\p"
+	.string "WILL {STR_VAR_2} TAKE ON THE ELITE\nFOUR??? THE LEAGUE HOLDS ITS BREATH.$"
+
+PelipperNews_Text_3:
+	.string "PELIPPER POST\n"
+	.string "HOENN HERO TURNED KANTO LEAGUE\nCHAMPION!\p"
+	.string "{PARTNER} OF PETALBURG ADDS ANOTHER\nTITLE. WHO IS NEXT?$"
+
+PelipperNews_Text_4:
+	.string "PELIPPER POST\n"
+	.string "MAGNET TRAIN RUNNING AGAIN!\p"
+	.string "JOHTO AND KANTO ARE CONNECTED ONCE\nMORE. COMMUTERS CHEER.$"
+
+PelipperNews_Text_5:
+	.string "PELIPPER POST\n"
+	.string "SLEEPING GIANT STIRS!\p"
+	.string "THE SNORLAX BLOCKING THE ROAD NEAR\nVERMILION HAS FINALLY MOVED.$"
+
+PelipperNews_Text_6:
+	.string "PELIPPER POST: EXTRA! EXTRA!\n"
+	.string "AQUA AND MAGMA: A TRUCE?!\p"
+	.string "ARCHIE AND MAXIE SHAKE HANDS IN\nMOSSDEEP. EXPERTS ARE STUNNED.$"
+
+PelipperNews_Text_7:
+	.string "PELIPPER POST: EXTRA! EXTRA!\n"
+	.string "ROCKET'S BOSS FALLS!\p"
+	.string "THE BOSS OF TEAM ROCKET HAS BEEN\nBEATEN. THE REGIONS BREATHE EASY.$"

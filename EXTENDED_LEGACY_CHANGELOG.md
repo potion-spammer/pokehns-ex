@@ -112,3 +112,9 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - The ex-rival gets an earlier, reluctant PokéGear call after the WEATHER INSTITUTE battle (asking if the partner is okay), so his later thaw is earned.
 - Partner presents: present 2 now arrives on reaching BLACKTHORN, before the partner moves in. Presents 3 to 5 are named in Mom's calls: the partner has moved in, confessed over breakfast, and has the dolls shipped from HOENN.
 - How the partner knows your story: the PELIPPER-delivered morning paper carries the RADIO TOWER news, LANCE has told them about the young trainer who went into a ROCKET hideout with him at the LAKE OF RAGE, and the radio staff keep saying your name (Mahogany call). Their own JOHTO run is quieter than yours: no ROCKET anywhere ("I haven't seen a single grunt"), and they only glimpse a legendary beast streaking across a route.
+
+## PELIPPER POST (world news)
+- A PELIPPER drops in like a POKéZON delivery, you read a one-line headline, and it flies off. One-time each, outdoors only, never mid-cutscene.
+- PELIPPER removed from the POKéZON deliverer pool (it is now the news messenger only).
+- Headlines: (1) Goldenrod Radio Tower / Rocket crash (once the radio is restored), (2) the other hero sweeping the Johto gyms (name shown is ETHAN or LYRA by gender, after badge 8), (3) the partner as Kanto League champion (after badge 10), (4) Magnet Train running again, (5) the Vermilion Snorlax moves, (6) Aqua/Magma truce, (7) Giovanni defeated.
+- Code: `News_TryTrigger` / `sPelipperNews[]` in `src/mom_savings.c`, scripts in `data/scripts/pelipper_news.inc`, special `StartNewsDeliveryAnim`, flags `FLAG_PELIPPER_NEWS_1..7`. Add a headline by adding a table row, a script and a flag.

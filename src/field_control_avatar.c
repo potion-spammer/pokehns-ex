@@ -740,6 +740,8 @@ static bool8 TryStartStepBasedScript(struct MapPosition *position, u16 metatileB
         return TRUE;
     if (Partner_TryTriggerDecorCall() == TRUE)
         return TRUE;
+    if (News_TryTrigger() == TRUE)
+        return TRUE;
     if (Tier_TryTriggerCall() == TRUE)
         return TRUE;
     if (HeroCall_TryTrigger() == TRUE)

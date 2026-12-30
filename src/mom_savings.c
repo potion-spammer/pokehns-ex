@@ -450,6 +450,50 @@ static u8 GetPartnerDecorGiftDecoration(const struct PartnerDecorGift *gift)
     return gift->decoration;
 }
 
+extern const u8 PelipperNews_EventScript_1[];
+extern const u8 PelipperNews_EventScript_2[];
+extern const u8 PelipperNews_EventScript_3[];
+extern const u8 PelipperNews_EventScript_4[];
+extern const u8 PelipperNews_EventScript_5[];
+extern const u8 PelipperNews_EventScript_6[];
+extern const u8 PelipperNews_EventScript_7[];
+
+struct PelipperNewsItem
+{
+    u16 requireFlag;
+    u16 doneFlag;
+    const u8 *script;
+};
+
+// One headline per story beat, in the order they happen across the three regions.
+static const struct PelipperNewsItem sPelipperNews[] = {
+    {FLAG_ENABLE_RADIO,                FLAG_PELIPPER_NEWS_1, PelipperNews_EventScript_1}, // the RADIO TOWER takeover
+    {FLAG_BADGE08_GET,                FLAG_PELIPPER_NEWS_2, PelipperNews_EventScript_2}, // the other hero sweeps the JOHTO gyms
+    {FLAG_BADGE10_GET,                FLAG_PELIPPER_NEWS_3, PelipperNews_EventScript_3}, // the partner's KANTO title
+    {FLAG_RETURNED_MACHINE_PART,      FLAG_PELIPPER_NEWS_4, PelipperNews_EventScript_4},
+    {FLAG_HIDE_VERMILION_SNORLAX,     FLAG_PELIPPER_NEWS_5, PelipperNews_EventScript_5},
+    {FLAG_HOENN_TRUCE_DONE,           FLAG_PELIPPER_NEWS_6, PelipperNews_EventScript_6},
+    {FLAG_GIOVANNI_FINAL_DONE,        FLAG_PELIPPER_NEWS_7, PelipperNews_EventScript_7},
+};
+
+bool8 News_TryTrigger(void)
+{
+    u8 mapType = gMapHeader.mapType;
+    u32 i;
+
+    if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
+     && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
+        return FALSE;
+    for (i = 0; i < ARRAY_COUNT(sPelipperNews); i++)
+    {
+        if (FlagGet(sPelipperNews[i].doneFlag) || !FlagGet(sPelipperNews[i].requireFlag))
+            continue;
+        ScriptContext_SetupScript(sPelipperNews[i].script);
+        return TRUE;
+    }
+    return FALSE;
+}
+
 extern const u8 PartnerJohto_EventScript_StayCall[];
 
 // After the DRAGON'S DEN (the BLACKTHORN scene is done): the partner calls to ask for the spare room.

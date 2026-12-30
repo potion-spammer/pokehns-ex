@@ -20,6 +20,7 @@ u8 AddNewGameBirchObject(s16 x, s16 y, u8 subpriority);
 #if IS_HNS
 u8 AddNewGameOakObject(s16 x, s16 y, u8 subpriority);
 void StartMomDeliveryAnim(void);
+void StartNewsDeliveryAnim(void);
 void FinishMomDeliveryAnim(void);
 
 #endif

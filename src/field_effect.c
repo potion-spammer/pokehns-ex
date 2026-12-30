@@ -3963,9 +3963,8 @@ static void Task_MomDeliveryNoop(u8 taskId)
     ScriptContext_Enable();
 }
 
-void StartMomDeliveryAnim(void)
+static void StartDeliveryAnimForSpecies(u16 species)
 {
-    u16 species = MomDelivery_PickSpecies();
     u8 spriteId, taskId;
     bool32 fromRight = Random() & 1;
 
@@ -3984,6 +3983,17 @@ void StartMomDeliveryAnim(void)
     taskId = CreateTask(Task_MomDelivery, 80);
     gTasks[taskId].tDeliverySide = fromRight;
     gTasks[taskId].tDeliverySprite = spriteId;
+}
+
+void StartMomDeliveryAnim(void)
+{
+    StartDeliveryAnimForSpecies(MomDelivery_PickSpecies());
+}
+
+// PELIPPER POST: always a PELIPPER, so the world news has its own messenger (PELIPPER is not a POKéZON deliverer).
+void StartNewsDeliveryAnim(void)
+{
+    StartDeliveryAnimForSpecies(SPECIES_PELIPPER);
 }
 
 void FinishMomDeliveryAnim(void)

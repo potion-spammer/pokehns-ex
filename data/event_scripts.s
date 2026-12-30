@@ -1855,6 +1855,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/text/match_call.inc"
 	.include "data/text/match_call_hns.inc"
 	.include "data/scripts/mom_savings.inc"
+	.include "data/scripts/pelipper_news.inc"
 	.include "data/scripts/apprentice.inc"
 	.include "data/text/apprentice.inc"
 	.include "data/scripts/battle_pike.inc"

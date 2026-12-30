@@ -1665,6 +1665,14 @@
 #define FLAG_PARTNER_DECOR_7                       (HOENN_FLAGS_START + 976)
 #define FLAG_PARTNER_DECOR_8                       (HOENN_FLAGS_START + 977)
 #define FLAG_EXRIVAL_CALL0                         (HOENN_FLAGS_START + 978) // ex-rival's first, reluctant call
+// PELIPPER POST world-news headlines (one flag each, see News_TryTrigger in mom_savings.c)
+#define FLAG_PELIPPER_NEWS_1                         (HOENN_FLAGS_START + 979)
+#define FLAG_PELIPPER_NEWS_2                         (HOENN_FLAGS_START + 980)
+#define FLAG_PELIPPER_NEWS_3                         (HOENN_FLAGS_START + 981)
+#define FLAG_PELIPPER_NEWS_4                         (HOENN_FLAGS_START + 982)
+#define FLAG_PELIPPER_NEWS_5                         (HOENN_FLAGS_START + 983)
+#define FLAG_PELIPPER_NEWS_6                         (HOENN_FLAGS_START + 984)
+#define FLAG_PELIPPER_NEWS_7                         (HOENN_FLAGS_START + 985)
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
