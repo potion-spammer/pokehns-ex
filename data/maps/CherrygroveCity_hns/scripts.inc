@@ -280,9 +280,10 @@ CherryGroveCity_Silver_AfterBattle::
 	@ then races on west after him.
 	clearflag FLAG_HIDE_GREEN_CHERRYGROVE
 	addobject LOCALID_CHERRYGROVE_GREEN
+	@ The player steps back up onto the middle of the road (clear of the trees) so GREEN stops right in front of them.
+	applymovement OBJ_EVENT_ID_PLAYER, CherryGroveCity_Movement_PlayerStepBackUp
 	applymovement LOCALID_CHERRYGROVE_GREEN, CherryGroveCity_Movement_GreenChaseIn
-	waitmovement LOCALID_CHERRYGROVE_GREEN
-	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_FaceRight
+	waitmovement 0
 	applymovement LOCALID_CHERRYGROVE_GREEN, Common_Movement_FaceLeft
 	waitmovement 0
 	msgbox Green_Text_Cherrygrove, MSGBOX_DEFAULT
@@ -576,8 +577,12 @@ CherryGroveCity_Movement_GreenChaseIn:
 	walk_fast_left
 	walk_fast_left
 	walk_fast_left
-	walk_fast_down
 	face_left
+	step_end
+
+CherryGroveCity_Movement_PlayerStepBackUp:
+	walk_up
+	face_right
 	step_end
 
 CherryGroveCity_Movement_GreenChaseOn:
