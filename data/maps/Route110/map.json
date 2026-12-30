@@ -569,7 +569,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WINGULL",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MINUN",
       "x": 19,
       "y": 4,
       "elevation": 3,
@@ -582,7 +582,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GULPIN",
+      "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WINGULL",
       "x": 21,
       "y": 4,
       "elevation": 3,

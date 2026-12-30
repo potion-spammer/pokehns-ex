@@ -144,8 +144,8 @@
   },
   {
    "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ZIGZAGOON",
-   "x": 49,
-   "y": 18,
+   "x": 4,
+   "y": 9,
    "elevation": 3,
    "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
    "movement_range_x": 1,
@@ -157,8 +157,8 @@
   },
   {
    "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ZIGZAGOON",
-   "x": 48,
-   "y": 16,
+   "x": 59,
+   "y": 18,
    "elevation": 3,
    "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
    "movement_range_x": 1,
@@ -515,7 +515,7 @@
  "Route109": [],
  "Route110": [
   {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WINGULL",
+   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MINUN",
    "x": 19,
    "y": 4,
    "elevation": 3,
@@ -528,7 +528,7 @@
    "flag": "0"
   },
   {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GULPIN",
+   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WINGULL",
    "x": 21,
    "y": 4,
    "elevation": 3,
@@ -542,63 +542,9 @@
   }
  ],
  "Route111": [],
- "Route112": [
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MARILL",
-   "x": 12,
-   "y": 46,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  },
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_MARILL",
-   "x": 11,
-   "y": 47,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  }
- ],
+ "Route112": [],
  "Route113": [],
- "Route114": [
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_SEVIPER",
-   "x": 11,
-   "y": 28,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  },
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_LOMBRE",
-   "x": 12,
-   "y": 28,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  }
- ],
+ "Route114": [],
  "Route115": [
   {
    "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_TAILLOW",
@@ -657,34 +603,7 @@
  ],
  "Route117": [],
  "Route118": [],
- "Route119": [
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_KECLEON",
-   "x": 20,
-   "y": 76,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  },
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_KECLEON",
-   "x": 26,
-   "y": 71,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  }
- ],
+ "Route119": [],
  "Route120": [],
  "Route121": [
   {
@@ -741,34 +660,7 @@
   }
  ],
  "Route122": [],
- "Route123": [
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GLOOM",
-   "x": 54,
-   "y": 12,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  },
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_WINGULL",
-   "x": 52,
-   "y": 12,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  }
- ],
+ "Route123": [],
  "RustboroCity": [
   {
    "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_TAILLOW",
@@ -959,32 +851,6 @@
    "trainer_sight_or_berry_tree_id": "0",
    "script": "NULL",
    "flag": "0"
-  },
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_ODDISH",
-   "x": 30,
-   "y": 7,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  },
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GIRAFARIG",
-   "x": 31,
-   "y": 7,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
   }
  ],
  "SafariZone_Southeast": [
@@ -1009,32 +875,6 @@
    "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
    "movement_range_x": 0,
    "movement_range_y": 0,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  },
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GLIGAR",
-   "x": 28,
-   "y": 21,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
-   "trainer_type": "TRAINER_TYPE_NONE",
-   "trainer_sight_or_berry_tree_id": "0",
-   "script": "NULL",
-   "flag": "0"
-  },
-  {
-   "graphics_id": "OBJ_EVENT_GFX_MON_BASE+SPECIES_GLIGAR",
-   "x": 32,
-   "y": 20,
-   "elevation": 3,
-   "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-   "movement_range_x": 1,
-   "movement_range_y": 1,
    "trainer_type": "TRAINER_TYPE_NONE",
    "trainer_sight_or_berry_tree_id": "0",
    "script": "NULL",
