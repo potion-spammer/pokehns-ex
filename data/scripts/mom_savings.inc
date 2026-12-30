@@ -317,6 +317,7 @@ PartnerDecor_Text_Call2:
 	.string "MOM: Hi, sweetie!\p"
 	.string "Another package from HOENN! This\none is a {STR_VAR_1}.\p"
 	.string "The note says it's the same kind of\nPOKéMON they started out with.\p"
+	.string "Do you know who your mystery\ngifter is, sweetie? You must have\lmade a friend in HOENN.\p"
 	.string "I put it next to yours. They look\nlike old friends.$"
 
 PartnerDecor_Text_Call3:
