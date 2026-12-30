@@ -32,6 +32,9 @@ To edit and visualize EMERALD maps, you want:
 #define NUM_TILES_TOTAL 1024
 #define NUM_PALS_TOTAL 13
 #define MAX_MAP_DATA_SIZE 10240
+#define LAYOUT_DECOMP_SIZE 6400 // u16 entries; biggest compressed layout is 12800 bytes
+
+const u16 *GetLayoutMapData(const struct MapLayout *layout);
 
 #define NUM_TILES_PER_METATILE 8
 

@@ -2,6 +2,7 @@
 #include "battle_pyramid.h"
 #include "bg.h"
 #include "fieldmap.h"
+#include "gba/syscall.h"
 #include "fldeff.h"
 #include "fldeff_misc.h"
 #include "frontier_util.h"
@@ -160,6 +161,18 @@ void InitTrainerHillMap(void)
     GenerateTrainerHillFloorLayout(sBackupMapData);
 }
 
+EWRAM_DATA static u16 sLayoutDecompBuffer[LAYOUT_DECOMP_SIZE] = {0};
+
+// Returns the metatile grid of a layout. Compressed layouts are unpacked into a shared
+// scratch buffer, so the result is only valid until the next call.
+const u16 *GetLayoutMapData(const struct MapLayout *layout)
+{
+    if (!layout->isCompressed)
+        return layout->map;
+    LZ77UnCompWram((const u32 *)layout->map, sLayoutDecompBuffer);
+    return sLayoutDecompBuffer;
+}
+
 static void InitMapLayoutData(struct MapHeader *mapHeader)
 {
     struct MapLayout const *mapLayout;
@@ -174,7 +187,7 @@ static void InitMapLayoutData(struct MapHeader *mapHeader)
     gBackupMapLayout.height = height;
     if (width * height <= MAX_MAP_DATA_SIZE)
     {
-        InitBackupMapLayoutData(mapLayout->map, mapLayout->width, mapLayout->height);
+        InitBackupMapLayoutData(GetLayoutMapData(mapLayout), mapLayout->width, mapLayout->height);
         InitBackupMapLayoutConnections(mapHeader);
     }
 }
@@ -239,7 +252,7 @@ static void FillConnection(int x, int y, struct MapHeader const *connectedMapHea
     int mapWidth;
 
     mapWidth = connectedMapHeader->mapLayout->width;
-    src = &connectedMapHeader->mapLayout->map[mapWidth * y2 + x2];
+    src = &GetLayoutMapData(connectedMapHeader->mapLayout)[mapWidth * y2 + x2];
     dest = &gBackupMapLayout.map[gBackupMapLayout.width * y + x];
 
     for (i = 0; i < height; i++)

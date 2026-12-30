@@ -776,12 +776,13 @@ string generate_layout_headers_text(Json layouts_data) {
         if (layout_version.empty())
             layout_version = "emerald";
         string layoutName = json_to_string(layout, "name");
+        bool layout_compressed = layout["compressed"].bool_value();
         string border_label = layoutName + "_Border";
         string blockdata_label = layoutName + "_Blockdata";
         text << border_label << "::\n"
              << "\t.incbin \"" << json_to_string(layout, "border_filepath") << "\"\n\n"
              << blockdata_label << "::\n"
-             << "\t.incbin \"" << json_to_string(layout, "blockdata_filepath") << "\"\n\n"
+             << "\t.incbin \"" << json_to_string(layout, "blockdata_filepath") << (layout_compressed ? ".lz" : "") << "\"\n\n"
              << "\t.align 2\n"
              << layoutName << "::\n"
              << "\t.4byte " << json_to_string(layout, "width") << "\n"
@@ -806,7 +807,7 @@ string generate_layout_headers_text(Json layouts_data) {
         else
         {
             text << "\t.2byte 0\n"
-                 << "\t.byte 0\n";
+                 << "\t.byte " << (layout_compressed ? "1" : "0") << "\n"; // isCompressed
         }
         text << "\n";
     }

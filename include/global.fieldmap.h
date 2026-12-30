@@ -127,7 +127,7 @@ struct MapLayout
     u8 layoutVersion;
     u8 borderWidth;
     u8 borderHeight;
-    u8 padding;
+    u8 isCompressed; // blockdata (map) is GBA-LZ77 compressed; read it through GetLayoutMapData()
 };
 
 struct BackupMapLayout
