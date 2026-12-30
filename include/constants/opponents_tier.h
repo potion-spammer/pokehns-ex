@@ -387,7 +387,17 @@
 #define TRAINER_TIER3_GT_ANNIKA                      1901
 #define TRAINER_TIER2_GT_DAPHNE                      1902
 #define TRAINER_TIER3_GT_DAPHNE                      1903
+#define TRAINER_TIER1_ALT_JASMINE_1_HNS              1904
+#define TRAINER_TIER1_ALT_JASMINE_1_2_HNS            1905
+#define TRAINER_TIER1_ALT_JASMINE_1_3_HNS            1906
+#define TRAINER_TIER2_ALT_JASMINE                    1907
+#define TRAINER_TIER3_ALT_JASMINE                    1908
+#define TRAINER_TIER1_ALT_PRYCE_1_HNS                1909
+#define TRAINER_TIER1_ALT_PRYCE_1_2_HNS              1910
+#define TRAINER_TIER1_ALT_PRYCE_1_3_HNS              1911
+#define TRAINER_TIER2_ALT_PRYCE                      1912
+#define TRAINER_TIER3_ALT_PRYCE                      1913
 #define TRAINER_TIER_DIRECT_END                      1546
-#define TRAINER_TIER_END_ID                          1904
+#define TRAINER_TIER_END_ID                          1914
 
 #endif

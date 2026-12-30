@@ -1681,6 +1681,13 @@
 #define FLAG_PELIPPER_NEWS_12                        (HOENN_FLAGS_START + 990) // three regions, one champion: visitors everywhere
 #define FLAG_PELIPPER_NEWS_13                        (HOENN_FLAGS_START + 991) // GYMS reopen with new teams (tier 2)
 #define FLAG_PELIPPER_NEWS_14                        (HOENN_FLAGS_START + 992) // the strongest trainers arrive (tier 3)
+// Which of Johto's two free-order gyms (OLIVINE steel, MAHOGANY ice) was beaten first in each tier. They pick their team from this.
+#define FLAG_TIER1_STEEL_FIRST                       (HOENN_FLAGS_START + 993)
+#define FLAG_TIER1_ICE_FIRST                         (HOENN_FLAGS_START + 994)
+#define FLAG_TIER2_STEEL_FIRST                       (HOENN_FLAGS_START + 995)
+#define FLAG_TIER2_ICE_FIRST                         (HOENN_FLAGS_START + 996)
+#define FLAG_TIER3_STEEL_FIRST                       (HOENN_FLAGS_START + 997)
+#define FLAG_TIER3_ICE_FIRST                         (HOENN_FLAGS_START + 998)
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)

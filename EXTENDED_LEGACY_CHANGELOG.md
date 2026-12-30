@@ -154,3 +154,15 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Battles that start under a roaming snow front begin with hail ("It's hailing!") rather than snow weather. Maps that are snowy all the time keep their existing snow behaviour.
 - Passers-by in a snowfall talk about the snow (extra lines, picked more often while it falls).
 - Headless check: forced a snow front in SLATEPORT: snow falls, a tourist battle opens with "It's hailing!". The real random rate was not observed.
+
+## Hoenn level curve (replaces badge-count scaling)
+- Every Hoenn trainer now has fixed levels on one curve (`tools/hoenn_curve.py`, original Emerald levels kept in `tools/hoenn_curve_original.json`). Gym aces: ROXANNE 68, BRAWLY 70, WATTSON 73, FLANNERY 76, NORMAN 78, WINONA 80, TATE & LIZA 84, JUAN 86. Elite Four 87-90, WALLACE 92, STEVEN 96. Route trainers start at Lv 60. The player level cap table already lines up with these (72 at 17 badges up to 90 at 23). The full old-to-new table is in `docs/HOENN_TRAINER_LEVELS.md`.
+- The runtime badge-based scaling of Hoenn trainers is removed. Wild POKéMON keep their route levels (the rare wild route boss still uses the old bonus).
+- 1071 POKéMON were stepped along their evolution lines to suit the new levels (Geodude to Golem, Nosepass to Probopass and so on). Story trainers keep their line (WALLY gets Gardevoir, not Gallade). Mega Stone holders were left alone.
+- Hoenn trainers (not tier teams) get their moves rebuilt from each POKéMON's learnset at battle time, with the same STAB / coverage / utility / best-attack picker as the Town Crowd visitors, so no Emerald Lv 15 movesets linger at Lv 70+.
+- Every Hoenn gym leader now fields 4-6 POKéMON: ROXANNE gets an Aerodactyl and BRAWLY a Hitmontop on their first fights, all others already had 4 or more.
+
+## Olivine and Mahogany: two teams per tier
+- JASMINE (steel) and PRYCE (ice) can be challenged in either order. The game records which one fell first in each of the three tiers (6 new flags). The gym challenged first uses its original team, the gym challenged second uses a second team: in tier 1 the second-gym team is a few levels higher with a different roster, and in tiers 2 and 3 it is a new six-POKéMON team. JASMINE B: Ferrothorn, Mawile, Empoleon, Aggron, Lucario, Metagross (tier 2) and Corviknight, Kartana in tier 3. PRYCE B: Beartic, Mr. Rime, Jynx, Glaceon, Avalugg, Cetitan.
+- The leader's rematch fights follow the same order. Every move was checked against that POKéMON's learnset (`tools/learnset.py`). Gym trainers still have one team.
+- Headless checks: tier 1 JASMINE opened with Skarmory Lv 35 normally and Forretress Lv 38 after MAHOGANY was beaten first; PRYCE opened with Cloyster Lv 36 after OLIVINE first; tier 2 JASMINE opened with Ferrothorn Lv 85 after MAHOGANY first; ROXANNE opened with Golem Lv 66 using Stone Edge. The other tier 3 teams and the later mons in each team were not seen in play.

@@ -3,6 +3,7 @@
 #include "bug_contest.h"
 #include "load_save.h"
 #include "battle_setup.h"
+#include "tiers.h"
 #include "battle_tower.h"
 #include "battle_transition.h"
 #include "main.h"
@@ -1657,6 +1658,9 @@ static void SetBattledTrainersFlags(void)
     if (TRAINER_BATTLE_PARAM.opponentB != 0)
         FlagSet(GetTrainerBFlag());
     FlagSet(GetTrainerAFlag());
+#if IS_HNS
+    Tier_OnTrainerFought(TRAINER_BATTLE_PARAM.opponentA);
+#endif
 }
 
 static void UNUSED SetBattledTrainerFlag(void)

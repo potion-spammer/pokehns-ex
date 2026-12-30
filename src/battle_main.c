@@ -2006,7 +2006,7 @@ void CustomTrainerPartyAssignMoves(struct Pokemon *mon, const struct TrainerMon 
 
 #if IS_HNS
 // Set by CreateNPCTrainerParty while building a Hoenn trainer's team, so its levels follow the player's badges.
-static bool8 sScaleHoennTrainerLevels;
+static bool8 sFixHoennMoves; // Hoenn trainers: levels are fixed in the data, moves are rebuilt to suit them
 static s32 sTouristLevelDelta;
 #endif
 
@@ -2075,8 +2075,6 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
                 #endif
                 u32 monLevel = partyData[monIndex].lvl;
                 #if IS_HNS
-                if (sScaleHoennTrainerLevels)
-                    monLevel = ScaleHoennLevel(monLevel);
                 if (gTouristBattle)
                 {
                     s32 lv = (s32)monLevel + sTouristLevelDelta;
@@ -2089,8 +2087,8 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
             SetMonData(&party[i], MON_DATA_HELD_ITEM, &partyData[monIndex].heldItem);
 
 #if IS_HNS
-            if (gTouristBattle)
-                TouristFixMoveset(&party[i]); // scaled visitors get moves that suit their new level and species
+            if (gTouristBattle || sFixHoennMoves)
+                TouristFixMoveset(&party[i]); // visitors and Hoenn trainers get moves that suit their level and species
             else
 #endif
             CustomTrainerPartyAssignMoves(&party[i], &partyData[monIndex]);
@@ -2207,13 +2205,15 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum, bool8 fir
     if (trainerNum == TRAINER_SECRET_BASE)
         return 0;
 #if IS_HNS
-    sScaleHoennTrainerLevels = (trainerNum >= HNS_HOENN_TRAINER_ID_BASE && trainerNum < TRAINER_TIER_FIRST_ID
-                                && Tier_MapTrainerId(trainerNum) == trainerNum); // tier teams have fixed levels
+    // Hoenn trainers sit on the fixed Hoenn level curve (tools/hoenn_curve.py). Their moves are rebuilt from each
+    // Pokemon's own learnset so the old Emerald movesets do not linger at level 60-96. Tier teams keep their sets.
+    sFixHoennMoves = (trainerNum >= HNS_HOENN_TRAINER_ID_BASE && trainerNum < TRAINER_EX_RIVAL_BRENDAN
+                      && Tier_MapTrainerId(trainerNum) == trainerNum);
     sTouristLevelDelta = 0;
     if (gTouristBattle)
     {
         // town-crowd visitors: shift the whole team so its best member matches the player's strongest three
-        sScaleHoennTrainerLevels = FALSE;
+        sFixHoennMoves = FALSE;
         sTouristLevelDelta = TouristGetLevelDelta(trainerNum);
     }
 #endif
@@ -2236,7 +2236,7 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum, bool8 fir
         retVal = CreateNPCTrainerPartyFromTrainer(party, GetTrainerStructFromId(trainerNum), firstTrainer, gBattleTypeFlags);
     }
 #if IS_HNS
-    sScaleHoennTrainerLevels = FALSE;
+    sFixHoennMoves = FALSE;
     sTouristLevelDelta = 0;
 #endif
     return retVal;

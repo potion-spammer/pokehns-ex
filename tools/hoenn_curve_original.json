@@ -1,0 +1,11207 @@
+{
+"TRAINER_NONE": [],
+"TRAINER_SAWYER_1": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 21
+}
+],
+"TRAINER_GRUNT_AQUA_HIDEOUT_1": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 32
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_GRUNT_AQUA_HIDEOUT_2": [
+{
+"name": "Golbat",
+"item": "",
+"lv": 31
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_GRUNT_AQUA_HIDEOUT_3": [
+{
+"name": "Qwilfish",
+"item": "",
+"lv": 32
+},
+{
+"name": "Golbat",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_GRUNT_AQUA_HIDEOUT_4": [
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 32
+},
+{
+"name": "Slowpoke",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_GRUNT_SEAFLOOR_CAVERN_1": [
+{
+"name": "Poochyena",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_GRUNT_SEAFLOOR_CAVERN_2": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_GRUNT_SEAFLOOR_CAVERN_3": [
+{
+"name": "Zubat",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_GABRIELLE_1": [
+{
+"name": "Skitty",
+"item": "",
+"lv": 26
+},
+{
+"name": "Poochyena",
+"item": "",
+"lv": 26
+},
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 26
+},
+{
+"name": "Lotad",
+"item": "",
+"lv": 26
+},
+{
+"name": "Seedot",
+"item": "",
+"lv": 26
+},
+{
+"name": "Taillow",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_GRUNT_PETALBURG_WOODS": [
+{
+"name": "Poochyena",
+"item": "",
+"lv": 9
+}
+],
+"TRAINER_MARCEL": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 29
+},
+{
+"name": "Shiftry",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_ALBERTO": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 30
+},
+{
+"name": "Xatu",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_ED": [
+{
+"name": "Zangoose",
+"item": "",
+"lv": 30
+},
+{
+"name": "Seviper",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_GRUNT_SEAFLOOR_CAVERN_4": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_DECLAN": [
+{
+"name": "Gyarados",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_GRUNT_RUSTURF_TUNNEL": [
+{
+"name": "Poochyena",
+"item": "",
+"lv": 11
+}
+],
+"TRAINER_GRUNT_WEATHER_INST_1": [
+{
+"name": "Zubat",
+"item": "",
+"lv": 27
+},
+{
+"name": "Poochyena",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_GRUNT_WEATHER_INST_2": [
+{
+"name": "Poochyena",
+"item": "",
+"lv": 27
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_GRUNT_WEATHER_INST_3": [
+{
+"name": "Poochyena",
+"item": "",
+"lv": 26
+},
+{
+"name": "Zubat",
+"item": "",
+"lv": 26
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_GRUNT_MUSEUM_1": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_GRUNT_MUSEUM_2": [
+{
+"name": "Zubat",
+"item": "",
+"lv": 14
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 14
+}
+],
+"TRAINER_GRUNT_SPACE_CENTER_1": [
+{
+"name": "Houndoom",
+"item": "",
+"lv": 32
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_GRUNT_MT_PYRE_1": [
+{
+"name": "Zubat",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_GRUNT_MT_PYRE_2": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_GRUNT_MT_PYRE_3": [
+{
+"name": "Poochyena",
+"item": "",
+"lv": 30
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_GRUNT_WEATHER_INST_4": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_GRUNT_AQUA_HIDEOUT_5": [
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 32
+},
+{
+"name": "Hypno",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_GRUNT_AQUA_HIDEOUT_6": [
+{
+"name": "Golbat",
+"item": "",
+"lv": 32
+},
+{
+"name": "Mareanie",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_FREDRICK": [
+{
+"name": "Makuhita",
+"item": "",
+"lv": 30
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_MATT": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 34
+},
+{
+"name": "Golbat",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_ZANDER": [
+{
+"name": "Hariyama",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_SHELLY_WEATHER_INSTITUTE": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 28
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_SHELLY_SEAFLOOR_CAVERN": [
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 37
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_ARCHIE": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 41
+},
+{
+"name": "Crobat",
+"item": "",
+"lv": 41
+},
+{
+"name": "Sharpedo",
+"item": "Sharpedonite",
+"lv": 43
+}
+],
+"TRAINER_LEAH": [
+{
+"name": "Spoink",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_DAISY": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 14
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 14
+}
+],
+"TRAINER_ROSE_1": [
+{
+"name": "Roselia",
+"item": "",
+"lv": 14
+},
+{
+"name": "Shroomish",
+"item": "",
+"lv": 14
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 14
+}
+],
+"TRAINER_FELIX": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 43
+},
+{
+"name": "Claydol",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_VIOLET": [
+{
+"name": "Roselia",
+"item": "",
+"lv": 26
+},
+{
+"name": "Gloom",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_ROSE_2": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 26
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_ROSE_3": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 28
+},
+{
+"name": "Gloom",
+"item": "",
+"lv": 28
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_ROSE_4": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 31
+},
+{
+"name": "Gloom",
+"item": "",
+"lv": 31
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_ROSE_5": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 34
+},
+{
+"name": "Gloom",
+"item": "",
+"lv": 34
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_DUSTY_1": [
+{
+"name": "Sandslash",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_CHIP": [
+{
+"name": "Baltoy",
+"item": "",
+"lv": 27
+},
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 27
+},
+{
+"name": "Sandslash",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_FOSTER": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 25
+},
+{
+"name": "Sandslash",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_DUSTY_2": [
+{
+"name": "Sandslash",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_DUSTY_3": [
+{
+"name": "Sandslash",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_DUSTY_4": [
+{
+"name": "Sandslash",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_DUSTY_5": [
+{
+"name": "Sandslash",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_GABBY_AND_TY_1": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 17
+},
+{
+"name": "Whismur",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_GABBY_AND_TY_2": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 27
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_GABBY_AND_TY_3": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 30
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_GABBY_AND_TY_4": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 33
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_GABBY_AND_TY_5": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 36
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_GABBY_AND_TY_6": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 39
+},
+{
+"name": "Exploud",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_LOLA_1": [
+{
+"name": "Azurill",
+"item": "",
+"lv": 12
+},
+{
+"name": "Azurill",
+"item": "",
+"lv": 12
+}
+],
+"TRAINER_AUSTINA": [
+{
+"name": "Marill",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_GWEN": [
+{
+"name": "Marill",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_LOLA_2": [
+{
+"name": "Marill",
+"item": "",
+"lv": 26
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_LOLA_3": [
+{
+"name": "Marill",
+"item": "",
+"lv": 29
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_LOLA_4": [
+{
+"name": "Marill",
+"item": "",
+"lv": 32
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_LOLA_5": [
+{
+"name": "Azumarill",
+"item": "",
+"lv": 35
+},
+{
+"name": "Azumarill",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_RICKY_1": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_SIMON": [
+{
+"name": "Azurill",
+"item": "",
+"lv": 12
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 12
+}
+],
+"TRAINER_CHARLIE": [
+{
+"name": "Marill",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_RICKY_2": [
+{
+"name": "Linoone",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_RICKY_3": [
+{
+"name": "Linoone",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_RICKY_4": [
+{
+"name": "Linoone",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_RICKY_5": [
+{
+"name": "Linoone",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_RANDALL": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_PARKER": [
+{
+"name": "Spinda",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_GEORGE": [
+{
+"name": "Slakoth",
+"item": "Sitrus Berry",
+"lv": 26
+}
+],
+"TRAINER_BERKE": [
+{
+"name": "Vigoroth",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_BRAXTON": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 28
+},
+{
+"name": "Trapinch",
+"item": "",
+"lv": 28
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 28
+},
+{
+"name": "Magneton",
+"item": "",
+"lv": 28
+},
+{
+"name": "Shiftry",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_VINCENT": [
+{
+"name": "Sableye",
+"item": "",
+"lv": 44
+},
+{
+"name": "Medicham",
+"item": "",
+"lv": 44
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 44
+}
+],
+"TRAINER_LEROY": [
+{
+"name": "Mawile",
+"item": "",
+"lv": 46
+},
+{
+"name": "Starmie",
+"item": "",
+"lv": 46
+}
+],
+"TRAINER_WILTON_1": [
+{
+"name": "Electrike",
+"item": "",
+"lv": 17
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 17
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_EDGAR": [
+{
+"name": "Cacturne",
+"item": "",
+"lv": 43
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_ALBERT": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 43
+},
+{
+"name": "Muk",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_SAMUEL": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 42
+},
+{
+"name": "Mawile",
+"item": "",
+"lv": 42
+},
+{
+"name": "Kadabra",
+"item": "",
+"lv": 42
+}
+],
+"TRAINER_VITO": [
+{
+"name": "Dodrio",
+"item": "",
+"lv": 42
+},
+{
+"name": "Kadabra",
+"item": "",
+"lv": 42
+},
+{
+"name": "Electrode",
+"item": "",
+"lv": 42
+},
+{
+"name": "Shiftry",
+"item": "",
+"lv": 42
+}
+],
+"TRAINER_OWEN": [
+{
+"name": "Kecleon",
+"item": "",
+"lv": 42
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 42
+},
+{
+"name": "Wailord",
+"item": "",
+"lv": 42
+}
+],
+"TRAINER_WILTON_2": [
+{
+"name": "Electrike",
+"item": "",
+"lv": 26
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 26
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_WILTON_3": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 29
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 29
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_WILTON_4": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 32
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 32
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_WILTON_5": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 35
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 35
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_WARREN": [
+{
+"name": "Graveler",
+"item": "",
+"lv": 33
+},
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_MARY": [
+{
+"name": "Delcatty",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_ALEXIA": [
+{
+"name": "Wigglytuff",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_JODY": [
+{
+"name": "Zangoose",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_WENDY": [
+{
+"name": "Mawile",
+"item": "",
+"lv": 29
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 29
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_KEIRA": [
+{
+"name": "Lairon",
+"item": "",
+"lv": 45
+},
+{
+"name": "Manectric",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_BROOKE_1": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 17
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 17
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_JENNIFER": [
+{
+"name": "Sableye",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_HOPE": [
+{
+"name": "Roselia",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_SHANNON": [
+{
+"name": "Claydol",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_MICHELLE": [
+{
+"name": "Torkoal",
+"item": "",
+"lv": 42
+},
+{
+"name": "Medicham",
+"item": "",
+"lv": 42
+},
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 42
+}
+],
+"TRAINER_CAROLINE": [
+{
+"name": "Skarmory",
+"item": "",
+"lv": 43
+},
+{
+"name": "Sableye",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_JULIE": [
+{
+"name": "Sandslash",
+"item": "",
+"lv": 42
+},
+{
+"name": "Ninetales",
+"item": "",
+"lv": 42
+},
+{
+"name": "Tropius",
+"item": "",
+"lv": 42
+}
+],
+"TRAINER_BROOKE_2": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 26
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 26
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_BROOKE_3": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 29
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 29
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_BROOKE_4": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 32
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 32
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_BROOKE_5": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 34
+},
+{
+"name": "Camerupt",
+"item": "",
+"lv": 34
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_PATRICIA": [
+{
+"name": "Banette",
+"item": "",
+"lv": 41
+},
+{
+"name": "Lunatone",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_KINDRA": [
+{
+"name": "Duskull",
+"item": "",
+"lv": 30
+},
+{
+"name": "Shuppet",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_TAMMY": [
+{
+"name": "Duskull",
+"item": "",
+"lv": 29
+},
+{
+"name": "Shuppet",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_VALERIE_1": [
+{
+"name": "Sableye",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_TASHA": [
+{
+"name": "Shuppet",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_VALERIE_2": [
+{
+"name": "Sableye",
+"item": "",
+"lv": 31
+},
+{
+"name": "Spoink",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_VALERIE_3": [
+{
+"name": "Spoink",
+"item": "",
+"lv": 35
+},
+{
+"name": "Sableye",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_VALERIE_4": [
+{
+"name": "Spoink",
+"item": "",
+"lv": 40
+},
+{
+"name": "Sableye",
+"item": "",
+"lv": 40
+}
+],
+"TRAINER_VALERIE_5": [
+{
+"name": "Duskull",
+"item": "",
+"lv": 42
+},
+{
+"name": "Sableye",
+"item": "",
+"lv": 42
+},
+{
+"name": "Grumpig",
+"item": "",
+"lv": 42
+}
+],
+"TRAINER_CINDY_1": [
+{
+"name": "Zigzagoon",
+"item": "Nugget",
+"lv": 7
+}
+],
+"TRAINER_DAPHNE": [
+{
+"name": "Luvdisc",
+"item": "Nugget",
+"lv": 39
+},
+{
+"name": "Luvdisc",
+"item": "Nugget",
+"lv": 39
+}
+],
+"TRAINER_GRUNT_SPACE_CENTER_2": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 26
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 28
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_CINDY_2": [
+{
+"name": "Zigzagoon",
+"item": "Nugget",
+"lv": 11
+}
+],
+"TRAINER_BRIANNA": [
+{
+"name": "Seaking",
+"item": "Nugget",
+"lv": 40
+}
+],
+"TRAINER_NAOMI": [
+{
+"name": "Roselia",
+"item": "Nugget",
+"lv": 45
+}
+],
+"TRAINER_CINDY_3": [
+{
+"name": "Linoone",
+"item": "Nugget",
+"lv": 27
+}
+],
+"TRAINER_CINDY_4": [
+{
+"name": "Linoone",
+"item": "Nugget",
+"lv": 30
+}
+],
+"TRAINER_CINDY_5": [
+{
+"name": "Linoone",
+"item": "Nugget",
+"lv": 33
+}
+],
+"TRAINER_CINDY_6": [
+{
+"name": "Linoone",
+"item": "Nugget",
+"lv": 36
+}
+],
+"TRAINER_MELISSA": [
+{
+"name": "Marill",
+"item": "",
+"lv": 21
+}
+],
+"TRAINER_SHEILA": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 21
+}
+],
+"TRAINER_SHIRLEY": [
+{
+"name": "Numel",
+"item": "",
+"lv": 21
+}
+],
+"TRAINER_JESSICA_1": [
+{
+"name": "Kecleon",
+"item": "",
+"lv": 29
+},
+{
+"name": "Seviper",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_CONNIE": [
+{
+"name": "Goldeen",
+"item": "",
+"lv": 40
+}
+],
+"TRAINER_BRIDGET": [
+{
+"name": "Azumarill",
+"item": "",
+"lv": 40
+}
+],
+"TRAINER_OLIVIA": [
+{
+"name": "Clamperl",
+"item": "",
+"lv": 35
+},
+{
+"name": "Corphish",
+"item": "",
+"lv": 37
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_TIFFANY": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 39
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_JESSICA_2": [
+{
+"name": "Kecleon",
+"item": "",
+"lv": 35
+},
+{
+"name": "Seviper",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_JESSICA_3": [
+{
+"name": "Kecleon",
+"item": "",
+"lv": 38
+},
+{
+"name": "Seviper",
+"item": "",
+"lv": 38
+}
+],
+"TRAINER_JESSICA_4": [
+{
+"name": "Kecleon",
+"item": "",
+"lv": 41
+},
+{
+"name": "Seviper",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_JESSICA_5": [
+{
+"name": "Kecleon",
+"item": "",
+"lv": 44
+},
+{
+"name": "Seviper",
+"item": "",
+"lv": 44
+}
+],
+"TRAINER_WINSTON_1": [
+{
+"name": "Zigzagoon",
+"item": "Nugget",
+"lv": 7
+}
+],
+"TRAINER_MOLLIE": [
+{
+"name": "Whiscash",
+"item": "",
+"lv": 33
+},
+{
+"name": "Meditite",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_GARRET": [
+{
+"name": "Azumarill",
+"item": "Nugget",
+"lv": 45
+}
+],
+"TRAINER_WINSTON_2": [
+{
+"name": "Linoone",
+"item": "Nugget",
+"lv": 27
+}
+],
+"TRAINER_WINSTON_3": [
+{
+"name": "Linoone",
+"item": "Nugget",
+"lv": 30
+}
+],
+"TRAINER_WINSTON_4": [
+{
+"name": "Linoone",
+"item": "Nugget",
+"lv": 33
+}
+],
+"TRAINER_WINSTON_5": [
+{
+"name": "Linoone",
+"item": "Nugget",
+"lv": 36
+}
+],
+"TRAINER_STEVE_1": [
+{
+"name": "Aron",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_THALIA_1": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 25
+},
+{
+"name": "Horsea",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_MARK": [
+{
+"name": "Rhyhorn",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_GRUNT_MT_CHIMNEY_1": [
+{
+"name": "Numel",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_STEVE_2": [
+{
+"name": "Lairon",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_STEVE_3": [
+{
+"name": "Lairon",
+"item": "",
+"lv": 29
+},
+{
+"name": "Rhyhorn",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_STEVE_4": [
+{
+"name": "Lairon",
+"item": "",
+"lv": 32
+},
+{
+"name": "Rhyhorn",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_STEVE_5": [
+{
+"name": "Aggron",
+"item": "",
+"lv": 35
+},
+{
+"name": "Rhydon",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_LUIS": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_DOMINIK": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_DOUGLAS": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 24
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 24
+}
+],
+"TRAINER_DARRIN": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 24
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 24
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 24
+}
+],
+"TRAINER_TONY_1": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_JEROME": [
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_MATTHEW": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_DAVID": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 25
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_SPENCER": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 33
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_ROLAND": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_NOLEN": [
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_STAN": [
+{
+"name": "Horsea",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_BARRY": [
+{
+"name": "Gyarados",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_DEAN": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 31
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 31
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_RODNEY": [
+{
+"name": "Gyarados",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_RICHARD": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_HERMAN": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 33
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_SANTIAGO": [
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 33
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_GILBERT": [
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_FRANKLIN": [
+{
+"name": "Sealeo",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_KEVIN": [
+{
+"name": "Spheal",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_JACK": [
+{
+"name": "Gyarados",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_DUDLEY": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 33
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 33
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_CHAD": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 33
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_TONY_2": [
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_TONY_3": [
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_TONY_4": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 34
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_TONY_5": [
+{
+"name": "Starmie",
+"item": "",
+"lv": 37
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_TAKAO": [
+{
+"name": "Machop",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_HITOSHI": [
+{
+"name": "Machop",
+"item": "",
+"lv": 32
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_KIYO": [
+{
+"name": "Hariyama",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_KOICHI": [
+{
+"name": "Machop",
+"item": "",
+"lv": 24
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_NOB_1": [
+{
+"name": "Machop",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_NOB_2": [
+{
+"name": "Machoke",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_NOB_3": [
+{
+"name": "Machop",
+"item": "",
+"lv": 29
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_NOB_4": [
+{
+"name": "Machop",
+"item": "",
+"lv": 31
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 31
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_NOB_5": [
+{
+"name": "Machop",
+"item": "",
+"lv": 33
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 33
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 33
+},
+{
+"name": "Machamp",
+"item": "Black Belt",
+"lv": 33
+}
+],
+"TRAINER_YUJI": [
+{
+"name": "Makuhita",
+"item": "",
+"lv": 26
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_DAISUKE": [
+{
+"name": "Machop",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_ATSUSHI": [
+{
+"name": "Hariyama",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_KIRK": [
+{
+"name": "Electrike",
+"item": "",
+"lv": 17
+},
+{
+"name": "Voltorb",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_GRUNT_AQUA_HIDEOUT_7": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 31
+},
+{
+"name": "Golbat",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_GRUNT_AQUA_HIDEOUT_8": [
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 32
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_SHAWN": [
+{
+"name": "Voltorb",
+"item": "",
+"lv": 17
+},
+{
+"name": "Magnemite",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_FERNANDO_1": [
+{
+"name": "Electrike",
+"item": "",
+"lv": 30
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_DALTON_1": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 15
+},
+{
+"name": "Whismur",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_DALTON_2": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 25
+},
+{
+"name": "Whismur",
+"item": "",
+"lv": 25
+},
+{
+"name": "Magnemite",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_DALTON_3": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 28
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 28
+},
+{
+"name": "Magnemite",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_DALTON_4": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 31
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 31
+},
+{
+"name": "Magneton",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_DALTON_5": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 34
+},
+{
+"name": "Exploud",
+"item": "",
+"lv": 34
+},
+{
+"name": "Magneton",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_COLE": [
+{
+"name": "Numel",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_JEFF": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 22
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_AXLE": [
+{
+"name": "Numel",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_JACE": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_KEEGAN": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_BERNIE_1": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 18
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_BERNIE_2": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 26
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_BERNIE_3": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 29
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_BERNIE_4": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 32
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_BERNIE_5": [
+{
+"name": "Magcargo",
+"item": "",
+"lv": 35
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_DREW": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_BEAU": [
+{
+"name": "Baltoy",
+"item": "",
+"lv": 21
+},
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 21
+},
+{
+"name": "Baltoy",
+"item": "",
+"lv": 21
+}
+],
+"TRAINER_LARRY": [
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_SHANE": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 18
+},
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_JUSTIN": [
+{
+"name": "Kecleon",
+"item": "",
+"lv": 24
+}
+],
+"TRAINER_ETHAN_1": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 20
+},
+{
+"name": "Taillow",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_AUTUMN": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 21
+}
+],
+"TRAINER_TRAVIS": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_ETHAN_2": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 26
+},
+{
+"name": "Taillow",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_ETHAN_3": [
+{
+"name": "Linoone",
+"item": "",
+"lv": 29
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_ETHAN_4": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 31
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 31
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_ETHAN_5": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 34
+},
+{
+"name": "Sandslash",
+"item": "",
+"lv": 34
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_BRENT": [
+{
+"name": "Surskit",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_DONALD": [
+{
+"name": "Wurmple",
+"item": "",
+"lv": 24
+},
+{
+"name": "Silcoon",
+"item": "",
+"lv": 24
+},
+{
+"name": "Beautifly",
+"item": "",
+"lv": 24
+}
+],
+"TRAINER_TAYLOR": [
+{
+"name": "Wurmple",
+"item": "",
+"lv": 27
+},
+{
+"name": "Cascoon",
+"item": "",
+"lv": 27
+},
+{
+"name": "Dustox",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_JEFFREY_1": [
+{
+"name": "Surskit",
+"item": "",
+"lv": 27
+},
+{
+"name": "Surskit",
+"item": "",
+"lv": 27
+},
+{
+"name": "Surskit",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_DEREK": [
+{
+"name": "Dustox",
+"item": "",
+"lv": 16
+},
+{
+"name": "Beautifly",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_JEFFREY_2": [
+{
+"name": "Surskit",
+"item": "",
+"lv": 31
+},
+{
+"name": "Surskit",
+"item": "",
+"lv": 31
+},
+{
+"name": "Surskit",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_JEFFREY_3": [
+{
+"name": "Surskit",
+"item": "",
+"lv": 34
+},
+{
+"name": "Surskit",
+"item": "",
+"lv": 34
+},
+{
+"name": "Masquerain",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_JEFFREY_4": [
+{
+"name": "Surskit",
+"item": "",
+"lv": 36
+},
+{
+"name": "Wurmple",
+"item": "",
+"lv": 36
+},
+{
+"name": "Surskit",
+"item": "",
+"lv": 36
+},
+{
+"name": "Masquerain",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_JEFFREY_5": [
+{
+"name": "Surskit",
+"item": "",
+"lv": 38
+},
+{
+"name": "Dustox",
+"item": "",
+"lv": 38
+},
+{
+"name": "Surskit",
+"item": "",
+"lv": 38
+},
+{
+"name": "Masquerain",
+"item": "Silver Powder",
+"lv": 38
+},
+{
+"name": "Beautifly",
+"item": "",
+"lv": 38
+}
+],
+"TRAINER_EDWARD": [
+{
+"name": "Abra",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_PRESTON": [
+{
+"name": "Kirlia",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_VIRGIL": [
+{
+"name": "Ralts",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_BLAKE": [
+{
+"name": "Girafarig",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_WILLIAM": [
+{
+"name": "Ralts",
+"item": "",
+"lv": 26
+},
+{
+"name": "Ralts",
+"item": "",
+"lv": 26
+},
+{
+"name": "Kirlia",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_JOSHUA": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 41
+},
+{
+"name": "Solrock",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_CAMERON_1": [
+{
+"name": "Solrock",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_CAMERON_2": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 33
+},
+{
+"name": "Solrock",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_CAMERON_3": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 38
+},
+{
+"name": "Solrock",
+"item": "",
+"lv": 38
+}
+],
+"TRAINER_CAMERON_4": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 41
+},
+{
+"name": "Solrock",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_CAMERON_5": [
+{
+"name": "Solrock",
+"item": "",
+"lv": 45
+},
+{
+"name": "Alakazam",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_JACLYN": [
+{
+"name": "Abra",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_HANNAH": [
+{
+"name": "Kirlia",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_SAMANTHA": [
+{
+"name": "Xatu",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_MAURA": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_KAYLA": [
+{
+"name": "Wobbuffet",
+"item": "",
+"lv": 26
+},
+{
+"name": "Natu",
+"item": "",
+"lv": 26
+},
+{
+"name": "Kadabra",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_ALEXIS": [
+{
+"name": "Kirlia",
+"item": "",
+"lv": 41
+},
+{
+"name": "Xatu",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_JACKI_1": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 30
+},
+{
+"name": "Lunatone",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_JACKI_2": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 34
+},
+{
+"name": "Lunatone",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_JACKI_3": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 37
+},
+{
+"name": "Lunatone",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_JACKI_4": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 40
+},
+{
+"name": "Lunatone",
+"item": "",
+"lv": 40
+}
+],
+"TRAINER_JACKI_5": [
+{
+"name": "Lunatone",
+"item": "",
+"lv": 43
+},
+{
+"name": "Alakazam",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_WALTER_1": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_MICAH": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 44
+},
+{
+"name": "Manectric",
+"item": "",
+"lv": 44
+}
+],
+"TRAINER_THOMAS": [
+{
+"name": "Zangoose",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_WALTER_2": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_WALTER_3": [
+{
+"name": "Linoone",
+"item": "",
+"lv": 36
+},
+{
+"name": "Manectric",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_WALTER_4": [
+{
+"name": "Linoone",
+"item": "",
+"lv": 39
+},
+{
+"name": "Manectric",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_WALTER_5": [
+{
+"name": "Linoone",
+"item": "",
+"lv": 41
+},
+{
+"name": "Golduck",
+"item": "",
+"lv": 41
+},
+{
+"name": "Manectric",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_SIDNEY": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 46
+},
+{
+"name": "Shiftry",
+"item": "",
+"lv": 48
+},
+{
+"name": "Cacturne",
+"item": "",
+"lv": 46
+},
+{
+"name": "Crawdaunt",
+"item": "",
+"lv": 48
+},
+{
+"name": "Absol",
+"item": "Absolite",
+"lv": 49
+}
+],
+"TRAINER_PHOEBE": [
+{
+"name": "Dusclops",
+"item": "",
+"lv": 48
+},
+{
+"name": "Banette",
+"item": "",
+"lv": 49
+},
+{
+"name": "Sableye",
+"item": "",
+"lv": 50
+},
+{
+"name": "Banette",
+"item": "Banettite",
+"lv": 49
+},
+{
+"name": "Dusclops",
+"item": "Sitrus Berry",
+"lv": 51
+}
+],
+"TRAINER_GLACIA": [
+{
+"name": "Sealeo",
+"item": "",
+"lv": 50
+},
+{
+"name": "Glalie",
+"item": "",
+"lv": 50
+},
+{
+"name": "Sealeo",
+"item": "",
+"lv": 52
+},
+{
+"name": "Glalie",
+"item": "Glalitite",
+"lv": 52
+},
+{
+"name": "Walrein",
+"item": "Sitrus Berry",
+"lv": 53
+}
+],
+"TRAINER_DRAKE": [
+{
+"name": "Shelgon",
+"item": "",
+"lv": 52
+},
+{
+"name": "Altaria",
+"item": "",
+"lv": 54
+},
+{
+"name": "Kingdra",
+"item": "",
+"lv": 53
+},
+{
+"name": "Flygon",
+"item": "",
+"lv": 53
+},
+{
+"name": "Salamence",
+"item": "Salamencite",
+"lv": 55
+}
+],
+"TRAINER_ROXANNE_1": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 12
+},
+{
+"name": "Geodude",
+"item": "",
+"lv": 12
+},
+{
+"name": "Nosepass",
+"item": "Oran Berry",
+"lv": 15
+}
+],
+"TRAINER_BRAWLY_1": [
+{
+"name": "Machop",
+"item": "",
+"lv": 16
+},
+{
+"name": "Meditite",
+"item": "",
+"lv": 16
+},
+{
+"name": "Makuhita",
+"item": "Sitrus Berry",
+"lv": 19
+}
+],
+"TRAINER_WATTSON_1": [
+{
+"name": "Voltorb",
+"item": "",
+"lv": 20
+},
+{
+"name": "Electrike",
+"item": "",
+"lv": 20
+},
+{
+"name": "Magneton",
+"item": "",
+"lv": 22
+},
+{
+"name": "Manectric",
+"item": "Manectite",
+"lv": 24
+}
+],
+"TRAINER_FLANNERY_1": [
+{
+"name": "Numel",
+"item": "",
+"lv": 24
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 24
+},
+{
+"name": "Camerupt",
+"item": "Cameruptite",
+"lv": 26
+},
+{
+"name": "Torkoal",
+"item": "White Herb",
+"lv": 29
+}
+],
+"TRAINER_NORMAN_1": [
+{
+"name": "Spinda",
+"item": "",
+"lv": 27
+},
+{
+"name": "Vigoroth",
+"item": "",
+"lv": 27
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 29
+},
+{
+"name": "Slaking",
+"item": "Sitrus Berry",
+"lv": 31
+}
+],
+"TRAINER_WINONA_1": [
+{
+"name": "Swablu",
+"item": "",
+"lv": 29
+},
+{
+"name": "Tropius",
+"item": "",
+"lv": 29
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 30
+},
+{
+"name": "Skarmory",
+"item": "",
+"lv": 31
+},
+{
+"name": "Altaria",
+"item": "Altarianite",
+"lv": 33
+}
+],
+"TRAINER_TATE_AND_LIZA_1": [
+{
+"name": "Claydol",
+"item": "",
+"lv": 41
+},
+{
+"name": "Xatu",
+"item": "",
+"lv": 41
+},
+{
+"name": "Lunatone",
+"item": "Sitrus Berry",
+"lv": 42
+},
+{
+"name": "Solrock",
+"item": "Sitrus Berry",
+"lv": 42
+}
+],
+"TRAINER_JUAN_1": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 41
+},
+{
+"name": "Whiscash",
+"item": "",
+"lv": 41
+},
+{
+"name": "Sealeo",
+"item": "",
+"lv": 43
+},
+{
+"name": "Crawdaunt",
+"item": "",
+"lv": 43
+},
+{
+"name": "Kingdra",
+"item": "Chesto Berry",
+"lv": 46
+}
+],
+"TRAINER_JERRY_1": [
+{
+"name": "Ralts",
+"item": "",
+"lv": 9
+}
+],
+"TRAINER_TED": [
+{
+"name": "Ralts",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_PAUL": [
+{
+"name": "Numel",
+"item": "",
+"lv": 15
+},
+{
+"name": "Oddish",
+"item": "",
+"lv": 15
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_JERRY_2": [
+{
+"name": "Ralts",
+"item": "",
+"lv": 26
+},
+{
+"name": "Meditite",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_JERRY_3": [
+{
+"name": "Kirlia",
+"item": "",
+"lv": 29
+},
+{
+"name": "Meditite",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_JERRY_4": [
+{
+"name": "Kirlia",
+"item": "",
+"lv": 32
+},
+{
+"name": "Medicham",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_JERRY_5": [
+{
+"name": "Kirlia",
+"item": "",
+"lv": 34
+},
+{
+"name": "Banette",
+"item": "",
+"lv": 34
+},
+{
+"name": "Medicham",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_KAREN_1": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 9
+}
+],
+"TRAINER_GEORGIA": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 16
+},
+{
+"name": "Beautifly",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_KAREN_2": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 26
+},
+{
+"name": "Whismur",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_KAREN_3": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 29
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_KAREN_4": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 32
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_KAREN_5": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 35
+},
+{
+"name": "Exploud",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_KATE_AND_JOY": [
+{
+"name": "Spinda",
+"item": "",
+"lv": 30
+},
+{
+"name": "Slaking",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_ANNA_AND_MEG_1": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 15
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_ANNA_AND_MEG_2": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 28
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_ANNA_AND_MEG_3": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 31
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_ANNA_AND_MEG_4": [
+{
+"name": "Linoone",
+"item": "",
+"lv": 34
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_ANNA_AND_MEG_5": [
+{
+"name": "Linoone",
+"item": "",
+"lv": 36
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 38
+}
+],
+"TRAINER_VICTOR": [
+{
+"name": "Taillow",
+"item": "Oran Berry",
+"lv": 16
+},
+{
+"name": "Zigzagoon",
+"item": "Oran Berry",
+"lv": 16
+}
+],
+"TRAINER_MIGUEL_1": [
+{
+"name": "Skitty",
+"item": "Oran Berry",
+"lv": 15
+}
+],
+"TRAINER_COLTON": [
+{
+"name": "Skitty",
+"item": "Oran Berry",
+"lv": 22
+},
+{
+"name": "Skitty",
+"item": "Oran Berry",
+"lv": 36
+},
+{
+"name": "Skitty",
+"item": "Oran Berry",
+"lv": 40
+},
+{
+"name": "Skitty",
+"item": "Oran Berry",
+"lv": 12
+},
+{
+"name": "Skitty",
+"item": "Oran Berry",
+"lv": 30
+},
+{
+"name": "Delcatty",
+"item": "Oran Berry",
+"lv": 42
+}
+],
+"TRAINER_MIGUEL_2": [
+{
+"name": "Skitty",
+"item": "Oran Berry",
+"lv": 29
+}
+],
+"TRAINER_MIGUEL_3": [
+{
+"name": "Skitty",
+"item": "Oran Berry",
+"lv": 32
+}
+],
+"TRAINER_MIGUEL_4": [
+{
+"name": "Delcatty",
+"item": "Oran Berry",
+"lv": 35
+}
+],
+"TRAINER_MIGUEL_5": [
+{
+"name": "Delcatty",
+"item": "Sitrus Berry",
+"lv": 38
+}
+],
+"TRAINER_VICTORIA": [
+{
+"name": "Roselia",
+"item": "Oran Berry",
+"lv": 17
+}
+],
+"TRAINER_VANESSA": [
+{
+"name": "Pikachu",
+"item": "Oran Berry",
+"lv": 30
+}
+],
+"TRAINER_BETHANY": [
+{
+"name": "Azurill",
+"item": "Oran Berry",
+"lv": 35
+},
+{
+"name": "Marill",
+"item": "Oran Berry",
+"lv": 37
+},
+{
+"name": "Azumarill",
+"item": "Oran Berry",
+"lv": 39
+}
+],
+"TRAINER_ISABEL_1": [
+{
+"name": "Plusle",
+"item": "Oran Berry",
+"lv": 14
+},
+{
+"name": "Minun",
+"item": "Oran Berry",
+"lv": 14
+}
+],
+"TRAINER_ISABEL_2": [
+{
+"name": "Plusle",
+"item": "Oran Berry",
+"lv": 26
+},
+{
+"name": "Minun",
+"item": "Oran Berry",
+"lv": 26
+}
+],
+"TRAINER_ISABEL_3": [
+{
+"name": "Plusle",
+"item": "Oran Berry",
+"lv": 29
+},
+{
+"name": "Minun",
+"item": "Oran Berry",
+"lv": 29
+}
+],
+"TRAINER_ISABEL_4": [
+{
+"name": "Plusle",
+"item": "Oran Berry",
+"lv": 32
+},
+{
+"name": "Minun",
+"item": "Oran Berry",
+"lv": 32
+}
+],
+"TRAINER_ISABEL_5": [
+{
+"name": "Plusle",
+"item": "Sitrus Berry",
+"lv": 35
+},
+{
+"name": "Minun",
+"item": "Sitrus Berry",
+"lv": 35
+}
+],
+"TRAINER_TIMOTHY_1": [
+{
+"name": "Hariyama",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_TIMOTHY_2": [
+{
+"name": "Hariyama",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_TIMOTHY_3": [
+{
+"name": "Hariyama",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_TIMOTHY_4": [
+{
+"name": "Hariyama",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_TIMOTHY_5": [
+{
+"name": "Hariyama",
+"item": "",
+"lv": 42
+}
+],
+"TRAINER_VICKY": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_SHELBY_1": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 21
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 21
+}
+],
+"TRAINER_SHELBY_2": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 30
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_SHELBY_3": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 33
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_SHELBY_4": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 36
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_SHELBY_5": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 39
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_CALVIN_1": [
+{
+"name": "Poochyena",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_BILLY": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 5
+},
+{
+"name": "Seedot",
+"item": "",
+"lv": 7
+}
+],
+"TRAINER_JOSH": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 10
+}
+],
+"TRAINER_TOMMY": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 8
+},
+{
+"name": "Geodude",
+"item": "",
+"lv": 8
+}
+],
+"TRAINER_JOEY": [
+{
+"name": "Machop",
+"item": "",
+"lv": 9
+}
+],
+"TRAINER_BEN": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 17
+},
+{
+"name": "Gulpin",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_QUINCY": [
+{
+"name": "Slaking",
+"item": "",
+"lv": 43
+},
+{
+"name": "Dusclops",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_KATELYNN": [
+{
+"name": "Gardevoir",
+"item": "",
+"lv": 43
+},
+{
+"name": "Slaking",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_JAYLEN": [
+{
+"name": "Trapinch",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_DILLON": [
+{
+"name": "Aron",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_CALVIN_2": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_CALVIN_3": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 28
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_CALVIN_4": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 31
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 29
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_CALVIN_5": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 34
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 32
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_EDDIE": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 14
+},
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_ALLEN": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 4
+},
+{
+"name": "Taillow",
+"item": "",
+"lv": 3
+}
+],
+"TRAINER_TIMMY": [
+{
+"name": "Aron",
+"item": "",
+"lv": 15
+},
+{
+"name": "Electrike",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_WALLACE": [
+{
+"name": "Wailord",
+"item": "",
+"lv": 57
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 55
+},
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 56
+},
+{
+"name": "Whiscash",
+"item": "",
+"lv": 56
+},
+{
+"name": "Gyarados",
+"item": "Gyaradosite",
+"lv": 56
+},
+{
+"name": "Milotic",
+"item": "Sitrus Berry",
+"lv": 58
+}
+],
+"TRAINER_ANDREW": [
+{
+"name": "Magikarp",
+"item": "",
+"lv": 5
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 10
+},
+{
+"name": "Magikarp",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_IVAN": [
+{
+"name": "Magikarp",
+"item": "",
+"lv": 5
+},
+{
+"name": "Magikarp",
+"item": "",
+"lv": 6
+},
+{
+"name": "Magikarp",
+"item": "",
+"lv": 7
+}
+],
+"TRAINER_CLAUDE": [
+{
+"name": "Magikarp",
+"item": "",
+"lv": 16
+},
+{
+"name": "Goldeen",
+"item": "",
+"lv": 17
+},
+{
+"name": "Barboach",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_ELLIOT_1": [
+{
+"name": "Magikarp",
+"item": "",
+"lv": 10
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 7
+},
+{
+"name": "Magikarp",
+"item": "",
+"lv": 10
+}
+],
+"TRAINER_NED": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 11
+}
+],
+"TRAINER_DALE": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 11
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 14
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 11
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 14
+}
+],
+"TRAINER_NOLAN": [
+{
+"name": "Barboach",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_BARNY": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 25
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_WADE": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_CARTER": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 25
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_ELLIOT_2": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 24
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 27
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_ELLIOT_3": [
+{
+"name": "Gyarados",
+"item": "",
+"lv": 29
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 26
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 26
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_ELLIOT_4": [
+{
+"name": "Gyarados",
+"item": "",
+"lv": 31
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 30
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 30
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_ELLIOT_5": [
+{
+"name": "Gyarados",
+"item": "",
+"lv": 33
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 33
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 33
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_RONALD": [
+{
+"name": "Magikarp",
+"item": "",
+"lv": 19
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 21
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 23
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 26
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 30
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_JACOB": [
+{
+"name": "Voltorb",
+"item": "",
+"lv": 6
+},
+{
+"name": "Voltorb",
+"item": "",
+"lv": 6
+},
+{
+"name": "Magnemite",
+"item": "",
+"lv": 14
+}
+],
+"TRAINER_ANTHONY": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 14
+},
+{
+"name": "Magnemite",
+"item": "",
+"lv": 14
+}
+],
+"TRAINER_BENJAMIN_1": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_BENJAMIN_2": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_BENJAMIN_3": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_BENJAMIN_4": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_BENJAMIN_5": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_ABIGAIL_1": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_JASMINE": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 14
+},
+{
+"name": "Magnemite",
+"item": "",
+"lv": 14
+},
+{
+"name": "Voltorb",
+"item": "",
+"lv": 6
+}
+],
+"TRAINER_ABIGAIL_2": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_ABIGAIL_3": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_ABIGAIL_4": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_ABIGAIL_5": [
+{
+"name": "Magneton",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_DYLAN_1": [
+{
+"name": "Doduo",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_DYLAN_2": [
+{
+"name": "Doduo",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_DYLAN_3": [
+{
+"name": "Doduo",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_DYLAN_4": [
+{
+"name": "Dodrio",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_DYLAN_5": [
+{
+"name": "Dodrio",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_MARIA_1": [
+{
+"name": "Doduo",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_MARIA_2": [
+{
+"name": "Doduo",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_MARIA_3": [
+{
+"name": "Doduo",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_MARIA_4": [
+{
+"name": "Dodrio",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_MARIA_5": [
+{
+"name": "Dodrio",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_CAMDEN": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 33
+},
+{
+"name": "Staryu",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_DEMETRIUS": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 25
+},
+{
+"name": "Electrike",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_ISAIAH_1": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_PABLO_1": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 33
+},
+{
+"name": "Staryu",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_CHASE": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 26
+},
+{
+"name": "Staryu",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_ISAIAH_2": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_ISAIAH_3": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 42
+}
+],
+"TRAINER_ISAIAH_4": [
+{
+"name": "Starmie",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_ISAIAH_5": [
+{
+"name": "Starmie",
+"item": "",
+"lv": 48
+}
+],
+"TRAINER_ISOBEL": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_DONNY": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 26
+},
+{
+"name": "Staryu",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_TALIA": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_KATELYN_1": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_ALLISON": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 27
+},
+{
+"name": "Staryu",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_KATELYN_2": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_KATELYN_3": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 42
+}
+],
+"TRAINER_KATELYN_4": [
+{
+"name": "Starmie",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_KATELYN_5": [
+{
+"name": "Starmie",
+"item": "",
+"lv": 48
+}
+],
+"TRAINER_NICOLAS_1": [
+{
+"name": "Altaria",
+"item": "",
+"lv": 37
+},
+{
+"name": "Altaria",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_NICOLAS_2": [
+{
+"name": "Altaria",
+"item": "",
+"lv": 41
+},
+{
+"name": "Altaria",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_NICOLAS_3": [
+{
+"name": "Altaria",
+"item": "",
+"lv": 44
+},
+{
+"name": "Altaria",
+"item": "",
+"lv": 44
+}
+],
+"TRAINER_NICOLAS_4": [
+{
+"name": "Bagon",
+"item": "",
+"lv": 46
+},
+{
+"name": "Altaria",
+"item": "",
+"lv": 46
+},
+{
+"name": "Altaria",
+"item": "",
+"lv": 46
+}
+],
+"TRAINER_NICOLAS_5": [
+{
+"name": "Altaria",
+"item": "",
+"lv": 49
+},
+{
+"name": "Altaria",
+"item": "",
+"lv": 49
+},
+{
+"name": "Shelgon",
+"item": "Dragon Fang",
+"lv": 49
+}
+],
+"TRAINER_AARON": [
+{
+"name": "Bagon",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_PERRY": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_HUGH": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 25
+},
+{
+"name": "Tropius",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_PHIL": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_JARED": [
+{
+"name": "Doduo",
+"item": "",
+"lv": 27
+},
+{
+"name": "Skarmory",
+"item": "",
+"lv": 27
+},
+{
+"name": "Tropius",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_HUMBERTO": [
+{
+"name": "Skarmory",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_PRESLEY": [
+{
+"name": "Tropius",
+"item": "",
+"lv": 33
+},
+{
+"name": "Xatu",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_EDWARDO": [
+{
+"name": "Doduo",
+"item": "",
+"lv": 29
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_COLIN": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 28
+},
+{
+"name": "Natu",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_ROBERT_1": [
+{
+"name": "Swablu",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_BENNY": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 36
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 36
+},
+{
+"name": "Xatu",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_CHESTER": [
+{
+"name": "Taillow",
+"item": "",
+"lv": 25
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_ROBERT_2": [
+{
+"name": "Natu",
+"item": "",
+"lv": 32
+},
+{
+"name": "Swablu",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_ROBERT_3": [
+{
+"name": "Natu",
+"item": "",
+"lv": 35
+},
+{
+"name": "Altaria",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_ROBERT_4": [
+{
+"name": "Natu",
+"item": "",
+"lv": 38
+},
+{
+"name": "Altaria",
+"item": "",
+"lv": 38
+}
+],
+"TRAINER_ROBERT_5": [
+{
+"name": "Altaria",
+"item": "",
+"lv": 41
+},
+{
+"name": "Xatu",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_ALEX": [
+{
+"name": "Natu",
+"item": "",
+"lv": 33
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_BECK": [
+{
+"name": "Tropius",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_YASU": [
+{
+"name": "Ninjask",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_TAKASHI": [
+{
+"name": "Ninjask",
+"item": "",
+"lv": 25
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_DIANNE": [
+{
+"name": "Claydol",
+"item": "",
+"lv": 43
+},
+{
+"name": "Lanturn",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_JANI": [
+{
+"name": "Marill",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_LAO_1": [
+{
+"name": "Koffing",
+"item": "",
+"lv": 17
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 17
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_LUNG": [
+{
+"name": "Koffing",
+"item": "",
+"lv": 18
+},
+{
+"name": "Ninjask",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_LAO_2": [
+{
+"name": "Koffing",
+"item": "",
+"lv": 24
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 24
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 24
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_LAO_3": [
+{
+"name": "Koffing",
+"item": "",
+"lv": 27
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 27
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 27
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_LAO_4": [
+{
+"name": "Koffing",
+"item": "",
+"lv": 30
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 30
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 30
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_LAO_5": [
+{
+"name": "Koffing",
+"item": "",
+"lv": 33
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 33
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 33
+},
+{
+"name": "Weezing",
+"item": "Smoke Ball",
+"lv": 35
+}
+],
+"TRAINER_JOCELYN": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_LAURA": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_CYNDY_1": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 18
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_CORA": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_PAULA": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_CYNDY_2": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 26
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_CYNDY_3": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 29
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_CYNDY_4": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 32
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_CYNDY_5": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 35
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_MADELINE_1": [
+{
+"name": "Numel",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_CLARISSA": [
+{
+"name": "Roselia",
+"item": "",
+"lv": 28
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_ANGELICA": [
+{
+"name": "Castform",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_MADELINE_2": [
+{
+"name": "Numel",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_MADELINE_3": [
+{
+"name": "Numel",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_MADELINE_4": [
+{
+"name": "Roselia",
+"item": "",
+"lv": 34
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_MADELINE_5": [
+{
+"name": "Roselia",
+"item": "",
+"lv": 37
+},
+{
+"name": "Camerupt",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_BEVERLY": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 25
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_IMANI": [
+{
+"name": "Marill",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_KYLA": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_DENISE": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 25
+},
+{
+"name": "Goldeen",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_BETH": [
+{
+"name": "Goldeen",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_TARA": [
+{
+"name": "Horsea",
+"item": "",
+"lv": 25
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_MISSY": [
+{
+"name": "Goldeen",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_ALICE": [
+{
+"name": "Goldeen",
+"item": "",
+"lv": 24
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 24
+},
+{
+"name": "Goldeen",
+"item": "",
+"lv": 24
+}
+],
+"TRAINER_JENNY_1": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_GRACE": [
+{
+"name": "Marill",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_TANYA": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_SHARON": [
+{
+"name": "Seaking",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_NIKKI": [
+{
+"name": "Marill",
+"item": "",
+"lv": 33
+},
+{
+"name": "Spheal",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_BRENDA": [
+{
+"name": "Goldeen",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_KATIE": [
+{
+"name": "Goldeen",
+"item": "",
+"lv": 33
+},
+{
+"name": "Spheal",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_SUSIE": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_KARA": [
+{
+"name": "Seaking",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_DANA": [
+{
+"name": "Azumarill",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_SIENNA": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 33
+},
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_DEBRA": [
+{
+"name": "Seaking",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_LINDA": [
+{
+"name": "Horsea",
+"item": "",
+"lv": 33
+},
+{
+"name": "Seadra",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_KAYLEE": [
+{
+"name": "Lanturn",
+"item": "",
+"lv": 34
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_LAUREL": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 33
+},
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_CARLEE": [
+{
+"name": "Seaking",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_JENNY_2": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 38
+}
+],
+"TRAINER_JENNY_3": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_JENNY_4": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 43
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_JENNY_5": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 45
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 45
+},
+{
+"name": "Starmie",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_HEIDI": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 22
+},
+{
+"name": "Baltoy",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_BECKY": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 22
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_CAROL": [
+{
+"name": "Taillow",
+"item": "",
+"lv": 17
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_NANCY": [
+{
+"name": "Marill",
+"item": "",
+"lv": 18
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_MARTHA": [
+{
+"name": "Skitty",
+"item": "",
+"lv": 23
+},
+{
+"name": "Swablu",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_DIANA_1": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 19
+},
+{
+"name": "Oddish",
+"item": "",
+"lv": 19
+},
+{
+"name": "Swablu",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_CEDRIC": [
+{
+"name": "Wobbuffet",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_IRENE": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 17
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_DIANA_2": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 25
+},
+{
+"name": "Gloom",
+"item": "",
+"lv": 25
+},
+{
+"name": "Swablu",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_DIANA_3": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 28
+},
+{
+"name": "Gloom",
+"item": "",
+"lv": 28
+},
+{
+"name": "Swablu",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_DIANA_4": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 31
+},
+{
+"name": "Gloom",
+"item": "",
+"lv": 31
+},
+{
+"name": "Swablu",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_DIANA_5": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 40
+},
+{
+"name": "Vileplume",
+"item": "",
+"lv": 40
+},
+{
+"name": "Altaria",
+"item": "",
+"lv": 40
+}
+],
+"TRAINER_AMY_AND_LIV_1": [
+{
+"name": "Plusle",
+"item": "",
+"lv": 15
+},
+{
+"name": "Minun",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_AMY_AND_LIV_2": [
+{
+"name": "Plusle",
+"item": "",
+"lv": 27
+},
+{
+"name": "Minun",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_GINA_AND_MIA_1": [
+{
+"name": "Seedot",
+"item": "",
+"lv": 6
+},
+{
+"name": "Lotad",
+"item": "",
+"lv": 6
+}
+],
+"TRAINER_MIU_AND_YUKI": [
+{
+"name": "Beautifly",
+"item": "",
+"lv": 26
+},
+{
+"name": "Dustox",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_AMY_AND_LIV_3": [
+{
+"name": "Plusle",
+"item": "",
+"lv": 9
+},
+{
+"name": "Minun",
+"item": "",
+"lv": 9
+}
+],
+"TRAINER_GINA_AND_MIA_2": [
+{
+"name": "Duskull",
+"item": "",
+"lv": 10
+},
+{
+"name": "Shroomish",
+"item": "",
+"lv": 10
+}
+],
+"TRAINER_AMY_AND_LIV_4": [
+{
+"name": "Plusle",
+"item": "",
+"lv": 30
+},
+{
+"name": "Minun",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_AMY_AND_LIV_5": [
+{
+"name": "Plusle",
+"item": "",
+"lv": 33
+},
+{
+"name": "Minun",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_AMY_AND_LIV_6": [
+{
+"name": "Plusle",
+"item": "",
+"lv": 36
+},
+{
+"name": "Minun",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_HUEY": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 12
+},
+{
+"name": "Machop",
+"item": "",
+"lv": 12
+}
+],
+"TRAINER_EDMOND": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_ERNEST_1": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 33
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_DWAYNE": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 11
+},
+{
+"name": "Machop",
+"item": "",
+"lv": 11
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 11
+}
+],
+"TRAINER_PHILLIP": [
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 44
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 44
+}
+],
+"TRAINER_LEONARD": [
+{
+"name": "Machop",
+"item": "",
+"lv": 43
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 43
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_DUNCAN": [
+{
+"name": "Spheal",
+"item": "",
+"lv": 25
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_ERNEST_2": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 36
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 36
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_ERNEST_3": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 39
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 39
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_ERNEST_4": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 42
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 42
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 42
+}
+],
+"TRAINER_ERNEST_5": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 45
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 45
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_ELI": [
+{
+"name": "Numel",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_ANNIKA": [
+{
+"name": "Feebas",
+"item": "Oran Berry",
+"lv": 39
+},
+{
+"name": "Feebas",
+"item": "Oran Berry",
+"lv": 39
+}
+],
+"TRAINER_JAZMYN": [
+{
+"name": "Absol",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_JONAS": [
+{
+"name": "Koffing",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_KAYLEY": [
+{
+"name": "Castform",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_AURON": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 33
+},
+{
+"name": "Machamp",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_KELVIN": [
+{
+"name": "Machoke",
+"item": "",
+"lv": 33
+},
+{
+"name": "Spheal",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_MARLEY": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_REYNA": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 33
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_HUDSON": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_CONOR": [
+{
+"name": "Chinchou",
+"item": "",
+"lv": 33
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_EDWIN_1": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 14
+},
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 14
+}
+],
+"TRAINER_HECTOR": [
+{
+"name": "Zangoose",
+"item": "",
+"lv": 18
+},
+{
+"name": "Seviper",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_TABITHA_MOSSDEEP": [
+{
+"name": "Camerupt",
+"item": "",
+"lv": 36
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 38
+},
+{
+"name": "Golbat",
+"item": "",
+"lv": 40
+}
+],
+"TRAINER_EDWIN_2": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 26
+},
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_EDWIN_3": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 29
+},
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_EDWIN_4": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 32
+},
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_EDWIN_5": [
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 35
+},
+{
+"name": "Shiftry",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_WALLY_VR_1": [
+{
+"name": "Altaria",
+"item": "",
+"lv": 44
+},
+{
+"name": "Delcatty",
+"item": "",
+"lv": 43
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 44
+},
+{
+"name": "Magneton",
+"item": "",
+"lv": 41
+},
+{
+"name": "Gardevoir",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_BRENDAN_ROUTE_103_MUDKIP": [
+{
+"name": "Treecko",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_BRENDAN_ROUTE_110_MUDKIP": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 18
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 18
+},
+{
+"name": "Grovyle",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_BRENDAN_ROUTE_119_MUDKIP": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 29
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 29
+},
+{
+"name": "Grovyle",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_BRENDAN_ROUTE_103_TREECKO": [
+{
+"name": "Torchic",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_BRENDAN_ROUTE_110_TREECKO": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 18
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 18
+},
+{
+"name": "Combusken",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_BRENDAN_ROUTE_119_TREECKO": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 29
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 29
+},
+{
+"name": "Combusken",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_BRENDAN_ROUTE_103_TORCHIC": [
+{
+"name": "Mudkip",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_BRENDAN_ROUTE_110_TORCHIC": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 18
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 18
+},
+{
+"name": "Marshtomp",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_BRENDAN_ROUTE_119_TORCHIC": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 29
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 29
+},
+{
+"name": "Marshtomp",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_MAY_ROUTE_103_MUDKIP": [
+{
+"name": "Treecko",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_MAY_ROUTE_110_MUDKIP": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 18
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 18
+},
+{
+"name": "Grovyle",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_MAY_ROUTE_119_MUDKIP": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 29
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 29
+},
+{
+"name": "Grovyle",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_MAY_ROUTE_103_TREECKO": [
+{
+"name": "Torchic",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_MAY_ROUTE_110_TREECKO": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 18
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 18
+},
+{
+"name": "Combusken",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_MAY_ROUTE_119_TREECKO": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 29
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 29
+},
+{
+"name": "Combusken",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_MAY_ROUTE_103_TORCHIC": [
+{
+"name": "Mudkip",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_MAY_ROUTE_110_TORCHIC": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 18
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 18
+},
+{
+"name": "Marshtomp",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_MAY_ROUTE_119_TORCHIC": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 29
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 29
+},
+{
+"name": "Marshtomp",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_ISAAC_1": [
+{
+"name": "Whismur",
+"item": "",
+"lv": 11
+},
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 11
+},
+{
+"name": "Aron",
+"item": "",
+"lv": 11
+},
+{
+"name": "Poochyena",
+"item": "",
+"lv": 11
+},
+{
+"name": "Taillow",
+"item": "",
+"lv": 11
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 11
+}
+],
+"TRAINER_DAVIS": [
+{
+"name": "Pinsir",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_MITCHELL": [
+{
+"name": "Lunatone",
+"item": "",
+"lv": 43
+},
+{
+"name": "Solrock",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_ISAAC_2": [
+{
+"name": "Loudred",
+"item": "",
+"lv": 22
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 22
+},
+{
+"name": "Aron",
+"item": "",
+"lv": 22
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 22
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 22
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_ISAAC_3": [
+{
+"name": "Loudred",
+"item": "",
+"lv": 25
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 25
+},
+{
+"name": "Aron",
+"item": "",
+"lv": 25
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 25
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 25
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_ISAAC_4": [
+{
+"name": "Loudred",
+"item": "",
+"lv": 28
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 28
+},
+{
+"name": "Aron",
+"item": "",
+"lv": 28
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 28
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 28
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_ISAAC_5": [
+{
+"name": "Loudred",
+"item": "",
+"lv": 31
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 31
+},
+{
+"name": "Lairon",
+"item": "",
+"lv": 31
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 31
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 31
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_LYDIA_1": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 11
+},
+{
+"name": "Shroomish",
+"item": "",
+"lv": 11
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 11
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 11
+},
+{
+"name": "Skitty",
+"item": "",
+"lv": 11
+},
+{
+"name": "Goldeen",
+"item": "",
+"lv": 11
+}
+],
+"TRAINER_HALLE": [
+{
+"name": "Sableye",
+"item": "",
+"lv": 43
+},
+{
+"name": "Absol",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_GARRISON": [
+{
+"name": "Sandslash",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_LYDIA_2": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 22
+},
+{
+"name": "Shroomish",
+"item": "",
+"lv": 22
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 22
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 22
+},
+{
+"name": "Skitty",
+"item": "",
+"lv": 22
+},
+{
+"name": "Goldeen",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_LYDIA_3": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 25
+},
+{
+"name": "Breloom",
+"item": "",
+"lv": 25
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 25
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 25
+},
+{
+"name": "Delcatty",
+"item": "",
+"lv": 25
+},
+{
+"name": "Goldeen",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_LYDIA_4": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 28
+},
+{
+"name": "Breloom",
+"item": "",
+"lv": 28
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 28
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 28
+},
+{
+"name": "Delcatty",
+"item": "",
+"lv": 28
+},
+{
+"name": "Goldeen",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_LYDIA_5": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 31
+},
+{
+"name": "Breloom",
+"item": "",
+"lv": 31
+},
+{
+"name": "Azumarill",
+"item": "",
+"lv": 31
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 31
+},
+{
+"name": "Delcatty",
+"item": "",
+"lv": 31
+},
+{
+"name": "Seaking",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_JACKSON_1": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_LORENZO": [
+{
+"name": "Seedot",
+"item": "",
+"lv": 28
+},
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 28
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_SEBASTIAN": [
+{
+"name": "Cacturne",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_JACKSON_2": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_JACKSON_3": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_JACKSON_4": [
+{
+"name": "Breloom",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_JACKSON_5": [
+{
+"name": "Kecleon",
+"item": "",
+"lv": 39
+},
+{
+"name": "Breloom",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_CATHERINE_1": [
+{
+"name": "Gloom",
+"item": "",
+"lv": 26
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_JENNA": [
+{
+"name": "Lotad",
+"item": "",
+"lv": 28
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 28
+},
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_SOPHIA": [
+{
+"name": "Swablu",
+"item": "",
+"lv": 38
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 38
+}
+],
+"TRAINER_CATHERINE_2": [
+{
+"name": "Gloom",
+"item": "",
+"lv": 30
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_CATHERINE_3": [
+{
+"name": "Gloom",
+"item": "",
+"lv": 33
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_CATHERINE_4": [
+{
+"name": "Gloom",
+"item": "",
+"lv": 36
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_CATHERINE_5": [
+{
+"name": "Bellossom",
+"item": "",
+"lv": 39
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_JULIO": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 21
+}
+],
+"TRAINER_GRUNT_SEAFLOOR_CAVERN_5": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 35
+},
+{
+"name": "Golbat",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_GRUNT_UNUSED": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 31
+},
+{
+"name": "Zubat",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_GRUNT_MT_PYRE_4": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 30
+},
+{
+"name": "Zubat",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_GRUNT_JAGGED_PASS": [
+{
+"name": "Poochyena",
+"item": "",
+"lv": 22
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_MARC": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 8
+},
+{
+"name": "Geodude",
+"item": "",
+"lv": 8
+}
+],
+"TRAINER_BRENDEN": [
+{
+"name": "Machop",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_LILITH": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_CRISTIAN": [
+{
+"name": "Makuhita",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_SYLVIA": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_LEONARDO": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_ATHENA": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 32
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_HARRISON": [
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_GRUNT_MT_CHIMNEY_2": [
+{
+"name": "Zubat",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_CLARENCE": [
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_TERRY": [
+{
+"name": "Girafarig",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_NATE": [
+{
+"name": "Spoink",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_KATHLEEN": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_CLIFFORD": [
+{
+"name": "Girafarig",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_NICHOLAS": [
+{
+"name": "Wobbuffet",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_GRUNT_SPACE_CENTER_3": [
+{
+"name": "Golbat",
+"item": "",
+"lv": 31
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_GRUNT_SPACE_CENTER_4": [
+{
+"name": "Baltoy",
+"item": "",
+"lv": 32
+},
+{
+"name": "Kadabra",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_GRUNT_SPACE_CENTER_5": [
+{
+"name": "Golbat",
+"item": "",
+"lv": 32
+},
+{
+"name": "Hypno",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_GRUNT_SPACE_CENTER_6": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 32
+},
+{
+"name": "Grimer",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_GRUNT_SPACE_CENTER_7": [
+{
+"name": "Baltoy",
+"item": "",
+"lv": 32
+},
+{
+"name": "Sableye",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_MACEY": [
+{
+"name": "Natu",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_BRENDAN_RUSTBORO_TREECKO": [
+{
+"name": "Lotad",
+"item": "",
+"lv": 13
+},
+{
+"name": "Torchic",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_BRENDAN_RUSTBORO_MUDKIP": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 13
+},
+{
+"name": "Treecko",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_PAXTON": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 33
+},
+{
+"name": "Breloom",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_ISABELLA": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_GRUNT_WEATHER_INST_5": [
+{
+"name": "Zubat",
+"item": "",
+"lv": 27
+},
+{
+"name": "Poochyena",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_TABITHA_MT_CHIMNEY": [
+{
+"name": "Numel",
+"item": "",
+"lv": 18
+},
+{
+"name": "Poochyena",
+"item": "",
+"lv": 20
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 22
+},
+{
+"name": "Zubat",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_JONATHAN": [
+{
+"name": "Kecleon",
+"item": "",
+"lv": 33
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_BRENDAN_RUSTBORO_TORCHIC": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 13
+},
+{
+"name": "Mudkip",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_MAY_RUSTBORO_MUDKIP": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 13
+},
+{
+"name": "Treecko",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_MAXIE_MAGMA_HIDEOUT": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 37
+},
+{
+"name": "Crobat",
+"item": "",
+"lv": 38
+},
+{
+"name": "Camerupt",
+"item": "Cameruptite",
+"lv": 39
+}
+],
+"TRAINER_MAXIE_MT_CHIMNEY": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 24
+},
+{
+"name": "Zubat",
+"item": "",
+"lv": 24
+},
+{
+"name": "Camerupt",
+"item": "Cameruptite",
+"lv": 25
+}
+],
+"TRAINER_TIANA": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 4
+},
+{
+"name": "Shroomish",
+"item": "",
+"lv": 4
+}
+],
+"TRAINER_HALEY_1": [
+{
+"name": "Lotad",
+"item": "",
+"lv": 6
+},
+{
+"name": "Shroomish",
+"item": "",
+"lv": 6
+}
+],
+"TRAINER_JANICE": [
+{
+"name": "Marill",
+"item": "",
+"lv": 9
+}
+],
+"TRAINER_VIVI": [
+{
+"name": "Marill",
+"item": "",
+"lv": 15
+},
+{
+"name": "Shroomish",
+"item": "",
+"lv": 15
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_HALEY_2": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 26
+},
+{
+"name": "Shroomish",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_HALEY_3": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 29
+},
+{
+"name": "Breloom",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_HALEY_4": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 32
+},
+{
+"name": "Breloom",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_HALEY_5": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 34
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 34
+},
+{
+"name": "Breloom",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_SALLY": [
+{
+"name": "Oddish",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_ROBIN": [
+{
+"name": "Skitty",
+"item": "",
+"lv": 14
+},
+{
+"name": "Shroomish",
+"item": "",
+"lv": 14
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 14
+}
+],
+"TRAINER_ANDREA": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 40
+}
+],
+"TRAINER_CRISSY": [
+{
+"name": "Goldeen",
+"item": "",
+"lv": 39
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_RICK": [
+{
+"name": "Wurmple",
+"item": "",
+"lv": 4
+},
+{
+"name": "Wurmple",
+"item": "",
+"lv": 4
+}
+],
+"TRAINER_LYLE": [
+{
+"name": "Wurmple",
+"item": "",
+"lv": 3
+},
+{
+"name": "Wurmple",
+"item": "",
+"lv": 3
+},
+{
+"name": "Wurmple",
+"item": "",
+"lv": 3
+},
+{
+"name": "Wurmple",
+"item": "",
+"lv": 3
+}
+],
+"TRAINER_JOSE": [
+{
+"name": "Wurmple",
+"item": "",
+"lv": 8
+},
+{
+"name": "Nincada",
+"item": "",
+"lv": 8
+}
+],
+"TRAINER_DOUG": [
+{
+"name": "Nincada",
+"item": "",
+"lv": 28
+},
+{
+"name": "Ninjask",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_GREG": [
+{
+"name": "Volbeat",
+"item": "",
+"lv": 25
+},
+{
+"name": "Illumise",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_KENT": [
+{
+"name": "Ninjask",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_JAMES_1": [
+{
+"name": "Nincada",
+"item": "",
+"lv": 6
+},
+{
+"name": "Nincada",
+"item": "",
+"lv": 6
+}
+],
+"TRAINER_JAMES_2": [
+{
+"name": "Ninjask",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_JAMES_3": [
+{
+"name": "Dustox",
+"item": "",
+"lv": 29
+},
+{
+"name": "Ninjask",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_JAMES_4": [
+{
+"name": "Surskit",
+"item": "",
+"lv": 31
+},
+{
+"name": "Dustox",
+"item": "",
+"lv": 31
+},
+{
+"name": "Ninjask",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_JAMES_5": [
+{
+"name": "Surskit",
+"item": "",
+"lv": 33
+},
+{
+"name": "Ninjask",
+"item": "",
+"lv": 33
+},
+{
+"name": "Dustox",
+"item": "",
+"lv": 33
+},
+{
+"name": "Ninjask",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_BRICE": [
+{
+"name": "Numel",
+"item": "",
+"lv": 17
+},
+{
+"name": "Machop",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_TRENT_1": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 16
+},
+{
+"name": "Geodude",
+"item": "",
+"lv": 17
+},
+{
+"name": "Geodude",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_LENNY": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 18
+},
+{
+"name": "Machop",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_LUCAS_1": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 18
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_ALAN": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 22
+},
+{
+"name": "Nosepass",
+"item": "",
+"lv": 22
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_CLARK": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 8
+}
+],
+"TRAINER_ERIC": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 20
+},
+{
+"name": "Baltoy",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_LUCAS_2": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 9
+}
+],
+"TRAINER_MIKE_1": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 10
+},
+{
+"name": "Poochyena",
+"item": "",
+"lv": 10
+}
+],
+"TRAINER_MIKE_2": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 16
+},
+{
+"name": "Geodude",
+"item": "",
+"lv": 16
+},
+{
+"name": "Machop",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_TRENT_2": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 24
+},
+{
+"name": "Geodude",
+"item": "",
+"lv": 24
+},
+{
+"name": "Geodude",
+"item": "",
+"lv": 24
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 24
+}
+],
+"TRAINER_TRENT_3": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 27
+},
+{
+"name": "Geodude",
+"item": "",
+"lv": 27
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 27
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_TRENT_4": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 30
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 30
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 30
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_TRENT_5": [
+{
+"name": "Graveler",
+"item": "",
+"lv": 33
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 33
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 33
+},
+{
+"name": "Golem",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_DEZ_AND_LUKE": [
+{
+"name": "Delcatty",
+"item": "",
+"lv": 31
+},
+{
+"name": "Manectric",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_LEA_AND_JED": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 45
+},
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 45
+}
+],
+"TRAINER_KIRA_AND_DAN_1": [
+{
+"name": "Volbeat",
+"item": "",
+"lv": 25
+},
+{
+"name": "Illumise",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_KIRA_AND_DAN_2": [
+{
+"name": "Volbeat",
+"item": "",
+"lv": 30
+},
+{
+"name": "Illumise",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_KIRA_AND_DAN_3": [
+{
+"name": "Volbeat",
+"item": "",
+"lv": 33
+},
+{
+"name": "Illumise",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_KIRA_AND_DAN_4": [
+{
+"name": "Volbeat",
+"item": "",
+"lv": 36
+},
+{
+"name": "Illumise",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_KIRA_AND_DAN_5": [
+{
+"name": "Volbeat",
+"item": "",
+"lv": 39
+},
+{
+"name": "Illumise",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_JOHANNA": [
+{
+"name": "Goldeen",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_GERALD": [
+{
+"name": "Kecleon",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_VIVIAN": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 17
+},
+{
+"name": "Meditite",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_DANIELLE": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_HIDEO": [
+{
+"name": "Koffing",
+"item": "",
+"lv": 25
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_KEIGO": [
+{
+"name": "Koffing",
+"item": "",
+"lv": 28
+},
+{
+"name": "Ninjask",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_RILEY": [
+{
+"name": "Nincada",
+"item": "",
+"lv": 28
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_FLINT": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 29
+},
+{
+"name": "Xatu",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_ASHLEY": [
+{
+"name": "Swablu",
+"item": "",
+"lv": 27
+},
+{
+"name": "Swablu",
+"item": "",
+"lv": 27
+},
+{
+"name": "Swablu",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_WALLY_MAUVILLE": [
+{
+"name": "Ralts",
+"item": "",
+"lv": 16
+}
+],
+"TRAINER_WALLY_VR_2": [
+{
+"name": "Altaria",
+"item": "",
+"lv": 47
+},
+{
+"name": "Delcatty",
+"item": "",
+"lv": 46
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 47
+},
+{
+"name": "Magneton",
+"item": "",
+"lv": 44
+},
+{
+"name": "Gardevoir",
+"item": "",
+"lv": 48
+}
+],
+"TRAINER_WALLY_VR_3": [
+{
+"name": "Altaria",
+"item": "",
+"lv": 50
+},
+{
+"name": "Delcatty",
+"item": "",
+"lv": 49
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 50
+},
+{
+"name": "Magneton",
+"item": "",
+"lv": 47
+},
+{
+"name": "Gardevoir",
+"item": "",
+"lv": 51
+}
+],
+"TRAINER_WALLY_VR_4": [
+{
+"name": "Altaria",
+"item": "",
+"lv": 53
+},
+{
+"name": "Delcatty",
+"item": "",
+"lv": 52
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 53
+},
+{
+"name": "Magneton",
+"item": "",
+"lv": 50
+},
+{
+"name": "Gardevoir",
+"item": "",
+"lv": 54
+}
+],
+"TRAINER_WALLY_VR_5": [
+{
+"name": "Altaria",
+"item": "",
+"lv": 56
+},
+{
+"name": "Delcatty",
+"item": "",
+"lv": 55
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 56
+},
+{
+"name": "Magneton",
+"item": "",
+"lv": 53
+},
+{
+"name": "Gardevoir",
+"item": "",
+"lv": 57
+}
+],
+"TRAINER_BRENDAN_LILYCOVE_MUDKIP": [
+{
+"name": "Tropius",
+"item": "",
+"lv": 31
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 32
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 32
+},
+{
+"name": "Grovyle",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_BRENDAN_LILYCOVE_TREECKO": [
+{
+"name": "Tropius",
+"item": "",
+"lv": 31
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 32
+},
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 32
+},
+{
+"name": "Combusken",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_BRENDAN_LILYCOVE_TORCHIC": [
+{
+"name": "Tropius",
+"item": "",
+"lv": 31
+},
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 32
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 32
+},
+{
+"name": "Marshtomp",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_MAY_LILYCOVE_MUDKIP": [
+{
+"name": "Tropius",
+"item": "",
+"lv": 31
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 32
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 32
+},
+{
+"name": "Grovyle",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_MAY_LILYCOVE_TREECKO": [
+{
+"name": "Tropius",
+"item": "",
+"lv": 31
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 32
+},
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 32
+},
+{
+"name": "Combusken",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_MAY_LILYCOVE_TORCHIC": [
+{
+"name": "Tropius",
+"item": "",
+"lv": 31
+},
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 32
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 32
+},
+{
+"name": "Marshtomp",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_JONAH": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 30
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 31
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_HENRY": [
+{
+"name": "Carvanha",
+"item": "",
+"lv": 31
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_ROGER": [
+{
+"name": "Magikarp",
+"item": "",
+"lv": 15
+},
+{
+"name": "Magikarp",
+"item": "",
+"lv": 25
+},
+{
+"name": "Gyarados",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_ALEXA": [
+{
+"name": "Gloom",
+"item": "",
+"lv": 34
+},
+{
+"name": "Azumarill",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_RUBEN": [
+{
+"name": "Shiftry",
+"item": "",
+"lv": 34
+},
+{
+"name": "Nosepass",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_KOJI_1": [
+{
+"name": "Machoke",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_WAYNE": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 31
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 31
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_AIDAN": [
+{
+"name": "Swellow",
+"item": "",
+"lv": 32
+},
+{
+"name": "Skarmory",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_REED": [
+{
+"name": "Spheal",
+"item": "",
+"lv": 33
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_TISHA": [
+{
+"name": "Chinchou",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_TORI_AND_TIA": [
+{
+"name": "Spinda",
+"item": "",
+"lv": 19
+},
+{
+"name": "Spinda",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_KIM_AND_IRIS": [
+{
+"name": "Swablu",
+"item": "",
+"lv": 32
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_TYRA_AND_IVY": [
+{
+"name": "Roselia",
+"item": "",
+"lv": 18
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 20
+}
+],
+"TRAINER_MEL_AND_PAUL": [
+{
+"name": "Dustox",
+"item": "",
+"lv": 27
+},
+{
+"name": "Beautifly",
+"item": "",
+"lv": 27
+}
+],
+"TRAINER_JOHN_AND_JAY_1": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 39
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_JOHN_AND_JAY_2": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 43
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_JOHN_AND_JAY_3": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 46
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 46
+}
+],
+"TRAINER_JOHN_AND_JAY_4": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 49
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 49
+}
+],
+"TRAINER_JOHN_AND_JAY_5": [
+{
+"name": "Medicham",
+"item": "",
+"lv": 52
+},
+{
+"name": "Hariyama",
+"item": "",
+"lv": 52
+}
+],
+"TRAINER_RELI_AND_IAN": [
+{
+"name": "Azumarill",
+"item": "",
+"lv": 35
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_LILA_AND_ROY_1": [
+{
+"name": "Chinchou",
+"item": "",
+"lv": 34
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_LILA_AND_ROY_2": [
+{
+"name": "Chinchou",
+"item": "",
+"lv": 42
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 40
+}
+],
+"TRAINER_LILA_AND_ROY_3": [
+{
+"name": "Lanturn",
+"item": "",
+"lv": 45
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_LILA_AND_ROY_4": [
+{
+"name": "Lanturn",
+"item": "",
+"lv": 48
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 46
+}
+],
+"TRAINER_LILA_AND_ROY_5": [
+{
+"name": "Lanturn",
+"item": "",
+"lv": 51
+},
+{
+"name": "Sharpedo",
+"item": "",
+"lv": 49
+}
+],
+"TRAINER_LISA_AND_RAY": [
+{
+"name": "Goldeen",
+"item": "",
+"lv": 27
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_CHRIS": [
+{
+"name": "Magikarp",
+"item": "",
+"lv": 29
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 20
+},
+{
+"name": "Feebas",
+"item": "",
+"lv": 26
+},
+{
+"name": "Carvanha",
+"item": "",
+"lv": 23
+}
+],
+"TRAINER_DAWSON": [
+{
+"name": "Zigzagoon",
+"item": "Nugget",
+"lv": 8
+},
+{
+"name": "Poochyena",
+"item": "",
+"lv": 8
+}
+],
+"TRAINER_SARAH": [
+{
+"name": "Lotad",
+"item": "",
+"lv": 8
+},
+{
+"name": "Zigzagoon",
+"item": "Nugget",
+"lv": 8
+}
+],
+"TRAINER_DARIAN": [
+{
+"name": "Magikarp",
+"item": "",
+"lv": 9
+}
+],
+"TRAINER_HAILEY": [
+{
+"name": "Marill",
+"item": "",
+"lv": 13
+}
+],
+"TRAINER_CHANDLER": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 12
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 12
+}
+],
+"TRAINER_KALEB": [
+{
+"name": "Minun",
+"item": "Oran Berry",
+"lv": 14
+},
+{
+"name": "Plusle",
+"item": "Oran Berry",
+"lv": 14
+}
+],
+"TRAINER_JOSEPH": [
+{
+"name": "Electrike",
+"item": "",
+"lv": 14
+},
+{
+"name": "Voltorb",
+"item": "",
+"lv": 14
+}
+],
+"TRAINER_ALYSSA": [
+{
+"name": "Magnemite",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_MARCOS": [
+{
+"name": "Voltorb",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_RHETT": [
+{
+"name": "Makuhita",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_TYRON": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_CELINA": [
+{
+"name": "Roselia",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_BIANCA": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_HAYDEN": [
+{
+"name": "Numel",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_SOPHIE": [
+{
+"name": "Marill",
+"item": "",
+"lv": 17
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_COBY": [
+{
+"name": "Skarmory",
+"item": "",
+"lv": 17
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_LAWRENCE": [
+{
+"name": "Baltoy",
+"item": "",
+"lv": 18
+},
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_WYATT": [
+{
+"name": "Aron",
+"item": "",
+"lv": 18
+},
+{
+"name": "Aron",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_ANGELINA": [
+{
+"name": "Lombre",
+"item": "",
+"lv": 18
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_KAI": [
+{
+"name": "Barboach",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_CHARLOTTE": [
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 19
+}
+],
+"TRAINER_DEANDRE": [
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 14
+},
+{
+"name": "Aron",
+"item": "",
+"lv": 14
+},
+{
+"name": "Electrike",
+"item": "",
+"lv": 14
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_1": [
+{
+"name": "Golbat",
+"item": "",
+"lv": 29
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_2": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 29
+},
+{
+"name": "Houndour",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_3": [
+{
+"name": "Numel",
+"item": "",
+"lv": 29
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_4": [
+{
+"name": "Baltoy",
+"item": "",
+"lv": 28
+},
+{
+"name": "Golbat",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_5": [
+{
+"name": "Baltoy",
+"item": "",
+"lv": 28
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_6": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 29
+},
+{
+"name": "Torkoal",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_7": [
+{
+"name": "Golbat",
+"item": "",
+"lv": 29
+},
+{
+"name": "Growlithe",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_8": [
+{
+"name": "Houndoom",
+"item": "",
+"lv": 29
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_9": [
+{
+"name": "Golbat",
+"item": "",
+"lv": 29
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_10": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 29
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_11": [
+{
+"name": "Baltoy",
+"item": "",
+"lv": 29
+},
+{
+"name": "Houndour",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_12": [
+{
+"name": "Numel",
+"item": "",
+"lv": 29
+},
+{
+"name": "Grimer",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_13": [
+{
+"name": "Golbat",
+"item": "",
+"lv": 29
+},
+{
+"name": "Torkoal",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_14": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 29
+},
+{
+"name": "Koffing",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_15": [
+{
+"name": "Numel",
+"item": "",
+"lv": 29
+},
+{
+"name": "Houndour",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_GRUNT_MAGMA_HIDEOUT_16": [
+{
+"name": "Baltoy",
+"item": "",
+"lv": 29
+},
+{
+"name": "Growlithe",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_TABITHA_MAGMA_HIDEOUT": [
+{
+"name": "Numel",
+"item": "",
+"lv": 26
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 28
+},
+{
+"name": "Zubat",
+"item": "",
+"lv": 30
+},
+{
+"name": "Camerupt",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_DARCY": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 33
+},
+{
+"name": "Camerupt",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_MAXIE_MOSSDEEP": [
+{
+"name": "Mightyena",
+"item": "",
+"lv": 42
+},
+{
+"name": "Crobat",
+"item": "",
+"lv": 43
+},
+{
+"name": "Camerupt",
+"item": "Cameruptite",
+"lv": 44
+}
+],
+"TRAINER_PETE": [
+{
+"name": "Tentacool",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_ISABELLE": [
+{
+"name": "Marill",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_ANDRES_1": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 25
+},
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_JOSUE": [
+{
+"name": "Taillow",
+"item": "",
+"lv": 25
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_CAMRON": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_CORY_1": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 24
+},
+{
+"name": "Machop",
+"item": "",
+"lv": 24
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 24
+}
+],
+"TRAINER_CAROLINA": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 24
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 24
+},
+{
+"name": "Manectric",
+"item": "",
+"lv": 24
+}
+],
+"TRAINER_ELIJAH": [
+{
+"name": "Skarmory",
+"item": "",
+"lv": 25
+},
+{
+"name": "Skarmory",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_CELIA": [
+{
+"name": "Marill",
+"item": "",
+"lv": 22
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_BRYAN": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 22
+},
+{
+"name": "Sandslash",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_BRANDEN": [
+{
+"name": "Taillow",
+"item": "",
+"lv": 22
+},
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 22
+}
+],
+"TRAINER_BRYANT": [
+{
+"name": "Numel",
+"item": "",
+"lv": 18
+},
+{
+"name": "Slugma",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_SHAYLA": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 18
+},
+{
+"name": "Roselia",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_KYRA": [
+{
+"name": "Doduo",
+"item": "",
+"lv": 26
+},
+{
+"name": "Dodrio",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_JAIDEN": [
+{
+"name": "Ninjask",
+"item": "",
+"lv": 26
+},
+{
+"name": "Gulpin",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_ALIX": [
+{
+"name": "Kadabra",
+"item": "",
+"lv": 26
+},
+{
+"name": "Kirlia",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_HELENE": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 26
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_MARLENE": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 18
+},
+{
+"name": "Spoink",
+"item": "",
+"lv": 18
+}
+],
+"TRAINER_DEVAN": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 8
+},
+{
+"name": "Geodude",
+"item": "",
+"lv": 8
+}
+],
+"TRAINER_JOHNSON": [
+{
+"name": "Shroomish",
+"item": "",
+"lv": 8
+},
+{
+"name": "Lotad",
+"item": "",
+"lv": 8
+}
+],
+"TRAINER_MELINA": [
+{
+"name": "Doduo",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_BRANDI": [
+{
+"name": "Ralts",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_AISHA": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_MAKAYLA": [
+{
+"name": "Roselia",
+"item": "",
+"lv": 33
+},
+{
+"name": "Medicham",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_FABIAN": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_DAYTON": [
+{
+"name": "Slugma",
+"item": "",
+"lv": 25
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_RACHEL": [
+{
+"name": "Goldeen",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_LEONEL": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_CALLIE": [
+{
+"name": "Meditite",
+"item": "",
+"lv": 28
+},
+{
+"name": "Makuhita",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_CALE": [
+{
+"name": "Dustox",
+"item": "",
+"lv": 29
+},
+{
+"name": "Beautifly",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_MYLES": [
+{
+"name": "Makuhita",
+"item": "",
+"lv": 25
+},
+{
+"name": "Wingull",
+"item": "",
+"lv": 25
+},
+{
+"name": "Tropius",
+"item": "",
+"lv": 25
+},
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 25
+},
+{
+"name": "Electrike",
+"item": "",
+"lv": 25
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_PAT": [
+{
+"name": "Poochyena",
+"item": "",
+"lv": 25
+},
+{
+"name": "Shroomish",
+"item": "",
+"lv": 25
+},
+{
+"name": "Electrike",
+"item": "",
+"lv": 25
+},
+{
+"name": "Marill",
+"item": "",
+"lv": 25
+},
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 25
+},
+{
+"name": "Gulpin",
+"item": "",
+"lv": 25
+}
+],
+"TRAINER_CRISTIN_1": [
+{
+"name": "Loudred",
+"item": "",
+"lv": 29
+},
+{
+"name": "Vigoroth",
+"item": "",
+"lv": 29
+}
+],
+"TRAINER_MAY_RUSTBORO_TREECKO": [
+{
+"name": "Lotad",
+"item": "",
+"lv": 13
+},
+{
+"name": "Torchic",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_MAY_RUSTBORO_TORCHIC": [
+{
+"name": "Torkoal",
+"item": "",
+"lv": 13
+},
+{
+"name": "Mudkip",
+"item": "",
+"lv": 15
+}
+],
+"TRAINER_ROXANNE_2": [
+{
+"name": "Golem",
+"item": "",
+"lv": 32
+},
+{
+"name": "Kabuto",
+"item": "Sitrus Berry",
+"lv": 35
+},
+{
+"name": "Onix",
+"item": "",
+"lv": 35
+},
+{
+"name": "Nosepass",
+"item": "Sitrus Berry",
+"lv": 37
+}
+],
+"TRAINER_ROXANNE_3": [
+{
+"name": "Omanyte",
+"item": "",
+"lv": 37
+},
+{
+"name": "Golem",
+"item": "",
+"lv": 37
+},
+{
+"name": "Kabutops",
+"item": "Sitrus Berry",
+"lv": 40
+},
+{
+"name": "Onix",
+"item": "",
+"lv": 40
+},
+{
+"name": "Nosepass",
+"item": "Sitrus Berry",
+"lv": 42
+}
+],
+"TRAINER_ROXANNE_4": [
+{
+"name": "Omastar",
+"item": "",
+"lv": 42
+},
+{
+"name": "Golem",
+"item": "",
+"lv": 42
+},
+{
+"name": "Kabutops",
+"item": "Sitrus Berry",
+"lv": 45
+},
+{
+"name": "Onix",
+"item": "",
+"lv": 45
+},
+{
+"name": "Nosepass",
+"item": "Sitrus Berry",
+"lv": 47
+}
+],
+"TRAINER_ROXANNE_5": [
+{
+"name": "Aerodactyl",
+"item": "",
+"lv": 47
+},
+{
+"name": "Golem",
+"item": "",
+"lv": 47
+},
+{
+"name": "Omastar",
+"item": "",
+"lv": 47
+},
+{
+"name": "Kabutops",
+"item": "Sitrus Berry",
+"lv": 50
+},
+{
+"name": "Steelix",
+"item": "",
+"lv": 50
+},
+{
+"name": "Nosepass",
+"item": "Sitrus Berry",
+"lv": 52
+}
+],
+"TRAINER_BRAWLY_2": [
+{
+"name": "Machamp",
+"item": "Sitrus Berry",
+"lv": 33
+},
+{
+"name": "Meditite",
+"item": "",
+"lv": 33
+},
+{
+"name": "Hitmontop",
+"item": "",
+"lv": 35
+},
+{
+"name": "Hariyama",
+"item": "Sitrus Berry",
+"lv": 37
+}
+],
+"TRAINER_BRAWLY_3": [
+{
+"name": "Machamp",
+"item": "Sitrus Berry",
+"lv": 38
+},
+{
+"name": "Medicham",
+"item": "Medichamite",
+"lv": 38
+},
+{
+"name": "Hitmontop",
+"item": "",
+"lv": 40
+},
+{
+"name": "Hariyama",
+"item": "Sitrus Berry",
+"lv": 42
+}
+],
+"TRAINER_BRAWLY_4": [
+{
+"name": "Hitmonchan",
+"item": "",
+"lv": 40
+},
+{
+"name": "Machamp",
+"item": "Sitrus Berry",
+"lv": 43
+},
+{
+"name": "Medicham",
+"item": "Medichamite",
+"lv": 43
+},
+{
+"name": "Hitmontop",
+"item": "",
+"lv": 45
+},
+{
+"name": "Hariyama",
+"item": "Sitrus Berry",
+"lv": 47
+}
+],
+"TRAINER_BRAWLY_5": [
+{
+"name": "Hitmonlee",
+"item": "",
+"lv": 46
+},
+{
+"name": "Hitmonchan",
+"item": "",
+"lv": 46
+},
+{
+"name": "Machamp",
+"item": "Sitrus Berry",
+"lv": 48
+},
+{
+"name": "Medicham",
+"item": "Medichamite",
+"lv": 48
+},
+{
+"name": "Hitmontop",
+"item": "",
+"lv": 50
+},
+{
+"name": "Hariyama",
+"item": "Sitrus Berry",
+"lv": 52
+}
+],
+"TRAINER_WATTSON_2": [
+{
+"name": "Mareep",
+"item": "",
+"lv": 36
+},
+{
+"name": "Electrode",
+"item": "",
+"lv": 36
+},
+{
+"name": "Magneton",
+"item": "Sitrus Berry",
+"lv": 38
+},
+{
+"name": "Manectric",
+"item": "Manectite",
+"lv": 40
+}
+],
+"TRAINER_WATTSON_3": [
+{
+"name": "Pikachu",
+"item": "",
+"lv": 39
+},
+{
+"name": "Flaaffy",
+"item": "",
+"lv": 41
+},
+{
+"name": "Electrode",
+"item": "",
+"lv": 41
+},
+{
+"name": "Magneton",
+"item": "Sitrus Berry",
+"lv": 43
+},
+{
+"name": "Manectric",
+"item": "Manectite",
+"lv": 45
+}
+],
+"TRAINER_WATTSON_4": [
+{
+"name": "Raichu",
+"item": "",
+"lv": 44
+},
+{
+"name": "Ampharos",
+"item": "",
+"lv": 46
+},
+{
+"name": "Electrode",
+"item": "",
+"lv": 46
+},
+{
+"name": "Magneton",
+"item": "Sitrus Berry",
+"lv": 48
+},
+{
+"name": "Manectric",
+"item": "Manectite",
+"lv": 50
+}
+],
+"TRAINER_WATTSON_5": [
+{
+"name": "Electabuzz",
+"item": "",
+"lv": 50
+},
+{
+"name": "Raichu",
+"item": "",
+"lv": 51
+},
+{
+"name": "Ampharos",
+"item": "",
+"lv": 51
+},
+{
+"name": "Electrode",
+"item": "",
+"lv": 53
+},
+{
+"name": "Magneton",
+"item": "Sitrus Berry",
+"lv": 53
+},
+{
+"name": "Manectric",
+"item": "Manectite",
+"lv": 55
+}
+],
+"TRAINER_FLANNERY_2": [
+{
+"name": "Magcargo",
+"item": "White Herb",
+"lv": 38
+},
+{
+"name": "Ponyta",
+"item": "",
+"lv": 36
+},
+{
+"name": "Camerupt",
+"item": "Cameruptite",
+"lv": 38
+},
+{
+"name": "Torkoal",
+"item": "White Herb",
+"lv": 40
+}
+],
+"TRAINER_FLANNERY_3": [
+{
+"name": "Growlithe",
+"item": "",
+"lv": 41
+},
+{
+"name": "Magcargo",
+"item": "White Herb",
+"lv": 43
+},
+{
+"name": "Ponyta",
+"item": "",
+"lv": 41
+},
+{
+"name": "Camerupt",
+"item": "Cameruptite",
+"lv": 43
+},
+{
+"name": "Torkoal",
+"item": "White Herb",
+"lv": 45
+}
+],
+"TRAINER_FLANNERY_4": [
+{
+"name": "Houndour",
+"item": "",
+"lv": 46
+},
+{
+"name": "Growlithe",
+"item": "",
+"lv": 46
+},
+{
+"name": "Magcargo",
+"item": "White Herb",
+"lv": 48
+},
+{
+"name": "Rapidash",
+"item": "",
+"lv": 46
+},
+{
+"name": "Camerupt",
+"item": "Cameruptite",
+"lv": 48
+},
+{
+"name": "Torkoal",
+"item": "White Herb",
+"lv": 50
+}
+],
+"TRAINER_FLANNERY_5": [
+{
+"name": "Arcanine",
+"item": "",
+"lv": 51
+},
+{
+"name": "Magcargo",
+"item": "White Herb",
+"lv": 53
+},
+{
+"name": "Houndoom",
+"item": "",
+"lv": 51
+},
+{
+"name": "Rapidash",
+"item": "",
+"lv": 51
+},
+{
+"name": "Camerupt",
+"item": "Cameruptite",
+"lv": 53
+},
+{
+"name": "Torkoal",
+"item": "White Herb",
+"lv": 55
+}
+],
+"TRAINER_NORMAN_2": [
+{
+"name": "Chansey",
+"item": "",
+"lv": 42
+},
+{
+"name": "Slaking",
+"item": "Sitrus Berry",
+"lv": 42
+},
+{
+"name": "Spinda",
+"item": "",
+"lv": 43
+},
+{
+"name": "Slaking",
+"item": "Sitrus Berry",
+"lv": 45
+}
+],
+"TRAINER_NORMAN_3": [
+{
+"name": "Slaking",
+"item": "Sitrus Berry",
+"lv": 47
+},
+{
+"name": "Chansey",
+"item": "",
+"lv": 47
+},
+{
+"name": "Kangaskhan",
+"item": "Kangaskhanite",
+"lv": 45
+},
+{
+"name": "Spinda",
+"item": "",
+"lv": 48
+},
+{
+"name": "Slaking",
+"item": "Sitrus Berry",
+"lv": 50
+}
+],
+"TRAINER_NORMAN_4": [
+{
+"name": "Slaking",
+"item": "Sitrus Berry",
+"lv": 52
+},
+{
+"name": "Blissey",
+"item": "",
+"lv": 52
+},
+{
+"name": "Kangaskhan",
+"item": "Kangaskhanite",
+"lv": 50
+},
+{
+"name": "Spinda",
+"item": "",
+"lv": 53
+},
+{
+"name": "Slaking",
+"item": "Sitrus Berry",
+"lv": 55
+}
+],
+"TRAINER_NORMAN_5": [
+{
+"name": "Slaking",
+"item": "Sitrus Berry",
+"lv": 57
+},
+{
+"name": "Blissey",
+"item": "",
+"lv": 57
+},
+{
+"name": "Kangaskhan",
+"item": "Kangaskhanite",
+"lv": 55
+},
+{
+"name": "Tauros",
+"item": "",
+"lv": 57
+},
+{
+"name": "Spinda",
+"item": "",
+"lv": 58
+},
+{
+"name": "Slaking",
+"item": "Sitrus Berry",
+"lv": 60
+}
+],
+"TRAINER_WINONA_2": [
+{
+"name": "Dratini",
+"item": "Sitrus Berry",
+"lv": 40
+},
+{
+"name": "Tropius",
+"item": "",
+"lv": 38
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 41
+},
+{
+"name": "Skarmory",
+"item": "",
+"lv": 43
+},
+{
+"name": "Altaria",
+"item": "Altarianite",
+"lv": 45
+}
+],
+"TRAINER_WINONA_3": [
+{
+"name": "Hoothoot",
+"item": "",
+"lv": 43
+},
+{
+"name": "Tropius",
+"item": "",
+"lv": 43
+},
+{
+"name": "Dragonair",
+"item": "Sitrus Berry",
+"lv": 45
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 46
+},
+{
+"name": "Skarmory",
+"item": "",
+"lv": 48
+},
+{
+"name": "Altaria",
+"item": "Altarianite",
+"lv": 50
+}
+],
+"TRAINER_WINONA_4": [
+{
+"name": "Noctowl",
+"item": "",
+"lv": 48
+},
+{
+"name": "Tropius",
+"item": "",
+"lv": 49
+},
+{
+"name": "Dragonair",
+"item": "Sitrus Berry",
+"lv": 50
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 51
+},
+{
+"name": "Skarmory",
+"item": "",
+"lv": 53
+},
+{
+"name": "Altaria",
+"item": "Altarianite",
+"lv": 55
+}
+],
+"TRAINER_WINONA_5": [
+{
+"name": "Noctowl",
+"item": "",
+"lv": 53
+},
+{
+"name": "Tropius",
+"item": "",
+"lv": 54
+},
+{
+"name": "Pelipper",
+"item": "",
+"lv": 55
+},
+{
+"name": "Dragonite",
+"item": "Sitrus Berry",
+"lv": 55
+},
+{
+"name": "Skarmory",
+"item": "",
+"lv": 58
+},
+{
+"name": "Altaria",
+"item": "Altarianite",
+"lv": 60
+}
+],
+"TRAINER_TATE_AND_LIZA_2": [
+{
+"name": "Slowpoke",
+"item": "",
+"lv": 48
+},
+{
+"name": "Claydol",
+"item": "",
+"lv": 49
+},
+{
+"name": "Xatu",
+"item": "Chesto Berry",
+"lv": 49
+},
+{
+"name": "Lunatone",
+"item": "Chesto Berry",
+"lv": 50
+},
+{
+"name": "Solrock",
+"item": "Sitrus Berry",
+"lv": 50
+}
+],
+"TRAINER_TATE_AND_LIZA_3": [
+{
+"name": "Drowzee",
+"item": "",
+"lv": 53
+},
+{
+"name": "Slowpoke",
+"item": "",
+"lv": 53
+},
+{
+"name": "Claydol",
+"item": "",
+"lv": 54
+},
+{
+"name": "Xatu",
+"item": "Chesto Berry",
+"lv": 54
+},
+{
+"name": "Lunatone",
+"item": "Chesto Berry",
+"lv": 55
+},
+{
+"name": "Solrock",
+"item": "Sitrus Berry",
+"lv": 55
+}
+],
+"TRAINER_TATE_AND_LIZA_4": [
+{
+"name": "Hypno",
+"item": "",
+"lv": 58
+},
+{
+"name": "Claydol",
+"item": "",
+"lv": 59
+},
+{
+"name": "Slowpoke",
+"item": "",
+"lv": 58
+},
+{
+"name": "Xatu",
+"item": "Chesto Berry",
+"lv": 59
+},
+{
+"name": "Lunatone",
+"item": "Chesto Berry",
+"lv": 60
+},
+{
+"name": "Solrock",
+"item": "Sitrus Berry",
+"lv": 60
+}
+],
+"TRAINER_TATE_AND_LIZA_5": [
+{
+"name": "Hypno",
+"item": "",
+"lv": 63
+},
+{
+"name": "Claydol",
+"item": "",
+"lv": 64
+},
+{
+"name": "Slowking",
+"item": "",
+"lv": 63
+},
+{
+"name": "Xatu",
+"item": "Chesto Berry",
+"lv": 64
+},
+{
+"name": "Lunatone",
+"item": "Chesto Berry",
+"lv": 65
+},
+{
+"name": "Solrock",
+"item": "Sitrus Berry",
+"lv": 65
+}
+],
+"TRAINER_JUAN_2": [
+{
+"name": "Poliwag",
+"item": "",
+"lv": 46
+},
+{
+"name": "Whiscash",
+"item": "",
+"lv": 46
+},
+{
+"name": "Walrein",
+"item": "",
+"lv": 48
+},
+{
+"name": "Crawdaunt",
+"item": "Chesto Berry",
+"lv": 48
+},
+{
+"name": "Kingdra",
+"item": "Chesto Berry",
+"lv": 51
+}
+],
+"TRAINER_JUAN_3": [
+{
+"name": "Poliwhirl",
+"item": "",
+"lv": 50
+},
+{
+"name": "Whiscash",
+"item": "",
+"lv": 51
+},
+{
+"name": "Walrein",
+"item": "",
+"lv": 53
+},
+{
+"name": "Crawdaunt",
+"item": "Chesto Berry",
+"lv": 53
+},
+{
+"name": "Kingdra",
+"item": "Chesto Berry",
+"lv": 56
+}
+],
+"TRAINER_JUAN_4": [
+{
+"name": "Lapras",
+"item": "",
+"lv": 56
+},
+{
+"name": "Whiscash",
+"item": "",
+"lv": 58
+},
+{
+"name": "Poliwhirl",
+"item": "",
+"lv": 56
+},
+{
+"name": "Walrein",
+"item": "",
+"lv": 58
+},
+{
+"name": "Crawdaunt",
+"item": "Chesto Berry",
+"lv": 58
+},
+{
+"name": "Kingdra",
+"item": "Chesto Berry",
+"lv": 61
+}
+],
+"TRAINER_JUAN_5": [
+{
+"name": "Lapras",
+"item": "",
+"lv": 61
+},
+{
+"name": "Whiscash",
+"item": "",
+"lv": 63
+},
+{
+"name": "Politoed",
+"item": "",
+"lv": 61
+},
+{
+"name": "Walrein",
+"item": "",
+"lv": 63
+},
+{
+"name": "Crawdaunt",
+"item": "Chesto Berry",
+"lv": 63
+},
+{
+"name": "Kingdra",
+"item": "Chesto Berry",
+"lv": 66
+}
+],
+"TRAINER_ANGELO": [
+{
+"name": "Illumise",
+"item": "",
+"lv": 17
+},
+{
+"name": "Volbeat",
+"item": "",
+"lv": 17
+}
+],
+"TRAINER_DARIUS": [
+{
+"name": "Tropius",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_STEVEN": [
+{
+"name": "Skarmory",
+"item": "",
+"lv": 77
+},
+{
+"name": "Claydol",
+"item": "",
+"lv": 75
+},
+{
+"name": "Aggron",
+"item": "",
+"lv": 76
+},
+{
+"name": "Cradily",
+"item": "",
+"lv": 76
+},
+{
+"name": "Armaldo",
+"item": "",
+"lv": 76
+},
+{
+"name": "Metagross",
+"item": "Metagrossite",
+"lv": 78
+}
+],
+"TRAINER_ANABEL": [
+{
+"name": "Beldum",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_TUCKER": [
+{
+"name": "Beldum",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_SPENSER": [
+{
+"name": "Beldum",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_GRETA": [
+{
+"name": "Beldum",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_NOLAND": [
+{
+"name": "Beldum",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_LUCY": [
+{
+"name": "Beldum",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_BRANDON": [
+{
+"name": "Beldum",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_ANDRES_2": [
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 31
+},
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_ANDRES_3": [
+{
+"name": "Nosepass",
+"item": "",
+"lv": 33
+},
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 33
+},
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_ANDRES_4": [
+{
+"name": "Nosepass",
+"item": "",
+"lv": 35
+},
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 35
+},
+{
+"name": "Sandshrew",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_ANDRES_5": [
+{
+"name": "Nosepass",
+"item": "",
+"lv": 37
+},
+{
+"name": "Sandslash",
+"item": "",
+"lv": 37
+},
+{
+"name": "Sandslash",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_CORY_2": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 30
+},
+{
+"name": "Machop",
+"item": "",
+"lv": 30
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_CORY_3": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 32
+},
+{
+"name": "Machop",
+"item": "",
+"lv": 32
+},
+{
+"name": "Tentacool",
+"item": "",
+"lv": 32
+}
+],
+"TRAINER_CORY_4": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 34
+},
+{
+"name": "Machop",
+"item": "",
+"lv": 34
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_CORY_5": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 36
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 36
+},
+{
+"name": "Tentacruel",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_PABLO_2": [
+{
+"name": "Staryu",
+"item": "",
+"lv": 37
+},
+{
+"name": "Staryu",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_PABLO_3": [
+{
+"name": "Wingull",
+"item": "",
+"lv": 39
+},
+{
+"name": "Staryu",
+"item": "",
+"lv": 39
+},
+{
+"name": "Staryu",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_PABLO_4": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 41
+},
+{
+"name": "Staryu",
+"item": "",
+"lv": 41
+},
+{
+"name": "Staryu",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_PABLO_5": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 43
+},
+{
+"name": "Starmie",
+"item": "",
+"lv": 43
+},
+{
+"name": "Starmie",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_KOJI_2": [
+{
+"name": "Machoke",
+"item": "",
+"lv": 37
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_KOJI_3": [
+{
+"name": "Makuhita",
+"item": "",
+"lv": 39
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 39
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_KOJI_4": [
+{
+"name": "Hariyama",
+"item": "",
+"lv": 41
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 41
+},
+{
+"name": "Machoke",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_KOJI_5": [
+{
+"name": "Hariyama",
+"item": "",
+"lv": 43
+},
+{
+"name": "Machamp",
+"item": "",
+"lv": 43
+},
+{
+"name": "Machamp",
+"item": "",
+"lv": 43
+}
+],
+"TRAINER_CRISTIN_2": [
+{
+"name": "Loudred",
+"item": "",
+"lv": 35
+},
+{
+"name": "Vigoroth",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_CRISTIN_3": [
+{
+"name": "Spinda",
+"item": "",
+"lv": 37
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 37
+},
+{
+"name": "Vigoroth",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_CRISTIN_4": [
+{
+"name": "Spinda",
+"item": "",
+"lv": 39
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 39
+},
+{
+"name": "Vigoroth",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_CRISTIN_5": [
+{
+"name": "Spinda",
+"item": "",
+"lv": 41
+},
+{
+"name": "Exploud",
+"item": "",
+"lv": 41
+},
+{
+"name": "Slaking",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_FERNANDO_2": [
+{
+"name": "Electrike",
+"item": "",
+"lv": 35
+},
+{
+"name": "Electrike",
+"item": "",
+"lv": 35
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_FERNANDO_3": [
+{
+"name": "Electrike",
+"item": "",
+"lv": 37
+},
+{
+"name": "Manectric",
+"item": "",
+"lv": 37
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_FERNANDO_4": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 39
+},
+{
+"name": "Manectric",
+"item": "",
+"lv": 39
+},
+{
+"name": "Loudred",
+"item": "",
+"lv": 39
+}
+],
+"TRAINER_FERNANDO_5": [
+{
+"name": "Manectric",
+"item": "",
+"lv": 41
+},
+{
+"name": "Manectric",
+"item": "",
+"lv": 41
+},
+{
+"name": "Exploud",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_SAWYER_2": [
+{
+"name": "Geodude",
+"item": "",
+"lv": 26
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 26
+}
+],
+"TRAINER_SAWYER_3": [
+{
+"name": "Machop",
+"item": "",
+"lv": 28
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 28
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 28
+}
+],
+"TRAINER_SAWYER_4": [
+{
+"name": "Machop",
+"item": "",
+"lv": 30
+},
+{
+"name": "Numel",
+"item": "",
+"lv": 30
+},
+{
+"name": "Graveler",
+"item": "",
+"lv": 30
+}
+],
+"TRAINER_SAWYER_5": [
+{
+"name": "Machoke",
+"item": "",
+"lv": 33
+},
+{
+"name": "Camerupt",
+"item": "",
+"lv": 33
+},
+{
+"name": "Golem",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_GABRIELLE_2": [
+{
+"name": "Skitty",
+"item": "",
+"lv": 31
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 31
+},
+{
+"name": "Zigzagoon",
+"item": "",
+"lv": 31
+},
+{
+"name": "Lotad",
+"item": "",
+"lv": 31
+},
+{
+"name": "Seedot",
+"item": "",
+"lv": 31
+},
+{
+"name": "Taillow",
+"item": "",
+"lv": 31
+}
+],
+"TRAINER_GABRIELLE_3": [
+{
+"name": "Skitty",
+"item": "",
+"lv": 33
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 33
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 33
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 33
+},
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 33
+},
+{
+"name": "Taillow",
+"item": "",
+"lv": 33
+}
+],
+"TRAINER_GABRIELLE_4": [
+{
+"name": "Delcatty",
+"item": "",
+"lv": 35
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 35
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 35
+},
+{
+"name": "Lombre",
+"item": "",
+"lv": 35
+},
+{
+"name": "Nuzleaf",
+"item": "",
+"lv": 35
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 35
+}
+],
+"TRAINER_GABRIELLE_5": [
+{
+"name": "Delcatty",
+"item": "",
+"lv": 37
+},
+{
+"name": "Mightyena",
+"item": "",
+"lv": 37
+},
+{
+"name": "Linoone",
+"item": "",
+"lv": 37
+},
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 37
+},
+{
+"name": "Shiftry",
+"item": "",
+"lv": 37
+},
+{
+"name": "Swellow",
+"item": "",
+"lv": 37
+}
+],
+"TRAINER_THALIA_2": [
+{
+"name": "Wailmer",
+"item": "",
+"lv": 34
+},
+{
+"name": "Horsea",
+"item": "",
+"lv": 34
+}
+],
+"TRAINER_THALIA_3": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 36
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 36
+},
+{
+"name": "Seadra",
+"item": "",
+"lv": 36
+}
+],
+"TRAINER_THALIA_4": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 38
+},
+{
+"name": "Wailmer",
+"item": "",
+"lv": 38
+},
+{
+"name": "Seadra",
+"item": "",
+"lv": 38
+}
+],
+"TRAINER_THALIA_5": [
+{
+"name": "Luvdisc",
+"item": "",
+"lv": 40
+},
+{
+"name": "Wailord",
+"item": "",
+"lv": 40
+},
+{
+"name": "Kingdra",
+"item": "",
+"lv": 40
+}
+],
+"TRAINER_MARIELA": [
+{
+"name": "Chimecho",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_ALVARO": [
+{
+"name": "Banette",
+"item": "",
+"lv": 41
+},
+{
+"name": "Kadabra",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_EVERETT": [
+{
+"name": "Wobbuffet",
+"item": "",
+"lv": 41
+}
+],
+"TRAINER_RED": [
+{
+"name": "Charmander",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_LEAF": [
+{
+"name": "Bulbasaur",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_BRENDAN_PLACEHOLDER": [
+{
+"name": "Groudon",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_MAY_PLACEHOLDER": [
+{
+"name": "Kyogre",
+"item": "",
+"lv": 5
+}
+],
+"TRAINER_EX_RIVAL_BRENDAN": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 56
+},
+{
+"name": "Magcargo",
+"item": "",
+"lv": 56
+},
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 57
+},
+{
+"name": "Sceptile",
+"item": "",
+"lv": 58
+},
+{
+"name": "Swampert",
+"item": "Swampertite",
+"lv": 60
+}
+],
+"TRAINER_EX_RIVAL_MAY": [
+{
+"name": "Pelipper",
+"item": "",
+"lv": 56
+},
+{
+"name": "Magcargo",
+"item": "",
+"lv": 56
+},
+{
+"name": "Ludicolo",
+"item": "",
+"lv": 57
+},
+{
+"name": "Sceptile",
+"item": "",
+"lv": 58
+},
+{
+"name": "Blaziken",
+"item": "Blazikenite",
+"lv": 60
+}
+],
+"TRAINER_PARTNER_CHAMPION_MAY_FIRE": [
+{
+"name": "Gardevoir",
+"item": "Leftovers",
+"lv": 70
+},
+{
+"name": "Manectric",
+"item": "Sitrus Berry",
+"lv": 70
+},
+{
+"name": "Altaria",
+"item": "Dragon Fang",
+"lv": 70
+},
+{
+"name": "Flygon",
+"item": "Quick Claw",
+"lv": 70
+},
+{
+"name": "Milotic",
+"item": "Leftovers",
+"lv": 69
+},
+{
+"name": "Blaziken",
+"item": "",
+"lv": 72
+}
+],
+"TRAINER_PARTNER_CHAMPION_MAY_WATER": [
+{
+"name": "Gardevoir",
+"item": "Leftovers",
+"lv": 70
+},
+{
+"name": "Manectric",
+"item": "Sitrus Berry",
+"lv": 70
+},
+{
+"name": "Altaria",
+"item": "Dragon Fang",
+"lv": 70
+},
+{
+"name": "Flygon",
+"item": "Quick Claw",
+"lv": 70
+},
+{
+"name": "Absol",
+"item": "Scope Lens",
+"lv": 69
+},
+{
+"name": "Swampert",
+"item": "",
+"lv": 72
+}
+],
+"TRAINER_PARTNER_CHAMPION_MAY_GRASS": [
+{
+"name": "Gardevoir",
+"item": "Leftovers",
+"lv": 70
+},
+{
+"name": "Manectric",
+"item": "Sitrus Berry",
+"lv": 70
+},
+{
+"name": "Altaria",
+"item": "Dragon Fang",
+"lv": 70
+},
+{
+"name": "Flygon",
+"item": "Quick Claw",
+"lv": 70
+},
+{
+"name": "Milotic",
+"item": "Leftovers",
+"lv": 69
+},
+{
+"name": "Sceptile",
+"item": "",
+"lv": 72
+}
+],
+"TRAINER_PARTNER_CHAMPION_BRENDAN_FIRE": [
+{
+"name": "Gallade",
+"item": "Leftovers",
+"lv": 70
+},
+{
+"name": "Manectric",
+"item": "Sitrus Berry",
+"lv": 70
+},
+{
+"name": "Altaria",
+"item": "Dragon Fang",
+"lv": 70
+},
+{
+"name": "Flygon",
+"item": "Quick Claw",
+"lv": 70
+},
+{
+"name": "Milotic",
+"item": "Leftovers",
+"lv": 69
+},
+{
+"name": "Blaziken",
+"item": "",
+"lv": 72
+}
+],
+"TRAINER_PARTNER_CHAMPION_BRENDAN_WATER": [
+{
+"name": "Gallade",
+"item": "Leftovers",
+"lv": 70
+},
+{
+"name": "Manectric",
+"item": "Sitrus Berry",
+"lv": 70
+},
+{
+"name": "Altaria",
+"item": "Dragon Fang",
+"lv": 70
+},
+{
+"name": "Flygon",
+"item": "Quick Claw",
+"lv": 70
+},
+{
+"name": "Absol",
+"item": "Scope Lens",
+"lv": 69
+},
+{
+"name": "Swampert",
+"item": "",
+"lv": 72
+}
+],
+"TRAINER_PARTNER_CHAMPION_BRENDAN_GRASS": [
+{
+"name": "Gallade",
+"item": "Leftovers",
+"lv": 70
+},
+{
+"name": "Manectric",
+"item": "Sitrus Berry",
+"lv": 70
+},
+{
+"name": "Altaria",
+"item": "Dragon Fang",
+"lv": 70
+},
+{
+"name": "Flygon",
+"item": "Quick Claw",
+"lv": 70
+},
+{
+"name": "Milotic",
+"item": "Leftovers",
+"lv": 69
+},
+{
+"name": "Sceptile",
+"item": "",
+"lv": 72
+}
+]
+}

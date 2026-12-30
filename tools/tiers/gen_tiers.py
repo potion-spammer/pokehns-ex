@@ -261,6 +261,51 @@ def main():
             party.append("\n".join(blk))
         mapping.append((base, ids[2], ids[3]))
 
+    # Johto's steel and ice gyms: a second team per tier, used when that gym is challenged second (see alt_teams.py)
+    alt_rows = []
+    spec_alt = importlib.util.spec_from_file_location("alt_teams", os.path.join(os.path.dirname(__file__), "alt_teams.py"))
+    mod_alt = importlib.util.module_from_spec(spec_alt)
+    spec_alt.loader.exec_module(mod_alt)
+    base_text = open(os.path.join(ROOT, "src/data/trainers_hns.party"), encoding="utf-8").read()
+    for leader, alt in mod_alt.ALT.items():
+        bases = [c for c, ls in entries.items()
+                 if any(l == "Name: %s" % leader for l in ls) and any(l.startswith("Class: Leader") for l in ls)]
+        gym1 = [b for b in bases if re.fullmatch(r"TRAINER_%s_1(_[23])?_HNS" % leader, b)]
+        gym1.sort(key=lambda b: (len(b), b))
+        assert len(gym1) == 3, gym1
+        t1 = {}
+        for idx, b in enumerate(gym1):
+            const = "TRAINER_TIER1_ALT_" + b[len("TRAINER_"):]
+            t1[b] = const
+            consts.append((const, FIRST_ID + n))
+            n += 1
+            iv = re.search(r"=== %s ===.*?\n(IVs: [^\n]+)" % b, base_text, re.S).group(1)
+            blk = ["=== %s ===" % const] + entries[b] + [""]
+            for species, item, moves, lvs, rematch_only in alt["t1"]:
+                if rematch_only and idx == 0:
+                    continue
+                blk.append(species + (" @ " + item if item else ""))
+                blk.append("Level: %d" % lvs[idx])
+                blk.append(iv)
+                blk += ["- " + m for m in moves]
+                blk.append("")
+            party.append("\n".join(blk))
+        ids = {}
+        for tier, mons in ((2, alt["t2"]), (3, alt["t3"])):
+            assert len(mons) == 6, (leader, tier)
+            const = "TRAINER_TIER%d_ALT_%s" % (tier, leader)
+            ids[tier] = const
+            consts.append((const, FIRST_ID + n))
+            n += 1
+            lvls = T2_LEVELS if tier == 2 else T3_LEVELS
+            blk = ["=== %s ===" % const] + header(gym1[0], tier) + [""]
+            for mon, lv in zip(mons, lvls):
+                blk.append(mon_block(mon, lv, tier))
+                blk.append("")
+            party.append("\n".join(blk))
+        for b in bases:
+            alt_rows.append((alt["gym"], b, t1.get(b, "0"), ids[2], ids[3]))
+
     with open(os.path.join(ROOT, "src/data/trainers_tier.party"), "w", encoding="utf-8") as f:
         f.write("\n".join(party) + "\n")
     with open(os.path.join(ROOT, "include/constants/opponents_tier.h"), "w") as f:
@@ -276,6 +321,11 @@ def main():
         f.write("static const struct TierTrainerMap sTierTrainerMap[] =\n{\n")
         for b, a, c in mapping:
             f.write("    { %s, %s, %s },\n" % (b, a, c))
+        f.write("};\n\n")
+        f.write("// Gyms that have a second team per tier, used when the gym is challenged second (tier 1 id is 0 where unused).\n")
+        f.write("static const struct TierAltMap sTierAltMap[] =\n{\n")
+        for gym, b, t1, a, c in alt_rows:
+            f.write("    { TIER_ALT_%s, %s, %s, %s, %s },\n" % (gym, b, t1, a, c))
         f.write("};\n\n")
         for region in ("johto", "kanto", "hoenn"):
             f.write("static const u16 sTierReset_%s[] =\n{\n" % region)

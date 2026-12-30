@@ -27621,3 +27621,609 @@ EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
 - Flip Turn
 - Wave Crash
 
+=== TRAINER_TIER1_ALT_JASMINE_1_HNS ===
+Name: JASMINE
+Class: Leader Hns
+Pic: Leader Jasmine Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Yellow
+Items: Super Potion / Super Potion
+
+Forretress @ Sitrus Berry
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Spikes
+- Rapid Spin
+- Gyro Ball
+- Protect
+
+Mawile
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Iron Head
+- Sucker Punch
+- Swords Dance
+- Crunch
+
+Bronzong
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Gyro Ball
+- Hypnosis
+- Earthquake
+- Stealth Rock
+
+Metang @ Quick Claw
+Level: 39
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Bullet Punch
+- Zen Headbutt
+- Psychic
+- Flash Cannon
+
+Lairon @ Focus Band
+Level: 39
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Iron Head
+- Rock Slide
+- Earthquake
+- Protect
+
+=== TRAINER_TIER1_ALT_JASMINE_1_2_HNS ===
+Name: JASMINE
+Class: Leader Hns
+Pic: Leader Jasmine Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Yellow
+Items: Full Restore / Full Restore
+
+Forretress @ Sitrus Berry
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Spikes
+- Rapid Spin
+- Gyro Ball
+- Protect
+
+Mawile
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Iron Head
+- Sucker Punch
+- Swords Dance
+- Crunch
+
+Bronzong
+Level: 38
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Gyro Ball
+- Hypnosis
+- Earthquake
+- Stealth Rock
+
+Metang @ Quick Claw
+Level: 39
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Bullet Punch
+- Zen Headbutt
+- Psychic
+- Flash Cannon
+
+Lairon @ Focus Band
+Level: 39
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Iron Head
+- Rock Slide
+- Earthquake
+- Protect
+
+=== TRAINER_TIER1_ALT_JASMINE_1_3_HNS ===
+Name: JASMINE
+Class: Leader Hns
+Pic: Leader Jasmine Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Yellow
+Items: Full Restore / Full Restore
+
+Forretress @ Sitrus Berry
+Level: 40
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Spikes
+- Rapid Spin
+- Gyro Ball
+- Protect
+
+Mawile
+Level: 40
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Iron Head
+- Sucker Punch
+- Swords Dance
+- Crunch
+
+Bronzong
+Level: 40
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Gyro Ball
+- Hypnosis
+- Earthquake
+- Stealth Rock
+
+Metang @ Quick Claw
+Level: 41
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Bullet Punch
+- Zen Headbutt
+- Psychic
+- Flash Cannon
+
+Lairon @ Focus Band
+Level: 41
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Iron Head
+- Rock Slide
+- Earthquake
+- Protect
+
+=== TRAINER_TIER2_ALT_JASMINE ===
+Name: JASMINE
+Class: Leader Hns
+Pic: Leader Jasmine Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Yellow
+Items: Full Restore / Full Restore
+
+Ferrothorn @ Leftovers
+Ability: Iron Barbs
+Level: 85
+Nature: Relaxed
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Power Whip
+- Gyro Ball
+- Leech Seed
+- Stealth Rock
+
+Mawile @ Sitrus Berry
+Ability: Intimidate
+Level: 86
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Play Rough
+- Iron Head
+- Swords Dance
+- Sucker Punch
+
+Empoleon @ Assault Vest
+Ability: Torrent
+Level: 87
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Hydro Pump
+- Flash Cannon
+- Ice Beam
+- Grass Knot
+
+Aggron @ Rocky Helmet
+Ability: Rock Head
+Level: 88
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Heavy Slam
+- Stone Edge
+- Earthquake
+- Stealth Rock
+
+Lucario @ Life Orb
+Ability: Justified
+Level: 89
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+- Swords Dance
+
+Metagross @ Weakness Policy
+Ability: Clear Body
+Level: 90
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Meteor Mash
+- Zen Headbutt
+- Earthquake
+- Thunder Punch
+
+=== TRAINER_TIER3_ALT_JASMINE ===
+Name: JASMINE
+Class: Leader Hns
+Pic: Leader Jasmine Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Yellow
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+
+Ferrothorn @ Leftovers
+Ability: Iron Barbs
+Level: 100
+Nature: Relaxed
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Power Whip
+- Gyro Ball
+- Leech Seed
+- Stealth Rock
+
+Corviknight @ Leftovers
+Ability: Mirror Armor
+Level: 100
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Brave Bird
+- Roost
+- Iron Defense
+- U-turn
+
+Mawile @ Sitrus Berry
+Ability: Intimidate
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Play Rough
+- Iron Head
+- Swords Dance
+- Sucker Punch
+
+Empoleon @ Choice Specs
+Ability: Torrent
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Hydro Pump
+- Flash Cannon
+- Ice Beam
+- Grass Knot
+
+Lucario @ Life Orb
+Ability: Justified
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Close Combat
+- Meteor Mash
+- Extreme Speed
+- Swords Dance
+
+Kartana @ Choice Band
+Ability: Beast Boost
+Level: 100
+Nature: Jolly
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Leaf Blade
+- Sacred Sword
+- Smart Strike
+- Night Slash
+
+=== TRAINER_TIER1_ALT_PRYCE_1_HNS ===
+Name: PRYCE
+Class: Leader Hns
+Pic: Leader Pryce Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Light Blue
+Items: Super Potion / Super Potion
+
+Cloyster
+Level: 34
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Icicle Spear
+- Rock Blast
+- Aurora Beam
+- Protect
+
+Sealeo @ Sitrus Berry
+Level: 34
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Surf
+- Ice Beam
+- Body Slam
+- Rest
+
+Glalie
+Level: 35
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Ice Beam
+- Frost Breath
+- Earthquake
+- Protect
+
+Lapras @ Quick Claw
+Level: 36
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Ice Beam
+- Surf
+- Thunderbolt
+- Confuse Ray
+
+=== TRAINER_TIER1_ALT_PRYCE_1_2_HNS ===
+Name: PRYCE
+Class: Leader Hns
+Pic: Leader Pryce Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Light Blue
+Items: Full Restore / Full Restore
+
+Cloyster
+Level: 36
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Icicle Spear
+- Rock Blast
+- Aurora Beam
+- Protect
+
+Sealeo @ Sitrus Berry
+Level: 36
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Surf
+- Ice Beam
+- Body Slam
+- Rest
+
+Glalie
+Level: 36
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Ice Beam
+- Frost Breath
+- Earthquake
+- Protect
+
+Lapras @ Quick Claw
+Level: 37
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Ice Beam
+- Surf
+- Thunderbolt
+- Confuse Ray
+
+Delibird
+Level: 36
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Ice Beam
+- Aerial Ace
+- Rapid Spin
+- Present
+
+=== TRAINER_TIER1_ALT_PRYCE_1_3_HNS ===
+Name: PRYCE
+Class: Leader Hns
+Pic: Leader Pryce Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Basic Trainer
+Mugshot: Light Blue
+Items: Full Restore / Full Restore
+
+Cloyster
+Level: 40
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Icicle Spear
+- Rock Blast
+- Aurora Beam
+- Protect
+
+Sealeo @ Sitrus Berry
+Level: 40
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Surf
+- Ice Beam
+- Body Slam
+- Rest
+
+Glalie
+Level: 40
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Ice Beam
+- Frost Breath
+- Earthquake
+- Protect
+
+Lapras @ Quick Claw
+Level: 41
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Ice Beam
+- Surf
+- Thunderbolt
+- Confuse Ray
+
+Delibird
+Level: 40
+IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+- Ice Beam
+- Aerial Ace
+- Rapid Spin
+- Present
+
+=== TRAINER_TIER2_ALT_PRYCE ===
+Name: PRYCE
+Class: Leader Hns
+Pic: Leader Pryce Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability
+Mugshot: Light Blue
+Items: Full Restore / Full Restore
+
+Beartic @ Choice Band
+Ability: Slush Rush
+Level: 85
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Icicle Crash
+- Superpower
+- Aqua Jet
+- Swords Dance
+
+Mr. Rime @ Leftovers
+Ability: Screen Cleaner
+Level: 86
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Freeze-Dry
+- Psychic
+- Focus Blast
+- Nasty Plot
+
+Jynx @ Focus Sash
+Ability: Dry Skin
+Level: 87
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Ice Beam
+- Psyshock
+- Focus Blast
+- Lovely Kiss
+
+Glaceon @ Life Orb
+Ability: Ice Body
+Level: 88
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 0 Atk / 0 Def / 126 SpA / 0 SpD / 126 Spe
+- Ice Beam
+- Freeze-Dry
+- Shadow Ball
+- Wish
+
+Avalugg @ Leftovers
+Ability: Sturdy
+Level: 89
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 126 HP / 0 Atk / 64 Def / 0 SpA / 64 SpD / 0 Spe
+- Avalanche
+- Recover
+- Earthquake
+- Rapid Spin
+
+Cetitan @ Choice Band
+Ability: Slush Rush
+Level: 90
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 2 HP / 126 Atk / 0 Def / 0 SpA / 0 SpD / 126 Spe
+- Icicle Crash
+- Earthquake
+- Body Slam
+- Ice Shard
+
+=== TRAINER_TIER3_ALT_PRYCE ===
+Name: PRYCE
+Class: Leader Hns
+Pic: Leader Pryce Hns
+Gender: Male
+Music: Hg Boy 1
+Double Battle: No
+AI: Smart Trainer / Prediction
+Mugshot: Light Blue
+Items: Full Restore / Full Restore / Full Restore / Full Restore
+
+Beartic @ Choice Band
+Ability: Slush Rush
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Icicle Crash
+- Superpower
+- Aqua Jet
+- Swords Dance
+
+Mr. Rime @ Leftovers
+Ability: Screen Cleaner
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Freeze-Dry
+- Psychic
+- Focus Blast
+- Nasty Plot
+
+Jynx @ Focus Sash
+Ability: Dry Skin
+Level: 100
+Nature: Timid
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Ice Beam
+- Psyshock
+- Focus Blast
+- Lovely Kiss
+
+Glaceon @ Life Orb
+Ability: Ice Body
+Level: 100
+Nature: Modest
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
+- Ice Beam
+- Freeze-Dry
+- Shadow Ball
+- Wish
+
+Avalugg @ Leftovers
+Ability: Sturdy
+Level: 100
+Nature: Impish
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
+- Avalanche
+- Recover
+- Earthquake
+- Rapid Spin
+
+Cetitan @ Choice Band
+Ability: Slush Rush
+Level: 100
+Nature: Adamant
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+EVs: 4 HP / 252 Atk / 0 Def / 0 SpA / 0 SpD / 252 Spe
+- Icicle Crash
+- Earthquake
+- Body Slam
+- Ice Shard
+

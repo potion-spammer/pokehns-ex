@@ -22,6 +22,24 @@ enum TierRegion
     TIER_REGION_COUNT
 };
 
+// Johto's steel and ice gyms can be challenged in either order. Each has a second team per tier for the gym that is
+// challenged second (see tools/tiers/alt_teams.py).
+enum
+{
+    TIER_ALT_STEEL,
+    TIER_ALT_ICE,
+};
+
+struct TierAltMap
+{
+    u8 gym;
+    u16 base;
+    u16 tier1; // 0 = this base id has no tier 1 second team
+    u16 tier2;
+    u16 tier3;
+};
+
+void Tier_OnTrainerFought(u16 trainerId);     // trainer battle won: remembers which of the two free-order gyms came first
 u32 Tier_Get(void);                           // 1, 2 or 3
 u16 Tier_MapTrainerId(u16 trainerId);         // the tier's team for gym/E4 trainers, otherwise the id unchanged
 u16 Tier_GetBaseTrainerId(u16 trainerId);       // reverse of Tier_MapTrainerId (a tier's id back to its base id)

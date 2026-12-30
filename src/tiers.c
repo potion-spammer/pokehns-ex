@@ -59,11 +59,48 @@ u32 Tier_Get(void)
     return 1;
 }
 
+static const u16 sGymFirstFlags[3][2] =
+{
+    { FLAG_TIER1_STEEL_FIRST, FLAG_TIER1_ICE_FIRST },
+    { FLAG_TIER2_STEEL_FIRST, FLAG_TIER2_ICE_FIRST },
+    { FLAG_TIER3_STEEL_FIRST, FLAG_TIER3_ICE_FIRST },
+};
+
+// Called when a trainer battle is won. The first of OLIVINE's / MAHOGANY's leaders to fall in a tier is recorded, so
+// the other gym fields its second team (and the first gym keeps its first team for rematches).
+void Tier_OnTrainerFought(u16 trainerId)
+{
+    u32 tier = Tier_Get();
+    const u16 *flags = sGymFirstFlags[tier - 1];
+
+    if (FlagGet(flags[TIER_ALT_STEEL]) || FlagGet(flags[TIER_ALT_ICE]))
+        return;
+    // each leader is fought as _1, _1_2 or _1_3 depending on how far the player has got (see the gym scripts)
+    if (trainerId == TRAINER_JASMINE_1_HNS || trainerId == TRAINER_JASMINE_1_2_HNS || trainerId == TRAINER_JASMINE_1_3_HNS)
+        FlagSet(flags[TIER_ALT_STEEL]);
+    else if (trainerId == TRAINER_PRYCE_1_HNS || trainerId == TRAINER_PRYCE_1_2_HNS || trainerId == TRAINER_PRYCE_1_3_HNS)
+        FlagSet(flags[TIER_ALT_ICE]);
+}
+
 u16 Tier_MapTrainerId(u16 trainerId)
 {
     u32 tier = Tier_Get();
     u32 i;
 
+    // The gym that is challenged second uses its second team. The decision only reads flags, so it is stable
+    // however often the trainer's data is looked at.
+    for (i = 0; i < ARRAY_COUNT(sTierAltMap); i++)
+    {
+        if (sTierAltMap[i].base == trainerId)
+        {
+            u32 other = sTierAltMap[i].gym == TIER_ALT_STEEL ? TIER_ALT_ICE : TIER_ALT_STEEL;
+            u16 alt = tier == 1 ? sTierAltMap[i].tier1 : (tier == 2 ? sTierAltMap[i].tier2 : sTierAltMap[i].tier3);
+
+            if (alt != 0 && FlagGet(sGymFirstFlags[tier - 1][other]))
+                return alt;
+            break;
+        }
+    }
     if (tier == 1)
         return trainerId;
     for (i = 0; i < ARRAY_COUNT(sTierTrainerMap); i++)
@@ -78,6 +115,13 @@ u16 Tier_MapTrainerId(u16 trainerId)
 u16 Tier_GetBaseTrainerId(u16 trainerId)
 {
     u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sTierAltMap); i++)
+    {
+        if ((sTierAltMap[i].tier1 != 0 && sTierAltMap[i].tier1 == trainerId)
+         || sTierAltMap[i].tier2 == trainerId || sTierAltMap[i].tier3 == trainerId)
+            return sTierAltMap[i].base;
+    }
 
     for (i = 0; i < ARRAY_COUNT(sTierTrainerMap); i++)
     {
