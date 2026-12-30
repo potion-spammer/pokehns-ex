@@ -6,6 +6,9 @@ NewBarkTown_Lab_hns_MapScripts::
 	.byte 0
 
 NewBarkTown_Lab_OnTransition::
+	checkitem ITEM_MEGA_RING
+	call_if_eq VAR_RESULT, TRUE, NewBarkTown_Lab_EventScript_ShowMegaAssistant
+	call_if_eq VAR_RESULT, FALSE, NewBarkTown_Lab_EventScript_HideMegaAssistant
 	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 6, NewBarkTown_Lab_EventScript_ElmAtComputer
 	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 2, NewBarkTown_Lab_EventScript_ElmAtComputer
 	goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 3, NewBarkTown_Lab_EventScript_ElmAtComputer
@@ -1039,6 +1042,14 @@ NewBarkTown_Lab_Text_Elm_CallMe:
 	.string "How's your POKéDEX coming along?\n"
 	.string "I'm busy now, but call me sometime\l"
 	.string "and I can check your progress!$"
+
+NewBarkTown_Lab_EventScript_ShowMegaAssistant::
+	clearflag FLAG_HIDE_LAB_MEGA_ASSISTANT
+	return
+
+NewBarkTown_Lab_EventScript_HideMegaAssistant::
+	setflag FLAG_HIDE_LAB_MEGA_ASSISTANT
+	return
 
 @ Lab assistant: re-issues any gym MEGA STONE whose badge has been earned but whose stone was missed
 @ (bag full, or the gym was beaten before stones existed). Only stones tied to earned badges are offered.
