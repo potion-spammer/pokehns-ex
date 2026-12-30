@@ -56,6 +56,8 @@ static const u8 *const sSlidesSteven[TRAINER_SLIDE_COUNT] =
     [TRAINER_SLIDE_MEGA_EVOLUTION] = COMPOUND_STRING("STEVEN: Witness the bond between trainer and POKéMON!{PAUSE_UNTIL_PRESS}"),
 };
 
+#include "leader_slides.h"
+
 static const u8 *const sSlidesNone[TRAINER_SLIDE_COUNT] = { NULL };
 
 static const u8 *const *GetHnsChampionSlides(u32 trainerId)
@@ -89,6 +91,10 @@ static const u8 *const *GetHnsChampionSlides(u32 trainerId)
     case TRAINER_STEVEN_HNS:
         return sSlidesSteven;
     default:
-        return sSlidesNone; // never NULL: callers index the array without checking
+    {
+        const u8 *const *leader = GetHnsLeaderSlides(Tier_GetBaseTrainerId(trainerId));
+
+        return leader != NULL ? leader : sSlidesNone; // never NULL: callers index the array without checking
+    }
     }
 }

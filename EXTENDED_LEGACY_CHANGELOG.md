@@ -126,3 +126,8 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 ## Rotating champions: battle lines and the Hoenn Hall of Fame
 - Mid-battle lines (trainer slides) for every rotating champion: ETHAN, LYRA, BLUE, GREEN, the partner (BRENDAN/MAY), the Hoenn rival (BRENDAN/MAY) and STEVEN. Five lines each: first of their POKéMON down, first super-effective hit, last POKéMON out, last POKéMON low on HP, Mega Evolution. Written in each one's voice (cocky BLUE, warm GREEN, playful partner, prickly rival, formal STEVEN, eager ETHAN/LYRA). Lookup is by champion in `src/data/champion_slides.h` (works for all tier teams via `Tier_GetBaseTrainerId`); everyone else has no slides.
 - HOENN Hall of Fame: the greeter uses the champion's sprite and has speeches for STEVEN, the partner and the rival (WALLACE keeps his). The ticket speech now only plays if a ticket is actually missing, instead of every run.
+
+## Mid-battle lines for the named trainers
+- 49 characters, 196 lines (`src/data/leader_slides.h`): every gym leader in Johto, Kanto and Hoenn (including Tate & Liza as a duo), the Johto Elite Four plus Lance, Lorelei and Agatha, Red (silent, just "…"), Blue as the Viridian leader, Silver (all stages), Giovanni and the Rocket executives (Archer, Proton, Petrel, Ariana), the Hoenn Elite Four and Wallace, Archie, Maxie, Shelly, Matt, Tabitha and Wally.
+- Four lines each, in the character's voice: first of their POKéMON down, first super-effective hit, last POKéMON out, last POKéMON low on HP. Every rematch, POSTOBC and tier team of a character shares their lines.
+- Headless check on BUGSY: the first-down and last-POKéMON lines show up mid-fight with his sprite on screen. The super-effective and low-HP lines are untested in play.
