@@ -25,6 +25,7 @@
 #include "fieldmap.h"
 #include "constants/map_types.h"
 #include "decoration_inventory.h"
+#include "decoration.h"
 #include "randomizer.h"
 
 extern const u8 EventScript_MomGiftCall_Item[];
@@ -402,36 +403,45 @@ bool8 Mom_TryTriggerMilestoneCall(void)
     return FALSE;
 }
 
-// Presents from the partner for the player's room: once AMPHAROS is healed, each place already visited past OLIVINE makes
-// Mom call (one per map change) to say a decoration arrived from HOENN. It goes straight to the PC; a present waits if the PC has no room.
+// Presents from the partner for the player's room: five story-linked presents (the player's starter, the partner's starter, WAILMER, LAPRAS, SNORLAX). Mom calls (one per map
+// change) and the decoration goes straight to the PC; a present waits if the PC has no room.
 extern const u8 PartnerDecor_EventScript_Gift1[];
 extern const u8 PartnerDecor_EventScript_Gift2[];
 extern const u8 PartnerDecor_EventScript_Gift3[];
 extern const u8 PartnerDecor_EventScript_Gift4[];
 extern const u8 PartnerDecor_EventScript_Gift5[];
-extern const u8 PartnerDecor_EventScript_Gift6[];
-extern const u8 PartnerDecor_EventScript_Gift7[];
-extern const u8 PartnerDecor_EventScript_Gift8[];
 
 struct PartnerDecorGift
 {
-    u16 mapSec;
-    u16 visitedFlag;
+    u16 requireFlag;    // the story beat that unlocks it
     u16 doneFlag;
-    u8 decoration;
+    u8 decoration;      // 0 = the player's starter doll, 1 = the partner's starter doll
     const u8 *script;
 };
 
 static const struct PartnerDecorGift sPartnerDecorGifts[] = {
-    {MAPSEC_CIANWOOD_CITY, FLAG_VISITED_CIANWOOD_CITY, FLAG_PARTNER_DECOR_1, DECOR_TORCHIC_DOLL, PartnerDecor_EventScript_Gift1},
-    {MAPSEC_MAHOGANY_TOWN, FLAG_VISITED_MAHOGANY_TOWN, FLAG_PARTNER_DECOR_2, DECOR_MUDKIP_DOLL, PartnerDecor_EventScript_Gift2},
-    {MAPSEC_BLACKTHORN_CITY, FLAG_VISITED_BLACKTHORN_CITY, FLAG_PARTNER_DECOR_3, DECOR_TREECKO_DOLL, PartnerDecor_EventScript_Gift3},
-    {MAPSEC_VERMILION_CITY, FLAG_VISITED_VERMILION_CITY, FLAG_PARTNER_DECOR_4, DECOR_WAILMER_DOLL, PartnerDecor_EventScript_Gift4},
-    {MAPSEC_LAVENDER_TOWN, FLAG_VISITED_LAVENDER_TOWN, FLAG_PARTNER_DECOR_5, DECOR_DUSKULL_DOLL, PartnerDecor_EventScript_Gift5},
-    {MAPSEC_CELADON_CITY, FLAG_VISITED_CELADON_CITY, FLAG_PARTNER_DECOR_6, DECOR_SKITTY_DOLL, PartnerDecor_EventScript_Gift6},
-    {MAPSEC_FUCHSIA_CITY, FLAG_VISITED_FUCHSIA_CITY, FLAG_PARTNER_DECOR_7, DECOR_SWABLU_DOLL, PartnerDecor_EventScript_Gift7},
-    {MAPSEC_CINNABAR_ISLAND, FLAG_VISITED_CINNABAR_ISLAND, FLAG_PARTNER_DECOR_8, DECOR_LOTAD_DOLL, PartnerDecor_EventScript_Gift8},
+    {FLAG_AMPHAROS_HEALED,          FLAG_PARTNER_DECOR_1, 0,                  PartnerDecor_EventScript_Gift1}, // thanks for AMPHAROS and JASMINE
+    {FLAG_VISITED_MAHOGANY_TOWN,    FLAG_PARTNER_DECOR_2, 1,                  PartnerDecor_EventScript_Gift2},
+    {FLAG_VISITED_VERMILION_CITY,   FLAG_PARTNER_DECOR_3, DECOR_WAILMER_DOLL, PartnerDecor_EventScript_Gift3},
+    {FLAG_VISITED_CINNABAR_ISLAND,  FLAG_PARTNER_DECOR_4, DECOR_LAPRAS_DOLL,  PartnerDecor_EventScript_Gift4},
+    {FLAG_VISITED_CELADON_CITY,     FLAG_PARTNER_DECOR_5, DECOR_SNORLAX_DOLL, PartnerDecor_EventScript_Gift5},
 };
+
+static u8 GetPartnerDecorGiftDecoration(const struct PartnerDecorGift *gift)
+{
+    // VAR_STARTER_MON: 0 = Chikorita, 1 = Cyndaquil, 2 = Totodile. The partner's starter has the same type.
+    static const u8 sPlayerStarterDolls[] = { DECOR_CHIKORITA_DOLL, DECOR_CYNDAQUIL_DOLL, DECOR_TOTODILE_DOLL };
+    static const u8 sPartnerStarterDolls[] = { DECOR_TREECKO_DOLL, DECOR_TORCHIC_DOLL, DECOR_MUDKIP_DOLL };
+    u16 starter = VarGet(VAR_STARTER_MON);
+
+    if (starter > 2)
+        starter = 0;
+    if (gift->decoration == 0)
+        return sPlayerStarterDolls[starter];
+    if (gift->decoration == 1)
+        return sPartnerStarterDolls[starter];
+    return gift->decoration;
+}
 
 bool8 Partner_TryTriggerDecorCall(void)
 {
@@ -449,11 +459,15 @@ bool8 Partner_TryTriggerDecorCall(void)
     for (i = 0; i < ARRAY_COUNT(sPartnerDecorGifts); i++)
     {
         const struct PartnerDecorGift *gift = &sPartnerDecorGifts[i];
+        u8 decor;
 
-        if (!FlagGet(gift->visitedFlag) || FlagGet(gift->doneFlag))
+        if (!FlagGet(gift->requireFlag) || FlagGet(gift->doneFlag))
             continue;
-        if (!DecorationCheckSpace(gift->decoration))
+        decor = GetPartnerDecorGiftDecoration(gift);
+        if (!DecorationCheckSpace(decor))
             return FALSE;
+        DecorationAdd(decor);
+        StringCopy(gStringVar1, gDecorations[decor].name);
         ScriptContext_SetupScript(gift->script);
         return TRUE;
     }

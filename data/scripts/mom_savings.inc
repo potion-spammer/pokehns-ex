@@ -243,8 +243,8 @@ MomDelivery_Text_Sent:
 	.string "{STR_VAR_3} brought a package.\p"
 	.string "MOM has sent you {STR_VAR_1} {STR_VAR_2}!$"
 
-@ Partner's presents for the player's room: for each place visited past OLIVINE, once the partner has been met,
-@ Mom calls and a decoration from HOENN is added to the player's PC. Triggered by Partner_TryTriggerDecorCall (mom_savings.c).
+@ Partner's presents for the player's room, tied to the story (see Partner_TryTriggerDecorCall in mom_savings.c).
+@ The C side adds the decoration to the PC and buffers its name into STR_VAR_1 before the script runs.
 
 PartnerDecor_EventScript_Gift1::
 	lockall
@@ -252,9 +252,8 @@ PartnerDecor_EventScript_Gift1::
 	waitmessage
 	delay 30
 	setflag FLAG_PARTNER_DECOR_1
-	adddecoration DECOR_TORCHIC_DOLL
 	playfanfare MUS_OBTAIN_ITEM
-	msgbox PartnerDecor_Text_Added1, MSGBOX_DEFAULT
+	msgbox PartnerDecor_Text_Added, MSGBOX_DEFAULT
 	waitfanfare
 	releaseall
 	end
@@ -265,9 +264,8 @@ PartnerDecor_EventScript_Gift2::
 	waitmessage
 	delay 30
 	setflag FLAG_PARTNER_DECOR_2
-	adddecoration DECOR_MUDKIP_DOLL
 	playfanfare MUS_OBTAIN_ITEM
-	msgbox PartnerDecor_Text_Added2, MSGBOX_DEFAULT
+	msgbox PartnerDecor_Text_Added, MSGBOX_DEFAULT
 	waitfanfare
 	releaseall
 	end
@@ -278,9 +276,8 @@ PartnerDecor_EventScript_Gift3::
 	waitmessage
 	delay 30
 	setflag FLAG_PARTNER_DECOR_3
-	adddecoration DECOR_TREECKO_DOLL
 	playfanfare MUS_OBTAIN_ITEM
-	msgbox PartnerDecor_Text_Added3, MSGBOX_DEFAULT
+	msgbox PartnerDecor_Text_Added, MSGBOX_DEFAULT
 	waitfanfare
 	releaseall
 	end
@@ -291,9 +288,8 @@ PartnerDecor_EventScript_Gift4::
 	waitmessage
 	delay 30
 	setflag FLAG_PARTNER_DECOR_4
-	adddecoration DECOR_WAILMER_DOLL
 	playfanfare MUS_OBTAIN_ITEM
-	msgbox PartnerDecor_Text_Added4, MSGBOX_DEFAULT
+	msgbox PartnerDecor_Text_Added, MSGBOX_DEFAULT
 	waitfanfare
 	releaseall
 	end
@@ -304,119 +300,40 @@ PartnerDecor_EventScript_Gift5::
 	waitmessage
 	delay 30
 	setflag FLAG_PARTNER_DECOR_5
-	adddecoration DECOR_DUSKULL_DOLL
 	playfanfare MUS_OBTAIN_ITEM
-	msgbox PartnerDecor_Text_Added5, MSGBOX_DEFAULT
-	waitfanfare
-	releaseall
-	end
-
-PartnerDecor_EventScript_Gift6::
-	lockall
-	pokenavcall PartnerDecor_Text_Call6
-	waitmessage
-	delay 30
-	setflag FLAG_PARTNER_DECOR_6
-	adddecoration DECOR_SKITTY_DOLL
-	playfanfare MUS_OBTAIN_ITEM
-	msgbox PartnerDecor_Text_Added6, MSGBOX_DEFAULT
-	waitfanfare
-	releaseall
-	end
-
-PartnerDecor_EventScript_Gift7::
-	lockall
-	pokenavcall PartnerDecor_Text_Call7
-	waitmessage
-	delay 30
-	setflag FLAG_PARTNER_DECOR_7
-	adddecoration DECOR_SWABLU_DOLL
-	playfanfare MUS_OBTAIN_ITEM
-	msgbox PartnerDecor_Text_Added7, MSGBOX_DEFAULT
-	waitfanfare
-	releaseall
-	end
-
-PartnerDecor_EventScript_Gift8::
-	lockall
-	pokenavcall PartnerDecor_Text_Call8
-	waitmessage
-	delay 30
-	setflag FLAG_PARTNER_DECOR_8
-	adddecoration DECOR_LOTAD_DOLL
-	playfanfare MUS_OBTAIN_ITEM
-	msgbox PartnerDecor_Text_Added8, MSGBOX_DEFAULT
+	msgbox PartnerDecor_Text_Added, MSGBOX_DEFAULT
 	waitfanfare
 	releaseall
 	end
 
 PartnerDecor_Text_Call1:
 	.string "MOM: Hi, sweetie!\p"
-	.string "A package came for you\nfrom HOENN, from {PARTNER}.\p"
-	.string "It's a TORCHIC DOLL. They bought it\nfor you before they left.\p"
-	.string "I put it in your room. I like\nthat {PARTNER} already. Such a\lthoughtful child.$"
-
-PartnerDecor_Text_Added1:
-	.string "MOM put a TORCHIC DOLL in your room.$"
+	.string "A package came from HOENN. It's\nfrom {PARTNER}!\p"
+	.string "There's a note: Thank you for taking\ncare of AMPHAROS, and for helping\lmy friend JASMINE.\p"
+	.string "And a {STR_VAR_1},\njust like your first partner.\lI put it in your room.$"
 
 PartnerDecor_Text_Call2:
 	.string "MOM: Hi, sweetie!\p"
-	.string "Another package from\n{PARTNER}, all the way from HOENN.\p"
-	.string "This time it's a MUDKIP DOLL. They\nwrote a little note. Something about\lyou needing to smile more!\p"
-	.string "I put the note on your desk and the\ndoll on your bed.$"
-
-PartnerDecor_Text_Added2:
-	.string "MOM put a MUDKIP DOLL in your room.$"
+	.string "Another package from {PARTNER}. This\none is a {STR_VAR_1}.\p"
+	.string "The note says it's the same kind of\nPOKéMON they started out with.\p"
+	.string "I put it next to yours. They look\nlike old friends.$"
 
 PartnerDecor_Text_Call3:
 	.string "MOM: Hi, sweetie!\p"
-	.string "{PARTNER} called the\nhouse this morning to ask how I was.\p"
-	.string "Can you imagine? We talked for an\nhour. A TREECKO DOLL arrived right\lafter, and it's in your room now.\p"
-	.string "They're a lovely friend to have.$"
-
-PartnerDecor_Text_Added3:
-	.string "MOM put a TREECKO DOLL in your room.$"
+	.string "A giant box from {PARTNER}! It's a\n{STR_VAR_1}, and it barely fit\lthrough your bedroom door.\p"
+	.string "They said it reminds them of the sea\nback home. We write letters now,\lyou know. I like them very much.$"
 
 PartnerDecor_Text_Call4:
 	.string "MOM: Hi, sweetie!\p"
-	.string "A giant box came\nfrom {PARTNER}. It's a WAILMER DOLL!\p"
-	.string "It barely fit through your bedroom\ndoor. {PARTNER} said it reminded\lthem of the sea back home.\p"
-	.string "I told them they're welcome here\nanytime.$"
-
-PartnerDecor_Text_Added4:
-	.string "MOM put a WAILMER DOLL in your room.$"
+	.string "{PARTNER} sent a {STR_VAR_1}.\nThe card says they want to ride\lthe sea with you someday.\p"
+	.string "I told them they're welcome here any\ntime. They laughed. Such a lovely\llaugh.$"
 
 PartnerDecor_Text_Call5:
 	.string "MOM: Hi, sweetie!\p"
-	.string "{PARTNER} sent a\nDUSKULL DOLL. A bit spooky, but\lmy, it's well made!\p"
-	.string "We've been writing letters, you\nknow. They told me about their\lfamily in HOENN. I wrote back about\lyou as a little one.$"
+	.string "The last present is here: a huge\n{STR_VAR_1} from {PARTNER}!\p"
+	.string "It took two delivery POKéMON to get\nit up the stairs.\p"
+	.string "I've decided {PARTNER} is part of\nthis family now. No arguing.\p"
+	.string "Bring them for dinner, okay?$"
 
-PartnerDecor_Text_Added5:
-	.string "MOM put a DUSKULL DOLL in your room.$"
-
-PartnerDecor_Text_Call6:
-	.string "MOM: Hi, sweetie!\p"
-	.string "A SKITTY DOLL came\nfor you, from {PARTNER}.\p"
-	.string "The cats haven't left it alone\nsince it arrived. I may have to\lbuy a second one!\p"
-	.string "{PARTNER} sounded so happy when I\ncalled to say thank you.$"
-
-PartnerDecor_Text_Added6:
-	.string "MOM put a SKITTY DOLL in your room.$"
-
-PartnerDecor_Text_Call7:
-	.string "MOM: Hi, sweetie!\p"
-	.string "Another one from\n{PARTNER}: a SWABLU DOLL, soft as\la cloud.\p"
-	.string "They said, tell them I'm\ncheering for them every day.\p"
-	.string "I've decided {PARTNER} is part of\nthis family now. No arguing.$"
-
-PartnerDecor_Text_Added7:
-	.string "MOM put a SWABLU DOLL in your room.$"
-
-PartnerDecor_Text_Call8:
-	.string "MOM: Hi, sweetie!\p"
-	.string "The last package\nis here: a LOTAD DOLL from {PARTNER}.\p"
-	.string "There's a card with it. I won't read\nit out, it's for you. But I will say\lthat you two have something special.\p"
-	.string "Come home soon, okay? And bring\n{PARTNER} for dinner.$"
-
-PartnerDecor_Text_Added8:
-	.string "MOM put a LOTAD DOLL in your room.$"
+PartnerDecor_Text_Added:
+	.string "MOM put the {STR_VAR_1}\nin your room.$"
