@@ -917,6 +917,7 @@
 
 #define FLAG_HIDE_MEW                     (HNS_EXTENDED_CONTENT_START + 38)
 #define FLAG_UNUSED_EXTENDED_39                     (HNS_EXTENDED_CONTENT_START + 39)
+#define FLAG_SQUIRTLE_CALL_DONE                     FLAG_UNUSED_EXTENDED_39 // the one-time joke call from the DIVE RIDE SQUIRTLE
 
 #define FLAG_ROUTE50_HIDDENITEM_1                     (HNS_EXTENDED_CONTENT_START + 40)
 #define FLAG_ROUTE50_ITEMBALL_1                     (HNS_EXTENDED_CONTENT_START + 41)

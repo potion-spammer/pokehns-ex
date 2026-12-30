@@ -1217,6 +1217,7 @@ EventScript_BackupMrBrineyLocation::
 	.include "data/scripts/green.inc"
 	.include "data/scripts/kanto_scouts.inc"
 	.include "data/scripts/friend_calls.inc"
+	.include "data/scripts/squirtle_call.inc"
 	.include "data/scripts/legend_hub.inc"
 	.include "data/scripts/elite_swap.inc"
 	.include "data/scripts/elite_tier_lines.inc"

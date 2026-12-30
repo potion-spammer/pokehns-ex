@@ -30,6 +30,7 @@ void Tier_StartNext(void);                    // special: begin the next tier an
 bool8 Tier_TryTriggerCall(void);              // step hook: Mr. Pokemon calls when the next tier is ready
 bool8 HeroCall_TryTrigger(void);
 bool8 FriendCall_TryTrigger(void);
+bool8 SquirtleCall_TryTrigger(void);
 u16 MomDelivery_PickSpecies(void);
 void Tier_TryAddWildGen(u16 *species, bool8 water);
 bool8 Tier_SpeciesInUnlockedWildPool(u16 species, u32 mapSec, bool8 water); // Pokedex area map

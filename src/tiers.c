@@ -408,6 +408,26 @@ bool8 FriendCall_TryTrigger(void)
     return FALSE;
 }
 
+extern const u8 SquirtleCall[];
+
+// One-time joke call from the DIVE RIDE SQUIRTLE, some time after STEVEN registers it in the POKéGEAR.
+bool8 SquirtleCall_TryTrigger(void)
+{
+    u8 mapType = gMapHeader.mapType;
+
+    if (!FlagGet(FLAG_RECEIVED_HM_DIVE) || FlagGet(FLAG_SQUIRTLE_CALL_DONE))
+        return FALSE;
+    if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
+     && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
+        return FALSE;
+    if (Random() % 300 != 0)
+        return FALSE;
+    FlagSet(FLAG_SQUIRTLE_CALL_DONE);
+    VarSet(VAR_0x8004, gSaveBlock3Ptr->challengeSettings.disableMatchCall);
+    ScriptContext_SetupScript(SquirtleCall);
+    return TRUE;
+}
+
 extern const u8 TierCall_EventScript_Tier2[];
 extern const u8 TierCall_EventScript_Tier3[];
 
