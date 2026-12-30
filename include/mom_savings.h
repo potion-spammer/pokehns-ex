@@ -29,6 +29,7 @@ bool8 Mom_TryTriggerGiftCall(void);
 bool8 Partner_TryTriggerSoloGiftCall(void);
 bool8 Mom_TryTriggerMilestoneCall(void);
 bool8 Partner_TryTriggerDecorCall(void);
+bool8 Partner_TryTriggerStayCall(void);
 void Special_MomOpenDepositInput(void);
 void Special_MomOpenWithdrawInput(void);
 

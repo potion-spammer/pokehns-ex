@@ -450,6 +450,25 @@ static u8 GetPartnerDecorGiftDecoration(const struct PartnerDecorGift *gift)
     return gift->decoration;
 }
 
+extern const u8 PartnerJohto_EventScript_StayCall[];
+
+// After the DRAGON'S DEN (the BLACKTHORN scene is done): the partner calls to ask for the spare room.
+bool8 Partner_TryTriggerStayCall(void)
+{
+    u8 mapType = gMapHeader.mapType;
+
+    if (!FlagGet(FLAG_PARTNER_SCENE_BLACKTHORN_DONE) || FlagGet(FLAG_PARTNER_SCENE_VERMILION_DONE) || FlagGet(FLAG_PARTNER_DECLINED))
+        return FALSE;
+    if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
+     && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
+        return FALSE;
+    if (gMapHeader.regionMapSectionId == MAPSEC_BLACKTHORN_CITY)
+        return FALSE; // wait until the player has left town
+    VarSet(VAR_0x8004, gSaveBlock3Ptr->challengeSettings.disableMatchCall);
+    ScriptContext_SetupScript(PartnerJohto_EventScript_StayCall);
+    return TRUE;
+}
+
 bool8 Partner_TryTriggerDecorCall(void)
 {
     u8 mapType = gMapHeader.mapType;

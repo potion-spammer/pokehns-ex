@@ -736,6 +736,8 @@ static bool8 TryStartStepBasedScript(struct MapPosition *position, u16 metatileB
         return TRUE;
     if (Mom_TryTriggerMilestoneCall() == TRUE)
         return TRUE;
+    if (Partner_TryTriggerStayCall() == TRUE)
+        return TRUE;
     if (Partner_TryTriggerDecorCall() == TRUE)
         return TRUE;
     if (Tier_TryTriggerCall() == TRUE)

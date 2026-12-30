@@ -159,8 +159,7 @@ PartnerJohto_EventScript_Blackthorn::
 	msgbox PartnerJohto_Text_BlackthornAfter, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_PARTNER_SCENE_BLACKTHORN_DONE
-	@ The partner's JOHTO journey starts here. The old VERMILION flag now means "has moved into the New Bark spare room".
-	setflag FLAG_PARTNER_SCENE_VERMILION_DONE
+	@ The stay-with-Mom call follows once the player leaves (see PartnerJohto_EventScript_StayCall).
 	setflag FLAG_HIDE_PARTNER_BLACKTHORN
 	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_PARTNER_BLACKTHORN
@@ -298,17 +297,9 @@ PartnerJohto_Text_BlackthornAfter:
 	.string "Watching you do this made me want a\n"
 	.string "JOHTO journey of my own. I'm going to\l"
 	.string "take on the GYMs here while you're at\l"
-	.string "the LEAGUE and in KANTO. My KANTO run\l"
-	.string "can wait.\p"
-	.string "I need somewhere to stay, and you and\n"
-	.string "your mom are the only people I know\l"
-	.string "out here. Before I could even ask,\l"
-	.string "she offered the spare room in NEW\l"
-	.string "BARK. She has already found me an\l"
-	.string "apron. I'm not sure how to feel.\p"
-	.string "Stop by when you pass through? I'd love\n"
-	.string "to hear about every GYM.\p"
-	.string "Good luck at the LEAGUE, {PLAYER}!$"
+	.string "the LEAGUE and in KANTO.\p"
+	.string "I'll call you about it. Good luck at\n"
+	.string "the LEAGUE, {PLAYER}!$"
 
 @ ---- INDIGO PLATEAU (before the first JOHTO LEAGUE run): a supportive POKeGEAR call ----
 PartnerJohto_EventScript_PlateauCall::
@@ -322,6 +313,67 @@ PartnerJohto_EventScript_PlateauCall::
 	setflag FLAG_PARTNER_PLATEAU_CALL_DONE
 	release
 	end
+
+@ After the DRAGON'S DEN: the partner calls to ask for a place to stay while they run the JOHTO GYMs, and the player
+@ patches MOM into the call. Mom agrees, and by the time the player is back in NEW BARK the partner has moved in
+@ (FLAG_PARTNER_SCENE_VERMILION_DONE = "has moved into the New Bark spare room").
+PartnerJohto_EventScript_StayCall::
+	lockall
+	call PartnerJohto_SetGfx
+	setspeaker PartnerJohto_Text_PlateauName
+	goto_if_eq VAR_0x8004, 1, PartnerJohto_StayCall_Direct
+	pokenavcall PartnerJohto_Text_StayCallA
+	waitmessage
+	delay 20
+	msgbox PartnerJohto_Text_StayPatch, MSGBOX_DEFAULT
+	pokenavcall PartnerJohto_Text_StayCallB
+	waitmessage
+	delay 30
+	goto PartnerJohto_StayCall_End
+
+PartnerJohto_StayCall_Direct::
+	msgbox PartnerJohto_Text_StayCallA, MSGBOX_DEFAULT
+	msgbox PartnerJohto_Text_StayPatch, MSGBOX_DEFAULT
+	msgbox PartnerJohto_Text_StayCallB, MSGBOX_DEFAULT
+PartnerJohto_StayCall_End::
+	setflag FLAG_PARTNER_SCENE_VERMILION_DONE
+	releaseall
+	end
+
+PartnerJohto_Text_StayCallA:
+	.string "{PARTNER}: {PLAYER}? It's {PARTNER}.\n"
+	.string "I heard about the DRAGON'S DEN.\l"
+	.string "CLAIR's face must have been a sight.\p"
+	.string "Listen, I've been thinking. Watching\n"
+	.string "you do all this made me want a JOHTO\l"
+	.string "journey of my own. I'd like to take\l"
+	.string "on the GYMs here while you're at the\l"
+	.string "LEAGUE and in KANTO.\p"
+	.string "The trouble is, I need somewhere to\n"
+	.string "stay while I do it, and you're the\l"
+	.string "only people I know out here.\p"
+	.string "…Would it be too much to ask your\n"
+	.string "mom? Could you call her?$"
+
+PartnerJohto_Text_StayPatch:
+	.string "You patched MOM into the call.$"
+
+PartnerJohto_Text_StayCallB:
+	.string "MOM: Hello? Sweetie, is that you? And\n"
+	.string "{PARTNER} too! What a lovely surprise.\p"
+	.string "{PARTNER}: Hi, ma'am! I'm so sorry to\n"
+	.string "bother you. I need a place to stay in\l"
+	.string "JOHTO while I run the GYMs, and I\l"
+	.string "wondered if…\p"
+	.string "MOM: Say no more! The spare room in\n"
+	.string "NEW BARK is yours. I'll air it out\l"
+	.string "this afternoon.\p"
+	.string "{PARTNER}: Really? Thank you! I'll\n"
+	.string "pay my share, I promise.\p"
+	.string "MOM: You'll pay in meals eaten. Three\n"
+	.string "a day, and I won't hear otherwise.\p"
+	.string "{PARTNER}: …Yes, ma'am. I'll be there\n"
+	.string "before {PLAYER} is back.$"
 
 PartnerJohto_Text_PlateauName:
 	.string "{PARTNER}$"

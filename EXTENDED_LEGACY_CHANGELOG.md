@@ -105,7 +105,7 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Mom's own savings presents changed to avoid duplicates: her starter doll (at 10,000 saved) is now the KANTO starter whose type beats yours (Chikorita: CHARIZARD, Cyndaquil: BLASTOISE, Totodile: VENUSAUR), and her top decoration (at 50,000) is a SWABLU DOLL instead of SNORLAX.
 
 ## Story pass: partner romance, Silver's name, presents timeline
-- The partner is on a break from their KANTO LEAGUE run when you meet in OLIVINE; at BLACKTHORN they say they need somewhere to stay while they run the JOHTO gyms, and Mom had offered the spare room before they asked.
+- The partner is on a break from their KANTO LEAGUE run when you meet in OLIVINE (they never mention that they already finished it). After the DRAGON'S DEN and the BLACKTHORN scene, once you leave town the partner calls: they want to run the JOHTO gyms and need somewhere to stay, you patch MOM into the call, she offers the spare room, and the partner is in NEW BARK by the time you get home.
 - Silver's name now comes from the name you gave him everywhere it was hardcoded (Green's calls, the Kanto trail calls, the partner's Mahogany call, the Space Center finale).
 - Relationship beats told through what you said (you are the silent protagonist): at home the partner credits something you said about losing to WHITNEY's MILTANK, mentions Norman's advice about honest friends, and brings up the ROCKET hideout argument ("next time I get a say").
 - Shelly recognises the partner AND you as the pair from the LITTLEROOT house; the Ever Grande champion intro now plays on the League asking the partner to defend the title ("I may have forgotten to mention it. On purpose.").
