@@ -14042,12 +14042,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_BICYCLE] =
     {
-        .name = ITEM_NAME("RIDE WHISTLE"),
+        .name = ITEM_NAME("BIKE"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Calls ARCANINE to\n"
-            "carry you at a\n"
-            "fast, steady pace."),
+            "A folding bicycle.\n"
+            "Press R while still\n"
+            "to change speeds."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -14059,12 +14059,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_MACH_BIKE] =
     {
-        .name = ITEM_NAME("RIDE WHISTLE+"),
+        .name = ITEM_NAME("MACH BIKE"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Calls RAPIDASH. MACH\n"
-            "gear speeds up as you\n"
-            "go. L/R changes gear."),
+            "A folding bicycle\n"
+            "that doubles your\n"
+            "speed or better."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
@@ -14076,12 +14076,12 @@ const struct ItemInfo gItemsInfo[] =
 
     [ITEM_ACRO_BIKE] =
     {
-        .name = ITEM_NAME("RIDE WHISTLE+"),
+        .name = ITEM_NAME("ACRO BIKE"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Calls RAPIDASH. ACRO\n"
-            "gear is quick and\n"
-            "steady. L/R changes."),
+            "A folding bicycle\n"
+            "capable of jumps\n"
+            "and wheelies."),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
