@@ -426,9 +426,9 @@ struct PartnerDecorGift
 };
 
 static const struct PartnerDecorGift sPartnerDecorGifts[] = {
-    // 1: as the player sets out from MAHOGANY (ROUTE 44), thanks for AMPHAROS and JASMINE (Mom does not know the sender yet)   2: on first entering KANTO
+    // 1: as the player sets out from MAHOGANY (ROUTE 44), thanks for AMPHAROS and JASMINE (Mom does not know the sender yet)   2: on first reaching BLACKTHORN (before the partner moves in)
     {0,                             FLAG_PARTNER_DECOR_1, 0,                  PartnerDecor_EventScript_Gift1},
-    {FLAG_VISITED_KANTO,            FLAG_PARTNER_DECOR_2, 1,                  PartnerDecor_EventScript_Gift2},
+    {FLAG_VISITED_BLACKTHORN_CITY,  FLAG_PARTNER_DECOR_2, 1,                  PartnerDecor_EventScript_Gift2},
     {FLAG_VISITED_VERMILION_CITY,   FLAG_PARTNER_DECOR_3, DECOR_WAILMER_DOLL, PartnerDecor_EventScript_Gift3},
     {FLAG_VISITED_CINNABAR_ISLAND,  FLAG_PARTNER_DECOR_4, DECOR_LAPRAS_DOLL,  PartnerDecor_EventScript_Gift4},
     {FLAG_VISITED_CELADON_CITY,     FLAG_PARTNER_DECOR_5, DECOR_SNORLAX_DOLL, PartnerDecor_EventScript_Gift5},

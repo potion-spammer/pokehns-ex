@@ -223,6 +223,7 @@ extern const u8 HeroCall_EventScript_1[];
 extern const u8 HeroCall_EventScript_2[];
 extern const u8 HeroCall_EventScript_3[];
 extern const u8 ExRivalCall_EventScript[];
+extern const u8 ExRivalCall0_EventScript[];
 extern const u8 GreenCall_EventScript_H1[];
 extern const u8 GreenCall_EventScript_H2[];
 extern const u8 GreenCall_EventScript_Hoenn[];
@@ -254,6 +255,11 @@ bool8 HeroCall_TryTrigger(void)
     {
         script = HeroCall_EventScript_3;
         flag = FLAG_HERO_CALL3;
+    }
+    else if (FlagGet(FLAG_PARTNER_WEATHER_SCENE_DONE) && FlagGet(FLAG_EX_RIVAL_CONFRONTED) && !FlagGet(FLAG_EXRIVAL_CALL0))
+    {
+        script = ExRivalCall0_EventScript;
+        flag = FLAG_EXRIVAL_CALL0;
     }
     else if (FlagGet(FLAG_GIOVANNI_FINAL_DONE) && FlagGet(FLAG_EX_RIVAL_CONFRONTED) && !FlagGet(FLAG_EXRIVAL_CALL))
     {

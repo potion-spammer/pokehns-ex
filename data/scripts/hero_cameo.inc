@@ -893,8 +893,32 @@ ExRivalCall_Direct::
 	msgbox ExRivalCall_Text, MSGBOX_DEFAULT
 	goto HeroCall_End
 
+@ Earlier, right after the WEATHER INSTITUTE tag battle: the ex-rival cannot quite hide that they still care.
+ExRivalCall0_EventScript::
+	lockall
+	goto_if_eq VAR_0x8004, 1, ExRivalCall0_Direct
+	pokenavcall ExRivalCall0_Text
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+ExRivalCall0_Direct::
+	msgbox ExRivalCall0_Text, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+ExRivalCall0_Text:
+	.string "{EXRIVAL}: …Is this {PLAYER}? Don't say\n"
+	.string "anything. Just listen.\p"
+	.string "Dad told me about the WEATHER\n"
+	.string "INSTITUTE. TEAM AQUA and TEAM MAGMA,\l"
+	.string "both, at the same time.\p"
+	.string "Is {PARTNER} okay? I'm not asking for\n"
+	.string "me. Dad keeps asking.\p"
+	.string "…Don't tell them I called.$"
+
 ExRivalCall_Text:
-	.string "{EXRIVAL}: …It's me. Don't hang up.\p"
+	.string "{EXRIVAL}: …It's me. Don't hang up\n"
+	.string "this time.\p"
 	.string "I watched what you did at the SPACE\n"
 	.string "CENTER on the news. All of it.\p"
 	.string "I said you weren't good enough for\n"
@@ -952,7 +976,7 @@ TrailCall_Text_1:
 	.string "They left a shipping slip behind.\n"
 	.string "Crates for the port, no destination.\p"
 	.string "I'm following it. Still no sign of\n"
-	.string "SILVER. I hope he's thinking.$"
+	.string "{RIVAL}. I hope he's thinking.$"
 
 TrailCall_Text_2:
 	.string "{STR_VAR_2}: {PLAYER}! It's {STR_VAR_2}!\p"
@@ -1065,7 +1089,7 @@ GreenCall_Hoenn_Direct::
 GreenCall_Text_H1:
 	.string "GREEN: {PLAYER}, it's GREEN. Is it true\n"
 	.string "TEAM ROCKET is in HOENN?\p"
-	.string "If you run into SILVER, please keep an\n"
+	.string "If you run into {RIVAL}, please keep an\n"
 	.string "eye on him. He doesn't know how to ask\l"
 	.string "for help.\p"
 	.string "Thanks. I'll be here, worrying.$"
@@ -1073,13 +1097,13 @@ GreenCall_Text_H1:
 GreenCall_Text_H2:
 	.string "GREEN: {PLAYER}! I heard about the\n"
 	.string "truce. That's wonderful news.\p"
-	.string "Still no word from SILVER. I keep\n"
+	.string "Still no word from {RIVAL}. I keep\n"
 	.string "telling myself that's a good sign.\p"
 	.string "Take care of yourself. I mean it.$"
 
 GreenCall_Text_Hoenn:
 	.string "GREEN: {PLAYER}… I just heard.\p"
-	.string "SILVER left with GIOVANNI. His own\n"
+	.string "{RIVAL} left with GIOVANNI. His own\n"
 	.string "father. After everything.\p"
 	.string "I'm not angry. I'm scared for him. I\n"
 	.string "know what it's like to want to run\l"

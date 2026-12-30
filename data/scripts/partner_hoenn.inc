@@ -166,7 +166,10 @@ PartnerHoenn_Text_ShellyRecognizes:
 	.string "That blue-eyed glare. I know you.\p"
 	.string "You… you're {PARTNER}!\p"
 	.string "The kid who sank our ship!\n"
-	.string "The HOENN CHAMPION!$"
+	.string "The HOENN CHAMPION!\p"
+	.string "And you must be the one they moved\n"
+	.string "into that LITTLEROOT house with.\l"
+	.string "The whole coast has been gossiping.$"
 
 PartnerHoenn_Text_GruntPanics:
 	.string "GRUNT: C-CHAMPION?!\p"
@@ -394,12 +397,12 @@ PartnerHoenn_EventScript_FinalWon::
 
 PartnerHoenn_Text_SilverArrives:
 	.string "???: Father.\p"
-	.string "SILVER: It's over. Please.\n"
+	.string "{RIVAL}: It's over. Please.\n"
 	.string "No more.\p"
-	.string "{PARTNER}: SILVER…\p"
-	.string "GIOVANNI: …SILVER. You came all this\n"
+	.string "{PARTNER}: {RIVAL}…\p"
+	.string "GIOVANNI: …{RIVAL}. You came all this\n"
 	.string "way. After everything I did.\p"
-	.string "SILVER: I came because I finally\n"
+	.string "{RIVAL}: I came because I finally\n"
 	.string "learned something. You can too.$"
 
 PartnerHoenn_Text_GiovanniReleases:
@@ -416,7 +419,7 @@ PartnerHoenn_Text_GiovanniReleases:
 
 PartnerHoenn_Text_GiovanniTicket:
 	.string "GIOVANNI: Use it well.\p"
-	.string "SILVER: Come on, Father. We have a lot\n"
+	.string "{RIVAL}: Come on, Father. We have a lot\n"
 	.string "to answer for.\p"
 	.string "{PARTNER}: {PLAYER}… Let's go home.\n"
 	.string "I think the sea and the land can rest.$"

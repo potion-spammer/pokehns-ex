@@ -322,20 +322,34 @@ PartnerDecor_Text_Call2:
 
 PartnerDecor_Text_Call3:
 	.string "MOM: Hi, sweetie!\p"
-	.string "A giant box from {PARTNER}! It's a\n{STR_VAR_1}, and it barely fit\lthrough your bedroom door.\p"
-	.string "They said it reminds them of the sea\nback home. We write letters now,\lyou know. I like them very much.$"
+	.string "{PARTNER} finally confessed over\n"
+	.string "breakfast: they're the one who has\l"
+	.string "been sending your dolls!\p"
+	.string "This one is a giant {STR_VAR_1}.\n"
+	.string "{PARTNER} had it shipped from HOENN\l"
+	.string "and it barely fit through your\l"
+	.string "bedroom door.\p"
+	.string "They said it reminds them of the sea\n"
+	.string "back home. I like them very much.$"
 
 PartnerDecor_Text_Call4:
 	.string "MOM: Hi, sweetie!\p"
-	.string "{PARTNER} sent a {STR_VAR_1}.\nThe card says they want to ride\lthe sea with you someday.\p"
-	.string "I told them they're welcome here any\ntime. They laughed. Such a lovely\llaugh.$"
+	.string "{PARTNER} had another box sent from\n"
+	.string "PETALBURG. A {STR_VAR_1}!\p"
+	.string "They say they want to ride the sea\n"
+	.string "with you someday. I'm teasing them\l"
+	.string "mercilessly, of course.\p"
+	.string "They laughed. Such a lovely laugh.$"
 
 PartnerDecor_Text_Call5:
 	.string "MOM: Hi, sweetie!\p"
-	.string "The last present is here: a huge\n{STR_VAR_1} from {PARTNER}!\p"
-	.string "It took two delivery POKéMON to get\nit up the stairs.\p"
-	.string "I've decided {PARTNER} is part of\nthis family now. No arguing.\p"
-	.string "Bring them for dinner, okay?$"
+	.string "The biggest one yet: a huge\n"
+	.string "{STR_VAR_1} from {PARTNER}!\p"
+	.string "It took two delivery POKéMON to get\n"
+	.string "it up the stairs.\p"
+	.string "I've told {PARTNER} they can stay as\n"
+	.string "long as they like. Honestly, I don't\l"
+	.string "want them to leave. No arguing.$"
 
 PartnerDecor_Text_Added:
 	.string "MOM put the {STR_VAR_1}\nin your room.$"

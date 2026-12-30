@@ -532,8 +532,10 @@ HoennChampion_Text_StevenAfter:
 	.string "The HALL OF FAME awaits.$"
 
 HoennChampion_Text_PartnerIntro:
-	.string "{PARTNER}: Surprised? I told you I'd\n"
-	.string "stay in the rotation here too.\p"
+	.string "{PARTNER}: Surprised? The LEAGUE asked\n"
+	.string "me to defend the title this season.\l"
+	.string "I may have forgotten to mention it.\l"
+	.string "On purpose.\p"
 	.string "My {STR_VAR_1} and I trained all the\n"
 	.string "way up to this chair.\p"
 	.string "I'm not holding back, {PLAYER}. You\n"

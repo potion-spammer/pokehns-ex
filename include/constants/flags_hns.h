@@ -1664,6 +1664,7 @@
 #define FLAG_PARTNER_DECOR_6                       (HOENN_FLAGS_START + 975)
 #define FLAG_PARTNER_DECOR_7                       (HOENN_FLAGS_START + 976)
 #define FLAG_PARTNER_DECOR_8                       (HOENN_FLAGS_START + 977)
+#define FLAG_EXRIVAL_CALL0                         (HOENN_FLAGS_START + 978) // ex-rival's first, reluctant call
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
