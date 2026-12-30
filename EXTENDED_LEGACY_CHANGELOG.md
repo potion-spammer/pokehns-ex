@@ -93,3 +93,8 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 
 ## POKéZON deliveries: one intro per package
 - When a delivery carries several items (Mom's milestone presents, the partner's stone parcels), the "POKéZON delivery! ... brought a package" intro now shows once. Each further item reads "And that's not all! MOM also sent you ..." with its own fanfare.
+
+## Weather icons on the Town Map (Castform)
+- Once you have the RADIO CARD, the POKéGEAR map shows a small Castform over areas with weather right now: plain form = clouds, rain form = rain/storms, ice-fog form = fog. Icons bob gently, show only for the region on screen and hide when zoomed in. They use the same moving fronts as the overworld, so the map matches the sky.
+- Nearby sections share one icon so the map stays readable.
+- Fixed a bug: Hoenn's roaming weather used the Johto/Kanto coordinate table; it now uses Hoenn's own map positions.

@@ -148,6 +148,7 @@ u32 FilterFlyDestination(struct RegionMap* regionMap);
 void SetFlyDestination(struct RegionMap* regionMap);
 
 extern const struct RegionMapLocation gRegionMapEntries[];
+const struct RegionMapLocation *GetRoamingWeatherEntry(u32 mapSec);
 extern const struct RegionMapInfo gRegionMapInfos[];
 const struct RegionMapLocation *GetActiveRegionMapEntries(void);
 

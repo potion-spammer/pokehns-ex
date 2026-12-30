@@ -30,6 +30,8 @@
 #include "constants/heal_locations.h"
 #include "constants/rgb.h"
 #include "constants/weather.h"
+#include "field_weather.h"
+#include "constants/flags.h"
 
 /*
  *  This file handles region maps generally, and the map used when selecting a fly destination.
@@ -293,6 +295,16 @@ static const struct RegionMapLocation sRegionMapEntries_Johto[] = {
     [MAPSEC_ULAULA_CAVE_2]   = { 26, 12, 1, 1, COMPOUND_STRING("ULA'ULA CAVE") },
 };
 #endif
+
+// Where a map section sits on its own region's map (Hoenn sections use the Hoenn table), for the roaming weather.
+const struct RegionMapLocation *GetRoamingWeatherEntry(u32 mapSec)
+{
+#if IS_HNS
+    if (mapSec >= MAPSEC_LITTLEROOT_TOWN && mapSec <= MAPSEC_SECRET_BASE && mapSec < ARRAY_COUNT(sRegionMapEntries_Hoenn))
+        return &sRegionMapEntries_Hoenn[mapSec];
+#endif
+    return &gRegionMapEntries[mapSec];
+}
 
 const struct RegionMapLocation *GetActiveRegionMapEntries(void)
 {
@@ -2509,9 +2521,163 @@ static void SpriteCB_RematchPin(struct Sprite *sprite)
     sprite->invisible = ((sprite->data[0] >> 4) & 3) == 3;
 }
 
+// Castform weather icons (after the radio card): normal = clouds, rainy = rain and storms, snowy = fog.
+#define TAG_WEATHER_ICON 0x7A60
+#define MAX_WEATHER_ICONS 48
+static const u16 sWeatherIcon_Pal0[] = INCBIN_U16("graphics/pokenav/region_map/weather_castform_normal.gbapal");
+static const u8 sWeatherIcon_Gfx0[] = INCBIN_U8("graphics/pokenav/region_map/weather_castform_normal.4bpp");
+static const u16 sWeatherIcon_Pal1[] = INCBIN_U16("graphics/pokenav/region_map/weather_castform_rainy.gbapal");
+static const u8 sWeatherIcon_Gfx1[] = INCBIN_U8("graphics/pokenav/region_map/weather_castform_rainy.4bpp");
+static const u16 sWeatherIcon_Pal2[] = INCBIN_U16("graphics/pokenav/region_map/weather_castform_snowy.gbapal");
+static const u8 sWeatherIcon_Gfx2[] = INCBIN_U8("graphics/pokenav/region_map/weather_castform_snowy.4bpp");
+
+static const struct OamData sOamData_WeatherIcon =
+{
+    .shape = SPRITE_SHAPE(16x16),
+    .size = SPRITE_SIZE(16x16),
+    .priority = 1,
+};
+
+static const union AnimCmd sAnim_WeatherIcon[] =
+{
+    ANIMCMD_FRAME(0, 8),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd *const sAnims_WeatherIcon[] = { sAnim_WeatherIcon };
+
+static void SpriteCB_WeatherIcon(struct Sprite *sprite);
+
+#define WEATHER_ICON_TEMPLATE(n) \
+    { .tileTag = TAG_WEATHER_ICON + (n), .paletteTag = TAG_WEATHER_ICON + (n), .oam = &sOamData_WeatherIcon, \
+      .anims = sAnims_WeatherIcon, .images = NULL, .affineAnims = gDummySpriteAffineAnimTable, .callback = SpriteCB_WeatherIcon }
+
+static const struct SpriteTemplate sWeatherIconTemplates[3] =
+{
+    WEATHER_ICON_TEMPLATE(0),
+    WEATHER_ICON_TEMPLATE(1),
+    WEATHER_ICON_TEMPLATE(2),
+};
+
+static struct Sprite *sWeatherIconSprites[MAX_WEATHER_ICONS];
+static u8 sNumWeatherIcons;
+static bool8 sWeatherIconsLoaded;
+
+static void SpriteCB_WeatherIcon(struct Sprite *sprite)
+{
+    // Hidden while zoomed in; bobs gently so it reads as a live indicator.
+    if (sRegionMap == NULL || sRegionMap->zoomed)
+    {
+        sprite->invisible = TRUE;
+        return;
+    }
+    sprite->invisible = FALSE;
+    sprite->data[0]++;
+    sprite->y2 = ((sprite->data[0] >> 4) & 1) ? 0 : -1;
+}
+
+static void DestroyWeatherIcons(void)
+{
+    u32 i;
+
+    for (i = 0; i < sNumWeatherIcons; i++)
+    {
+        if (sWeatherIconSprites[i] != NULL)
+            DestroySprite(sWeatherIconSprites[i]);
+        sWeatherIconSprites[i] = NULL;
+    }
+    sNumWeatherIcons = 0;
+    if (sWeatherIconsLoaded)
+    {
+        for (i = 0; i < 3; i++)
+        {
+            FreeSpriteTilesByTag(TAG_WEATHER_ICON + i);
+            FreeSpritePaletteByTag(TAG_WEATHER_ICON + i);
+        }
+        sWeatherIconsLoaded = FALSE;
+    }
+}
+
+static void CreateWeatherIcons(void)
+{
+    u32 mapSec;
+    u32 count;
+    const struct RegionMapLocation *entries = GetActiveRegionMapEntries();
+    struct SpriteSheet sheets[3] = {
+        {sWeatherIcon_Gfx0, 0x80, TAG_WEATHER_ICON}, {sWeatherIcon_Gfx1, 0x80, TAG_WEATHER_ICON + 1}, {sWeatherIcon_Gfx2, 0x80, TAG_WEATHER_ICON + 2}};
+    struct SpritePalette pals[3] = {
+        {sWeatherIcon_Pal0, TAG_WEATHER_ICON}, {sWeatherIcon_Pal1, TAG_WEATHER_ICON + 1}, {sWeatherIcon_Pal2, TAG_WEATHER_ICON + 2}};
+
+    DestroyWeatherIcons();
+    if (!FlagGet(FLAG_ENABLE_RADIO))
+        return;
+    for (mapSec = 0; mapSec < 3; mapSec++)
+    {
+        LoadSpriteSheet(&sheets[mapSec]);
+        LoadSpritePalette(&pals[mapSec]);
+    }
+    sWeatherIconsLoaded = TRUE;
+
+    if (sFlyHoennSelected)
+        count = ARRAY_COUNT(sRegionMapEntries_Hoenn);
+    else if (FlagGet(FLAG_VISITED_KANTO))
+        count = ARRAY_COUNT(sRegionMapEntries_Johto);
+    else
+        count = ARRAY_COUNT(gRegionMapEntries);
+
+    for (mapSec = 0; mapSec < count && sNumWeatherIcons < MAX_WEATHER_ICONS; mapSec++)
+    {
+        u8 weather, form;
+        u8 spriteId;
+
+        if (entries[mapSec].width == 0 || entries[mapSec].height == 0)
+            continue;
+        // Only the sections of the region being shown (Johto/Kanto share one table).
+        if ((mapSec >= MAPSEC_LITTLEROOT_TOWN && mapSec <= MAPSEC_SECRET_BASE) != sFlyHoennSelected)
+            continue;
+        weather = GetRoamingWeatherForMapSec(mapSec);
+        switch (weather)
+        {
+        case WEATHER_SUNNY_CLOUDS: form = 0; break;
+        case WEATHER_FOG_HORIZONTAL: form = 2; break;
+        case WEATHER_RAIN:
+        case WEATHER_RAIN_THUNDERSTORM:
+        case WEATHER_DOWNPOUR: form = 1; break;
+        default: continue;
+        }
+        {
+            // One icon per patch of sky: skip a section that sits right beside an icon already placed.
+            s32 cx = (entries[mapSec].x + MAPCURSOR_X_MIN) * 8 + entries[mapSec].width * 4;
+            s32 cy = (entries[mapSec].y + MAPCURSOR_Y_MIN) * 8 + entries[mapSec].height * 4 - 6;
+            u32 j;
+            bool8 crowded = FALSE;
+
+            for (j = 0; j < sNumWeatherIcons; j++)
+            {
+                s32 ddx = sWeatherIconSprites[j]->x - cx;
+                s32 ddy = sWeatherIconSprites[j]->y - cy;
+
+                if (ddx < 0) ddx = -ddx;
+                if (ddy < 0) ddy = -ddy;
+                if (ddx < 40 && ddy < 32)
+                    crowded = TRUE;
+            }
+            if (crowded)
+                continue;
+            spriteId = CreateSprite(&sWeatherIconTemplates[form], cx, cy, 2);
+        }
+        if (spriteId == MAX_SPRITES)
+            break;
+        gSprites[spriteId].data[0] = sNumWeatherIcons * 7;
+        sWeatherIconSprites[sNumWeatherIcons++] = &gSprites[spriteId];
+    }
+}
+
 static void DestroyRematchPins(void)
 {
     u32 i;
+
+    DestroyWeatherIcons();
 
     for (i = 0; i < sNumRematchPins; i++)
     {
@@ -2576,6 +2742,7 @@ void CreateRegionMapRematchPins(void)
         gSprites[spriteId].data[7] = mapSec;
         sRematchPinSprites[sNumRematchPins++] = &gSprites[spriteId];
     }
+    CreateWeatherIcons();
 }
 
 // The Town Map and the PokeNav map show the region the player is standing in, so the pins (and the

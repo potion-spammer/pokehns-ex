@@ -2578,17 +2578,15 @@ static bool8 IsRoamableMap(u32 *region)
 }
 
 // Returns the weather over the current map from the fronts, or WEATHER_NONE for clear skies.
-static u8 GetRoamingWeather(void)
+static u8 RoamingWeatherAt(u32 sec, u32 region, u8 mapType)
 {
-    u32 region, lane;
+    u32 lane;
     s32 mapX, mapY;
     u32 now;
     u8 best = 0;
     const struct RegionMapLocation *loc;
 
-    if (!IsRoamableMap(&region))
-        return WEATHER_NONE;
-    loc = &gRegionMapEntries[gMapHeader.regionMapSectionId];
+    loc = GetRoamingWeatherEntry(sec);
     mapX = (loc->x * 2 + loc->width) * 8;   // centre of the section in 1/16 tiles
     mapY = (loc->y * 2 + loc->height) * 8;
     now = ((u32)gLocalTime.days * 24 + gLocalTime.hours) * 60 + gLocalTime.minutes;
@@ -2628,7 +2626,7 @@ static u8 GetRoamingWeather(void)
         return WEATHER_NONE;
     {
         u8 w = sFrontKindWeather[best - 1];
-        u8 type = gMapHeader.mapType;
+        u8 type = mapType;
 
         if ((type == MAP_TYPE_TOWN || type == MAP_TYPE_CITY) && (w == WEATHER_RAIN_THUNDERSTORM || w == WEATHER_DOWNPOUR))
             w = WEATHER_RAIN; // no storms in towns and cities
@@ -2636,6 +2634,32 @@ static u8 GetRoamingWeather(void)
             return WEATHER_NONE;
         return w;
     }
+}
+
+static u8 GetRoamingWeather(void)
+{
+    u32 region;
+
+    if (!IsRoamableMap(&region))
+        return WEATHER_NONE;
+    return RoamingWeatherAt(gMapHeader.regionMapSectionId, region, gMapHeader.mapType);
+}
+
+// For the Town Map's weather icons: the sky over a map section right now (WEATHER_NONE = clear).
+u8 GetRoamingWeatherForMapSec(u32 sec)
+{
+    u32 region;
+
+    if (sec >= MAPSEC_LITTLEROOT_TOWN && sec <= MAPSEC_SECRET_BASE)
+        region = 2;
+    else if (sec >= KANTO_MAPSEC_START && sec <= KANTO_MAPSEC_END)
+        region = 1;
+    else if (sec >= JOHTO_MAPSEC_START && sec <= JOHTO_MAPSEC_END)
+        region = 0;
+    else
+        return WEATHER_NONE;
+    RtcCalcLocalTime();
+    return RoamingWeatherAt(sec, region, MAP_TYPE_ROUTE);
 }
 
 // Called every so often from the weather task: lets fronts arrive and clear while the player stands still.
