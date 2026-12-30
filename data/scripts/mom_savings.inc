@@ -173,7 +173,7 @@ MomMilestone_Text_Call1:
 	.string "MOM: Hi, sweetie!\p"
 	.string "Guess what? I discovered POKéZON!\n"
 	.string "You order anything, and a flying\l"
-	.string "POKéMON brings it to your door.\p"
+	.string "POKéMON brings it right to you.\p"
 	.string "I heard you earned your second BADGE,\n"
 	.string "so I may have gone a little\l"
 	.string "overboard. Free shipping, too!$"

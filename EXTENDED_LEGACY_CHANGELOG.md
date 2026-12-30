@@ -86,4 +86,7 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 
 ### Fog only around the first floor (Goldenrod test)
 - `tools/retexture/unfog_upper.py` (config `unfog_upper.json`): wall tiles of tall buildings that have solid wall below them are redirected to copies with layer type NORMAL, so they draw in front of the fog sprites. Ground-floor tiles keep the original and stay fogged.
-- Applied so far to the Goldenrod Radio Tower and Department Store (61 map positions, 13 new metatiles in the unused ids of the Goldenrod secondary tileset). Checked headless with forced fog.
+- Applied to the Goldenrod Radio Tower and Department Store (61 positions, 13 new metatiles) and the Celadon Dept. Store and apartment blocks (88 positions, 9 new metatiles). Checked headless with forced fog: windows above the first floor are clear, the ground-floor band stays foggy.
+- A scan of every outdoor Johto/Kanto map found no other buildings whose walls are fogged this way (Saffron's Silph Co. and most other towns already draw walls in front of the fog). Hoenn has no fog fronts, so it was left alone.
+
+- Mom's PokéZON call now says the flying Pokémon brings the order "right to you" (not to the door).

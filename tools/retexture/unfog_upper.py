@@ -49,7 +49,7 @@ def main():
         blk = [int.from_bytes(raw[i*2:i*2+2], 'little') for i in range(w * h)]
         pf1, pf2, pe, pa = load_ts(L['primary_tileset'])
         sf1, sf2, se, sa = load_ts(L['secondary_tileset'])
-        nprim = 640
+        nprim = 640 if 'Hns' in L['primary_tileset'] else 512
         ent = lambda m: pe[m] if m < nprim else se[m - nprim]
         att = lambda m: pa[m] if m < nprim else sa[m - nprim]
         coll = lambda b: (b >> 10) & 3
