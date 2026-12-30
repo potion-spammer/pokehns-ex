@@ -39,6 +39,10 @@ def main():
     dim, dpals, dmt = load(dest); sim, spals, smt = load(src)
     dmt = bytearray(dmt)
     img = composite(sim, spals, smt, [[0x12, 0x13], [0x22, 0x23]])
+    # Emerald's tree slots are shared between mirrored positions, so the picture must be exactly mirror
+    # symmetric (left half wins); otherwise a shared slot cannot satisfy both positions.
+    for row in img:
+        for x in range(16): row[31 - x] = row[x]
     dpx = dim.load(); claimed = {}; flipped = 0; skipped = 0
     for grid in ([[0x1d4, 0x1d5], [0x1e4, 0x1e5]], [[0x1d6, 0x1d7], [0x1e6, 0x1e7]]):
         for gy in range(2):
@@ -47,10 +51,11 @@ def main():
                 for k in range(4):
                     off = m * 16 + k * 2
                     e = struct.unpack('<H', dmt[off:off + 2])[0]
-                    t, pal = e & 0x3ff, e >> 12
+                    t, pal, eh, ev = e & 0x3ff, e >> 12, (e >> 10) & 1, (e >> 11) & 1
                     if t == 0: continue
                     c = cell(img, gx * 2 + (k % 2), gy * 2 + (k // 2))
                     out = [[(13 if pal == 2 else 0) if c[y][x] is None else nearest(c[y][x], dpals[pal]) for x in range(8)] for y in range(8)]
+                    out = flip(out, eh, ev)  # tile data as stored: the entry's own flip bits are applied on display
                     if t in claimed:
                         prev = claimed[t]
                         if prev == out: continue
