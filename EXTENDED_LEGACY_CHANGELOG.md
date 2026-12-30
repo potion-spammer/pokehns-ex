@@ -97,3 +97,4 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 ## Weather and the Town Map
 - Fixed a bug: Hoenn's roaming weather used the Johto/Kanto coordinate table; it now uses Hoenn's own map positions.
 - Map icons were tried and dropped: the Town Map is too small to read them.
+- With the RADIO CARD, the POKéGEAR map's name box grows a second line showing the sky over the area under the cursor ("Sky: clear / cloudy / fog / rain / thunderstorm / downpour"), from the same moving fronts as the overworld.

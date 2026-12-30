@@ -15,6 +15,9 @@
 #include "text.h"
 #include "text_window.h"
 #include "window.h"
+#include "field_weather.h"
+#include "constants/flags.h"
+#include "constants/weather.h"
 #include "constants/rgb.h"
 #include "constants/songs.h"
 
@@ -90,7 +93,31 @@ static const struct WindowTemplate sFieldRegionMapWindowTemplates[] =
         .width = 7,
         .height = 2,
         .paletteNum = 15,
-        .baseBlock = 25
+        .baseBlock = 60
+    },
+    DUMMY_WIN_TEMPLATE
+};
+
+// With the RADIO CARD the name box grows a second line for the sky over the area under the cursor.
+static const struct WindowTemplate sFieldRegionMapWindowTemplatesRadio[] =
+{
+    [WIN_MAPSEC_NAME] = {
+        .bg = 0,
+        .tilemapLeft = 17,
+        .tilemapTop = 15,
+        .width = 12,
+        .height = 4,
+        .paletteNum = 15,
+        .baseBlock = 64
+    },
+    [WIN_TITLE] = {
+        .bg = 0,
+        .tilemapLeft = 22,
+        .tilemapTop = 1,
+        .width = 7,
+        .height = 2,
+        .paletteNum = 15,
+        .baseBlock = 120
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -119,7 +146,7 @@ static void MCB2_InitRegionMapRegisters(void)
     FreeAllSpritePalettes();
     ResetBgsAndClearDma3BusyFlags(0);
     InitBgsFromTemplates(1, sFieldRegionMapBgTemplates, ARRAY_COUNT(sFieldRegionMapBgTemplates));
-    InitWindows(sFieldRegionMapWindowTemplates);
+    InitWindows(FlagGet(FLAG_ENABLE_RADIO) ? sFieldRegionMapWindowTemplatesRadio : sFieldRegionMapWindowTemplates);
     DeactivateAllTextPrinters();
     LoadUserWindowBorderGfx(0, 0x27, BG_PLTT_ID(13));
     ClearScheduledBgCopiesToVram();
@@ -220,12 +247,34 @@ static void FieldUpdateRegionMap(void)
     }
 }
 
+static const u8 sText_WxClear[] = _("Sky: clear");
+static const u8 sText_WxCloudy[] = _("Sky: cloudy");
+static const u8 sText_WxFog[] = _("Sky: fog");
+static const u8 sText_WxRain[] = _("Sky: rain");
+static const u8 sText_WxStorm[] = _("Sky: thunderstorm");
+static const u8 sText_WxDownpour[] = _("Sky: downpour");
+
+static const u8 *GetMapSecWeatherText(u32 mapSecId)
+{
+    switch (GetRoamingWeatherForMapSec(mapSecId))
+    {
+    case WEATHER_SUNNY_CLOUDS: return sText_WxCloudy;
+    case WEATHER_FOG_HORIZONTAL: return sText_WxFog;
+    case WEATHER_RAIN: return sText_WxRain;
+    case WEATHER_RAIN_THUNDERSTORM: return sText_WxStorm;
+    case WEATHER_DOWNPOUR: return sText_WxDownpour;
+    default: return sText_WxClear;
+    }
+}
+
 static void PrintRegionMapSecName(void)
 {
     if (sFieldRegionMapHandler->regionMap.mapSecType != MAPSECTYPE_NONE)
     {
         FillWindowPixelBuffer(WIN_MAPSEC_NAME, PIXEL_FILL(1));
         AddTextPrinterParameterized(WIN_MAPSEC_NAME, FONT_NORMAL, sFieldRegionMapHandler->regionMap.mapSecName, 0, 1, 0, NULL);
+        if (FlagGet(FLAG_ENABLE_RADIO))
+            AddTextPrinterParameterized(WIN_MAPSEC_NAME, FONT_SMALL, GetMapSecWeatherText(sFieldRegionMapHandler->regionMap.mapSecId), 0, 17, 0, NULL);
         ScheduleBgCopyTilemapToVram(WIN_MAPSEC_NAME);
     }
     else
