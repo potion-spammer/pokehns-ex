@@ -24,6 +24,7 @@
 #include "party_menu.h"
 #include "caps.h"
 #include "pokemon.h"
+#include "move.h"
 #include "constants/pokemon.h"
 
 // ---- town crowds: who is standing in every town right now ----
@@ -398,6 +399,242 @@ u16 TouristFitSpecies(u16 species, u32 level)
         species = next;
     }
     return species;
+}
+
+// ---- visitors' movesets ----
+//
+// Visitors never keep the moves of the route trainer they were borrowed from: those suit another level and
+// another species. Instead each one gets a proper set built from moves its species can really learn (its
+// level-up moves up to the scaled level, plus the TM/tutor moves that fit that level):
+//   1. the strongest STAB attack      2. a coverage attack of another type
+//   3. one utility move: a setup move, recovery, or a status move (whatever suits the species best)
+//   4. the best remaining attack
+// A species with nothing useful for a role just gets another attack, and a plain level-up set is the fallback.
+
+#define TOURIST_MAX_CANDIDATES 128
+
+static const u16 sBannedMoves[] = {
+    MOVE_SELF_DESTRUCT, MOVE_EXPLOSION, MOVE_MISTY_EXPLOSION, MOVE_MEMENTO, MOVE_FINAL_GAMBIT, MOVE_HEALING_WISH,
+    MOVE_LUNAR_DANCE, MOVE_FOCUS_PUNCH, MOVE_DREAM_EATER, MOVE_SNORE, MOVE_FAKE_OUT, MOVE_SPLASH, MOVE_CELEBRATE,
+    MOVE_FISSURE, MOVE_GUILLOTINE, MOVE_HORN_DRILL, MOVE_SHEER_COLD, MOVE_LAST_RESORT, MOVE_BELCH, MOVE_SKY_DROP,
+    MOVE_FUTURE_SIGHT, MOVE_DOOM_DESIRE, MOVE_HYPER_BEAM, MOVE_GIGA_IMPACT, MOVE_BLAST_BURN, MOVE_FRENZY_PLANT,
+    MOVE_HYDRO_CANNON, MOVE_ROCK_WRECKER, MOVE_ROAR_OF_TIME, MOVE_PRISMATIC_LASER, MOVE_ETERNABEAM,
+    MOVE_UPROAR, MOVE_OUTRAGE, MOVE_THRASH, MOVE_PETAL_DANCE, MOVE_SKULL_BASH, MOVE_SKY_ATTACK, MOVE_RAZOR_WIND,
+};
+
+// Utility moves worth carrying, with a base value (higher = picked first).
+struct UtilityMove { u16 move; u8 kind; };
+enum { UTIL_SETUP_PHYS, UTIL_SETUP_SPEC, UTIL_SETUP_BOTH, UTIL_RECOVER, UTIL_STATUS, UTIL_DEFENSE };
+static const struct UtilityMove sUtilityMoves[] = {
+    {MOVE_SWORDS_DANCE, UTIL_SETUP_PHYS}, {MOVE_DRAGON_DANCE, UTIL_SETUP_PHYS}, {MOVE_BULK_UP, UTIL_SETUP_PHYS},
+    {MOVE_HONE_CLAWS, UTIL_SETUP_PHYS}, {MOVE_COIL, UTIL_SETUP_PHYS}, {MOVE_SHIFT_GEAR, UTIL_SETUP_PHYS},
+    {MOVE_WORK_UP, UTIL_SETUP_BOTH}, {MOVE_AGILITY, UTIL_SETUP_BOTH}, {MOVE_ROCK_POLISH, UTIL_SETUP_BOTH},
+    {MOVE_CALM_MIND, UTIL_SETUP_SPEC}, {MOVE_NASTY_PLOT, UTIL_SETUP_SPEC}, {MOVE_QUIVER_DANCE, UTIL_SETUP_SPEC},
+    {MOVE_TAIL_GLOW, UTIL_SETUP_SPEC}, {MOVE_SHELL_SMASH, UTIL_SETUP_BOTH}, {MOVE_GROWTH, UTIL_SETUP_BOTH},
+    {MOVE_RECOVER, UTIL_RECOVER}, {MOVE_ROOST, UTIL_RECOVER}, {MOVE_SOFT_BOILED, UTIL_RECOVER},
+    {MOVE_MOONLIGHT, UTIL_RECOVER}, {MOVE_MORNING_SUN, UTIL_RECOVER}, {MOVE_SYNTHESIS, UTIL_RECOVER},
+    {MOVE_SLACK_OFF, UTIL_RECOVER}, {MOVE_MILK_DRINK, UTIL_RECOVER}, {MOVE_HEAL_ORDER, UTIL_RECOVER},
+    {MOVE_SHORE_UP, UTIL_RECOVER}, {MOVE_REST, UTIL_RECOVER}, {MOVE_WISH, UTIL_RECOVER},
+    {MOVE_THUNDER_WAVE, UTIL_STATUS}, {MOVE_WILL_O_WISP, UTIL_STATUS}, {MOVE_TOXIC, UTIL_STATUS},
+    {MOVE_SLEEP_POWDER, UTIL_STATUS}, {MOVE_SPORE, UTIL_STATUS}, {MOVE_STUN_SPORE, UTIL_STATUS},
+    {MOVE_GLARE, UTIL_STATUS}, {MOVE_LEECH_SEED, UTIL_STATUS}, {MOVE_HYPNOSIS, UTIL_STATUS}, {MOVE_YAWN, UTIL_STATUS},
+    {MOVE_IRON_DEFENSE, UTIL_DEFENSE}, {MOVE_AMNESIA, UTIL_DEFENSE}, {MOVE_COSMIC_POWER, UTIL_DEFENSE},
+    {MOVE_ACID_ARMOR, UTIL_DEFENSE}, {MOVE_BARRIER, UTIL_DEFENSE},
+};
+
+static bool8 IsBannedMove(u16 move)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sBannedMoves); i++)
+        if (sBannedMoves[i] == move)
+            return TRUE;
+    return FALSE;
+}
+
+static const struct UtilityMove *FindUtility(u16 move)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sUtilityMoves); i++)
+        if (sUtilityMoves[i].move == move)
+            return &sUtilityMoves[i];
+    return NULL;
+}
+
+static bool8 MoveHits(u16 move)
+{
+    return move != MOVE_NONE && GetMoveCategory(move) != DAMAGE_CATEGORY_STATUS && GetMovePower(move) > 1;
+}
+
+static u32 UtilityValue(const struct UtilityMove *u, u16 species)
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[species];
+    bool8 physical = info->baseAttack >= info->baseSpAttack;
+    u32 bulk = info->baseHP + info->baseDefense + info->baseSpDefense;
+
+    switch (u->kind)
+    {
+    case UTIL_SETUP_PHYS: return physical ? 9 : 0;
+    case UTIL_SETUP_SPEC: return physical ? 0 : 9;
+    case UTIL_SETUP_BOTH: return u->move == MOVE_SHELL_SMASH ? 8 : 5;
+    case UTIL_RECOVER:    return bulk >= 240 ? 8 : 6;
+    case UTIL_STATUS:     return u->move == MOVE_SPORE || u->move == MOVE_SLEEP_POWDER ? 7 : 5;
+    default:              return 4;
+    }
+}
+
+// How good an attack is for this species: power and accuracy, favouring its better attacking stat.
+static u32 AttackScore(u16 move, u16 species)
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[species];
+    bool8 physicalMon = info->baseAttack >= info->baseSpAttack;
+    bool8 physicalMove = GetMoveCategory(move) == DAMAGE_CATEGORY_PHYSICAL;
+    u32 accuracy = GetMoveAccuracy(move);
+    u32 score = GetMovePower(move) * (accuracy == 0 ? 100 : accuracy);
+
+    return physicalMon == physicalMove ? score : score * 6 / 10;
+}
+
+void TouristFixMoveset(struct Pokemon *mon)
+{
+    u16 species = GetMonData(mon, MON_DATA_SPECIES);
+    u32 level = GetMonData(mon, MON_DATA_LEVEL);
+    const struct LevelUpMove *levelUp = GetSpeciesLevelUpLearnset(species);
+    const u16 *teachable = GetSpeciesTeachableLearnset(species);
+    enum Type type1 = GetSpeciesType(species, 0), type2 = GetSpeciesType(species, 1);
+    u16 cand[TOURIST_MAX_CANDIDATES], chosen[MAX_MON_MOVES] = {MOVE_NONE};
+    u32 numCand = 0, numChosen = 0, i, j, tmPower = 40 + level;
+    u16 usedTypes[MAX_MON_MOVES] = {0};
+
+    GiveMonInitialMoveset(mon); // the fallback if nothing below can be built
+
+    // everything this species can really learn at this level
+    for (i = 0; levelUp != NULL && levelUp[i].move != LEVEL_UP_MOVE_END; i++)
+        if (levelUp[i].level <= level && numCand < TOURIST_MAX_CANDIDATES)
+            cand[numCand++] = levelUp[i].move;
+    for (i = 0; teachable != NULL && teachable[i] != MOVE_UNAVAILABLE && numCand < TOURIST_MAX_CANDIDATES; i++)
+        if (FindUtility(teachable[i]) != NULL || (MoveHits(teachable[i]) && GetMovePower(teachable[i]) <= tmPower))
+            cand[numCand++] = teachable[i];
+    // drop duplicates, banned moves, and anything that is neither a real attack nor a listed utility move
+    for (i = 0, j = 0; i < numCand; i++)
+    {
+        u32 k;
+        bool8 dup = FALSE;
+
+        if (IsBannedMove(cand[i]) || !(MoveHits(cand[i]) || FindUtility(cand[i]) != NULL))
+            continue;
+        for (k = 0; k < j; k++)
+            if (cand[k] == cand[i])
+                dup = TRUE;
+        if (!dup)
+            cand[j++] = cand[i];
+    }
+    numCand = j;
+    if (numCand == 0)
+        return;
+
+    // 1 and 2: the strongest STAB attack, then the strongest attack of a different type
+    for (j = 0; j < 2; j++)
+    {
+        u32 bestScore = 0;
+        u16 best = MOVE_NONE;
+
+        for (i = 0; i < numCand; i++)
+        {
+            enum Type t;
+            bool8 stab, newType = TRUE;
+            u32 k, score;
+
+            if (!MoveHits(cand[i]))
+                continue;
+            t = GetMoveType(cand[i]);
+            stab = (t == type1 || t == type2);
+            for (k = 0; k < numChosen; k++)
+                if (usedTypes[k] == t)
+                    newType = FALSE;
+            if (j == 0 ? !stab : (stab || !newType))
+                continue;
+            score = AttackScore(cand[i], species);
+            if (score > bestScore)
+            {
+                bestScore = score;
+                best = cand[i];
+            }
+        }
+        if (best != MOVE_NONE)
+        {
+            usedTypes[numChosen] = GetMoveType(best);
+            chosen[numChosen++] = best;
+        }
+    }
+
+    // 3: one utility move
+    {
+        u32 bestValue = 0;
+        u16 best = MOVE_NONE;
+
+        for (i = 0; i < numCand; i++)
+        {
+            const struct UtilityMove *u = FindUtility(cand[i]);
+            u32 value;
+
+            if (u == NULL)
+                continue;
+            value = UtilityValue(u, species);
+            if (value > bestValue)
+            {
+                bestValue = value;
+                best = cand[i];
+            }
+        }
+        if (best != MOVE_NONE)
+            chosen[numChosen++] = best;
+    }
+
+    // 4 (and any gap above): the best attacks left, preferring a type not used yet
+    while (numChosen < MAX_MON_MOVES)
+    {
+        u32 bestScore = 0;
+        u16 best = MOVE_NONE;
+
+        for (i = 0; i < numCand; i++)
+        {
+            u32 k, score;
+            bool8 taken = FALSE;
+
+            if (!MoveHits(cand[i]))
+                continue;
+            for (k = 0; k < numChosen; k++)
+                if (chosen[k] == cand[i])
+                    taken = TRUE;
+            if (taken)
+                continue;
+            score = AttackScore(cand[i], species);
+            for (k = 0; k < numChosen; k++)
+                if (MoveHits(chosen[k]) && GetMoveType(chosen[k]) == GetMoveType(cand[i]))
+                    score = score * 7 / 10; // variety: a repeat of a type counts for less
+            if (score > bestScore)
+            {
+                bestScore = score;
+                best = cand[i];
+            }
+        }
+        if (best == MOVE_NONE)
+            break;
+        chosen[numChosen++] = best;
+    }
+    if (numChosen == 0)
+        return;
+
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        u16 move = i < numChosen ? chosen[i] : MOVE_NONE;
+        u32 pp = move == MOVE_NONE ? 0 : GetMovePP(move);
+
+        SetMonData(mon, MON_DATA_MOVE1 + i, &move);
+        SetMonData(mon, MON_DATA_PP1 + i, &pp);
+    }
 }
 
 static u16 GetVisitorLeadSpecies(u16 trainerId)
