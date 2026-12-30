@@ -559,10 +559,10 @@ PartnerSolo_EventScript_GiftStones1::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_FIRE_STONE
-	mom_deliver ITEM_WATER_STONE
-	mom_deliver ITEM_THUNDER_STONE
-	mom_deliver ITEM_LEAF_STONE
-	mom_deliver ITEM_MOON_STONE
+	mom_deliver_more ITEM_WATER_STONE
+	mom_deliver_more ITEM_THUNDER_STONE
+	mom_deliver_more ITEM_LEAF_STONE
+	mom_deliver_more ITEM_MOON_STONE
 	releaseall
 	end
 
@@ -576,10 +576,10 @@ PartnerSolo_EventScript_GiftStones2::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_SUN_STONE
-	mom_deliver ITEM_SHINY_STONE
-	mom_deliver ITEM_DUSK_STONE
-	mom_deliver ITEM_DAWN_STONE
-	mom_deliver ITEM_ICE_STONE
+	mom_deliver_more ITEM_SHINY_STONE
+	mom_deliver_more ITEM_DUSK_STONE
+	mom_deliver_more ITEM_DAWN_STONE
+	mom_deliver_more ITEM_ICE_STONE
 	releaseall
 	end
 

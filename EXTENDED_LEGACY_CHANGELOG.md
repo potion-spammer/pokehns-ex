@@ -90,3 +90,6 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - A scan of every outdoor Johto/Kanto map found no other buildings whose walls are fogged this way (Saffron's Silph Co. and most other towns already draw walls in front of the fog). Hoenn has no fog fronts, so it was left alone.
 
 - Mom's PokéZON call now says the flying Pokémon brings the order "right to you" (not to the door).
+
+## POKéZON deliveries: one intro per package
+- When a delivery carries several items (Mom's milestone presents, the partner's stone parcels), the "POKéZON delivery! ... brought a package" intro now shows once. Each further item reads "And that's not all! MOM also sent you ..." with its own fanfare.

@@ -58,7 +58,7 @@ MomMilestone_EventScript_Gift1::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_SUPER_POTION, 5
-	mom_deliver ITEM_REPEL, 5
+	mom_deliver_more ITEM_REPEL, 5
 	special FinishMomDeliveryAnim
 	waitstate
 	releaseall
@@ -73,7 +73,7 @@ MomMilestone_EventScript_Gift2::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_GREAT_BALL, 10
-	mom_deliver ITEM_REVIVE, 2
+	mom_deliver_more ITEM_REVIVE, 2
 	special FinishMomDeliveryAnim
 	waitstate
 	releaseall
@@ -88,7 +88,7 @@ MomMilestone_EventScript_Gift3::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_HYPER_POTION, 5
-	mom_deliver ITEM_FULL_HEAL, 5
+	mom_deliver_more ITEM_FULL_HEAL, 5
 	special FinishMomDeliveryAnim
 	waitstate
 	releaseall
@@ -103,7 +103,7 @@ MomMilestone_EventScript_Gift4::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_MAX_REVIVE, 2
-	mom_deliver ITEM_RARE_CANDY, 2
+	mom_deliver_more ITEM_RARE_CANDY, 2
 	special FinishMomDeliveryAnim
 	waitstate
 	releaseall
@@ -118,7 +118,7 @@ MomMilestone_EventScript_Gift5::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_ULTRA_BALL, 10
-	mom_deliver ITEM_MAX_REPEL, 5
+	mom_deliver_more ITEM_MAX_REPEL, 5
 	special FinishMomDeliveryAnim
 	waitstate
 	releaseall
@@ -133,7 +133,7 @@ MomMilestone_EventScript_Gift6::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_FULL_RESTORE, 3
-	mom_deliver ITEM_MAX_REVIVE, 2
+	mom_deliver_more ITEM_MAX_REVIVE, 2
 	special FinishMomDeliveryAnim
 	waitstate
 	releaseall
@@ -148,7 +148,7 @@ MomMilestone_EventScript_Gift7::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_RARE_CANDY, 3
-	mom_deliver ITEM_PP_UP, 3
+	mom_deliver_more ITEM_PP_UP, 3
 	special FinishMomDeliveryAnim
 	waitstate
 	releaseall
@@ -163,7 +163,7 @@ MomMilestone_EventScript_Gift8::
 	special StartMomDeliveryAnim
 	waitstate
 	mom_deliver ITEM_RARE_CANDY, 3
-	mom_deliver ITEM_PP_MAX
+	mom_deliver_more ITEM_PP_MAX
 	special FinishMomDeliveryAnim
 	waitstate
 	releaseall
@@ -233,6 +233,10 @@ MomMilestone_Text_Call8:
 	.string "This present is on its way. A very\n"
 	.string "special delivery for a very special\lchild!$"
 
+
+MomDelivery_Text_SentMore:
+	.string "And that's not all!\n"
+	.string "MOM also sent you {STR_VAR_1} {STR_VAR_2}!$"
 
 MomDelivery_Text_Sent:
 	.string "POKéZON delivery!\n"

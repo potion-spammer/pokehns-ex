@@ -2988,3 +2988,13 @@
 	msgbox MomDelivery_Text_Sent, MSGBOX_DEFAULT
 	waitfanfare
 	.endm
+
+	@ Second (and later) item of the same delivery: no repeated "POKéZON delivery!" intro.
+	.macro mom_deliver_more item:req, quantity=1
+	additem \item, \quantity
+	bufferitemnameplural STR_VAR_2, \item, \quantity
+	buffernumberstring 0, \quantity
+	playfanfare MUS_OBTAIN_ITEM
+	msgbox MomDelivery_Text_SentMore, MSGBOX_DEFAULT
+	waitfanfare
+	.endm
