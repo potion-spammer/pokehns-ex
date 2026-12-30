@@ -77,3 +77,9 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Applies to outdoor maps with no weather of their own (all Johto/Kanto, and Hoenn maps whose default is sunshine). Maps with fixed weather, caves, interiors and Groudon/Kyogre weather are untouched.
 - Rough share of time (host simulation, one spot per region): clear about 57-64%, rain 19-29%, fog about 19% in Johto, storms 1-6%.
 - Tuning lives in the tables above `GetRoamingWeather` in `src/field_weather_effect.c`.
+
+### Violet City young man, Mom's savings, lab assistant line
+- Mom now says she'll "save some of the money you make from your journey" (no percentage).
+- The Violet City young man wanders, walks up to the player when he spots them and says: "Are you from NEW BARK TOWN? Another trainer from your town just passed by here. I believe the name was LYRA/ETHAN." No battle. After that he is swapped for an identical copy at the same tile that says he wishes he could go on an adventure (`FLAG_VIOLET_RUMOR_TALKED`, `FLAG_HIDE_VIOLET_RUMOR_B`).
+- The Togepi egg assistant in the Violet Pokémon Center now mentions that the other New Bark trainer used to help out in Elm's lab.
+- Headless check: he wanders, spots the player and approaches with the "!" and the first line. The swap and second line were not verified.

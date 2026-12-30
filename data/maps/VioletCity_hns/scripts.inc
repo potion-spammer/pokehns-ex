@@ -11,7 +11,12 @@ VioletCity_OnFrame::
 
 VioletCity_OnTransition::
 	callnative SetTimeBasedEncounters
+	call_if_unset FLAG_VIOLET_RUMOR_TALKED, VioletCity_EventScript_HideRumorCopy
 	end
+
+VioletCity_EventScript_HideRumorCopy::
+	setflag FLAG_HIDE_VIOLET_RUMOR_B
+	return
 
 VioletCity_EventScript_Trigger::
 	@LOCAL FLAGHEAP

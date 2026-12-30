@@ -619,11 +619,27 @@ HeroCameo_Text_Reply3Lyra:
 	.string "Now go show them how it's done!$"
 
 @ ---- Rumors (VIOLET / GOLDENROD / ECRUTEAK) and PokeGear calls about the other New Bark hero ----
+@ The young man in VIOLET CITY wanders, spots the player and walks up to talk (no battle). After that first talk he
+@ is swapped for an identical copy (second object) that only says the "I wish I could go on an adventure" line.
 HeroCameo_EventScript_RumorViolet::
 	lock
 	faceplayer
 	call HeroCameo_BufferName
 	msgbox HeroCameo_Text_RumorViolet, MSGBOX_DEFAULT
+	closemessage
+	getobjectxy LOCALID_VIOLET_RUMOR_A, CURRENT_POSITION, VAR_0x8004, VAR_0x8005
+	setobjectxyperm LOCALID_VIOLET_RUMOR_B, VAR_0x8004, VAR_0x8005
+	setflag FLAG_VIOLET_RUMOR_TALKED
+	clearflag FLAG_HIDE_VIOLET_RUMOR_B
+	removeobject LOCALID_VIOLET_RUMOR_A
+	addobject LOCALID_VIOLET_RUMOR_B
+	release
+	end
+
+HeroCameo_EventScript_RumorVioletAgain::
+	lock
+	faceplayer
+	msgbox HeroCameo_Text_RumorVioletAgain, MSGBOX_DEFAULT
 	release
 	end
 
@@ -651,10 +667,16 @@ HeroCameo_EventScript_RumorEcruteak::
 	end
 
 HeroCameo_Text_RumorViolet:
-	.string "A trainer from NEW BARK TOWN came\n"
-	.string "through here not long ago.\p"
-	.string "They said {STR_VAR_2} used to help\n"
-	.string "out in PROF. ELM's lab.$"
+	.string "Are you from NEW BARK TOWN?\p"
+	.string "Another trainer from your town just\n"
+	.string "passed by here.\p"
+	.string "I believe the name was {STR_VAR_2}.$"
+
+HeroCameo_Text_RumorVioletAgain:
+	.string "I wish I could go on an adventure\n"
+	.string "like yours someday.\p"
+	.string "I'd start by seeing every town\n"
+	.string "in JOHTO!$"
 
 HeroCameo_Text_RumorGoldenrodEthan:
 	.string "I saw ETHAN at the DAY-CARE! He is\n"

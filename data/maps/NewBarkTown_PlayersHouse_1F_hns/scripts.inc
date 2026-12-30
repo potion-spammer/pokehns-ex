@@ -185,8 +185,8 @@ NewBarkTown_PlayersHouse_1F_Text_EnableSaving:
 	.string "money you earn?$"
 
 NewBarkTown_PlayersHouse_1F_Text_SavingEnabled:
-	.string "Okay! I'll save 25% of\n"
-	.string "the money you earn from battles.$"
+	.string "Okay! I'll save some of the money\n"
+	.string "you make from your journey.$"
 
 NewBarkTown_PlayersHouse_1F_Text_DisableSaving:
 	.string "Would you like me to stop\n"

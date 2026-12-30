@@ -1654,6 +1654,8 @@
 #define FLAG_HIDE_LILYCOVE_LOBBY_MAY               (HOENN_FLAGS_START + 965)
 #define FLAG_HIDE_LAB_MEGA_ASSISTANT               (HOENN_FLAGS_START + 966) // Elm's lab assistant only appears once the player owns the MEGA RING
 #define FLAG_HOENN_ARRIVAL_INIT                    (HOENN_FLAGS_START + 967) // Hoenn story state set up from the Johto/Kanto save
+#define FLAG_VIOLET_RUMOR_TALKED                   (HOENN_FLAGS_START + 968) // Violet City young man has talked to the player
+#define FLAG_HIDE_VIOLET_RUMOR_B                   (HOENN_FLAGS_START + 969) // his "adventure" copy, shown after the first talk
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)

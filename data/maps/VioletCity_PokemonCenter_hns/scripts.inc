@@ -58,6 +58,8 @@ VioletCity_PokemonCenter_EventScript_Aide_GiveEgg::
 	setflag FLAG_RECEIVED_TOGEPI_EGG
 	msgbox VioletCity_PokeCenter_Text_ElmsAideGiveItem, MSGBOX_DEFAULT
 	giveitem ITEM_EXP_SHARE_SMALL
+	call HeroCameo_BufferName
+	msgbox VioletCity_PokeCenter_Text_ElmsAideLabAssistant, MSGBOX_DEFAULT
 	setflag FLAG_HIDE_VIOLET_CITY_AIDE
 	setvar VAR_VIOLET_CITY_KIMONO_GIRL, 1
 	clearflag FLAG_HIDE_VIOLET_CITY_KIMONO_GIRL
@@ -176,3 +178,11 @@ VioletCity_PokeCenter_Text_Youngster:
 	.string "obey a trainer they don't respect.\p"
 	.string "Without the right GYM BADGES,\n"
 	.string "they will just do as they please.$"
+
+VioletCity_PokeCenter_Text_ElmsAideLabAssistant:
+	.string "Oh, one more thing. {STR_VAR_2}, the\n"
+	.string "trainer from NEW BARK TOWN who came\l"
+	.string "through here, used to help out in\l"
+	.string "PROF. ELM's lab.\p"
+	.string "{STR_VAR_2} is a great trainer.\n"
+	.string "You two should get along.$"
