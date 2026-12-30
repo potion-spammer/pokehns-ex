@@ -63,3 +63,9 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Hoenn maps are now compiled into the HNS ROM (they were excluded by the build, so every link to them was dead). Map data is LZ77-compressed (about 0.44 MiB saved); the ROM uses about 31.2 of 32 MiB.
 - Hoenn's General tileset now uses the Johto art for ground grass, tall grass, red flowers, signs and the big forest trees (tools/retexture/transplant.py then bake_trees.py). Cliffs, sand, paths, fences, water edges and Hoenn roofs keep their original Hoenn art.
 - Scenery overworld Pokemon: birds and bugs perch on big-tree canopies and ground Pokemon sit on walled-off grass pockets, drawn from each map's own wild table (tools/retexture/place_ow_mons.py). They are decoration only. (Checked in the emulator on Route 101, Route 104 and Lilycove only.)
+
+### Hoenn arrival continues the Johto save
+- The first Hoenn map load runs a one-time setup (`FLAG_HOENN_ARRIVAL_INIT`, `data/scripts/hoenn_init.inc`): the Emerald "new game" hide flags, clock marked as set, rival-room meeting skipped, Littleroot ready for the Birch/Tyrantrum rescue. Gender, name and clock come from the Johto save.
+- Moving-in no longer asks you to set the clock; the Birch greeting group and truck no longer appear.
+- Fixed `{RIVAL}` (Johto rival) showing in Hoenn text: now `{PARTNER}`/`{EXRIVAL}`.
+- Headless checks only: warp into Littleroot and May's house shows no truck/Birch/duplicate May. The route-gate kid trigger was not exercised (no party in the test harness).

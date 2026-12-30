@@ -34,7 +34,7 @@ LittlerootTown_BrendansHouse_2F_EventScript_CheckSetReadyToMeetBrendan::
 	return
 
 LittlerootTown_BrendansHouse_2F_EventScript_SetReadyToMeetBrendan::
-	setvar VAR_LITTLEROOT_RIVAL_STATE, 2
+	setvar VAR_LITTLEROOT_RIVAL_STATE, 3
 	return
 
 LittlerootTown_BrendansHouse_2F_OnWarp:

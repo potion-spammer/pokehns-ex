@@ -9,6 +9,8 @@
 #include "util.h"
 #include "constants/event_objects.h"
 #include "constants/flags.h"
+#include "constants/region_map_sections.h"
+#include "global.fieldmap.h"
 #include "constants/map_scripts.h"
 #include "constants/script_commands.h"
 #include "field_message_box.h"
@@ -381,8 +383,22 @@ void RunOnLoadMapScript(void)
     MapHeaderRunScriptType(MAP_SCRIPT_ON_LOAD);
 }
 
+extern const u8 EventScript_HoennArrivalInit[];
+
+// Hoenn continues the Johto/Kanto save, so its story state is prepared once on first arrival.
+static void MaybeRunHoennArrivalInit(void)
+{
+    u8 sec = gMapHeader.regionMapSectionId;
+
+    if (sec < MAPSEC_LITTLEROOT_TOWN || sec > MAPSEC_SECRET_BASE || FlagGet(FLAG_HOENN_ARRIVAL_INIT))
+        return;
+    FlagSet(FLAG_HOENN_ARRIVAL_INIT);
+    RunScriptImmediately(EventScript_HoennArrivalInit);
+}
+
 void RunOnTransitionMapScript(void)
 {
+    MaybeRunHoennArrivalInit();
     MapHeaderRunScriptType(MAP_SCRIPT_ON_TRANSITION);
 }
 

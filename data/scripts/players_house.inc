@@ -10,7 +10,8 @@ PlayersHouse_1F_EventScript_EnterHouseMovingIn::
 	call_if_eq VAR_0x8005, FEMALE, PlayersHouse_1F_EventScript_MomFacePlayerMovingInFemale
 	call PlayersHouse_1F_EventScript_SayMoversPokemonGoSetClock
 	closemessage
-	setvar VAR_LITTLEROOT_INTRO_STATE, 4
+	@ The clock is already set (Johto save), so skip the set-the-clock steps and go straight to the gym broadcast.
+	setvar VAR_LITTLEROOT_INTRO_STATE, 6
 	applymovement LOCALID_PLAYER, PlayersHouse_1F_Movement_PlayerWalkIn
 	applymovement VAR_0x8004, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
@@ -149,6 +150,8 @@ PlayersHouse_2F_Movement_MomExitsFemale:
 
 PlayersHouse_1F_EventScript_SetWatchedBroadcast::
 	setvar VAR_LITTLEROOT_INTRO_STATE, 7
+	setvar VAR_LITTLEROOT_RIVAL_STATE, 3
+	setvar VAR_LITTLEROOT_TOWN_STATE, 1
 	releaseall
 	end
 

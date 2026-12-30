@@ -298,10 +298,7 @@ PlayersHouse_1F_Text_MoversPokemonGoSetClock:
 	.string "work of moving us in and cleaning up.\l"
 	.string "This is so convenient!\p"
 	.string "{PLAYER}, our room is upstairs.\n"
-	.string "Go and take a look!\p"
-	.string "I bought a new clock to mark our\n"
-	.string "first day here.\l"
-	.string "Don't forget to set it!$"
+	.string "Go and take a look!$"
 
 PlayersHouse_1F_Text_ArentYouInterestedInRoom:
 	.string "{PARTNER}: Well, {PLAYER}?\p"
@@ -458,10 +455,7 @@ PlayersHouse_1F_Text_FriendMoversPokemonGoSetClock:
 	.string "work of moving you in and cleaning up.\l"
 	.string "This is so convenient!\p"
 	.string "{PLAYER}, your room is upstairs.\n"
-	.string "Go and take a look!\p"
-	.string "I picked up a new clock to mark your\n"
-	.string "first day here.\l"
-	.string "Don't forget to set it!$"
+	.string "Go and take a look!$"
 
 PlayersHouse_1F_Text_FriendArentYouInterestedInRoom:
 	.string "{PARTNER}: Well, {PLAYER}?\p"
