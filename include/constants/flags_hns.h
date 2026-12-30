@@ -1676,6 +1676,11 @@
 #define FLAG_PELIPPER_NEWS_7                         (HOENN_FLAGS_START + 985)
 #define FLAG_PELIPPER_NEWS_8                         (HOENN_FLAGS_START + 986) // HOENN-JOHTO cruises open
 #define FLAG_PELIPPER_NEWS_9                         (HOENN_FLAGS_START + 987) // SS ANNE reaches HOENN
+#define FLAG_PELIPPER_NEWS_10                        (HOENN_FLAGS_START + 988) // new JOHTO champion: fans flock to the towns
+#define FLAG_PELIPPER_NEWS_11                        (HOENN_FLAGS_START + 989) // new KANTO champion: the crowds grow
+#define FLAG_PELIPPER_NEWS_12                        (HOENN_FLAGS_START + 990) // three regions, one champion: visitors everywhere
+#define FLAG_PELIPPER_NEWS_13                        (HOENN_FLAGS_START + 991) // GYMS reopen with new teams (tier 2)
+#define FLAG_PELIPPER_NEWS_14                        (HOENN_FLAGS_START + 992) // the strongest trainers arrive (tier 3)
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)

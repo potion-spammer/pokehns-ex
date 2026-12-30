@@ -3,6 +3,7 @@ FallarborTown_MapScripts::
 	.byte 0
 
 FallarborTown_OnTransition:
+	special TouristOnTransition
 	call Defenders_Sync
 	setflag FLAG_VISITED_FALLARBOR_TOWN
 	setvar VAR_CONTEST_HALL_STATE, 0

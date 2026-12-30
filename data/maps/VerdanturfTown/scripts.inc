@@ -3,6 +3,7 @@ VerdanturfTown_MapScripts::
 	.byte 0
 
 VerdanturfTown_OnTransition:
+	special TouristOnTransition
 	call Defenders_Sync
 	setflag FLAG_VISITED_VERDANTURF_TOWN
 	setvar VAR_CONTEST_HALL_STATE, 0

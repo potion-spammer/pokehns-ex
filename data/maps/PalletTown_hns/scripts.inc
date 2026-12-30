@@ -3,6 +3,7 @@ PalletTown_hns_MapScripts::
 	.byte 0
 
 PalletTown_EventScript_CityEnter::
+	special TouristOnTransition
 	setflag FLAG_VISITED_PALLET_TOWN
 	call Green_UpdatePallet
 	end

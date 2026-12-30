@@ -3,6 +3,7 @@ LavenderTown_hns_MapScripts::
 	.byte 0
 
 LavenderTown_EventScript_CityEnter::
+	special TouristOnTransition
 	setflag FLAG_VISITED_LAVENDER_TOWN
 	call Green_UpdateLavender
 	call KantoScout_UpdateLavender

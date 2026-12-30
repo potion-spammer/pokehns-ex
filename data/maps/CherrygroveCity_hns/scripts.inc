@@ -4,6 +4,7 @@ CherrygroveCity_hns_MapScripts::
 	.byte 0
 
 CherryGroveCity_OnTransition::
+	special TouristOnTransition
 	call Green_UpdateCherrygrove
 	callnative SetTimeBasedEncounters
 	end

@@ -4,6 +4,7 @@ RustboroCity_MapScripts::
 	.byte 0
 
 RustboroCity_OnTransition:
+	special TouristOnTransition
 	call Defenders_Sync
 	setflag FLAG_VISITED_RUSTBORO_CITY
 	call Common_EventScript_SetupRivalGfxId

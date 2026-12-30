@@ -3,6 +3,7 @@ CeladonCity_hns_MapScripts::
 	.byte 0
 
 CeladonCity_EventScript_CityEnter::
+	special TouristOnTransition
 	setflag FLAG_VISITED_CELADON_CITY
 	call HeroCameo_UpdateCeladon
 	call KantoScout_UpdateCeladon

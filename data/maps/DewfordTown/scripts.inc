@@ -3,6 +3,7 @@ DewfordTown_MapScripts::
 	.byte 0
 
 DewfordTown_OnTransition:
+	special TouristOnTransition
 	call Defenders_Sync
 	setflag FLAG_VISITED_DEWFORD_TOWN
 	end

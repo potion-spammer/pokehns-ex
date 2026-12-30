@@ -4,6 +4,7 @@ SlateportCity_MapScripts::
 	.byte 0
 
 SlateportCity_OnTransition:
+	special TouristOnTransition
 	call Defenders_Sync
 	setvar VAR_SLATEPORT_MUSEUM_1F_STATE, 0
 	call SlateportCity_EventScript_EnterSlateport

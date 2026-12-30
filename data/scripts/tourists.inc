@@ -1,4 +1,4 @@
-@ TOWN CROWDS: tourists and passers-by in the pilot towns (OLIVINE, GOLDENROD, VERMILION, LILYCOVE).
+@ TOWN CROWDS: tourists and passers-by in every town (the list lives in tools/tourist_lines.py).
 @ Who stands where is decided in TouristOnTransition (src/tourists.c); the lines live in tools/tourist_lines.py.
 @ Slots 0 and 1 are tourist trainers (human + their lead POKéMON); slots 2 and 3 are chatty passers-by.
 
@@ -69,9 +69,8 @@ Tourist_EventScript_AlreadyBattled::
 	end
 
 Tourist_Text_BattleOffer:
-	.string "My {STR_VAR_1} and I are up for a\n"
-	.string "friendly battle. No stakes at all.\p"
-	.string "Want to try?$"
+	.string "My {STR_VAR_1} and I are looking for a\n"
+	.string "battle. Care to join us?$"
 
 Tourist_Text_Accept:
 	.string "Great! Let's see what you've got!$"

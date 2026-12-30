@@ -14,6 +14,7 @@ CianwoodCity_OnFrame::
 	.2byte 0
 
 CianwoodCity_EventScript_CityEnter::
+	special TouristOnTransition
 	call PartnerJohto_UpdateCianwood
 	setflag FLAG_VISITED_CIANWOOD_CITY
 	callnative SetTimeBasedEncounters

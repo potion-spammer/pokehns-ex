@@ -3021,6 +3021,16 @@ bool32 TryFieldEffects(enum FieldEffectCases caseId)
             case WEATHER_SNOW:
                 if (!(gBattleWeather & B_WEATHER_ICY_ANY))
                 {
+                #if IS_HNS
+                    if (gMapHeader.weather != WEATHER_SNOW)
+                    {
+                        // a rare roaming snow front (not a snowy map): the snow comes with hail
+                        gBattleWeather = B_WEATHER_HAIL;
+                        gBattleScripting.animArg1 = B_ANIM_HAIL_CONTINUES;
+                        effect = TRUE;
+                        break;
+                    }
+                #endif
                     if (B_OVERWORLD_SNOW >= GEN_9)
                     {
                         gBattleWeather = B_WEATHER_SNOW;
@@ -3048,6 +3058,10 @@ bool32 TryFieldEffects(enum FieldEffectCases caseId)
         if (effect)
         {
             gBattleCommunication[MULTISTRING_CHOOSER] = GetCurrentWeather();
+        #if IS_HNS
+            if (GetCurrentWeather() == WEATHER_SNOW && gMapHeader.weather != WEATHER_SNOW)
+                gBattleCommunication[MULTISTRING_CHOOSER] = WEATHER_UNDERWATER; // "It is hailing." for a roaming snow front
+        #endif
             BattleScriptPushCursorAndCallback(BattleScript_OverworldWeatherStarts);
         }
         break;

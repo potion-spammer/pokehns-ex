@@ -16,6 +16,7 @@
 #include "battle_pyramid.h"
 #include "battle_scripts.h"
 #include "battle_setup.h"
+#include "tourists.h"
 #include "battle_tower.h"
 #include "battle_z_move.h"
 #include "battle_gimmick.h"
@@ -2076,10 +2077,11 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
                 #if IS_HNS
                 if (sScaleHoennTrainerLevels)
                     monLevel = ScaleHoennLevel(monLevel);
-                if (sTouristLevelDelta != 0)
+                if (gTouristBattle)
                 {
                     s32 lv = (s32)monLevel + sTouristLevelDelta;
                     monLevel = lv < 5 ? 5 : (lv > MAX_LEVEL ? MAX_LEVEL : lv);
+                    species = TouristFitSpecies(species, monLevel); // evolve or step back to suit the new level
                 }
                 #endif
                 CreateMon(&party[i], species, monLevel, personalityValue, otId);
@@ -2205,16 +2207,9 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum, bool8 fir
     sTouristLevelDelta = 0;
     if (gTouristBattle)
     {
-        // town-crowd visitors: shift the whole team so its best member sits just under the current level cap
-        const struct Trainer *tr = GetTrainerStructFromId(trainerNum);
-        u32 top = 1, k, target = GetTouristLevelCap();
-        for (k = 0; k < tr->partySize; k++)
-            if (tr->party[k].lvl > top)
-                top = tr->party[k].lvl;
+        // town-crowd visitors: shift the whole team so its best member matches the player's strongest three
         sScaleHoennTrainerLevels = FALSE;
-        sTouristLevelDelta = (target > top + 1) ? (s32)(target - 1 - top) : 0;
-        if (target <= top)
-            sTouristLevelDelta = -(s32)((top - target) + 1);
+        sTouristLevelDelta = TouristGetLevelDelta(trainerNum);
     }
 #endif
     if (GetTrainerStructFromId(trainerNum)->overrideTrainer)

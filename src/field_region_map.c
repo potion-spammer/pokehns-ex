@@ -253,6 +253,7 @@ static const u8 sText_WxFog[] = _("Sky: fog");
 static const u8 sText_WxRain[] = _("Sky: rain");
 static const u8 sText_WxStorm[] = _("Sky: thunderstorm");
 static const u8 sText_WxDownpour[] = _("Sky: downpour");
+static const u8 sText_WxSnow[] = _("Sky: snow and hail");
 
 static const u8 *GetMapSecWeatherText(u32 mapSecId)
 {
@@ -263,6 +264,7 @@ static const u8 *GetMapSecWeatherText(u32 mapSecId)
     case WEATHER_RAIN: return sText_WxRain;
     case WEATHER_RAIN_THUNDERSTORM: return sText_WxStorm;
     case WEATHER_DOWNPOUR: return sText_WxDownpour;
+    case WEATHER_SNOW: return sText_WxSnow;
     default: return sText_WxClear;
     }
 }

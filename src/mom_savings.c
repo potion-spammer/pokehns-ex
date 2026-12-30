@@ -459,6 +459,11 @@ extern const u8 PelipperNews_EventScript_6[];
 extern const u8 PelipperNews_EventScript_7[];
 extern const u8 PelipperNews_EventScript_8[];
 extern const u8 PelipperNews_EventScript_9[];
+extern const u8 PelipperNews_EventScript_10[];
+extern const u8 PelipperNews_EventScript_11[];
+extern const u8 PelipperNews_EventScript_12[];
+extern const u8 PelipperNews_EventScript_13[];
+extern const u8 PelipperNews_EventScript_14[];
 
 struct PelipperNewsItem
 {
@@ -478,6 +483,11 @@ static const struct PelipperNewsItem sPelipperNews[] = {
     {FLAG_GIOVANNI_FINAL_DONE,        FLAG_PELIPPER_NEWS_7, PelipperNews_EventScript_7},
     {FLAG_VISITED_ECRUTEAK_CITY,      FLAG_PELIPPER_NEWS_8, PelipperNews_EventScript_8}, // cruises open (stage 1)
     {FLAG_VISITED_LILYCOVE_CITY,      FLAG_PELIPPER_NEWS_9, PelipperNews_EventScript_9}, // SS ANNE reaches HOENN (stage 4)
+    {FLAG_IS_CHAMPION,                FLAG_PELIPPER_NEWS_10, PelipperNews_EventScript_10}, // the crowds notice the new JOHTO champion
+    {FLAG_IS_KANTO_CHAMPION,          FLAG_PELIPPER_NEWS_11, PelipperNews_EventScript_11},
+    {FLAG_IS_HOENN_CHAMPION,          FLAG_PELIPPER_NEWS_12, PelipperNews_EventScript_12},
+    {FLAG_TIER2_ACTIVE,               FLAG_PELIPPER_NEWS_13, PelipperNews_EventScript_13}, // the gyms reopen
+    {FLAG_TIER3_ACTIVE,               FLAG_PELIPPER_NEWS_14, PelipperNews_EventScript_14},
 };
 
 bool8 News_TryTrigger(void)

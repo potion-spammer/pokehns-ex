@@ -3,6 +3,7 @@ CeruleanCity_hns_MapScripts::
 	.byte 0
 
 CeruleanCity_EventScript_CityEnter::
+	special TouristOnTransition
 	setflag FLAG_VISITED_CERULEAN_CITY
 	clearflag FLAG_HIDE_CERULEANCAVE_GUARD
 	goto_if_set FLAG_GIOVANNI_FINAL_DONE, CeruleanCity_EventScript_HideCaveGuard

@@ -30,6 +30,87 @@ Generated from `tools/tourist_lines.py`. Edit the lines there, then run `python3
 | K | - | any town | always | any | I grew up in KANTO. I would never live anywhere else. |
 | H | - | any town | always | any | HOENN's weather is always changing. You get used to it eventually. |
 | H | - | any town | always | any | People say HOENN has the most POKéMON in the world. I believe it. |
+| J | - | New Bark | always | any | The wind in NEW BARK always smells like the sea. I never tire of it. |
+| J | - | New Bark | always | any | PROF. ELM's lab is the busiest place in town. Trainers come and go. |
+| J | - | New Bark | always | any | It's a small town, but everyone here knows everyone. |
+| J | - | Cherrygrove | always | any | CHERRYGROVE is the first stop for every new trainer. I like watching them set off. |
+| J | - | Cherrygrove | always | any | The sea air makes the flowers here grow big and bright. |
+| J | - | Cherrygrove | always | any | Old folks say you can tell a good trainer by how they greet their POKéMON. |
+| J | - | Violet | always | any | The SPROUT TOWER sways, but it never falls. I have checked. |
+| J | - | Violet | always | any | Early birds love VIOLET. The POKéMON are friendliest at dawn. |
+| J | - | Violet | always | any | The GYM here trains with birds. I always find feathers in the street. |
+| J | - | Azalea | always | any | AZALEA treats its SLOWPOKE like family. They're never in a hurry. |
+| J | - | Azalea | always | any | KURT's POKé BALLS are the best around. Just don't rush him. |
+| J | - | Azalea | always | any | The old well is quiet again. I like it better that way. |
+| J | - | Ecruteak | always | any | The BURNED TOWER has a few stories. None of them are cheerful. |
+| J | - | Ecruteak | always | any | I came to watch the dancers. The KIMONO GIRLS are lovely. |
+| J | - | Ecruteak | always | any | GHOST-type POKéMON are more polite than you would think. |
+| J | - | Cianwood | always | any | The sea here is rough, but the folks are tougher. |
+| J | - | Cianwood | always | any | The PHARMACY sells a medicine that really works. Ask for it. |
+| J | - | Cianwood | always | any | I come to watch the waves crash on the rocks. It's relaxing. |
+| J | - | Mahogany | always | any | The shops here sell odd things. Never ask where they got them. |
+| J | - | Mahogany | always | any | The ICE PATH keeps my drinks cold all year round. |
+| J | - | Mahogany | always | any | The old ninja shops are a local favorite. Souvenirs, mostly. |
+| J | - | Blackthorn | always | any | BLACKTHORN sits right by the DRAGON'S DEN. We're proud, and a bit nervous. |
+| J | - | Blackthorn | always | any | Dragon trainers are all about discipline. Even the kids are serious. |
+| J | - | Blackthorn | always | any | Mountain winds here are no joke. Wear a jacket. |
+| K | - | Pallet | always | any | PALLET is small, but a lot of champions started out here. |
+| K | - | Pallet | always | any | PROF. OAK's lab is the pride of PALLET. |
+| K | - | Pallet | always | any | My POKéMON naps on the porch all day. It's a quiet town. |
+| K | - | Viridian | always | any | VIRIDIAN FOREST is just north. I get lost in it every time. |
+| K | - | Viridian | always | any | Trainers who pass through here are always tough. It must be the forest. |
+| K | - | Viridian | always | any | The old POKéMON ACADEMY teaches kids how to battle. Looks strict. |
+| K | - | Pewter | always | any | The MUSEUM here is full of old rock samples and fossils. |
+| K | - | Pewter | always | any | BROCK is rock solid. Never skips a day of training. |
+| K | - | Pewter | always | any | The mountain air is clean, and the stone stays warm all day. |
+| K | - | Cerulean | always | any | The waters around CERULEAN are clean and bright. |
+| K | - | Cerulean | always | any | MISTY's water shows are famous. Bring a towel. |
+| K | - | Cerulean | always | any | CERULEAN has the best view of the bridges at night. |
+| K | - | Lavender | always | any | LAVENDER's tower is peaceful, not spooky. Mostly. |
+| K | - | Lavender | always | any | The soft sounds of the radio carry across the whole town. |
+| K | - | Lavender | always | any | I like the quiet here. It helps me think. |
+| K | - | Celadon | always | any | The DEPT. STORE here has everything. I practically live there. |
+| K | - | Celadon | always | any | The GAME CORNER is flashier than my wallet can handle. |
+| K | - | Celadon | always | any | Everyone in CELADON carries a shopping bag. I don't blame them. |
+| K | - | Fuchsia | always | any | The SAFARI ZONE is a trainer's dream. I go every weekend. |
+| K | - | Fuchsia | always | any | KOGA's ninja training is no joke. Neither are his quirks. |
+| K | - | Fuchsia | always | any | I like FUCHSIA. It feels like the whole town is on vacation. |
+| K | - | Saffron | always | any | SAFFRON is huge, but it still feels like one big family. |
+| K | - | Saffron | always | any | The SILPH CO. building towers over everything. I get dizzy looking up. |
+| K | - | Saffron | always | any | Psychic folks here are friendly, once you get to know them. |
+| H | - | Oldale | always | any | OLDALE is small, but it is right on the way to everywhere. |
+| H | - | Oldale | always | any | The POKéMON MART here is tiny, but it stocks all the essentials. |
+| H | - | Petalburg | always | any | PETALBURG is NORMAN's town. The GYM is the pride of the city. |
+| H | - | Petalburg | always | any | The woods north of here are full of bugs and mysteries. |
+| H | - | Rustboro | always | any | The DEVON CORP. keeps RUSTBORO busy and prosperous. |
+| H | - | Rustboro | always | any | Stone and iron: that's RUSTBORO. Even the trainers are hardy. |
+| H | - | Dewford | always | any | DEWFORD is an island town. Everything arrives by boat. |
+| H | - | Dewford | always | any | The surf here is great. Even the POKéMON like it. |
+| H | - | Slateport | always | any | SLATEPORT's market is always crowded. I love it. |
+| H | - | Slateport | always | any | Ships dock all day. This port never sleeps. |
+| H | - | Slateport | always | any | The MUSEUM is worth a visit, if you like ships and science. |
+| H | - | Mauville | always | any | MAUVILLE is the crossroads of HOENN. Everyone passes through. |
+| H | - | Mauville | always | any | The BIKE SHOP is the heart of MAUVILLE. Cyclists love it. |
+| H | - | Verdanturf | always | any | The air in VERDANTURF is so clean. It fixes any bad day. |
+| H | - | Verdanturf | always | any | The breeze from the tunnel keeps the town cool all summer. |
+| H | - | Fallarbor | always | any | FALLARBOR is quiet, aside from the researchers. |
+| H | - | Fallarbor | always | any | I swept the ash off my porch again. It gets everywhere. |
+| H | - | Lavaridge | always | any | LAVARIDGE's hot springs are great for tired POKéMON. |
+| H | - | Lavaridge | always | any | The steam makes the whole town smell like eggs. You get used to it. |
+| H | - | Fortree | always | any | FORTREE's treehouses sway in the wind. You get used to it. |
+| H | - | Fortree | always | any | I'm not afraid of heights. Just of ladders. |
+| H | - | Mossdeep | always | any | The SPACE CENTER launches rockets, I swear. The ground shakes. |
+| H | - | Mossdeep | always | any | The sea here is calm, which makes the launches easy. |
+| H | - | Sootopolis | always | any | SOOTOPOLIS sits inside an old crater. Neat, isn't it? |
+| H | - | Sootopolis | always | any | The CAVE OF ORIGIN is still a mystery to most of us. |
+| H | - | Pacifidlog | always | any | PACIFIDLOG floats on the waves. I never get seasick, even in storms. |
+| H | - | Pacifidlog | always | any | Fishing here is the best. The POKéMON bite all day. |
+| J | - | any town | always | any | The POKéMON here are calm. I think it is the old stone and the quiet air. |
+| J | - | any town | always | any | When I was young, the whole region was one long walk. Now it is a world. |
+| K | - | any town | always | any | Every town in KANTO has its own smell. I can tell where I am blind. |
+| K | - | any town | always | any | Stories about the old days are everywhere in KANTO. Ask anyone. |
+| H | - | any town | always | any | The tides come early in HOENN. The fishermen swear by them. |
+| H | - | any town | always | any | HOENN grows on you. Even when it rains for a week. |
 
 ## Event
 
@@ -45,6 +126,9 @@ Generated from `tools/tourist_lines.py`. Edit the lines there, then run `python3
 | H | - | any town | Aqua/Magma truce | any | TEAM AQUA and TEAM MAGMA stopped fighting. The whole coast sighed. |
 | JKH | - | any town | Giovanni defeated | any | They finally stopped GIOVANNI. I sleep a lot easier these days. |
 | K | - | Vermilion | Vermilion Snorlax moved | any | The SNORLAX that blocked VERMILION was hauled off. Quiet at last! |
+| JKH | - | any town | tier 2 gyms reopened | any | I heard the GYMS reopened with new teams. Even the leaders are nervous. |
+| JKH | - | any town | tier 2 gyms reopened | any | The GYM LEADERS are training again. No one is taking it easy this time. |
+| JKH | - | any town | tier 3 gyms reopened | any | The strongest trainers in the world have come to the GYMS. It's thrilling! |
 
 ## Tourist
 
@@ -79,6 +163,18 @@ Generated from `tools/tourist_lines.py`. Edit the lines there, then run `python3
 | H | Johto | any town | always | any | Back in JOHTO it is all old towers. Here it is beaches and sunshine! |
 | H | Johto | Lilycove | always | any | LILYCOVE's market is something else. We do not have anything like it! |
 | H | Johto | Lilycove | always | any | I came for the CONTEST HALL. The stage is glorious. |
+| J | Hoenn | Ecruteak | always | any | The KIMONO GIRLS' dance is nothing like our CONTESTS. It's beautiful. |
+| J | Hoenn | Violet | always | any | I climbed the SPROUT TOWER. I'm still dizzy, but the view was worth it. |
+| J | Kanto | Ecruteak | always | any | The BELL TOWER is the oldest thing I have ever seen. Kind of spooky! |
+| J | Kanto | Blackthorn | always | any | I came all the way from KANTO to see the DRAGON TAMERS' hometown. |
+| K | Johto | Celadon | always | any | CELADON's DEPT. STORE is nuts! My bag is already full. |
+| K | Johto | Saffron | always | any | The MAGNET TRAIN stops right here in SAFFRON. What a convenient trip! |
+| K | Hoenn | Cerulean | always | any | CERULEAN's bridges are lovely. In HOENN we have more beaches. |
+| K | Hoenn | Lavender | always | any | LAVENDER TOWN is so calm. HOENN is much louder, believe me. |
+| H | Johto | Rustboro | always | any | The stone buildings here remind me of the old towers back in JOHTO. |
+| H | Johto | Slateport | always | any | Our ports are small compared to SLATEPORT. It's impressive! |
+| H | Kanto | Mauville | always | any | MAUVILLE is a busy crossroads! It reminds me of CELADON CITY. |
+| H | Kanto | Mossdeep | always | any | I came to see the SPACE CENTER. We only have the SILPH CO. back home. |
 
 ## Champ
 
@@ -101,4 +197,9 @@ Generated from `tools/tourist_lines.py`. Edit the lines there, then run `python3
 | JKH | - | any town | always | clear | What a beautiful day for a walk! Even my POKéMON are smiling. |
 | JKH | - | any town | always | clear | Sunny skies! It is a good day to be a trainer. |
 | H | - | any town | always | rain | Rain is a blessing in HOENN. Plants and POKéMON both love it. |
+| JK | - | any town | always | snow | Snow?! In this weather?! My POKéMON are freaking out, in a good way. |
+| JKH | - | any town | always | snow | That's hail mixed in with the snow. Keep your team close and warm! |
+| JK | - | any town | always | snow | I've lived here my whole life and I've never seen it snow like this. |
+| H | - | any town | always | snow | Snow in HOENN?! I must be dreaming. Quick, take a photo! |
+| H | - | any town | always | snow | Snow falling over the palm trees. I'll never forget this. |
 

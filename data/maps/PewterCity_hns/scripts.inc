@@ -3,6 +3,7 @@ PewterCity_hns_MapScripts::
 	.byte 0
 
 PewterCity_EventScript_CityEnter::
+	special TouristOnTransition
 	setflag FLAG_VISITED_PEWTER_CITY
 	end
 

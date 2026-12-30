@@ -5,6 +5,7 @@ Mahoganytown_hns_MapScripts::
 	.byte 0
 
 Mahoganytown_OnTransition_Partner::
+	special TouristOnTransition
 	call PartnerJohto_UpdateMahogany
 	end
 

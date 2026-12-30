@@ -4,6 +4,7 @@ EcruteakCity_hns_MapScripts::
 	.byte 0
 
 EcruteakCity_OnTransition::
+	special TouristOnTransition
 	callnative SetTimeBasedEncounters
 	end
 

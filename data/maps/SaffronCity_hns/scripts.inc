@@ -3,6 +3,7 @@ SaffronCity_hns_MapScripts::
 	.byte 0
 
 SaffronCity_EventScript_CityEnter::
+	special TouristOnTransition
 	setflag FLAG_VISITED_SAFFRON_CITY
 	call KantoScout_UpdateSaffron
 	end

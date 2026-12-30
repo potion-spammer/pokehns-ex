@@ -3,6 +3,7 @@ FuchsiaCity_hns_MapScripts::
 	.byte 0
 
 FuchsiaCity_EventScript_CityEnter::
+	special TouristOnTransition
 	setflag FLAG_VISITED_FUCHSIA_CITY
 	end
 

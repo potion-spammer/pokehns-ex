@@ -10,6 +10,7 @@ VioletCity_OnFrame::
 	.2byte 0
 
 VioletCity_OnTransition::
+	special TouristOnTransition
 	callnative SetTimeBasedEncounters
 	call_if_unset FLAG_VIOLET_RUMOR_TALKED, VioletCity_EventScript_HideRumorCopy
 	end
