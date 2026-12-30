@@ -13,7 +13,8 @@ PokemonLeague_HallOfFame_EventScript_Cutscene::
 	applymovement OBJ_EVENT_ID_PLAYER, PokemonLeague_HallOfFame_Movement_PlayerEnter
 	waitmovement OBJ_EVENT_ID_PLAYER
 	waitmovement LOCALID_HALLOFFAME_LANCE
-	msgbox PokemonLeague_HallOfFame_LanceText, MSGBOX_DEFAULT
+	call PokemonLeague_HallOfFame_TryRotationSpeech
+	call_if_eq VAR_RESULT, FALSE, PokemonLeague_HallOfFame_LanceSpeechFirst
 	closemessage
 	special GivePartyMonChampionRibbon
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
@@ -36,7 +37,8 @@ PokemonLeague_HallOfFame_EventScript_CutsceneKantoChamp::
 	applymovement OBJ_EVENT_ID_PLAYER, PokemonLeague_HallOfFame_Movement_PlayerEnter
 	waitmovement OBJ_EVENT_ID_PLAYER
 	waitmovement LOCALID_HALLOFFAME_LANCE
-	msgbox PokemonLeague_HallOfFame_Rematch_LanceText, MSGBOX_DEFAULT
+	call PokemonLeague_HallOfFame_TryRotationSpeech
+	call_if_eq VAR_RESULT, FALSE, PokemonLeague_HallOfFame_LanceSpeechRematch
 	closemessage
 	special GivePartyMonChampionRibbon
 	applymovement OBJ_EVENT_ID_PLAYER, Common_Movement_WalkInPlaceFasterUp
@@ -220,3 +222,84 @@ PokemonLeague_HallOfFame_Rematch_LanceText:
     .string "you, and your trusted partners,\l"
     .string "as champions once again.$"
 
+@ The object here wears the champion's sprite (VAR_OBJ_GFX_ID_E, set when the Champions Room loaded), so the speech has to
+@ match whoever held the seat this time. Lance keeps his original speeches; the rotating champions get their own.
+PokemonLeague_HallOfFame_LanceSpeechFirst::
+	msgbox PokemonLeague_HallOfFame_LanceText, MSGBOX_DEFAULT
+	return
+
+PokemonLeague_HallOfFame_LanceSpeechRematch::
+	msgbox PokemonLeague_HallOfFame_Rematch_LanceText, MSGBOX_DEFAULT
+	return
+
+PokemonLeague_HallOfFame_TryRotationSpeech::
+	goto_if_eq VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_BLUE_HNS, PokemonLeague_HallOfFame_SpeechBlue
+	goto_if_eq VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_LEAF, PokemonLeague_HallOfFame_SpeechGreen
+	goto_if_eq VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_GOLD_NORMAL_HNS, PokemonLeague_HallOfFame_SpeechHero
+	goto_if_eq VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_KRIS_NORMAL_HNS, PokemonLeague_HallOfFame_SpeechHero
+	goto_if_eq VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_MAY_NORMAL, PokemonLeague_HallOfFame_SpeechPartner
+	goto_if_eq VAR_OBJ_GFX_ID_E, OBJ_EVENT_GFX_BRENDAN_NORMAL, PokemonLeague_HallOfFame_SpeechPartner
+	setvar VAR_RESULT, FALSE
+	return
+
+PokemonLeague_HallOfFame_SpeechBlue::
+	msgbox PokemonLeague_HallOfFame_BlueText, MSGBOX_DEFAULT
+	setvar VAR_RESULT, TRUE
+	return
+
+PokemonLeague_HallOfFame_SpeechGreen::
+	msgbox PokemonLeague_HallOfFame_GreenText, MSGBOX_DEFAULT
+	setvar VAR_RESULT, TRUE
+	return
+
+PokemonLeague_HallOfFame_SpeechHero::
+	call ChampionRotation_BufferHeroName
+	msgbox PokemonLeague_HallOfFame_HeroText, MSGBOX_DEFAULT
+	setvar VAR_RESULT, TRUE
+	return
+
+PokemonLeague_HallOfFame_SpeechPartner::
+	msgbox PokemonLeague_HallOfFame_PartnerText, MSGBOX_DEFAULT
+	setvar VAR_RESULT, TRUE
+	return
+
+PokemonLeague_HallOfFame_BlueText:
+    .string "BLUE: Quiet in here, after all that\n"
+    .string "noise.\p"
+    .string "Every trainer who beat the LEAGUE is\n"
+    .string "on that wall. Even a few I would\l"
+    .string "rather forget.\p"
+    .string "{PLAYER}, you earned your spot. And I\n"
+    .string "won't pretend I'm not a little\l"
+    .string "jealous.\p"
+    .string "Now step up. Let's get you and your\n"
+    .string "POKéMON on the record!$"
+
+PokemonLeague_HallOfFame_GreenText:
+    .string "GREEN: The HALL OF FAME. I used to\n"
+    .string "think a place like this was for other\l"
+    .string "people.\p"
+    .string "{PLAYER}, you helped me believe I could\n"
+    .string "stand in this room, even as the one\l"
+    .string "who lost.\p"
+    .string "Come on. Let's get you and your\n"
+    .string "POKéMON recorded for good!$"
+
+PokemonLeague_HallOfFame_HeroText:
+    .string "{STR_VAR_2}: The HALL OF FAME! I dreamed\n"
+    .string "about this room all the way from\l"
+    .string "NEW BARK TOWN.\p"
+    .string "{PLAYER}, you got here first. But the\n"
+    .string "best seat in the house was watching\l"
+    .string "you win.\p"
+    .string "Go on. Let's get you and your\n"
+    .string "POKéMON on the record!$"
+
+PokemonLeague_HallOfFame_PartnerText:
+    .string "{PARTNER}: So this is where my own\n"
+    .string "record lives. It looks different from\l"
+    .string "the other side of the glass.\p"
+    .string "{PLAYER}, I'm so proud of you. Two of\n"
+    .string "us, in the same hall.\p"
+    .string "Go on, register your team. I'll be\n"
+    .string "right here.$"

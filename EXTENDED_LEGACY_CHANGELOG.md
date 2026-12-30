@@ -119,5 +119,6 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Headlines: (1) Goldenrod Radio Tower / Rocket crash (once the radio is restored), (2) the other hero sweeping the Johto gyms (name shown is ETHAN or LYRA by gender, after badge 8), (3) the partner as Kanto League champion (after badge 10), (4) Magnet Train running again, (5) the Vermilion Snorlax moves, (6) Aqua/Magma truce, (7) Giovanni defeated.
 - Code: `News_TryTrigger` / `sPelipperNews[]` in `src/mom_savings.c`, scripts in `data/scripts/pelipper_news.inc`, special `StartNewsDeliveryAnim`, flags `FLAG_PELIPPER_NEWS_1..7`. Add a headline by adding a table row, a script and a flag.
 
-## Other hero greets PROF. OAK
-- In the Champions Room (Johto and Kanto clears), right after OAK's congratulations, ETHAN/LYRA rings OAK's POKéGEAR: they are almost done with their own run and can't wait to start caring for a randomly chosen starter at the lab. Script `ChampionRotation_HeroGreetsOak` in `data/scripts/hero_cameo.inc`.
+## Champion rotation: Oak scene and Hall of Fame match the champion
+- The PokéGear call is gone. When PROF. OAK walks into the Champions Room, whoever holds the seat reacts in person (`ChampionRotation_OakReaction`): Lance (honored), the partner (their dad talks about OAK at dinner, sends regards to BIRCH), BLUE ("Gramps?!"), GREEN (OAK trusted her), and the other hero (ETHAN/LYRA), who greets OAK and gushes about caring for a random starter at his lab.
+- The Hall of Fame no longer hardcodes Lance: the object uses the champion's sprite (`VAR_OBJ_GFX_ID_E`, set when the Champions Room loads) and each rotating champion has their own Hall of Fame speech. Lance keeps both original speeches.

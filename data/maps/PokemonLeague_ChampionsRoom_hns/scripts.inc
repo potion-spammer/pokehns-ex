@@ -115,7 +115,7 @@ PokemonLeague_WillsRoom_EventScript_LanceOnDefeatJohto::
 	waitmovement LOCALID_LEAGUE_MARY
 	waitmovement LOCALID_LEAGUE_OAK
 	msgbox PokemonLeague_ChampionsRoom_Text_OakCongratulations, MSGBOX_DEFAULT
-	call ChampionRotation_HeroGreetsOak
+	call ChampionRotation_OakReaction
 	applymovement LOCALID_LEAGUE_MARY, PokemonLeague_ChampionsRoom_Movement_MaryInterview
 	waitmovement 0
 	msgbox PokemonLeague_ChampionsRoom_Text_MaryInterview, MSGBOX_DEFAULT
@@ -188,7 +188,7 @@ PokemonLeague_WillsRoom_EventScript_LanceOnDefeatKanto::
 	waitmovement LOCALID_LEAGUE_MARY
 	waitmovement LOCALID_LEAGUE_OAK
 	msgbox PokemonLeague_ChampionsRoom_Text_RematchOakCongratulations, MSGBOX_DEFAULT
-	call ChampionRotation_HeroGreetsOak
+	call ChampionRotation_OakReaction
 	applymovement LOCALID_LEAGUE_MARY, PokemonLeague_ChampionsRoom_Movement_MaryInterview
 	waitmovement 0
 	msgbox PokemonLeague_ChampionsRoom_Text_RematchMaryInterview, MSGBOX_DEFAULT
@@ -878,3 +878,120 @@ ChampionRotation_Text_PartnerAfterRematch:
 ChampionRotation_Text_PartnerNoisy:
 	.string "{PARTNER}: It's getting loud in here.\p"
 	.string "Come with me?$"
+
+@ ---- The champion reacts when PROF. OAK walks in (VAR_TEMP_1 = champion of this visit) ----
+ChampionRotation_OakReaction::
+	goto_if_eq VAR_TEMP_1, 1, ChampionRotation_OakPartner
+	goto_if_eq VAR_TEMP_1, 2, ChampionRotation_OakBlue
+	goto_if_eq VAR_TEMP_1, 3, ChampionRotation_OakHero
+	goto_if_eq VAR_TEMP_1, 4, ChampionRotation_OakGreen
+	msgbox ChampionRotation_Text_OakLance, MSGBOX_DEFAULT
+	return
+
+ChampionRotation_OakPartner::
+	msgbox ChampionRotation_Text_OakPartner, MSGBOX_DEFAULT
+	return
+
+ChampionRotation_OakBlue::
+	msgbox ChampionRotation_Text_OakBlue, MSGBOX_DEFAULT
+	return
+
+ChampionRotation_OakGreen::
+	msgbox ChampionRotation_Text_OakGreen, MSGBOX_DEFAULT
+	return
+
+@ The other hero is standing right in front of OAK: they greet him and gush about the starter they will look after
+@ at his lab (they take over the starter reserve later). The starter named is random.
+ChampionRotation_OakHero::
+	call ChampionRotation_BufferHeroName
+	random 9
+	goto_if_eq VAR_RESULT, 0, ChampionRotation_OakHeroStarter0
+	goto_if_eq VAR_RESULT, 1, ChampionRotation_OakHeroStarter1
+	goto_if_eq VAR_RESULT, 2, ChampionRotation_OakHeroStarter2
+	goto_if_eq VAR_RESULT, 3, ChampionRotation_OakHeroStarter3
+	goto_if_eq VAR_RESULT, 4, ChampionRotation_OakHeroStarter4
+	goto_if_eq VAR_RESULT, 5, ChampionRotation_OakHeroStarter5
+	goto_if_eq VAR_RESULT, 6, ChampionRotation_OakHeroStarter6
+	goto_if_eq VAR_RESULT, 7, ChampionRotation_OakHeroStarter7
+	goto_if_eq VAR_RESULT, 8, ChampionRotation_OakHeroStarter8
+	goto ChampionRotation_OakHeroStarter0
+
+ChampionRotation_OakHeroStarter0::
+	bufferspeciesname STR_VAR_3, SPECIES_BULBASAUR
+	goto ChampionRotation_OakHeroSay
+
+ChampionRotation_OakHeroStarter1::
+	bufferspeciesname STR_VAR_3, SPECIES_CHARMANDER
+	goto ChampionRotation_OakHeroSay
+
+ChampionRotation_OakHeroStarter2::
+	bufferspeciesname STR_VAR_3, SPECIES_SQUIRTLE
+	goto ChampionRotation_OakHeroSay
+
+ChampionRotation_OakHeroStarter3::
+	bufferspeciesname STR_VAR_3, SPECIES_CHIKORITA
+	goto ChampionRotation_OakHeroSay
+
+ChampionRotation_OakHeroStarter4::
+	bufferspeciesname STR_VAR_3, SPECIES_CYNDAQUIL
+	goto ChampionRotation_OakHeroSay
+
+ChampionRotation_OakHeroStarter5::
+	bufferspeciesname STR_VAR_3, SPECIES_TOTODILE
+	goto ChampionRotation_OakHeroSay
+
+ChampionRotation_OakHeroStarter6::
+	bufferspeciesname STR_VAR_3, SPECIES_TREECKO
+	goto ChampionRotation_OakHeroSay
+
+ChampionRotation_OakHeroStarter7::
+	bufferspeciesname STR_VAR_3, SPECIES_TORCHIC
+	goto ChampionRotation_OakHeroSay
+
+ChampionRotation_OakHeroStarter8::
+	bufferspeciesname STR_VAR_3, SPECIES_MUDKIP
+	goto ChampionRotation_OakHeroSay
+
+ChampionRotation_OakHeroSay::
+	msgbox ChampionRotation_Text_OakHero, MSGBOX_DEFAULT
+	return
+
+ChampionRotation_Text_OakLance:
+	.string "LANCE: PROF. OAK. It is an honor to\n"
+	.string "have you in this room.\p"
+	.string "PROF.OAK: The honor is mine, LANCE.\n"
+	.string "I only wish I had a trainer like this\l"
+	.string "in my own lab!$"
+
+ChampionRotation_Text_OakPartner:
+	.string "{PARTNER}: PROF. OAK! My dad talks about\n"
+	.string "you at every dinner. He is going to\l"
+	.string "be so jealous that I met you!\p"
+	.string "PROF.OAK: Ha ha! Give PROF. BIRCH my\n"
+	.string "regards. He raised a fine trainer.$"
+
+ChampionRotation_Text_OakBlue:
+	.string "BLUE: Gramps?! You came all this way\n"
+	.string "just to watch me lose?\p"
+	.string "PROF.OAK: I came for {PLAYER}, not for\n"
+	.string "you. But you did put up a decent\l"
+	.string "fight, BLUE.\p"
+	.string "BLUE: …Thanks. I think.$"
+
+ChampionRotation_Text_OakGreen:
+	.string "GREEN: PROF. OAK… you came.\p"
+	.string "PROF.OAK: Of course, GREEN. I would not\n"
+	.string "miss this. Not after the road you\l"
+	.string "walked to get here.\p"
+	.string "GREEN: Don't make me cry in front of\n"
+	.string "the cameras, PROF. OAK.$"
+
+ChampionRotation_Text_OakHero:
+	.string "{STR_VAR_2}: PROF. OAK! Hi! It's me!\p"
+	.string "I'm almost done here. Then I'm all\n"
+	.string "yours. I can't wait to get to your\l"
+	.string "lab and start caring for the\l"
+	.string "{STR_VAR_3}!\p"
+	.string "PROF.OAK: Ha ha! Patience, young one.\n"
+	.string "The starters will be waiting when\l"
+	.string "you are ready.$"
