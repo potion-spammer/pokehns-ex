@@ -58,3 +58,8 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 
 ## Green in Cherrygrove
 - Green no longer stands in Cherrygrove before the Silver fight. She now arrives as a cutscene right after Silver leaves: she runs in from the east along the road he came by, stops beside the player (on the right), asks about the boy with long red hair, then races on west after him. Her Johto and Kanto lines now use the name the player gave the rival instead of the fixed name SILVER. (Not playtested.)
+
+## Hoenn in the ROM (trial branch)
+- Hoenn maps are now compiled into the HNS ROM (they were excluded by the build, so every link to them was dead). Map data is LZ77-compressed (about 0.44 MiB saved); the ROM uses about 31.2 of 32 MiB.
+- Hoenn's General tileset now uses the Johto art for ground grass, tall grass, red flowers and signs (tools/retexture/transplant.py). Trees, paths, shorelines and Hoenn roofs still use the original Hoenn art.
+- Scenery overworld Pokemon: birds and bugs perch on big-tree canopies and ground Pokemon sit on walled-off grass pockets, drawn from each map's own wild table (tools/retexture/place_ow_mons.py). They are decoration only. (Checked in the emulator on Route 101, Route 104 and Lilycove only.)
