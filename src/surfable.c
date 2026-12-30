@@ -9,8 +9,10 @@
 #include "party_menu.h"
 #include "sprite.h"
 #include "surfable.h"
+#include "palette.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
+#include "constants/rgb.h"
 #include "constants/field_effects.h"
 #include "constants/moves.h"
 #include "constants/species.h"
@@ -187,3 +189,58 @@ static void UpdateSurfMonOverlay(struct Sprite *sprite)
         DestroySprite(sprite);
 }
 
+
+#if IS_HNS
+// Underwater, the player keeps riding the surf Pokémon, and the whole group (player, mount, overlay) is tinted blue
+// to look submerged. Only the unfaded and faded copies of the palettes are changed; they are reloaded with the map.
+static void TintPaletteBlue(u16 *pal)
+{
+    u32 i;
+
+    for (i = 0; i < 16; i++)
+    {
+        u32 r = GET_R(pal[i]) * 13 / 16;
+        u32 g = GET_G(pal[i]) * 15 / 16;
+        u32 b = GET_B(pal[i]) * 18 / 16 + 4;
+
+        if (b > 31)
+            b = 31;
+        pal[i] = RGB2(r, g, b);
+    }
+}
+
+void TintDiveGroupBlue(void)
+{
+    u8 slots[3];
+    u8 count = 0, i, j;
+    u8 ids[3];
+    struct ObjectEvent *playerObj = &gObjectEvents[gPlayerAvatar.objectEventId];
+
+    ids[0] = playerObj->spriteId;
+    ids[1] = playerObj->fieldEffectSpriteId;
+    ids[2] = MAX_SPRITES;
+    for (i = 0; i < MAX_SPRITES; i++)
+    {
+        if (gSprites[i].inUse && gSprites[i].callback == UpdateSurfMonOverlay)
+            ids[2] = i;
+    }
+
+    for (i = 0; i < 3; i++)
+    {
+        u8 slot;
+        bool8 dupe = FALSE;
+
+        if (ids[i] >= MAX_SPRITES || !gSprites[ids[i]].inUse)
+            continue;
+        slot = gSprites[ids[i]].oam.paletteNum;
+        for (j = 0; j < count; j++)
+            if (slots[j] == slot)
+                dupe = TRUE;
+        if (dupe)
+            continue;
+        slots[count++] = slot;
+        TintPaletteBlue(&gPlttBufferUnfaded[OBJ_PLTT_ID(slot)]);
+        CpuCopy16(&gPlttBufferUnfaded[OBJ_PLTT_ID(slot)], &gPlttBufferFaded[OBJ_PLTT_ID(slot)], PLTT_SIZE_4BPP);
+    }
+}
+#endif

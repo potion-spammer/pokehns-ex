@@ -1219,6 +1219,7 @@ static void PlayerAvatarTransition_Underwater(struct ObjectEvent *objEvent)
         spriteId = FieldEffectStart(FLDEFF_SURF_BLOB);
         objEvent->fieldEffectSpriteId = spriteId;
         SetSurfBlob_BobState(spriteId, BOB_PLAYER_AND_MON);
+        TintDiveGroupBlue();
         return;
     }
 #endif
