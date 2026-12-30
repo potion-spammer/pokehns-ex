@@ -216,7 +216,7 @@ Green_Text_Cherrygrove:
 	.string "GREEN: Whoa! Did a boy with long red\n"
 	.string "hair just run past? Sharp eyes, worse\l"
 	.string "attitude?\p"
-	.string "…That was {RIVAL}, wasn't it? I won't\n"
+	.string "…That was him, wasn't it? I won't\n"
 	.string "ask what he took. I've done my share\l"
 	.string "of that. I just wish somebody had\l"
 	.string "caught me before I got used to it.\p"
