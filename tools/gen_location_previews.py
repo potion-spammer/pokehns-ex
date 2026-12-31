@@ -10,6 +10,8 @@ RULES = [
     ('GoldenrodCity_DepartmentStore', 0x1002, 'LPIC_SILPH_CO', 'GOLDENROD DEPT.'),
     ('GoldenrodCity_RadioTower', 0x1003, 'LPIC_SILPH_CO', 'RADIO TOWER'),
     ('LilycoveCity_DepartmentStore', 0x1004, 'LPIC_SILPH_CO', 'LILYCOVE DEPT.'),
+    ('SaffronCity_SilphCo', 0x1005, 'LPIC_SILPH_CO', 'SILPH CO.'),
+    ('LavenderTown_RadioStation', 0x1006, 'LPIC_POKEMON_TOWER', 'RADIO TOWER'),
 ]
 rows = []
 for f in sorted(glob.glob('data/maps/*/map.json')):
