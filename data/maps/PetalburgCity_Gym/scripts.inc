@@ -332,7 +332,7 @@ PetalburgCity_Gym_EventScript_NormanPostBattle::
 	call PetalburgCity_Gym_EventScript_ShouldGiveEnigmaBerry
 	goto_if_eq VAR_RESULT, TRUE, PetalburgCity_Gym_EventScript_GiveEnigmaBerry
 	goto_if_unset FLAG_RECEIVED_TM_FACADE, PetalburgCity_Gym_EventScript_GiveFacade2
-	goto_if_set FLAG_ENABLE_MOM_MATCH_CALL, PetalburgCity_Gym_EventScript_NormanPostBattleInLaw
+	goto_if_set FLAG_PARTNER_MOVED_IN, PetalburgCity_Gym_EventScript_NormanPostBattleInLaw
 	goto_if_set FLAG_SYS_GAME_CLEAR, PetalburgCity_Gym_EventScript_NoAmountOfTrainingIsEnough
 	msgbox PetalburgCity_Gym_Text_DadGoingToKeepTraining, MSGBOX_DEFAULT
 	release
@@ -349,7 +349,7 @@ PetalburgCity_Gym_EventScript_GiveFacade2::
 	end
 
 PetalburgCity_Gym_EventScript_NormanRematch::
-	goto_if_set FLAG_ENABLE_MOM_MATCH_CALL, PetalburgCity_Gym_EventScript_NormanRematchInLaw
+	goto_if_set FLAG_PARTNER_MOVED_IN, PetalburgCity_Gym_EventScript_NormanRematchInLaw
 	trainerbattle_rematch_double TRAINER_NORMAN_1, PetalburgCity_Gym_Text_NormanPreRematch, PetalburgCity_Gym_Text_NormanRematchDefeat, PetalburgCity_Gym_Text_NormanRematchNeedTwoMons
 	msgbox PetalburgCity_Gym_Text_NormanPostRematch, MSGBOX_AUTOCLOSE
 	end
@@ -383,8 +383,8 @@ PetalburgCity_Gym_EventScript_GiveEnigmaBerry::
 	end
 
 PetalburgCity_Gym_EventScript_NormanBattle::
-	@ Once the player has a registered partner, NORMAN is that partner's father and tests them.
-	goto_if_set FLAG_ENABLE_MOM_MATCH_CALL, PetalburgCity_Gym_EventScript_NormanBattleInLaw
+	@ Once the partner has moved in with the player, NORMAN is that partner's father and tests them.
+	goto_if_set FLAG_PARTNER_MOVED_IN, PetalburgCity_Gym_EventScript_NormanBattleInLaw
 	msgbox PetalburgCity_Gym_Text_NormanIntro, MSGBOX_DEFAULT
 	goto PetalburgCity_Gym_EventScript_NormanBattleStart
 	end
@@ -1288,12 +1288,14 @@ PetalburgCity_Gym_Text_NormanIntroInLaw:
 	.string "Fine, as I promised, we will have\n"
 	.string "a POKéMON battle.\p"
 	.string "…And I'll be honest with you, {PLAYER}.\p"
-	.string "You're the one my kid has been\n"
-	.string "seeing, aren't you?\p"
-	.string "I'm not going to go easy on you for\n"
-	.string "that. If anything, I'll go harder.\p"
-	.string "If you can't beat a GYM LEADER, how\n"
-	.string "will you ever stand beside my kid?\p"
+	.string "My kid tells me you share a house\n"
+	.string "in LITTLEROOT now. And that my wife\l"
+	.string "is packing to come back to me here.\p"
+	.string "I'm glad. I truly am. But a father\n"
+	.string "gets to ask one question, and I ask\l"
+	.string "it in a battle.\p"
+	.string "I'm not going to go easy on you.\n"
+	.string "If anything, I'll go harder.\p"
 	.string "{PLAYER}, show me what you've got!$"
 
 PetalburgCity_Gym_Text_NormanDefeat:
@@ -1349,10 +1351,10 @@ PetalburgCity_Gym_Text_DadGoingToKeepTraining:
 PetalburgCity_Gym_Text_NormanPostBattleInLaw:
 	.string "NORMAN: …Hm.\p"
 	.string "That was a good battle, {PLAYER}.\p"
+	.string "You didn't flinch, and you didn't\n"
+	.string "show off. I can work with that.\p"
 	.string "Don't think this means I've stopped\n"
-	.string "watching you.\p"
-	.string "My kid doesn't pick just anyone.\n"
-	.string "You have my attention.\p"
+	.string "watching. Fathers don't stop.\p"
 	.string "Now go on. I have training to do,\n"
 	.string "and a loss to avenge!$"
 

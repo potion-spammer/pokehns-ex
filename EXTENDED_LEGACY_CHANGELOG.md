@@ -233,3 +233,8 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - Removed the "come home" call after the eighth Kanto badge and the proposal scene in the New Bark house, since that meant backtracking from Viridian. The partner no longer waits at the New Bark table once Kanto is cleared.
 - Fix: the Hoenn arrival setup used to run on the moving truck and skip its intro; it now waits for Littleroot.
 - Littleroot arrival lines no longer mention a wedding, and the partner now says they hopped out of the cab to unlock the door.
+
+## Partner, Norman and the rival after the move-in
+- Norman's "father of the person you live with" lines (gym challenge, post-battle, rematch, phone call) now only play if your partner moved in. If you answered no, he keeps his cold lines until Giovanni is dealt with.
+- The Hoenn rival's "you're dating my ex" taunts on Routes 110 and 119 now require the partner to have moved in. On the solo path the rival instead needles you about being the "just friends" person the ex keeps mentioning.
+- The last New Bark chat before the Kanto League gained a short lead-in to the moving-in question.

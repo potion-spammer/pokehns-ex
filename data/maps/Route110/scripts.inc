@@ -750,7 +750,8 @@ Route110_Text_AquaActionsBringSmiles:
 
 @ Once the player has a partner, the rival is that partner's ex and picks the fight on purpose.
 Route110_EventScript_MayIntroText::
-	goto_if_set FLAG_ENABLE_MOM_MATCH_CALL, Route110_EventScript_MayIntroTextEx
+	goto_if_set FLAG_PARTNER_MOVED_IN, Route110_EventScript_MayIntroTextEx
+	goto_if_set FLAG_PARTNER_DECLINED, Route110_EventScript_MayIntroTextFriend
 	msgbox Route110_Text_MayLetsBattle, MSGBOX_DEFAULT
 	return
 
@@ -759,13 +760,42 @@ Route110_EventScript_MayIntroTextEx::
 	return
 
 Route110_EventScript_BrendanIntroText::
-	goto_if_set FLAG_ENABLE_MOM_MATCH_CALL, Route110_EventScript_BrendanIntroTextEx
+	goto_if_set FLAG_PARTNER_MOVED_IN, Route110_EventScript_BrendanIntroTextEx
+	goto_if_set FLAG_PARTNER_DECLINED, Route110_EventScript_BrendanIntroTextFriend
 	msgbox Route110_Text_BrendanLetsBattle, MSGBOX_DEFAULT
 	return
 
 Route110_EventScript_BrendanIntroTextEx::
 	msgbox Route110_Text_BrendanLetsBattleEx, MSGBOX_DEFAULT
 	return
+
+Route110_EventScript_MayIntroTextFriend::
+	msgbox Route110_Text_MayLetsBattleFriend, MSGBOX_DEFAULT
+	return
+
+Route110_EventScript_BrendanIntroTextFriend::
+	msgbox Route110_Text_BrendanLetsBattleFriend, MSGBOX_DEFAULT
+	return
+
+Route110_Text_MayLetsBattleFriend:
+	.string "MAY: Oh. {PLAYER}{KUN}.\n"
+	.string "Of all the roads to be on.\p"
+	.string "You're the friend my ex keeps\n"
+	.string "talking about. The one who said no,\l"
+	.string "and still gets calls. Interesting.\p"
+	.string "I'm not bitter. I just want to see\n"
+	.string "what's so special.\p"
+	.string "Battle me!$"
+
+Route110_Text_BrendanLetsBattleFriend:
+	.string "BRENDAN: Well, well. {PLAYER}.\n"
+	.string "Fancy running into you.\p"
+	.string "You're the friend my ex keeps\n"
+	.string "talking about. Funny. Friends don't\l"
+	.string "usually get that much airtime.\p"
+	.string "I'm not jealous. I just want to see\n"
+	.string "what they see in you.\p"
+	.string "Let's battle!$"
 
 Route110_Text_MayLetsBattleEx:
 	.string "MAY: Oh. {PLAYER}{KUN}.\n"

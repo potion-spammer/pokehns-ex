@@ -215,7 +215,7 @@ static const match_call_text_data_t sNormanTextScripts[] = {
     { MatchCall_Text_Norman7, FLAG_SYS_GAME_CLEAR,              NO_FLAG_TO_SET },
     { MatchCall_Text_Norman8, FLAG_SYS_GAME_CLEAR,              NO_FLAG_TO_SET },
     { MatchCall_Text_Norman9, FLAG_SYS_GAME_CLEAR,              NO_FLAG_TO_SET },
-    { MatchCall_Text_Norman10, FLAG_ENABLE_MOM_MATCH_CALL,      NO_FLAG_TO_SET }, // partner registered: father-in-law call
+    { MatchCall_Text_Norman10, FLAG_PARTNER_MOVED_IN,           NO_FLAG_TO_SET }, // partner lives with the player: Norman checks in
     MATCH_CALL_TEXT_END
 };
 

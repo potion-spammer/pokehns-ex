@@ -2779,8 +2779,8 @@ MatchCall_Text_Norman8::
 
 MatchCall_Text_Norman10::
 	.string "NORMAN: Hm? {PLAYER}?\p"
-	.string "My kid tells me you two are doing\n"
-	.string "well. Good.\p"
+	.string "My kid tells me the house is\n"
+	.string "still standing. Good.\p"
 	.string "Don't think that means you can\n"
 	.string "skip your training.\p"
 	.string "The next time you come by the GYM,\n"

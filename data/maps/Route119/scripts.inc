@@ -474,7 +474,8 @@ Route119_EventScript_ScottWonAtFortreeGymCall::
 	end
 
 Route119_EventScript_MayIntroText::
-	goto_if_set FLAG_ENABLE_MOM_MATCH_CALL, Route119_EventScript_MayIntroTextEx
+	goto_if_set FLAG_PARTNER_MOVED_IN, Route119_EventScript_MayIntroTextEx
+	goto_if_set FLAG_PARTNER_DECLINED, Route119_EventScript_MayIntroTextFriend
 	msgbox Route119_Text_MayIntro, MSGBOX_DEFAULT
 	return
 
@@ -483,13 +484,37 @@ Route119_EventScript_MayIntroTextEx::
 	return
 
 Route119_EventScript_BrendanIntroText::
-	goto_if_set FLAG_ENABLE_MOM_MATCH_CALL, Route119_EventScript_BrendanIntroTextEx
+	goto_if_set FLAG_PARTNER_MOVED_IN, Route119_EventScript_BrendanIntroTextEx
+	goto_if_set FLAG_PARTNER_DECLINED, Route119_EventScript_BrendanIntroTextFriend
 	msgbox Route119_Text_BrendanIntro, MSGBOX_DEFAULT
 	return
 
 Route119_EventScript_BrendanIntroTextEx::
 	msgbox Route119_Text_BrendanIntroEx, MSGBOX_DEFAULT
 	return
+
+Route119_EventScript_MayIntroTextFriend::
+	msgbox Route119_Text_MayIntroFriend, MSGBOX_DEFAULT
+	return
+
+Route119_EventScript_BrendanIntroTextFriend::
+	msgbox Route119_Text_BrendanIntroFriend, MSGBOX_DEFAULT
+	return
+
+Route119_Text_MayIntroFriend:
+	.string "MAY: {PLAYER}{KUN}! There you are.\p"
+	.string "My ex says the two of you are\n"
+	.string "“just friends”. Funny how often\l"
+	.string "your name comes up for that.\p"
+	.string "So let's settle it.\n"
+	.string "Show me what you've really got!$"
+
+Route119_Text_BrendanIntroFriend:
+	.string "BRENDAN: {PLAYER}. Finally.\p"
+	.string "My ex says the two of you are\n"
+	.string "“just friends”. Sure.\p"
+	.string "So let's see if you can back that up\n"
+	.string "in a battle. No holding back!$"
 
 Route119_Text_MayIntroEx:
 	.string "MAY: {PLAYER}{KUN}! There you are.\p"
