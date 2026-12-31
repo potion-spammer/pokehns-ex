@@ -1168,6 +1168,9 @@ void FishingWildEncounter(u8 rod)
         u8 level = ChooseWildMonLevel(&sWildFeebas, 0, WILD_AREA_FISHING);
 
         species = sWildFeebas.species;
+        #if RANDOMIZER_AVAILABLE == TRUE
+        species = RandomizeWildEncounter(species, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, WILD_AREA_FISHING, 0);
+        #endif
         CreateWildMon(species, level);
     }
     else
