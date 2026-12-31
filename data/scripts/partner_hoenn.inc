@@ -221,7 +221,6 @@ PartnerMulti_MayWater_\@:
 @ ---- MOSSDEEP SPACE CENTER 1F: ARCHIE and MAXIE call a truce (the redemption beat) ----
 PartnerHoenn_EventScript_CheckTruce::
 	goto_if_unset FLAG_DEFEATED_MAGMA_SPACE_CENTER, PartnerHoenn_EventScript_Nop
-	goto_if_lt VAR_SKY_PILLAR_STATE, 2, PartnerHoenn_EventScript_Nop
 	goto_if_set FLAG_HOENN_TRUCE_DONE, PartnerHoenn_EventScript_Nop
 	setvar VAR_TEMP_1, 1
 	return
@@ -241,9 +240,6 @@ PartnerHoenn_EventScript_TruceScene::
 	waitmovement 0
 	msgbox PartnerHoenn_Text_TruceB, MSGBOX_DEFAULT
 	closemessage
-	playfanfare MUS_OBTAIN_ITEM
-	giveitem ITEM_BLUE_ORB
-	giveitem ITEM_RED_ORB
 	msgbox PartnerHoenn_Text_TruceC, MSGBOX_DEFAULT
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -273,28 +269,27 @@ PartnerHoenn_Text_TruceB:
 	.string "MAXIE: GIOVANNI wants GROUDON and\n"
 	.string "KYOGRE. Not to share the world. To own\l"
 	.string "it.\p"
-	.string "ARCHIE: I won't let him.\n"
-	.string "MAXIE: Neither will I.\p"
-	.string "ARCHIE: Then it's a truce. For now.\n"
-	.string "MAXIE: For now.\p"
-	.string "MAXIE: Take the BLUE ORB. My people\n"
-	.string "recovered it from the volcano after\l"
-	.string "they fled. It belongs with someone\l"
-	.string "who'll use it well.\p"
-	.string "ARCHIE: And the RED ORB. Don't make\n"
-	.string "us regret it.$"
+	.string "ARCHIE: Land and sea, MAXIE. We can\n"
+	.string "settle which one matters after this\l"
+	.string "man is gone.\p"
+	.string "MAXIE: Agreed. For once.\p"
+	.string "ARCHIE: Then it's a truce.\n"
+	.string "MAXIE: For now.$"
 
 PartnerHoenn_Text_TruceC:
 	.string "ARCHIE: My crew will hold the harbor.\n"
 	.string "MAXIE: Mine will hold the roads.\p"
-	.string "Find GIOVANNI. We'll keep his people\n"
-	.string "busy.\p"
-	.string "{PARTNER}: I'll be upstairs with you.\n"
-	.string "We finish this together, {PLAYER}.$"
+	.string "ARCHIE: The ORBS stay with us. If he\n"
+	.string "gets one, he gets a titan.\p"
+	.string "MAXIE: Whatever happens, GIOVANNI must\n"
+	.string "not reach them first.\p"
+	.string "{PARTNER}: I'll keep in touch, {PLAYER}.\n"
+	.string "We finish this together.$"
 
 @ ---- MOSSDEEP SPACE CENTER 2F: GIOVANNI waits for the final battle ----
 PartnerHoenn_EventScript_ShowGiovanniIfReady::
 	goto_if_unset FLAG_HOENN_TRUCE_DONE, PartnerHoenn_EventScript_Nop
+	goto_if_lt VAR_SKY_PILLAR_STATE, 2, PartnerHoenn_EventScript_Nop
 	goto_if_set FLAG_GIOVANNI_FINAL_DONE, PartnerHoenn_EventScript_Nop
 	clearflag FLAG_HIDE_SPACE_CENTER_GIOVANNI
 	return
@@ -384,6 +379,14 @@ PartnerHoenn_EventScript_FinalWon::
 	msgbox PartnerHoenn_Text_GiovanniTicket, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_HIDE_CERULEANCAVE_GUARD
+	msgbox PartnerHoenn_Text_OrbsArchie, MSGBOX_DEFAULT
+	closemessage
+	playfanfare MUS_OBTAIN_ITEM
+	giveitem ITEM_BLUE_ORB
+	msgbox PartnerHoenn_Text_OrbsMaxie, MSGBOX_DEFAULT
+	closemessage
+	playfanfare MUS_OBTAIN_ITEM
+	giveitem ITEM_RED_ORB
 	fadescreen FADE_TO_BLACK
 	setflag FLAG_HIDE_SPACE_CENTER_GIOVANNI
 	removeobject LOCALID_SPACE_CENTER_GIOVANNI
@@ -394,6 +397,19 @@ PartnerHoenn_EventScript_FinalWon::
 	fadescreen FADE_FROM_BLACK
 	releaseall
 	end
+
+@ ARCHIE and MAXIE hand over the ORBS only now, to show they want to protect HOENN, not rule it.
+@ (They are at the harbor and on the roads; the partner carries their message. The Sootopolis rework will let them hand them over in person.)
+PartnerHoenn_Text_OrbsArchie:
+	.string "{PARTNER}: ARCHIE and MAXIE sent word.\n"
+	.string "They want you to have these.\p"
+	.string "ARCHIE says: “Take the BLUE ORB. We\n"
+	.string "spent years trying to own the sea. You\l"
+	.string "just showed us how to protect it.”$"
+
+PartnerHoenn_Text_OrbsMaxie:
+	.string "MAXIE says: “The RED ORB too. Don't\n"
+	.string "make me regret it.”$"
 
 PartnerHoenn_Text_SilverArrives:
 	.string "???: Father.\p"
