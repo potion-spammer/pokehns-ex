@@ -721,6 +721,7 @@ static const match_call_text_data_t sSilverTextScripts[] = {
     { MatchCall_Text_Silver3, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
     { MatchCall_Text_Silver4, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
     { MatchCall_Text_Silver5, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    { MatchCall_Text_Silver6, FLAG_SILVER_MOON_INVITE,    NO_FLAG_TO_SET },
     MATCH_CALL_TEXT_END
 };
 

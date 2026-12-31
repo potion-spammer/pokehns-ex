@@ -238,3 +238,8 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - Norman's "father of the person you live with" lines (gym challenge, post-battle, rematch, phone call) now only play if your partner moved in. If you answered no, he keeps his cold lines until Giovanni is dealt with.
 - The Hoenn rival's "you're dating my ex" taunts on Routes 110 and 119 now require the partner to have moved in. On the solo path the rival instead needles you about being the "just friends" person the ex keeps mentioning.
 - The last New Bark chat before the Kanto League gained a short lead-in to the moving-in question.
+
+## Silver at Mt. Moon is optional
+- If you fight Silver in Mt. Moon during the Kanto trip, his after-battle speech is now a single beat.
+- If you leave Kanto without that fight, he vanishes from the cave. After the Hoenn finale (once you're back in Littleroot) he calls and asks you to meet him at Mt. Moon, where he gives a different, non-battle speech about taking his father away. He then shows up at the Indigo Plateau Pokémon Center like everyone else.
+- The call and meeting are ready but wait on the finale script, which still has to set the "Giovanni final done" flag.

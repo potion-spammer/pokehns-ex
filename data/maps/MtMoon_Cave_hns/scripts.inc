@@ -6,6 +6,7 @@ MtMoon_Cave_hns_MapScripts::
 
 MtMoon_Cave_OnTransition: 
 	call Green_UpdateMtMoon
+	call MtMoon_Cave_SilverUpdate
 	callnative SetTimeBasedEncounters
 	end
 
@@ -19,7 +20,22 @@ MtMoon_Cave_EventScript_Sign::
 	msgbox MtMoon_Cave_Text_Sign, MSGBOX_SIGN
 	end
 
+@ Silver's Mt. Moon fight is optional. If the player left KANTO without it (VAR_PEWTER_CITY_STATE < 2) he is hidden
+@ until the Hoenn finale is over, then waits here after calling the player (FLAG_SILVER_MOON_INVITE).
+MtMoon_Cave_SilverUpdate::
+	goto_if_ge VAR_PEWTER_CITY_STATE, 2, MtMoon_Cave_SilverUpdateDone
+	goto_if_unset FLAG_IS_KANTO_CHAMPION, MtMoon_Cave_SilverUpdateDone
+	goto_if_set FLAG_SILVER_MOON_INVITE, MtMoon_Cave_SilverUpdateShow
+	setflag FLAG_HIDE_MTMOON_SILVER
+MtMoon_Cave_SilverUpdateDone::
+	return
+
+MtMoon_Cave_SilverUpdateShow::
+	clearflag FLAG_HIDE_MTMOON_SILVER
+	return
+
 MtMoon_Cave_EventScript_Silver::
+	goto_if_set FLAG_IS_KANTO_CHAMPION, MtMoon_Cave_EventScript_SilverLate
 	lock
 	playbgm MUS_HG_ENCOUNTER_RIVAL, FALSE
 	playse SE_PIN
@@ -63,6 +79,32 @@ MtMoon_Cave_EventScript_SilverAfterBattle::
 	release
 	end
 
+MtMoon_Cave_EventScript_SilverLate::
+	goto_if_unset FLAG_SILVER_MOON_INVITE, MtMoon_Cave_EventScript_SilverLateNone
+	goto_if_set FLAG_HIDE_MTMOON_SILVER, MtMoon_Cave_EventScript_SilverLateNone
+	lock
+	playbgm MUS_HG_ENCOUNTER_RIVAL, FALSE
+	turnobject OBJ_EVENT_ID_PLAYER, DIR_EAST
+	applymovement2 LOCALID_MTMOON_SILVER MtMoon_Cave_Movement_WalkToPlayer
+	applymovement2 OBJ_EVENT_ID_PLAYER Common_Movement_WalkRight1
+	waitmovement LOCALID_MTMOON_SILVER
+	waitmovement OBJ_EVENT_ID_PLAYER
+	msgbox MtMoon_Cave_Text_Rival_Late, MSGBOX_DEFAULT
+	closemessage
+	playbgm MUS_HG_RIVAL_EXIT, FALSE
+	applymovement2 LOCALID_MTMOON_SILVER, MtMoon_Cave_Movement_SilverLeave
+	waitmovement 0
+	removeobject LOCALID_MTMOON_SILVER
+	setflag FLAG_HIDE_MTMOON_SILVER
+	clearflag FLAG_HIDE_INDIGO_PLATEAU_SILVER
+	setvar VAR_PEWTER_CITY_STATE, 2
+	fadedefaultbgm
+	release
+	end
+
+MtMoon_Cave_EventScript_SilverLateNone::
+	end
+
 MtMoon_Cave_Movement_WalkToPlayer:
 	walk_left
 	walk_left
@@ -101,14 +143,26 @@ MtMoon_Cave_Text_Rival_Win:
 
 MtMoon_Cave_Text_Rival_After:
 	.string "..................................\p"
-	.string "…You won, fair and square.\p"
-	.string "I admit it. But this isn't the end.\p"
-	.string "I'm going to be the greatest POKéMON\n"
-	.string "trainer ever.\p"
-	.string "Because these guys are behind me.\p"
-	.string "…Listen, {PLAYER}.\p"
-	.string "One of these days I'm going to prove\n"
-	.string "how good I am by beating you.$"
+	.string "…You won. Fine.\p"
+	.string "These guys will get me there.\n"
+	.string "I'll beat you yet, {PLAYER}.$"
+
+MtMoon_Cave_Text_Rival_Late:
+	.string "..................................\p"
+	.string "…{PLAYER}. You came.\p"
+	.string "I took him away from SOOTOPOLIS.\n"
+	.string "He's my father.\p"
+	.string "He'll answer for it. To me first,\n"
+	.string "and then to everyone else.\p"
+	.string "I won't say where he is. Not because\n"
+	.string "I don't trust you. Because it's mine\l"
+	.string "to carry.\p"
+	.string "I just wanted you to hear that from\n"
+	.string "me. I'm not running from it.\p"
+	.string "…And I haven't forgotten who stood\n"
+	.string "in front of him.\p"
+	.string "When I can fight you for the fun of\n"
+	.string "it, I'll find you.$"
 
 MtMoon_Cave_Text_Rival_Loss:
 	.string "..................................\p"

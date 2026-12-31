@@ -3249,6 +3249,16 @@ MatchCall_Text_Silver5::
 	.string "…Don't read into it.\n"
 	.string "…Click.$"
 
+MatchCall_Text_Silver6::
+	.string "SILVER: …It's me.\p"
+	.string "It's done. He's gone where he can't\n"
+	.string "hurt anyone.\p"
+	.string "There's something I want to say to\n"
+	.string "your face. MT. MOON, back in\n"
+	.string "KANTO. I'll be waiting there.\p"
+	.string "Don't make me wait.\n"
+	.string "…Click.$"
+
 MatchCall_Text_Green1::
 	.string "GREEN: {PLAYER}. It's you.\p"
 	.string "I'm busy, but I can spare a\n"

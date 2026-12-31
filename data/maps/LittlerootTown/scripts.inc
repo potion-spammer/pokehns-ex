@@ -34,8 +34,16 @@ LittlerootTown_MapScripts::
 	@ 4: Received Pokedex
 
 
+@ After the finale, a player who skipped Silver's optional Mt. Moon fight gets his invite call (see MtMoon_Cave_SilverUpdate).
+LittlerootTown_EventScript_SilverMoonInviteCheck::
+	goto_if_ge VAR_PEWTER_CITY_STATE, 2, LittlerootTown_EventScript_SilverMoonInviteDone
+	setflag FLAG_SILVER_MOON_INVITE
+LittlerootTown_EventScript_SilverMoonInviteDone::
+	return
+
 LittlerootTown_OnTransition:
 	setflag FLAG_VISITED_LITTLEROOT_TOWN
+	call_if_set FLAG_GIOVANNI_FINAL_DONE, LittlerootTown_EventScript_SilverMoonInviteCheck
 	call Common_EventScript_SetupRivalGfxId
 	call_if_eq VAR_LITTLEROOT_INTRO_STATE, 2, LittlerootTown_EventScript_MoveMomToMaysDoor
 	call_if_set FLAG_PARTNER_MOVED_IN, LittlerootTown_EventScript_CheckExRival
