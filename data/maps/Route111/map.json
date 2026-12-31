@@ -75,7 +75,7 @@
     },
     {
       "local_id": "LOCALID_ROUTE111_VICKY",
-      "graphics_id": "OBJ_EVENT_GFX_EXPERT_F",
+      "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN_HNS",
       "x": 13,
       "y": 113,
       "elevation": 0,
@@ -523,7 +523,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_FIREBREATHER_HNS",
+      "graphics_id": "OBJ_EVENT_GFX_MAN_5",
       "x": 16,
       "y": 119,
       "elevation": 3,

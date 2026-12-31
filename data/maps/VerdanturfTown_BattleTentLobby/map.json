@@ -17,7 +17,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_VERDANTURF_TENT_ATTENDANT",
-      "graphics_id": "OBJ_EVENT_GFX_EXPERT_M",
+      "graphics_id": "OBJ_EVENT_GFX_SAGE_HNS",
       "x": 6,
       "y": 5,
       "elevation": 3,
