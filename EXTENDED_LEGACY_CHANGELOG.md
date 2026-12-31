@@ -220,3 +220,4 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 ## Hoenn townsfolk use the Heart & Soul sprites
 - 729 Hoenn characters on 238 maps now use the Heart & Soul version of their sprite when one exists (sailors, fishermen, hikers, nurses, Mart clerks, Steven, and so on), so they match Johto and Kanto.
 - Left on the original art on purpose: Aqua and Magma members, Archie, Maxie, and field objects that moves check by sprite (cuttable trees, smashable rocks, boulders, item balls).
+- Trainers in these classes now use an existing Heart & Soul sprite: Cooltrainer and Dragon Tamer (Cooltrainer M/F), Battle Girl, Guitarist (Rocker), Kindler (Firebreather), Bird Keeper, Hex Maniac (Channeler), Expert and Old Couple (Sage / Old Woman), Tuber and Sis and Bro, Pokemaniac, Bug Maniac and Collector (Super Nerd), Pokefan M, School Kid M. 134 trainers on 47 maps.
