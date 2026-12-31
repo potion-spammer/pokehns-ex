@@ -1,6 +1,6 @@
 @ TOWN CROWDS: tourists and passers-by in every town (the list lives in tools/tourist_lines.py).
 @ Who stands where is decided in TouristOnTransition (src/tourists.c); the lines live in tools/tourist_lines.py.
-@ Slots 0 and 1 are tourist trainers (human + their lead POKéMON); slots 2 and 3 are chatty passers-by.
+@ Slots 0-2 are tourist trainers (human + their lead POKéMON); slots 3-5 are chatty passers-by.
 
 Tourist_EventScript_Pair0::
 	setvar VAR_0x8004, 0
@@ -8,6 +8,10 @@ Tourist_EventScript_Pair0::
 
 Tourist_EventScript_Pair1::
 	setvar VAR_0x8004, 1
+	goto Tourist_EventScript_TalkPair
+
+Tourist_EventScript_Pair2::
+	setvar VAR_0x8004, 2
 	goto Tourist_EventScript_TalkPair
 
 Tourist_EventScript_Mon0::
@@ -18,12 +22,20 @@ Tourist_EventScript_Mon1::
 	setvar VAR_0x8004, 1
 	goto Tourist_EventScript_TalkMon
 
-Tourist_EventScript_Crowd2::
+Tourist_EventScript_Mon2::
 	setvar VAR_0x8004, 2
-	goto Tourist_EventScript_TalkCrowd
+	goto Tourist_EventScript_TalkMon
 
 Tourist_EventScript_Crowd3::
 	setvar VAR_0x8004, 3
+	goto Tourist_EventScript_TalkCrowd
+
+Tourist_EventScript_Crowd4::
+	setvar VAR_0x8004, 4
+	goto Tourist_EventScript_TalkCrowd
+
+Tourist_EventScript_Crowd5::
+	setvar VAR_0x8004, 5
 	goto Tourist_EventScript_TalkCrowd
 
 Tourist_EventScript_TalkCrowd::

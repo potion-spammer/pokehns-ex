@@ -171,3 +171,11 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Covers the gym leaders (every rematch), the Elite Four, Wallace, Steven, Archie, Maxie and the Aqua / Magma admins (55 teams). IVs: leaders 25 on the first fight, 28 on rematches 2-3, 31 on rematches 4-5; Elite Four, Wallace and Steven 31; Archie, Maxie and admins 28.
 - Every POKéMON gets one held item from its stats: bulky ones Leftovers or Sitrus Berry, hard hitters Life Orb or Expert Belt, the rest a type-boosting item or Lum Berry. No repeats inside a team. No Choice items or Assault Vest, since these trainers use status moves.
 - 14 teams gained a Mega Stone on their ace-most Mega-capable POKéMON (for example ROXANNE's Aerodactyl, BRAWLY's Medicham, FLANNERY's Camerupt, WINONA's Altaria, WALLACE's Gyarados, STEVEN's Metagross, ARCHIE's Sharpedo, MAXIE's Camerupt, T&L's Slowbro); stones a trainer already held were kept. Headless check: the data builds and ROXANNE's Golem fight runs; no Mega Evolution was seen in play yet.
+
+## Town Crowds: fewer people, better spots
+- Nobody is out until the first visitors can travel. Passers-by are held back like the tourist trainers.
+- Small towns show 3 people in total (1-2 tourist trainers, 1-2 passers-by). Large cities show 5 (2-3 of each).
+- Tourist trainers and their Pokémon stand still against a building front, never in front of a door.
+- Passers-by wander in open ground, away from doors and town exits.
+- Nobody is placed on a cutscene path (for example Silver's walk out of Cherrygrove).
+- Verdanturf and Pacifidlog have no room, so they stay empty. Cherrygrove, Lavaridge and Fortree have room for one pair only.

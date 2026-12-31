@@ -125,6 +125,9 @@
 // --- in src/event_data.c, which sits inside #if FREE_MYSTERY_GIFT == FALSE.
 // --- include/config/save.h currently has FREE_MYSTERY_GIFT TRUE, so nothing
 // --- writes these. Turning Mystery Gift back on zeroes all 8 on gift clear.
+#define VAR_TOURIST_TOWN_8 0x40F7 // Town Crowds: third tourist trainer's battled bits (towns 0-15), was unused
+#define VAR_TOURIST_TOWN_9 0x40F8 // (towns 16-31)
+#define VAR_TOURIST_TOWN_10 0x40F9 // (towns 32-39)
 #define VAR_TOURIST_TOWN_5 0x40DD // Town Crowds record, was VAR_GIFT_PICHU_SLOT
 #define VAR_FRIEND_CALL_STEPS                           0x40DE // post-story friend calls: steps since the last one
 #define VAR_FRIEND_CALL_TURN                            0x40DF // post-story friend calls: whose turn is next (0-3)

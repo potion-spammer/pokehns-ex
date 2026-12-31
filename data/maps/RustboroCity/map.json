@@ -312,8 +312,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_VAR_4",
-      "x": 13,
-      "y": 40,
+      "x": 19,
+      "y": 39,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -321,12 +321,12 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Tourist_EventScript_Pair0",
-      "flag": "FLAG_TEMP_11"
+      "flag": "FLAG_TOURIST_HIDE_0"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_VAR_5",
-      "x": 12,
-      "y": 40,
+      "x": 20,
+      "y": 39,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -334,12 +334,12 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Tourist_EventScript_Mon0",
-      "flag": "FLAG_TEMP_12"
+      "flag": "FLAG_TOURIST_HIDE_1"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_VAR_6",
-      "x": 13,
-      "y": 47,
+      "x": 19,
+      "y": 46,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -347,12 +347,12 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Tourist_EventScript_Pair1",
-      "flag": "FLAG_TEMP_13"
+      "flag": "FLAG_TOURIST_HIDE_2"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_VAR_7",
-      "x": 12,
-      "y": 47,
+      "x": 18,
+      "y": 46,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -360,33 +360,72 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Tourist_EventScript_Mon1",
-      "flag": "FLAG_TEMP_14"
+      "flag": "FLAG_TOURIST_HIDE_3"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_VAR_8",
-      "x": 29,
-      "y": 23,
+      "x": 12,
+      "y": 39,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
-      "movement_range_x": 1,
-      "movement_range_y": 1,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Tourist_EventScript_Crowd2",
-      "flag": "0"
+      "script": "Tourist_EventScript_Pair2",
+      "flag": "FLAG_TOURIST_HIDE_4"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_VAR_9",
-      "x": 19,
-      "y": 41,
+      "x": 11,
+      "y": 39,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Tourist_EventScript_Mon2",
+      "flag": "FLAG_TOURIST_HIDE_5"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_VAR_A",
+      "x": 24,
+      "y": 10,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 2,
+      "movement_range_y": 2,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Tourist_EventScript_Crowd3",
+      "flag": "FLAG_TOURIST_HIDE_6"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_VAR_B",
+      "x": 20,
+      "y": 8,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Tourist_EventScript_Crowd3",
-      "flag": "0"
+      "script": "Tourist_EventScript_Crowd4",
+      "flag": "FLAG_TOURIST_HIDE_7"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_VAR_C",
+      "x": 22,
+      "y": 28,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Tourist_EventScript_Crowd5",
+      "flag": "FLAG_TOURIST_HIDE_8"
     }
   ],
   "warp_events": [

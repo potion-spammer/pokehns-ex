@@ -8,16 +8,24 @@ and puts new ones down, and it makes sure the town's ON_TRANSITION script calls 
 Rules for a standing spot (so the crowd never blocks anything):
   * a plain walkable ground tile (no grass, water, ledge, door or sign), at ground elevation
   * not next to a door, a scripted trigger tile, a sign or another NPC
-  * three to seven steps from a Pokemon Center, Mart or Gym door, so people stand in front of the buildings
+  * never on or next to a tile a cutscene walks across (the tool traces every applymovement in the map's scripts,
+    e.g. SILVER leaving CHERRYGROVE)
+  * tourist pairs (fighters, they never move) stand against the front of a Pokemon Center, Mart or Gym, two to
+    five tiles to the side of its door, with at least two clear tiles of street in front of them
+  * passers-by (they wander a little) stand in open ground away from buildings (a clear 5x5 square), at least
+    five tiles from any door and seven from any edge of the map that leads to another map
   * after all six objects are placed, every door and map edge that could reach another before still can
 """
 import json, os, re, struct, sys, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tourist_lines as TL
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
-# map folder -> crowd town. The four pilot towns were placed by hand and are left alone.
+# map folder -> crowd town. The four pilot towns were hand-placed first and now follow the same rules.
 TOWN_MAPS = [
+    'OlivineCity_hns', 'GoldenrodCity_hns', 'VermilionCity_hns', 'LilycoveCity',
     'NewBarkTown_hns', 'CherrygroveCity_hns', 'VioletCity_hns', 'AzaleaTown_hns', 'EcruteakCity_hns',
     'CianwoodCity_hns', 'Mahoganytown_hns', 'BlackthornCity_hns',
     'PalletTown_hns', 'ViridianCity_hns', 'PewterCity_hns', 'CeruleanCity_hns', 'LavenderTown_hns',
@@ -48,6 +56,61 @@ def load_behaviors(name, primary):
     return [struct.unpack_from('<H', b, i)[0] & 0xFF for i in range(0, len(b), 2)]
 
 
+STEP = re.compile(r'^\s*(walk|walk_fast|walk_slow|walk_faster|walk_fastest|slow_walk|run|player_run|jump|jump_2|ride_water_current|walk_diag)_(up|down|left|right)\b')
+D = {'up': (0, -1), 'down': (0, 1), 'left': (-1, 0), 'right': (1, 0)}
+
+
+def scripted_tiles(mapdir, j):
+    """Every tile a cutscene in this map walks an NPC or the player across, from reading its scripts.inc."""
+    path = 'data/maps/%s/scripts.inc' % mapdir
+    if not os.path.exists(path):
+        return set()
+    lines = open(path).read().split('\n')
+    # movement labels -> list of (dx, dy)
+    moves, cur = {}, None
+    for l in lines:
+        m = re.match(r'^(\w+):{1,2}\s*$', l)
+        if m:
+            cur = m.group(1)
+            moves[cur] = []
+            continue
+        if cur is None:
+            continue
+        st = STEP.match(l)
+        if st:
+            n = 2 if st.group(1) == 'jump_2' else 1
+            moves[cur].append((D[st.group(2)][0] * n, D[st.group(2)][1] * n))
+    pos = {}
+    for e in j['object_events']:
+        if e.get('local_id'):
+            pos[e['local_id']] = (e['x'], e['y'])
+    trig = {e.get('script'): (e['x'], e['y']) for e in j.get('coord_events', [])}
+    tiles = set()
+    label = None
+    for l in lines:
+        m = re.match(r'^(\w+):{1,2}\s*$', l)
+        if m:
+            label = m.group(1)
+            if label in trig:
+                pos['OBJ_EVENT_ID_PLAYER'] = trig[label]
+            continue
+        a = re.match(r'^\s*applymovement\s+(\w+),\s*(\w+)', l)
+        if a and a.group(2) in moves:
+            who = a.group(1)
+            if who in pos:
+                x, y = pos[who]
+                tiles.add((x, y))
+                for dx, dy in moves[a.group(2)]:
+                    x, y = x + dx, y + dy
+                    tiles.add((x, y))
+                pos[who] = (x, y)
+            continue
+        o = re.match(r'^\s*setobjectxy(?:perm)?\s+(\w+),\s*(-?\d+),\s*(-?\d+)', l)
+        if o:
+            pos[o.group(1)] = (int(o.group(2)), int(o.group(3)))
+    return tiles
+
+
 class TownMap:
     def __init__(self, mapdir):
         self.dir = mapdir
@@ -67,6 +130,25 @@ class TownMap:
         self.triggers = {(e['x'], e['y']) for e in self.j.get('coord_events', [])}
         self.signs = {(e['x'], e['y']) for e in self.j.get('bg_events', [])}
         self.new = set()
+        self.scripted = scripted_tiles(mapdir, self.j)
+        self.edges = [c['direction'] for c in self.j.get('connections', []) if c['direction'] in ('up', 'down', 'left', 'right')]
+
+    def on_path(self, x, y, r=1):
+        return any(max(abs(px - x), abs(py - y)) <= r for (px, py) in self.scripted)
+
+    def edge_distance(self, x, y):
+        d = {'up': y, 'down': self.h - 1 - y, 'left': x, 'right': self.w - 1 - x}
+        return min([d[e] for e in self.edges] or [99])
+
+    def door_distance(self, x, y):
+        return min([max(abs(wx - x), abs(wy - y)) for (wx, wy, _) in self.warps] or [99])
+
+    def wall(self, x, y):
+        """A solid, non-water tile: a building, fence or tree."""
+        if not (0 <= x < self.w and 0 <= y < self.h):
+            return False
+        v = self.g[y][x]
+        return ((v >> 10) & 3) != 0 and not (16 <= (self.behavior(v & 0x3FF) or 0) <= 26)
 
     def behavior(self, mt):
         if mt < self.nprim:
@@ -165,6 +247,8 @@ class TownMap:
         return result
 
     def near_forbidden(self, x, y, r_obj=1, r_door=2, r_trig=3):
+        if self.on_path(x, y, 1):
+            return True
         for (ox, oy) in self.objs | self.new:
             if max(abs(ox - x), abs(oy - y)) <= r_obj:
                 return True
@@ -181,59 +265,74 @@ class TownMap:
 
 
 def obj(gfx, x, y, script, flag, wander):
+    """wander is 0 for a fixed NPC, or the radius (1-2) a passer-by may drift from its spot."""
     return {
         'graphics_id': gfx, 'x': x, 'y': y, 'elevation': 0,
-        'movement_type': 'MOVEMENT_TYPE_LOOK_AROUND' if wander else 'MOVEMENT_TYPE_FACE_DOWN',
-        'movement_range_x': 1 if wander else 0, 'movement_range_y': 1 if wander else 0,
+        'movement_type': 'MOVEMENT_TYPE_WANDER_AROUND' if wander else 'MOVEMENT_TYPE_FACE_DOWN',
+        'movement_range_x': wander, 'movement_range_y': wander,
         'trainer_type': 'TRAINER_TYPE_NONE', 'trainer_sight_or_berry_tree_id': '0',
         'script': script, 'flag': flag,
     }
 
 
 def place(tm):
-    doors = tm.door_distances()
-    if not doors:
+    if not tm.door_distances():
         return None
-    anchors = []   # (kind, x, y, extra tile)
+    anchors = []   # (kind, x, y, mon tile, wander radius)
     taken = []
+    pref = ('POKEMON_CENTER', 'MART', 'GYM')
 
     def far_enough(x, y):
         return all(abs(x - ax) + abs(y - ay) >= 6 for ax, ay in taken)
 
-    def cands(lo, hi, pair):
+    def pair_cands():
+        """Street tiles against the front of a building, two to five tiles to the side of its door."""
         out = []
-        for di, (door, dist) in enumerate(doors):
-            for (x, y), d in dist.items():
-                if not (lo <= d <= hi):
+        for (wx, wy, dest) in tm.warps:
+            rank = 0 if any(q in dest for q in pref) else 1
+            y = wy + 1
+            for dx in (2, -2, 3, -3, 4, -4, 5, -5):
+                x = wx + dx
+                if not (tm.free(x, y) and tm.wall(x, y - 1)):
                     continue
-                if tm.near_forbidden(x, y) or not tm.open_around(x, y):
-                    continue
-                if abs(x - door[0]) < 2 and y - door[1] < 4:   # not straight in front of the door
-                    continue
-                if pair:
-                    side = None
-                    for sx in (-1, 1):
-                        m = (x + sx, y)
-                        if tm.free(*m) and not tm.near_forbidden(m[0], m[1], 1, 2, 2) and tm.ground(m[0], m[1] + 1):
-                            side = m
-                            break
-                    if side is None:
+                for sx in ((1, -1) if dx > 0 else (-1, 1)):    # the POKeMON beside its trainer, away from the door first
+                    m = (x + sx, y)
+                    if not tm.free(*m) or abs(m[0] - wx) < 2:
                         continue
-                    out.append((di, abs(d - 4), x, y, side))
-                else:
-                    out.append((di, abs(d - 5), x, y, None))
+                    if not all(tm.ground(tx, y + k) for tx in (x, m[0]) for k in (1, 2)):   # clear street in front
+                        continue
+                    if any(tm.near_forbidden(tx, ty, 1, 2, 2) for tx, ty in ((x, y), m)):
+                        continue
+                    out.append((rank, abs(abs(dx) - 3), x, y, m))
+                    break
+        out.sort(key=lambda c: (c[0], c[1], c[2], c[3]))
+        return out
+
+    def crowd_cands():
+        """Open ground a passer-by can drift around: clear square, away from doors and from the map edges."""
+        out = []
+        # (wander radius, least distance from a door, least distance from a map exit); small towns relax down the list
+        for r, dmin, emin in ((2, 5, 7), (1, 4, 6), (1, 3, 5)):
+            for y in range(tm.h):
+                for x in range(tm.w):
+                    if not tm.free(x, y) or tm.door_distance(x, y) < dmin or tm.edge_distance(x, y) < emin:
+                        continue
+                    if not all(tm.ground(x + i, y + j) for i in range(-r, r + 1) for j in range(-r, r + 1)):
+                        continue
+                    if tm.on_path(x, y, r + 1) or tm.near_forbidden(x, y, r + 1, 2, r + 2):
+                        continue
+                    out.append((-r, -min(tm.door_distance(x, y), tm.edge_distance(x, y), 12), x, y, None))
+            if out:
+                break
         out.sort(key=lambda c: (c[1], c[2], c[3]))
         return out
 
-    plan = [('pair', 3, 6, True), ('pair', 3, 7, True), ('crowd', 2, 8, False), ('crowd', 2, 9, False)]
-    used_doors = collections.Counter()
-    for kind, lo, hi, pair in plan:
-        cs = cands(lo, hi, pair)
-        if not cs:
-            cs = cands(2, 9, pair)
+    sec = tm.j['region_map_section']
+    key = next((k for k, n, r, m in TL.TOWN_LIST if m == sec), None)
+    plan = ('pair', 'pair', 'pair', 'crowd', 'crowd', 'crowd') if key in TL.LARGE_TOWNS else ('pair', 'pair', 'crowd', 'crowd')
+    for kind in plan:
         pick = None
-        # prefer a door that has not been used yet, then spread the crowd out
-        for c in sorted(cs, key=lambda c: (used_doors[c[0]], c[1])):
+        for c in (pair_cands() if kind == 'pair' else crowd_cands()):
             x, y, m = c[2], c[3], c[4]
             tiles = [(x, y)] + ([m] if m else [])
             if any(not far_enough(tx, ty) for tx, ty in tiles):
@@ -245,24 +344,22 @@ def place(tm):
             pick = c
             break
         if pick is None:
-            anchors.append((kind, None, None, None))
+            anchors.append((kind, None, None, None, 0))
             continue
-        di, _, x, y, m = pick
-        used_doors[di] += 1
+        _, _, x, y, m = pick
         tm.new.add((x, y))
         taken.append((x, y))
         if m:
             tm.new.add(m)
             taken.append(m)
-        anchors.append((kind, x, y, m))
+        anchors.append((kind, x, y, m, -pick[0] if kind == 'crowd' else 0))
     return anchors
 
 
 def build_objects(anchors):
     out = []
-    pair_i = 0
-    crowd_i = 2
-    for kind, x, y, m in anchors:
+    pair_i = crowd_i = 0
+    for kind, x, y, m, r in anchors:
         if x is None:
             if kind == 'pair':
                 pair_i += 1
@@ -270,11 +367,11 @@ def build_objects(anchors):
                 crowd_i += 1
             continue
         if kind == 'pair':
-            out.append(obj('OBJ_EVENT_GFX_VAR_%d' % (4 + pair_i * 2), x, y, 'Tourist_EventScript_Pair%d' % pair_i, 'FLAG_TEMP_%d' % (11 + pair_i * 2), False))
-            out.append(obj('OBJ_EVENT_GFX_VAR_%d' % (5 + pair_i * 2), m[0], m[1], 'Tourist_EventScript_Mon%d' % pair_i, 'FLAG_TEMP_%d' % (12 + pair_i * 2), False))
+            out.append(obj('OBJ_EVENT_GFX_VAR_%d' % (4 + pair_i * 2), x, y, 'Tourist_EventScript_Pair%d' % pair_i, 'FLAG_TOURIST_HIDE_%d' % (pair_i * 2), 0))
+            out.append(obj('OBJ_EVENT_GFX_VAR_%d' % (5 + pair_i * 2), m[0], m[1], 'Tourist_EventScript_Mon%d' % pair_i, 'FLAG_TOURIST_HIDE_%d' % (pair_i * 2 + 1), 0))
             pair_i += 1
         else:
-            out.append(obj('OBJ_EVENT_GFX_VAR_%d' % (6 + crowd_i), x, y, 'Tourist_EventScript_Crowd%d' % crowd_i, '0', True))
+            out.append(obj('OBJ_EVENT_GFX_VAR_%s' % 'ABC'[crowd_i], x, y, 'Tourist_EventScript_Crowd%d' % (3 + crowd_i), 'FLAG_TOURIST_HIDE_%d' % (6 + crowd_i), r))
             crowd_i += 1
     return out
 
@@ -307,6 +404,20 @@ def render(tm, anchors_objs):
     return pts
 
 
+def write_slot_table():
+    """src/data/tourist_slots.h: how many tourist pairs and passers-by each town has room for (row = town id)."""
+    cap = {}
+    for md in TOWN_MAPS:
+        j = json.load(open('data/maps/%s/map.json' % md))
+        sc = [str(o['script']) for o in j['object_events']]
+        cap[j['region_map_section']] = (sum(1 for x in sc if x.startswith('Tourist_EventScript_Pair')),
+                                        sum(1 for x in sc if x.startswith('Tourist_EventScript_Crowd')))
+    with open('src/data/tourist_slots.h', 'w') as f:
+        f.write('// Generated by tools/place_crowds.py. Row = town id: {tourist pairs, passers-by} the town has room for.\n')
+        for k, n, r, m in TL.TOWN_LIST:
+            f.write('    {%d, %d}, // %s\n' % (cap.get(m, (0, 0))[0], cap.get(m, (0, 0))[1], n))
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry' in sys.argv
@@ -320,15 +431,16 @@ def main():
         objs = build_objects(anchors)
         placed = sum(1 for a in anchors if a[1] is not None)
         status = ''
-        if not dry and placed == 0:
-            status = 'no room: left alone'
-        elif not dry:
-            tm.j['object_events'].extend(objs)
+        if not dry:
+            tm.j['object_events'].extend(objs)   # any crowd objects from an earlier run were dropped when the map loaded
             with open(tm.path, 'w') as f:
                 json.dump(tm.j, f, indent=2, ensure_ascii=False)
                 f.write('\n')
-            status = patch_script(md)
-        print('%-26s %d/4 slots  %s  %s' % (md, placed, [(a[0], a[1], a[2]) for a in anchors if a[1] is not None], status))
+            status = patch_script(md) if placed else 'no room: no crowd here'
+
+        print('%-26s %d slots  %s  %s' % (md, placed, [(a[0], a[1], a[2]) for a in anchors if a[1] is not None], status))
+    if not dry:
+        write_slot_table()
 
 
 if __name__ == '__main__':

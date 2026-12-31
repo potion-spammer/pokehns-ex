@@ -1688,6 +1688,16 @@
 #define FLAG_TIER2_ICE_FIRST                         (HOENN_FLAGS_START + 996)
 #define FLAG_TIER3_STEEL_FIRST                       (HOENN_FLAGS_START + 997)
 #define FLAG_TIER3_ICE_FIRST                         (HOENN_FLAGS_START + 998)
+// Town Crowds: set while a crowd slot is empty (hides its objects). Pair p: human 2p, POKeMON 2p+1; passer-by c: 6+c.
+#define FLAG_TOURIST_HIDE_0                          (HOENN_FLAGS_START + 999)
+#define FLAG_TOURIST_HIDE_1                          (HOENN_FLAGS_START + 1000)
+#define FLAG_TOURIST_HIDE_2                          (HOENN_FLAGS_START + 1001)
+#define FLAG_TOURIST_HIDE_3                          (HOENN_FLAGS_START + 1002)
+#define FLAG_TOURIST_HIDE_4                          (HOENN_FLAGS_START + 1003)
+#define FLAG_TOURIST_HIDE_5                          (HOENN_FLAGS_START + 1004)
+#define FLAG_TOURIST_HIDE_6                          (HOENN_FLAGS_START + 1005)
+#define FLAG_TOURIST_HIDE_7                          (HOENN_FLAGS_START + 1006)
+#define FLAG_TOURIST_HIDE_8                          (HOENN_FLAGS_START + 1007)
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
