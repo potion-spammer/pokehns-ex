@@ -379,6 +379,7 @@ PartnerHoenn_EventScript_FinalWon::
 	msgbox PartnerHoenn_Text_GiovanniTicket, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_HIDE_CERULEANCAVE_GUARD
+	clearflag FLAG_HIDE_MEWTWO
 	msgbox PartnerHoenn_Text_OrbsArchie, MSGBOX_DEFAULT
 	closemessage
 	playfanfare MUS_OBTAIN_ITEM

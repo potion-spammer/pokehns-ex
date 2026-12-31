@@ -282,3 +282,14 @@ LegendGuard_Text_Owned:
 	.string "The presence here feels faint, like\n"
 	.string "an echo. You already carry the real\l"
 	.string "thing with you.$"
+
+@ Story legendaries can't be met before their story beat. Scripts jump here when the beat hasn't happened yet.
+LegendGuard_EventScript_NotYet::
+	msgbox LegendGuard_Text_NotYet, MSGBOX_DEFAULT
+	releaseall
+	end
+
+LegendGuard_Text_NotYet:
+	.string "…\p"
+	.string "Nothing answers. Whatever lives here\n"
+	.string "isn't ready to be found yet.$"

@@ -1,5 +1,25 @@
 SinjohRuins_RegigigasRoom_hns_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SinjohRuins_RegigigasRoom_OnTransition
 	.byte 0
+
+@ REGIGIGAS only wakes once REGIROCK, REGICE and REGISTEEL (the HOENN trio) have all been caught.
+SinjohRuins_RegigigasRoom_OnTransition:
+	setflag FLAG_HIDE_SINJOHRUINS_REGIGIGAS
+	setvar VAR_0x8004, SPECIES_REGIGIGAS
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, TRUE, SinjohRuins_RegigigasRoom_TransitionDone
+	setvar VAR_0x8004, SPECIES_REGIROCK
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, FALSE, SinjohRuins_RegigigasRoom_TransitionDone
+	setvar VAR_0x8004, SPECIES_REGICE
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, FALSE, SinjohRuins_RegigigasRoom_TransitionDone
+	setvar VAR_0x8004, SPECIES_REGISTEEL
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, FALSE, SinjohRuins_RegigigasRoom_TransitionDone
+	clearflag FLAG_HIDE_SINJOHRUINS_REGIGIGAS
+SinjohRuins_RegigigasRoom_TransitionDone::
+	end
 
 SinjohRuins_RegigigasRoom_EventScript_Regigigas::
 	lock

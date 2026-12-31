@@ -66,6 +66,7 @@ BirthIsland_Exterior_EventScript_Complete::
 	end
 
 BirthIsland_Exterior_EventScript_Deoxys::
+	goto_if_unset FLAG_GIOVANNI_FINAL_DONE, LegendGuard_EventScript_NotYet
 	setvar VAR_0x8004, SPECIES_DEOXYS_NORMAL
 	specialvar VAR_RESULT, LegendOwned
 	goto_if_eq VAR_RESULT, TRUE, LegendGuard_EventScript_Owned

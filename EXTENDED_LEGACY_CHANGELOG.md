@@ -254,3 +254,9 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - No duplicate legendaries: Groudon, Kyogre and Rayquaza are now only catchable in Hoenn (Terra Cave, Marine Cave, Sky Pillar). The Seafoam secret cave, Route 19 cave and Embedded Tower copies stay locked, and the Hall of Fame / SS Aqua no longer unlock them.
 - Terra Cave and Marine Cave stay empty until Giovanni's final is done (the freed titans return to wait for you).
 - Mew, Deoxys, Lugia and Ho-Oh each have several spawn spots (two Faraway Islands, three Birth Islands, three Lugia and three Ho-Oh spots). Once you have caught one in the Pokédex, the other spots show a short "echo" message instead of starting a battle.
+
+## Story legendaries wait for their beat
+- Mew (both Faraway Islands) can't be met until Rayquaza has been beaten or caught. Mewtwo (Cerulean Cave) and Deoxys (all three Birth Islands) wait for Giovanni's final; Mewtwo no longer unlocks at the Johto Hall of Fame or on the SS Aqua.
+- Regirock, Regice and Registeel are Hoenn-only: the Sinjoh Ruins rooms stay empty. Regigigas wakes in its Sinjoh room only after all three Regis are caught.
+- Latias and Latios were left as is: one roams, the other waits at Southern Island, so both are catchable.
+- Still to build: Mew handing over the Old Sea Map (until then Faraway Island is only reachable through a Mystery Gift ticket).

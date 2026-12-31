@@ -3,6 +3,7 @@ CeruleanCave_B2F_hns_MapScripts::
 
 CeruleanCave3_EventScript_MewtwoNew::
 	lock
+	goto_if_unset FLAG_GIOVANNI_FINAL_DONE, LegendGuard_EventScript_NotYet
 	faceplayer
 	playmoncry SPECIES_MEWTWO, CRY_MODE_ENCOUNTER
 	waitmoncry

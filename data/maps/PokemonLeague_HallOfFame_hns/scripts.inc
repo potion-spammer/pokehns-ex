@@ -78,7 +78,7 @@ PokemonLeague_HallOfFame_EventScript_SetGameClearFlags::
 	@ FLAG_HIDE_RAYQUAZA stays set: the early copy is locked, the Hoenn encounter is the only one
 	@ FLAG_HIDE_GROUDON stays set: the early copy is locked, the Hoenn encounter is the only one
 	@ FLAG_HIDE_KYOGRE stays set: the early copy is locked, the Hoenn encounter is the only one
-	clearflag FLAG_HIDE_MEWTWO
+	@ FLAG_HIDE_MEWTWO stays set: Mewtwo waits for Giovanni's release
 	clearflag FLAG_HIDE_VERMILION_SNORLAX
 	clearflag FLAG_HIDE_UNION_CAVE_LAPRAS
 	clearflag FLAG_HIDE_SUDOWOODO
@@ -123,12 +123,12 @@ PokemonLeague_HallOfFame_EventScript_SpawnAlolaMons::
 	return
 
 PokemonLeague_HallOfFame_EventScript_SpawnSinjohMons::
-	clearflag FLAG_HIDE_SINJOHRUINS_REGIROCK
-	clearflag FLAG_HIDE_SINJOHRUINS_REGICE
-	clearflag FLAG_HIDE_SINJOHRUINS_REGISTEEL
+	@ FLAG_HIDE_SINJOHRUINS_REGIROCK stays set: the Regis are Hoenn-only; Regigigas opens once all three are caught
+	@ FLAG_HIDE_SINJOHRUINS_REGICE stays set: the Regis are Hoenn-only; Regigigas opens once all three are caught
+	@ FLAG_HIDE_SINJOHRUINS_REGISTEEL stays set: the Regis are Hoenn-only; Regigigas opens once all three are caught
 	clearflag FLAG_HIDE_SINJOHRUINS_REGIELEKI
 	clearflag FLAG_HIDE_SINJOHRUINS_REGIDRAGO
-	clearflag FLAG_HIDE_SINJOHRUINS_REGIGIGAS
+	@ FLAG_HIDE_SINJOHRUINS_REGIGIGAS stays set: the Regis are Hoenn-only; Regigigas opens once all three are caught
 	return
 
 PokemonLeague_HallOfFame_EventScript_SpawnArceus::

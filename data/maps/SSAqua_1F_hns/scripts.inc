@@ -97,7 +97,7 @@ SSAqua_1F_EventScript_LeaveBoat::
 	clearflag FLAG_GOT_TM_STEEL_WING
 	clearflag FLAG_HIDE_CERULEANCAVE_GUARD
 	clearflag FLAG_HIDE_MTSILVER_RED
-	clearflag FLAG_HIDE_MEWTWO
+	@ FLAG_HIDE_MEWTWO stays set: Mewtwo waits for Giovanni's release
 	clearflag FLAG_HIDE_LATIAS
 	clearflag FLAG_HIDE_LATIOS
 	@ FLAG_HIDE_GROUDON stays set: the early copy is locked, the Hoenn encounter is the only one
