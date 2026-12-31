@@ -865,19 +865,6 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Tourist_EventScript_Crowd4",
       "flag": "FLAG_TOURIST_HIDE_7"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_VAR_C",
-      "x": 33,
-      "y": 36,
-      "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_WANDER_AROUND",
-      "movement_range_x": 1,
-      "movement_range_y": 1,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Tourist_EventScript_Crowd5",
-      "flag": "FLAG_TOURIST_HIDE_8"
     }
   ],
   "warp_events": [

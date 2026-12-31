@@ -428,6 +428,12 @@ def main():
         if anchors is None:
             print('%-26s NO DOORS' % md)
             continue
+        # a map can only hold 64 objects (OBJECT_EVENT_TEMPLATES_COUNT); more would overwrite the flags that follow in the save block
+        while len(tm.j['object_events']) + len(build_objects(anchors)) > 64 and any(a[1] is not None for a in anchors):
+            live = [i for i, a in enumerate(anchors) if a[1] is not None]
+            crowd = [i for i in live if anchors[i][0] != 'pair']
+            drop = crowd[-1] if crowd else live[-1]
+            anchors[drop] = (anchors[drop][0], None, None, None, 0)
         objs = build_objects(anchors)
         placed = sum(1 for a in anchors if a[1] is not None)
         status = ''

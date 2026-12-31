@@ -179,3 +179,7 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Passers-by wander in open ground, away from doors and town exits.
 - Nobody is placed on a cutscene path (for example Silver's walk out of Cherrygrove).
 - Verdanturf and Pacifidlog have no room, so they stay empty. Cherrygrove, Lavaridge and Fortree have room for one pair only.
+
+## Fix: Violet City Kimono Girl coming back
+- Violet City had 65 objects, one more than a map can hold (64). The extra one overwrote saved story flags, including the Kimono Girl's "already gone" flag, so she returned whenever you re-entered town.
+- The crowd placer now never takes a map past 64 objects and drops the last crowd members first. Violet has 2 trainer pairs and 2 passers-by. No other map is over the limit.
