@@ -11,9 +11,15 @@ VioletCity_OnFrame::
 
 VioletCity_OnTransition::
 	special TouristOnTransition
+	call_if_ne VAR_VIOLET_CITY_KIMONO_GIRL, 1, VioletCity_EventScript_HideKimonoGirl
 	callnative SetTimeBasedEncounters
 	call_if_unset FLAG_VIOLET_RUMOR_TALKED, VioletCity_EventScript_HideRumorCopy
 	end
+
+@ The Kimono Girl is only out for her scene (VAR 1, right after the egg); any other time she stays hidden, even in older saves.
+VioletCity_EventScript_HideKimonoGirl::
+	setflag FLAG_HIDE_VIOLET_CITY_KIMONO_GIRL
+	return
 
 VioletCity_EventScript_HideRumorCopy::
 	setflag FLAG_HIDE_VIOLET_RUMOR_B

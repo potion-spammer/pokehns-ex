@@ -203,3 +203,6 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Each line makes the trainer slide in, speak and slide out, and they used to stack up (first KO, super-effective hit, last POKéMON out, last POKéMON low on HP).
 - Now a fight gets one early line (first KO or first super-effective hit, whichever comes first) and then the last-POKéMON lines.
 - Teams of up to 3 POKéMON get two lines in total. Larger teams get three.
+
+### Violet City Kimono Girl: only for her scene
+- Every time you enter Violet City she is now hidden unless her scene is pending (right after you receive the egg). This also repairs saves where her flag was already overwritten.
