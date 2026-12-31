@@ -198,3 +198,8 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 ### PokeGear: call-back lines
 - Each new contact has a small table of lines. When you call them, one is picked at random from the lines unlocked so far (start, League champion, KANTO champion for Oak, Hoenn).
 - SILVER is the exception. You aren't friends, so he's curt and hangs up on you ("We're not friends… Click.").
+
+### Mid-battle lines: fewer interruptions
+- Each line makes the trainer slide in, speak and slide out, and they used to stack up (first KO, super-effective hit, last POKéMON out, last POKéMON low on HP).
+- Now a fight gets one early line (first KO or first super-effective hit, whichever comes first) and then the last-POKéMON lines.
+- Teams of up to 3 POKéMON get two lines in total. Larger teams get three.

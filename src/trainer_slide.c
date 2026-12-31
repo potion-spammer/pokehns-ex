@@ -338,6 +338,27 @@ enum TrainerSlideTargets ShouldDoTrainerSlide(enum BattlerId battler, enum Train
     if (!DoesTrainerHaveSlideMessage(difficulty,trainerId,slideId))
         return TRAINER_SLIDE_TARGET_NONE;
 
+#if IS_HNS
+    // Each line costs a trainer slide-in, the text and a slide-out, so a fight gets at most a few of them: one early line
+    // (first KO or first super-effective hit), then the last-POKéMON lines. Small teams get two lines in total, larger ones three.
+    if (slideId == TRAINER_SLIDE_PLAYER_LANDS_FIRST_DOWN || slideId == TRAINER_SLIDE_PLAYER_LANDS_FIRST_SUPER_EFFECTIVE_HIT
+     || slideId == TRAINER_SLIDE_LAST_SWITCHIN || slideId == TRAINER_SLIDE_LAST_LOW_HP)
+    {
+        u32 played = IsTrainerSlidePlayed(battler, TRAINER_SLIDE_PLAYER_LANDS_FIRST_DOWN)
+                   + IsTrainerSlidePlayed(battler, TRAINER_SLIDE_PLAYER_LANDS_FIRST_SUPER_EFFECTIVE_HIT)
+                   + IsTrainerSlidePlayed(battler, TRAINER_SLIDE_LAST_SWITCHIN)
+                   + IsTrainerSlidePlayed(battler, TRAINER_SLIDE_LAST_LOW_HP);
+        u32 cap = GetPartyMonCount(firstId, lastId, side, FALSE) <= 3 ? 2 : 3;
+        bool32 early = (slideId == TRAINER_SLIDE_PLAYER_LANDS_FIRST_DOWN || slideId == TRAINER_SLIDE_PLAYER_LANDS_FIRST_SUPER_EFFECTIVE_HIT);
+
+        if (played >= cap)
+            return TRAINER_SLIDE_TARGET_NONE;
+        if (early && (IsTrainerSlidePlayed(battler, TRAINER_SLIDE_PLAYER_LANDS_FIRST_DOWN)
+                   || IsTrainerSlidePlayed(battler, TRAINER_SLIDE_PLAYER_LANDS_FIRST_SUPER_EFFECTIVE_HIT)))
+            return TRAINER_SLIDE_TARGET_NONE;
+    }
+#endif
+
     switch (slideId)
     {
     case TRAINER_SLIDE_PLAYER_LANDS_FIRST_CRITICAL_HIT:
