@@ -374,8 +374,7 @@ PartnerHoenn_EventScript_FinalWon::
 	closemessage
 	msgbox PartnerHoenn_Text_GiovanniReleases, MSGBOX_DEFAULT
 	closemessage
-	playfanfare MUS_OBTAIN_ITEM
-	giveitem ITEM_AURORA_TICKET
+	call PartnerHoenn_EventScript_GiveAuroraTicket
 	msgbox PartnerHoenn_Text_GiovanniTicket, MSGBOX_DEFAULT
 	closemessage
 	setflag FLAG_HIDE_CERULEANCAVE_GUARD
@@ -411,6 +410,16 @@ PartnerHoenn_Text_OrbsArchie:
 PartnerHoenn_Text_OrbsMaxie:
 	.string "MAXIE says: “The RED ORB too. Don't\n"
 	.string "make me regret it.”$"
+
+@ The AURORA TICKET only works at the port with FLAG_ENABLE_SHIP_BIRTH_ISLAND set. If the bag is full, STEVEN hands it over later.
+PartnerHoenn_EventScript_GiveAuroraTicket::
+	checkitemspace ITEM_AURORA_TICKET
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	playfanfare MUS_OBTAIN_ITEM
+	giveitem ITEM_AURORA_TICKET
+	setflag FLAG_RECEIVED_AURORA_TICKET
+	setflag FLAG_ENABLE_SHIP_BIRTH_ISLAND
+	return
 
 PartnerHoenn_Text_SilverArrives:
 	.string "???: Father.\p"

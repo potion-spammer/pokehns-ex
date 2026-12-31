@@ -15,9 +15,18 @@ SkyPillar_Top_EventScript_TryRemoveRayquaza::
 	return
 
 SkyPillar_Top_OnTransition:
+	call SkyPillar_Top_EventScript_UpdateMew
 	call_if_lt VAR_SKY_PILLAR_STATE, 2, SkyPillar_Top_EventScript_SetCleanLayout
 	call_if_ge VAR_SKY_PILLAR_STATE, 2, SkyPillar_Top_EventScript_TryShowRayquaza
 	end
+
+@ MEW hovers here after RAYQUAZA is beaten or caught, until it has handed over the OLD SEA MAP.
+SkyPillar_Top_EventScript_UpdateMew::
+	setflag FLAG_HIDE_SKY_PILLAR_TOP_MEW
+	goto_if_unset FLAG_DEFEATED_RAYQUAZA, Common_EventScript_NopReturn
+	goto_if_set FLAG_RECEIVED_OLD_SEA_MAP, Common_EventScript_NopReturn
+	clearflag FLAG_HIDE_SKY_PILLAR_TOP_MEW
+	return
 
 SkyPillar_Top_EventScript_SetCleanLayout::
 	setmaplayoutindex LAYOUT_SKY_PILLAR_TOP_CLEAN
@@ -56,6 +65,7 @@ SkyPillar_Top_EventScript_Rayquaza::
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, SkyPillar_Top_EventScript_RanFromRayquaza
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SkyPillar_Top_EventScript_RanFromRayquaza
 	setflag FLAG_DEFEATED_RAYQUAZA
+	call SkyPillar_Top_EventScript_MewMapScene
 	releaseall
 	end
 
@@ -73,6 +83,7 @@ SkyPillar_Top_EventScript_DefeatedRayquaza2::
 	fadescreenswapbuffers FADE_TO_BLACK
 	removeobject VAR_LAST_TALKED
 	fadescreenswapbuffers FADE_FROM_BLACK
+	call SkyPillar_Top_EventScript_MewMapScene
 	releaseall
 	end
 
@@ -84,6 +95,87 @@ SkyPillar_Top_EventScript_RanFromRayquaza2::
 	msgbox gText_LegendaryFlewAway, MSGBOX_DEFAULT
 	releaseall
 	end
+
+SkyPillar_Top_EventScript_MewMapScene::
+	goto_if_set FLAG_RECEIVED_OLD_SEA_MAP, Common_EventScript_NopReturn
+	delay 40
+	playse SE_PIN
+	clearflag FLAG_HIDE_SKY_PILLAR_TOP_MEW
+	addobject LOCALID_SKY_PILLAR_TOP_MEW
+	applymovement LOCALID_SKY_PILLAR_TOP_MEW, Common_Movement_FaceUp
+	waitmovement 0
+	delay 20
+	playmoncry SPECIES_MEW, CRY_MODE_NORMAL
+	waitmoncry
+	msgbox SkyPillar_Top_Text_MewAppears, MSGBOX_DEFAULT
+	closemessage
+	goto SkyPillar_Top_EventScript_MewGiveMap
+
+SkyPillar_Top_EventScript_MewTalk::
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_OLD_SEA_MAP, SkyPillar_Top_EventScript_MewLeaves
+	playmoncry SPECIES_MEW, CRY_MODE_NORMAL
+	waitmoncry
+	msgbox SkyPillar_Top_Text_MewAgain, MSGBOX_DEFAULT
+	closemessage
+	call SkyPillar_Top_EventScript_MewGiveMap
+	release
+	end
+
+SkyPillar_Top_EventScript_MewGiveMap::
+	checkitemspace ITEM_OLD_SEA_MAP
+	goto_if_eq VAR_RESULT, FALSE, SkyPillar_Top_EventScript_MewBagFull
+	playfanfare MUS_OBTAIN_ITEM
+	giveitem ITEM_OLD_SEA_MAP
+	setflag FLAG_RECEIVED_OLD_SEA_MAP
+	setflag FLAG_ENABLE_SHIP_FARAWAY_ISLAND
+	msgbox SkyPillar_Top_Text_MewGaveMap, MSGBOX_DEFAULT
+	closemessage
+	goto SkyPillar_Top_EventScript_MewLeaves
+
+SkyPillar_Top_EventScript_MewBagFull::
+	msgbox SkyPillar_Top_Text_MewBagFull, MSGBOX_DEFAULT
+	closemessage
+	return
+
+SkyPillar_Top_EventScript_MewLeaves::
+	playmoncry SPECIES_MEW, CRY_MODE_NORMAL
+	applymovement LOCALID_SKY_PILLAR_TOP_MEW, Common_Movement_WalkInPlaceFasterUp
+	waitmoncry
+	fadescreenswapbuffers FADE_TO_WHITE
+	removeobject LOCALID_SKY_PILLAR_TOP_MEW
+	setflag FLAG_HIDE_SKY_PILLAR_TOP_MEW
+	fadescreenswapbuffers FADE_FROM_WHITE
+	return
+
+SkyPillar_Top_Text_MewAppears:
+	.string "A small pink shape drifts down out of\n"
+	.string "the clouds and circles you, curious.\p"
+	.string "It's MEW.\p"
+	.string "It looks at RAYQUAZA's empty perch,\n"
+	.string "then at you, and giggles.$"
+
+SkyPillar_Top_Text_MewAgain:
+	.string "MEW floats in front of you, holding\n"
+	.string "something old and creased.$"
+
+SkyPillar_Top_Text_MewGaveMap:
+	.string "MEW pressed an OLD SEA MAP into your\n"
+	.string "hands!\p"
+	.string "A route is drawn across it in faded\n"
+	.string "ink, leading to a tiny island far out\l"
+	.string "at sea.\p"
+	.string "MEW's home? It giggles, as if that is\n"
+	.string "exactly right.\p"
+	.string "Show the map to a sailor at a port\n"
+	.string "to sail to FARAWAY ISLAND.$"
+
+SkyPillar_Top_Text_MewBagFull:
+	.string "MEW holds out an OLD SEA MAP, but your\n"
+	.string "BAG is full.\p"
+	.string "It waits patiently. Make some room\n"
+	.string "and talk to it again.$"
 
 SkyPillar_Top_EventScript_AwakenRayquaza::
 	lockall

@@ -260,3 +260,9 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - Regirock, Regice and Registeel are Hoenn-only: the Sinjoh Ruins rooms stay empty. Regigigas wakes in its Sinjoh room only after all three Regis are caught.
 - Latias and Latios were left as is: one roams, the other waits at Southern Island, so both are catchable.
 - Still to build: Mew handing over the Old Sea Map (until then Faraway Island is only reachable through a Mystery Gift ticket).
+
+## Old Sea Map, Eon Ticket and Aurora Ticket
+- After you beat or catch Rayquaza at the Sky Pillar, Mew appears and gives you the Old Sea Map. If your bag is full it keeps hovering until you talk to it again. The sea map now also enables the Faraway Island ship.
+- Giovanni's Aurora Ticket now actually enables the Birth Island ship option (it used to give the item but not the ship choice), and handles a full bag.
+- After the finale, Steven (in his Mossdeep house) gives you the Eon Ticket for Southern Island (Latias/Latios) and, if you missed it, the Aurora Ticket too.
+- Jirachi needs no ticket: touch the white rock at Mt. Moon Square at night.

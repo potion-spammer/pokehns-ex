@@ -136,8 +136,73 @@ MossdeepCity_StevensHouse_EventScript_RockDisplay::
 	end
 
 MossdeepCity_StevensHouse_EventScript_Steven::
-	msgbox MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_unset FLAG_GIOVANNI_FINAL_DONE, MossdeepCity_StevensHouse_EventScript_StevenNormal
+	goto_if_set FLAG_STEVEN_TICKETS_GIVEN, MossdeepCity_StevensHouse_EventScript_StevenTicketsDone
+	msgbox MossdeepCity_StevensHouse_Text_StevenEonTicket, MSGBOX_DEFAULT
+	checkitemspace ITEM_EON_TICKET
+	goto_if_eq VAR_RESULT, FALSE, MossdeepCity_StevensHouse_EventScript_StevenBagFull
+	playfanfare MUS_OBTAIN_ITEM
+	giveitem ITEM_EON_TICKET
+	setflag FLAG_ENABLE_SHIP_SOUTHERN_ISLAND
+	goto_if_set FLAG_RECEIVED_AURORA_TICKET, MossdeepCity_StevensHouse_EventScript_StevenTicketsFinish
+	checkitemspace ITEM_AURORA_TICKET
+	goto_if_eq VAR_RESULT, FALSE, MossdeepCity_StevensHouse_EventScript_StevenBagFull
+	msgbox MossdeepCity_StevensHouse_Text_StevenAuroraTicket, MSGBOX_DEFAULT
+	playfanfare MUS_OBTAIN_ITEM
+	giveitem ITEM_AURORA_TICKET
+	setflag FLAG_RECEIVED_AURORA_TICKET
+	setflag FLAG_ENABLE_SHIP_BIRTH_ISLAND
+MossdeepCity_StevensHouse_EventScript_StevenTicketsFinish::
+	setflag FLAG_STEVEN_TICKETS_GIVEN
+	msgbox MossdeepCity_StevensHouse_Text_StevenTicketsOutro, MSGBOX_DEFAULT
+	release
 	end
+
+MossdeepCity_StevensHouse_EventScript_StevenBagFull::
+	msgbox MossdeepCity_StevensHouse_Text_StevenBagFull, MSGBOX_DEFAULT
+	release
+	end
+
+MossdeepCity_StevensHouse_EventScript_StevenTicketsDone::
+	msgbox MossdeepCity_StevensHouse_Text_StevenAfter, MSGBOX_DEFAULT
+	release
+	end
+
+MossdeepCity_StevensHouse_EventScript_StevenNormal::
+	msgbox MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis, MSGBOX_DEFAULT
+	release
+	end
+
+MossdeepCity_StevensHouse_Text_StevenEonTicket:
+	.string "STEVEN: {PLAYER}! I heard what you did\n"
+	.string "in SOOTOPOLIS. HOENN owes you more than\l"
+	.string "I can say.\p"
+	.string "While we cleaned out the SPACE CENTER,\n"
+	.string "the archive turned up an EON TICKET.\p"
+	.string "It's for SOUTHERN ISLAND, where two\n"
+	.string "guardians are said to rest. It should\l"
+	.string "be yours.$"
+
+MossdeepCity_StevensHouse_Text_StevenAuroraTicket:
+	.string "STEVEN: And the staff found this among\n"
+	.string "GIOVANNI's things. An AURORA TICKET,\l"
+	.string "for BIRTH ISLAND. I think it was\l"
+	.string "meant for you.$"
+
+MossdeepCity_StevensHouse_Text_StevenTicketsOutro:
+	.string "STEVEN: Show them at the port in\n"
+	.string "VERMILION or LILYCOVE. Safe travels.$"
+
+MossdeepCity_StevensHouse_Text_StevenBagFull:
+	.string "STEVEN: Your BAG is full. Make some\n"
+	.string "room and come back, I'll keep them\l"
+	.string "safe.$"
+
+MossdeepCity_StevensHouse_Text_StevenAfter:
+	.string "STEVEN: A long journey for such a\n"
+	.string "quiet region. Enjoy the islands.$"
 
 MossdeepCity_StevensHouse_EventScript_Letter::
 	lockall
