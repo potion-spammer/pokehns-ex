@@ -206,3 +206,6 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 
 ### Violet City Kimono Girl: only for her scene
 - Every time you enter Violet City she is now hidden unless her scene is pending (right after you receive the egg). This also repairs saves where her flag was already overwritten.
+
+## Hoenn location tab themes
+All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean, cave, historic, underwater) instead of the default wooden sign.
