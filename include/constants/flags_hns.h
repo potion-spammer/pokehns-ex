@@ -1706,6 +1706,7 @@
 #define FLAG_POKEGEAR_GREEN                          (HOENN_FLAGS_START + 1011)
 #define FLAG_POKEGEAR_HERO                           (HOENN_FLAGS_START + 1012)
 #define FLAG_POKEGEAR_MR_POKEMON                     (HOENN_FLAGS_START + 1013)
+#define FLAG_HOENN_MOVE_PENDING                      (HOENN_FLAGS_START + 1014) // set by the first KANTO Hall of Fame; CONTINUE then starts the moving truck
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)

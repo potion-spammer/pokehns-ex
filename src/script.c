@@ -390,7 +390,9 @@ static void MaybeRunHoennArrivalInit(void)
 {
     u8 sec = gMapHeader.regionMapSectionId;
 
-    if (sec < MAPSEC_LITTLEROOT_TOWN || sec > MAPSEC_SECRET_BASE || FlagGet(FLAG_HOENN_ARRIVAL_INIT))
+    // The moving truck is the first Hoenn map after the Kanto Hall of Fame; the init waits for LITTLEROOT so the
+    // truck's own intro triggers still see VAR_LITTLEROOT_INTRO_STATE == 0.
+    if (sec < MAPSEC_LITTLEROOT_TOWN || sec > MAPSEC_SECRET_BASE || sec == MAPSEC_INSIDE_OF_TRUCK || FlagGet(FLAG_HOENN_ARRIVAL_INIT))
         return;
     FlagSet(FLAG_HOENN_ARRIVAL_INIT);
     RunScriptImmediately(EventScript_HoennArrivalInit);

@@ -226,3 +226,10 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - Hoenn's overworld Pokémon that still used the old Emerald art (Kecleon, Wingull, Poochyena, Zigzagoon, Azurill, Skitty, Azumarill, Pikachu and the three Regis) now use the same Pokémon overworld sprites as the rest of the game. Groudon, Kyogre, Rayquaza, Latias/Latios and Deoxys are left for the finale rework.
 - Fix: the Nuzlocke challenge had no encounter zones for Hoenn in this build, so Hoenn areas read past the end of its zone table and could overwrite other challenge settings. Hoenn routes, towns with surfing or fishing, caves and underwater areas now each have their own zone (63 new zones). The zone table also ignores areas it doesn't know instead of using another zone's slot.
 - Nuzlocke zone storage grew from 16 to 24 bytes, so save files made before this change need to be started fresh.
+
+## Moving to Hoenn straight from the Kanto Hall of Fame
+- The first Kanto Hall of Fame now ends with a black-screen conversation between Mom, your partner and you: Hoenn, contests, the Littleroot house, and the question of living together (with the "are you sure?" step and the solo path, as before). The credits follow.
+- Pressing CONTINUE after those credits starts the moving truck (the "years pass" text, your pet, and your partner driving) and drops you in Littleroot, ready for the Route 101 rescue. The old Littleroot door prompt is no longer the way in.
+- Removed the "come home" call after the eighth Kanto badge and the proposal scene in the New Bark house, since that meant backtracking from Viridian. The partner no longer waits at the New Bark table once Kanto is cleared.
+- Fix: the Hoenn arrival setup used to run on the moving truck and skip its intro; it now waits for Littleroot.
+- Littleroot arrival lines no longer mention a wedding, and the partner now says they hopped out of the cab to unlock the door.

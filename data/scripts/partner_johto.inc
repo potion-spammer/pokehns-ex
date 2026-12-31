@@ -402,20 +402,6 @@ PartnerJohto_Text_PlateauCall:
 	.string "Go get them, {PLAYER}!$"
 
 
-@ ---- After the 8th KANTO badge: a PokeGEAR call, then the scene in the player's New Bark home ----
-@ Tail of the VIRIDIAN gym trip: the partner (who has been in JOHTO all along) calls.
-PartnerJohto_EventScript_HomeCall::
-	lock
-	call PartnerJohto_SetGfx
-	setspeaker PartnerJohto_Text_PlateauName
-	pokenavcall PartnerJohto_Text_HomeCall
-	waitmessage
-	delay 30
-	setvar VAR_TEMP_1, 2
-	setflag FLAG_PARTNER_HOME_CALL_DONE
-	release
-	end
-
 @ Called from the New Bark home's OnTransition: the partner sits at the table with Mom until the scene is done.
 PartnerJohto_UpdateHome::
 	call PartnerJohto_SetGfx
@@ -423,6 +409,7 @@ PartnerJohto_UpdateHome::
 	goto_if_set FLAG_PARTNER_HOME_SCENE_DONE, PartnerJohto_UpdateHome_End
 	goto_if_unset FLAG_PARTNER_SCENE_VERMILION_DONE, PartnerJohto_UpdateHome_End
 	goto_if_unset FLAG_IS_CHAMPION, PartnerJohto_UpdateHome_End
+	goto_if_set FLAG_IS_KANTO_CHAMPION, PartnerJohto_UpdateHome_End
 	clearflag FLAG_HIDE_PARTNER_HOME
 	setobjectxyperm LOCALID_MOM, 8, 4
 	setobjectmovementtype LOCALID_MOM, MOVEMENT_TYPE_FACE_LEFT
@@ -432,7 +419,6 @@ PartnerJohto_UpdateHome_End::
 PartnerJohto_EventScript_HomeScene::
 	lock
 	faceplayer
-	goto_if_set FLAG_BADGE16_GET, PartnerJohto_HomeProposal
 	goto_if_set FLAG_BADGE14_GET, PartnerJohto_HomeChat3
 	goto_if_set FLAG_BADGE12_GET, PartnerJohto_HomeChat2
 	call PartnerJohto_BufferStarter
@@ -449,56 +435,6 @@ PartnerJohto_HomeChat3::
 	msgbox PartnerJohto_Text_HomeChat3, MSGBOX_DEFAULT
 	release
 	end
-
-PartnerJohto_HomeProposal::
-	msgbox PartnerJohto_Text_HomeGreet, MSGBOX_DEFAULT
-	msgbox PartnerJohto_Text_HomeAsk, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, PartnerJohto_HomeNo
-	msgbox PartnerJohto_Text_HomeYes, MSGBOX_DEFAULT
-	closemessage
-	setflag FLAG_PARTNER_HOME_SCENE_DONE
-	setflag FLAG_HIDE_PARTNER_HOME
-	fadescreen FADE_TO_BLACK
-	removeobject LOCALID_PARTNER_HOME
-	fadescreen FADE_FROM_BLACK
-	msgbox PartnerJohto_Text_HomeMomAfter, MSGBOX_DEFAULT
-	closemessage
-	release
-	end
-
-PartnerJohto_HomeNo::
-	msgbox PartnerJohto_Text_HomeNoFirst, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, PartnerJohto_HomeNotYet
-	msgbox PartnerJohto_Text_HomeNoFinal, MSGBOX_DEFAULT
-	closemessage
-	setflag FLAG_PARTNER_DECLINED
-	setflag FLAG_PARTNER_HOME_SCENE_DONE
-	setflag FLAG_HIDE_PARTNER_HOME
-	fadescreen FADE_TO_BLACK
-	removeobject LOCALID_PARTNER_HOME
-	fadescreen FADE_FROM_BLACK
-	msgbox PartnerJohto_Text_HomeMomAfterNo, MSGBOX_DEFAULT
-	closemessage
-	release
-	end
-
-PartnerJohto_HomeNotYet::
-	msgbox PartnerJohto_Text_HomeNotYet, MSGBOX_DEFAULT
-	closemessage
-	release
-	end
-
-PartnerJohto_Text_HomeCall:
-	.string "{PLAYER}! It's {PARTNER}.\p"
-	.string "You beat the last GYM in KANTO,\n"
-	.string "didn't you? Your mom turned the news\l"
-	.string "up so loud I heard it from the\l"
-	.string "kitchen.\p"
-	.string "Come home when you can. There's\n"
-	.string "something I'd rather say to you in\l"
-	.string "person than over a POKéGEAR.\p"
-	.string "The MAGNET TRAIN or the ferry will\n"
-	.string "bring you back. I'll be here.$"
 
 PartnerJohto_Text_HomeChat1:
 	.string "{PARTNER}: Oh, hi, {PLAYER}! I'm using your\n"
@@ -551,89 +487,6 @@ PartnerJohto_Text_HomeChat3:
 	.string "You were right, I'd have been in the\n"
 	.string "way. You were also wrong. Next time,\l"
 	.string "I get a say. Deal?$"
-
-PartnerJohto_Text_HomeGreet:
-	.string "MOM: There you are, {PLAYER}!\p"
-	.string "{PARTNER} has been telling me all\n"
-	.string "about your trip. I couldn't get a\l"
-	.string "word in!\p"
-	.string "{PARTNER}: Hi, {PLAYER}. I hope it's\n"
-	.string "okay that I'm here. Your mom made\l"
-	.string "me stay for dinner. Twice.\p"
-	.string "MOM: I'll go and check on the stove.\n"
-	.string "You two take your time.$"
-
-PartnerJohto_Text_HomeAsk:
-	.string "{PARTNER}: I've been rehearsing this\n"
-	.string "since JOHTO. Since the LIGHTHOUSE,\l"
-	.string "really.\p"
-	.string "I came to you for help that day, and\n"
-	.string "you just went. No questions. Every\l"
-	.string "badge since then, every time you got\l"
-	.string "back up…\p"
-	.string "I don't want to be the friend who\n"
-	.string "only calls, {PLAYER}. I want to be the\l"
-	.string "one who's with you, for real.\l"
-	.string "Whatever comes next.\p"
-	.string "Will you be with me?$"
-
-PartnerJohto_Text_HomeYes:
-	.string "{PARTNER}: …Really?\p"
-	.string "I mean, okay. Good. I was afraid you\n"
-	.string "were going to say you needed to\l"
-	.string "think about it.\p"
-	.string "MOM: I heard that! Congratulations,\n"
-	.string "you two!\p"
-	.string "{PARTNER}: Thank you, ma'am!\p"
-	.string "{PARTNER}: I should head home and tell\n"
-	.string "Dad. He'll pretend he isn't thrilled.\l"
-	.string "He'll fail.\p"
-	.string "Finish what you started here, {PLAYER}.\n"
-	.string "The ELITE FOUR is waiting. And then\l"
-	.string "come to HOENN. I'll be there.\p"
-	.string "I'll call you every night. Don't you\n"
-	.string "dare not pick up!$"
-
-PartnerJohto_Text_HomeNoFirst:
-	.string "{PARTNER}: Oh. …Okay.\p"
-	.string "Can I ask you one thing? Are you\n"
-	.string "sure? It's fine to need time. I'd\l"
-	.string "rather you tell me straight than\l"
-	.string "say yes to be kind.$"
-
-PartnerJohto_Text_HomeNotYet:
-	.string "{PARTNER}: That's all right. That was\n"
-	.string "a lot to spring on you in your own\l"
-	.string "kitchen.\p"
-	.string "Take your time. I'm not going\n"
-	.string "anywhere.$"
-
-PartnerJohto_Text_HomeNoFinal:
-	.string "{PARTNER}: …Okay. Thank you for telling\n"
-	.string "me straight. That's who you are.\p"
-	.string "It stings a little. I won't pretend\n"
-	.string "it doesn't. But I'd rather have you\l"
-	.string "as a friend than lose you over this.\p"
-	.string "I'll head back to HOENN and finish\n"
-	.string "what I started here on my own.\p"
-	.string "You can still call me. Any time.\n"
-	.string "If you ever need someone beside you\l"
-	.string "in a hard fight, you know my number.\p"
-	.string "Good luck at the LEAGUE, {PLAYER}.$"
-
-PartnerJohto_Text_HomeMomAfterNo:
-	.string "MOM: Oh, dear… Come here.\p"
-	.string "Some things take as long as they\n"
-	.string "take. Whatever you decide, I'm proud\l"
-	.string "of you.\p"
-	.string "Now go win that LEAGUE. I'll have\n"
-	.string "dinner waiting.$"
-
-PartnerJohto_Text_HomeMomAfter:
-	.string "MOM: Look at you. All grown up, and\n"
-	.string "so brave. I'm so proud of you.\p"
-	.string "Now go win that LEAGUE, dear.\n"
-	.string "Everyone's waiting for you.$"
 
 @ Solo path (FLAG_PARTNER_DECLINED): with no partner at the Littleroot house, the presents that used to come from them
 @ are sent by the player's own Mom. She calls, and a flying POKéMON delivers the package wherever the player is.
@@ -803,3 +656,93 @@ PartnerGrudge_Text_WallyVictoryRoad:
 	.string "I still don't understand it. But I'm\n"
 	.string "not going to let that get in the way\l"
 	.string "of this battle.$"
+
+@ ---- First KANTO Hall of Fame: the move-in conversation (black screen, before the credits) ----
+@ Mom, the partner and the player talk about HOENN. YES: the partner moves in. A first NO gets an "are you sure?",
+@ a confirmed NO sets FLAG_PARTNER_DECLINED (the partner helps as a friend). Then FLAG_HOENN_MOVE_PENDING makes
+@ CONTINUE start in the moving truck (GameClear in src/post_battle_event_funcs.c, scene in InsideOfTruck).
+PartnerJohto_EventScript_MoveInScene::
+	call PartnerJohto_SetGfx
+	fadescreen FADE_TO_BLACK
+	delay 30
+	msgbox PartnerJohto_Text_MoveIn1, MSGBOX_DEFAULT
+PartnerJohto_MoveIn_Ask::
+	msgbox PartnerJohto_Text_MoveInAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PartnerJohto_MoveIn_No
+	msgbox PartnerJohto_Text_MoveInYes, MSGBOX_DEFAULT
+	goto PartnerJohto_MoveIn_Done
+
+PartnerJohto_MoveIn_No::
+	msgbox PartnerJohto_Text_MoveInNoFirst, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PartnerJohto_MoveIn_Again
+	msgbox PartnerJohto_Text_MoveInNoFinal, MSGBOX_DEFAULT
+	setflag FLAG_PARTNER_DECLINED
+	goto PartnerJohto_MoveIn_Done
+
+PartnerJohto_MoveIn_Again::
+	msgbox PartnerJohto_Text_MoveInAgain, MSGBOX_DEFAULT
+	goto PartnerJohto_MoveIn_Ask
+
+PartnerJohto_MoveIn_Done::
+	closemessage
+	setflag FLAG_HOENN_MOVE_PENDING
+	return
+
+PartnerJohto_Text_MoveIn1:
+	.string "MOM: So you're going to CONTINUE your\n"
+	.string "adventure in HOENN, {PLAYER}?\p"
+	.string "{PARTNER}: I'm from there! We have our\n"
+	.string "own POKéMON LEAGUE.\p"
+	.string "We have POKéMON CONTESTS too. I'm\n"
+	.string "actually planning on going back to\l"
+	.string "compete in them.\p"
+	.string "MOM: That's wonderful. Where will you\n"
+	.string "be staying?\p"
+	.string "{PARTNER}: Well, my mom and I used to\n"
+	.string "live in LITTLEROOT TOWN. But my dad\l"
+	.string "is the PETALBURG GYM LEADER, and\l"
+	.string "they've been planning to get a place\l"
+	.string "there.\p"
+	.string "Even with FLY, commuting is a pain.\p"
+	.string "MOM: Sounds like an opportunity for\n"
+	.string "someone to get their own place…$"
+
+PartnerJohto_Text_MoveInAsk:
+	.string "{PARTNER}: …\p"
+	.string "{PARTNER}: Hey… do you, um…\n"
+	.string "want to live together?$"
+
+PartnerJohto_Text_MoveInYes:
+	.string "{PARTNER}: …Really? Okay. Good.\p"
+	.string "I was afraid you'd say you needed to\n"
+	.string "think about it.\p"
+	.string "MOM: I heard that! Congratulations,\n"
+	.string "you two!\p"
+	.string "Don't worry about me. I'll be right\n"
+	.string "here, and I expect calls.\p"
+	.string "{PARTNER}: I'll drive. I already know\n"
+	.string "the way home.$"
+
+PartnerJohto_Text_MoveInNoFirst:
+	.string "{PARTNER}: Oh. …Okay.\p"
+	.string "Are you sure? It's fine to need time.\n"
+	.string "I'd rather you tell me straight than\l"
+	.string "say yes to be kind.$"
+
+PartnerJohto_Text_MoveInAgain:
+	.string "{PARTNER}: That's all right. Take a\n"
+	.string "breath. I'll ask again.$"
+
+PartnerJohto_Text_MoveInNoFinal:
+	.string "{PARTNER}: …Okay. Thank you for telling\n"
+	.string "me straight. That's who you are.\p"
+	.string "It stings a little. I won't pretend\n"
+	.string "it doesn't. But I'd rather have you\l"
+	.string "as a friend than lose you over this.\p"
+	.string "MOM: Oh, dear… Come here. Some things\n"
+	.string "take as long as they take. Whatever\l"
+	.string "you decide, I'm proud of you.\p"
+	.string "{PARTNER}: I'm still going home to\n"
+	.string "HOENN, and you'll need a hand moving.\p"
+	.string "Friends help friends move. I'll\n"
+	.string "drive the truck.$"

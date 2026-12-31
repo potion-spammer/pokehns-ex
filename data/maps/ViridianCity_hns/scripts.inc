@@ -7,17 +7,10 @@ ViridianCity_EventScript_CityEnter::
 	special TouristOnTransition
 	setflag FLAG_VISITED_VIRIDIAN_CITY
 	call KantoScout_UpdateViridian
-	@ After the 8th KANTO badge the partner calls and asks the player to come home.
-	goto_if_unset FLAG_BADGE16_GET, ViridianCity_EventScript_CityEnter_End
-	goto_if_unset FLAG_PARTNER_MET, ViridianCity_EventScript_CityEnter_End
-	goto_if_set FLAG_PARTNER_HOME_CALL_DONE, ViridianCity_EventScript_CityEnter_End
-	setvar VAR_TEMP_1, 1
-ViridianCity_EventScript_CityEnter_End::
 	end
 
 ViridianCity_OnFrame::
 	map_script_2 VAR_OAK_MT_SILVER_CALL, 1, ViridianCity_EventScript_OakCall
-	map_script_2 VAR_TEMP_1, 1, PartnerJohto_EventScript_HomeCall
 	.2byte 0
 
 ViridianCity_EventScript_OakCall::

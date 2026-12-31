@@ -907,12 +907,13 @@ LittlerootTown_EventScript_GiveRunningShoes::
 	return
 
 LittlerootTown_Text_OurNewHomeLetsGoInside:
-	.string "{PARTNER}: {PLAYER}! You made it!\p"
-	.string "I got here ahead of the truck with\n"
-	.string "the keys, and… well, look at it!\p"
+	.string "{PARTNER}: {PLAYER}! Over here!\p"
+	.string "I hopped out and unlocked the door\n"
+	.string "while you were climbing out of the\l"
+	.string "back. Well… look at it!\p"
 	.string "This is our place.\n"
-	.string "Ours. After the wedding and all the\l"
-	.string "packing, it still feels unreal.\p"
+	.string "Ours. After all the packing, it\l"
+	.string "still feels unreal.\p"
 	.string "Six years ago we were two teenagers\n"
 	.string "chasing badges across the map.\p"
 	.string "Now we're coming home to the same\n"
@@ -1246,9 +1247,10 @@ LittlerootTown_EventScript_AskPet_Solo::
 	return
 
 LittlerootTown_Text_FriendNewHomeLetsGoInside:
-	.string "{PARTNER}: {PLAYER}! You made it!\p"
-	.string "I got here ahead of the truck with\n"
-	.string "the keys, and… well, look at it!\p"
+	.string "{PARTNER}: {PLAYER}! Over here!\p"
+	.string "I hopped out and unlocked the door\n"
+	.string "while you were climbing out of the\l"
+	.string "back. Well… look at it!\p"
 	.string "This is your place.\n"
 	.string "All yours. After the years of travel\l"
 	.string "and the packing, it must feel unreal.\p"

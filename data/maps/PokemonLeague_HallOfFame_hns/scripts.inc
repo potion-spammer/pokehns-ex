@@ -48,6 +48,7 @@ PokemonLeague_HallOfFame_EventScript_CutsceneKantoChamp::
 	waitfieldeffect FLDEFF_HALL_OF_FAME_RECORD_FRLG
 	delay 40
 	setvar VAR_TEMP_1, 1
+	call_if_unset FLAG_IS_KANTO_CHAMPION, PartnerJohto_EventScript_MoveInScene
 	call PokemonLeague_HallOfFame_EventScript_SetGameClearFlags
 	setrespawn HEAL_LOCATION_NEW_BARK_TOWN_HNS
 	fadescreenspeed FADE_TO_BLACK, 24

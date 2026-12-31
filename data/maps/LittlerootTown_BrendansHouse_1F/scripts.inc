@@ -290,8 +290,8 @@ PlayersHouse_1F_Text_IsntItNiceInHere:
 	.string "{PARTNER}: Welcome home, {PLAYER}.\n"
 	.string "It still feels new, doesn't it?\p"
 	.string "Six years since we first met. I never\n"
-	.string "imagined we'd end up married, in a\l"
-	.string "house of our own.$"
+	.string "imagined we'd end up sharing a house\l"
+	.string "of our own.$"
 
 PlayersHouse_1F_Text_MoversPokemonGoSetClock:
 	.string "{PARTNER}: The movers' POKéMON do all the\n"

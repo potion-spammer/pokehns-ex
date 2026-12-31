@@ -36,7 +36,9 @@ int GameClear(void)
 
     SetContinueGameWarpStatus();
 
-    if (IS_HNS)
+    if (IS_HNS && FlagGet(FLAG_HOENN_MOVE_PENDING))
+        SetContinueGameWarp(MAP_GROUP(MAP_INSIDE_OF_TRUCK), MAP_NUM(MAP_INSIDE_OF_TRUCK), WARP_ID_NONE, 2, 2);
+    else if (IS_HNS)
         SetContinueGameWarpToHealLocation(HEAL_LOCATION_NEW_BARK_TOWN_HNS);
     else if (gSaveBlock2Ptr->playerGender == MALE)
         SetContinueGameWarpToHealLocation(HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F);
@@ -115,7 +117,9 @@ bool8 EnterHallOfFame(void)
         SetGameStat(GAME_STAT_FIRST_HOF_PLAY_TIME, (gSaveBlock2Ptr->playTimeHours << 16) | (gSaveBlock2Ptr->playTimeMinutes << 8) | gSaveBlock2Ptr->playTimeSeconds);
     }
     SetContinueGameWarpStatus();
-    if (IS_HNS)
+    if (IS_HNS && FlagGet(FLAG_HOENN_MOVE_PENDING))
+        SetContinueGameWarp(MAP_GROUP(MAP_INSIDE_OF_TRUCK), MAP_NUM(MAP_INSIDE_OF_TRUCK), WARP_ID_NONE, 2, 2);
+    else if (IS_HNS)
         SetContinueGameWarpToHealLocation(HEAL_LOCATION_NEW_BARK_TOWN_HNS);
     else
         SetContinueGameWarpToHealLocation(HEAL_LOCATION_PALLET_TOWN);
