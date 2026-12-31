@@ -243,3 +243,9 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - If you fight Silver in Mt. Moon during the Kanto trip, his after-battle speech is now a single beat.
 - If you leave Kanto without that fight, he vanishes from the cave. After the Hoenn finale (once you're back in Littleroot) he calls and asks you to meet him at Mt. Moon, where he gives a different, non-battle speech about taking his father away. He then shows up at the Indigo Plateau Pokémon Center like everyone else.
 - The call and meeting are ready but wait on the finale script, which still has to set the "Giovanni final done" flag.
+
+## Finale, first slices
+- The Archie/Maxie truce now happens right after the Space Center reveal (when you walk back down to the 1F), and they keep the ORBS for now.
+- The Seafloor Cavern is now the awakening: Archie (BLUE ORB, as it should be) wakes Kyogre and asks you to prove you can stop a titan; the titan ignores him and answers Giovanni's signal. Maxie arrives with Aqua crew, says the RED ORB is burning and Groudon has risen too, and they send you outside to see the clash.
+- The Seafloor Cavern entrance guard talks about the truce.
+- After you beat Giovanni, the Orbs are delivered with Archie's and Maxie's messages (for now still after the Space Center fight; the Sootopolis rework will make them hand them over in person).

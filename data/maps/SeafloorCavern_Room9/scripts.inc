@@ -219,11 +219,15 @@ SeafloorCavern_Room9_Movement_Delay32:
 	step_end
 
 SeafloorCavern_Room9_Text_ArchieHoldItRightThere:
-	.string "ARCHIE: Hold it right there.$"
+	.string "ARCHIE: Hold it right there.\p"
+	.string "…Oh. It's you. Good. I'd rather the\n"
+	.string "one person who would tell me no be\l"
+	.string "here to see this.$"
 
 SeafloorCavern_Room9_Text_ArchieSoItWasYou:
 	.string "ARCHIE: Fufufu…\n"
-	.string "So it was you, after all.$"
+	.string "The truce with MAXIE holds. But the\l"
+	.string "BLUE ORB stays in my hand.$"
 
 SeafloorCavern_Room9_Text_ArchieBeholdKyogre:
 	.string "ARCHIE: Behold!\p"
@@ -233,35 +237,34 @@ SeafloorCavern_Room9_Text_ArchieBeholdKyogre:
 	.string "come…$"
 
 SeafloorCavern_Room9_Text_ArchieYouMustDisappear:
-	.string "ARCHIE: It surprises me, how you've\n"
-	.string "managed to chase me here.\p"
-	.string "But that's all over now.\p"
-	.string "For the realization of my dream,\n"
-	.string "you must disappear now!$"
+	.string "ARCHIE: If GIOVANNI's signal is half\n"
+	.string "what those men in black claimed, I\l"
+	.string "need to know someone can stop a titan.\p"
+	.string "So show me what you've got!\n"
+	.string "Don't you dare hold back!$"
 
 SeafloorCavern_Room9_Text_ArchieDefeat:
-	.string "What?!\n"
-	.string "I lost to a mere trainer like you?!$"
+	.string "Hah… Good.\n"
+	.string "That is exactly what I needed to see.$"
 
 SeafloorCavern_Room9_Text_ArchieWithThisRedOrb:
-	.string "ARCHIE: Fufufu…\p"
-	.string "I commend you. I must recognize that\n"
-	.string "you are truly gifted.\p"
-	.string "But!\n"
-	.string "I have this in my possession!\p"
-	.string "With this RED ORB, I can make KYOGRE…$"
+	.string "ARCHIE: Fufufu… I recognize it now.\n"
+	.string "You're no ordinary trainer.\p"
+	.string "Then watch!\n"
+	.string "With this BLUE ORB, I will call KYOGRE\l"
+	.string "to our side, before he can…$"
 
 SeafloorCavern_Room9_Text_RedOrbShinesByItself:
-	.string "The RED ORB suddenly began shining\n"
+	.string "The BLUE ORB suddenly began shining\n"
 	.string "by itself!$"
 
 SeafloorCavern_Room9_Text_ArchieWhereDidKyogreGo:
 	.string "ARCHIE: What?!\p"
 	.string "I didn't do anything.\n"
-	.string "Why did the RED ORB…\p"
+	.string "Why did the BLUE ORB…\p"
 	.string "Where did KYOGRE go?\p"
-	.string "…Was that what those men in black\n"
-	.string "meant? “The signal will find it”?$"
+	.string "…“The signal will find it.” That is\n"
+	.string "what the men in black said.$"
 
 SeafloorCavern_Room9_Text_ArchieAMessageFromOutside:
 	.string "ARCHIE: Hm? It's a message from our\n"
@@ -284,37 +287,35 @@ SeafloorCavern_Room9_Text_ArchieWhatRainingTooHard:
 	.string "the situation!$"
 
 SeafloorCavern_Room9_Text_ArchieWhyDidKyogreDisappear:
-	.string "ARCHIE: There's something wrong…\p"
-	.string "The RED ORB is supposed to awaken\n"
-	.string "and control KYOGRE…\p"
-	.string "But… Why?\n"
-	.string "Why did KYOGRE disappear?\p"
+	.string "ARCHIE: The BLUE ORB is supposed to\n"
+	.string "awaken and bind KYOGRE to me…\p"
+	.string "But it never even looked at me.\n"
+	.string "It simply left.\p"
 	.string "Why?!$"
 
 SeafloorCavern_Room9_Text_MaxieWhatHaveYouWrought:
-	.string "MAXIE: What have you wrought?\p"
-	.string "ARCHIE… You've finally awoken KYOGRE,\n"
-	.string "haven't you?\p"
-	.string "What will happen to the world if this\n"
-	.string "downpour continues for all eternity?\p"
-	.string "The world's landmass will drown in\n"
-	.string "the deepening sea…$"
+	.string "MAXIE: ARCHIE! KYOGRE isn't listening\n"
+	.string "to you! It's listening to something\l"
+	.string "else!\p"
+	.string "And my RED ORB is burning in my\n"
+	.string "hand. GROUDON has risen on its own,\l"
+	.string "answering the same call.\p"
+	.string "The land and the sea, both slipping\n"
+	.string "out of our hands at once…$"
 
 SeafloorCavern_Room9_Text_ArchieDontGetAllHighAndMighty:
-	.string "ARCHIE: W-what?!\n"
-	.string "Don't get all high and mighty with me!\p"
-	.string "Wasn't it you, TEAM MAGMA, that\n"
-	.string "infuriated GROUDON?\p"
-	.string "So long as I have this RED ORB,\n"
-	.string "I should be able to control KYOGRE…\p"
-	.string "I should be able to control it…$"
+	.string "ARCHIE: W-what?! Then it was never\n"
+	.string "only our call…\p"
+	.string "His signal reaches further than the\n"
+	.string "ORBS do. Further than anything we\l"
+	.string "built.\p"
+	.string "We can't argue about who started\n"
+	.string "this. Not anymore.$"
 
 SeafloorCavern_Room9_Text_MaxieWeDontHaveTimeToArgue:
-	.string "MAXIE: We don't have the time to\n"
-	.string "argue about it here!\p"
-	.string "Get outside and see for yourself!\p"
-	.string "See if what you've wrought is the\n"
-	.string "world that we desired!$"
+	.string "MAXIE: Agreed. No arguing, not now.\p"
+	.string "Get outside and see for yourself what\n"
+	.string "answered him!$"
 
 SeafloorCavern_Room9_Text_MaxieComeOnPlayer:
 	.string "MAXIE: {PLAYER}, come on, you have\n"
