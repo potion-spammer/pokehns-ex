@@ -183,3 +183,9 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 ## Fix: Violet City Kimono Girl coming back
 - Violet City had 65 objects, one more than a map can hold (64). The extra one overwrote saved story flags, including the Kimono Girl's "already gone" flag, so she returned whenever you re-entered town.
 - The crowd placer now never takes a map past 64 objects and drops the last crowd members first. Violet has 2 trainer pairs and 2 passers-by. No other map is over the limit.
+
+## PokeGear contacts
+- Everyone who phones you is now added to the PokeGear list the first time they call: PROF. ELM, PROF. OAK, SILVER, GREEN, the other New Bark hero (ETHAN or LYRA), MR. POKéMON and PROF. BIRCH.
+- Each contact can be called back and answers with a line that follows the story (champion titles, Hoenn).
+- The contact list was too small for the new entries, so it is larger now.
+- Registration is automatic: any call that starts with the caller's name registers that caller, including calls added later.

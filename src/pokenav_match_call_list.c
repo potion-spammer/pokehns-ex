@@ -25,7 +25,7 @@ struct Pokenav_MatchCallMenu
     bool32 initFinished;
     u32 loopedTaskId;
     u32 (*callback)(struct Pokenav_MatchCallMenu *);
-    struct PokenavMatchCallEntry matchCallEntries[MAX_REMATCH_ENTRIES - 1];
+    struct PokenavMatchCallEntry matchCallEntries[MAX_REMATCH_ENTRIES + MC_HEADER_COUNT]; // rematch trainers plus every special contact, so the list can never overflow
 };
 
 static u32 CB2_HandleMatchCallInput(struct Pokenav_MatchCallMenu *);

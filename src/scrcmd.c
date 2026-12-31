@@ -2346,6 +2346,42 @@ bool8 ScrCmd_message(struct ScriptContext *ctx)
     return FALSE;
 }
 
+#if IS_HNS
+// Whoever phones the player is added to the PokeGear list: the call text starts with "NAME:".
+static const struct { const u8 *prefix; u16 flag; } sPokegearCallers[] = {
+    { COMPOUND_STRING("PROF.ELM:"),    FLAG_POKEGEAR_ELM },
+    { COMPOUND_STRING("PROF. ELM:"),   FLAG_POKEGEAR_ELM },
+    { COMPOUND_STRING("OAK:"),         FLAG_POKEGEAR_OAK },
+    { COMPOUND_STRING("PROF. OAK:"),   FLAG_POKEGEAR_OAK },
+    { COMPOUND_STRING("SILVER:"),      FLAG_POKEGEAR_SILVER },
+    { COMPOUND_STRING("{EXRIVAL}:"),   FLAG_POKEGEAR_SILVER },
+    { COMPOUND_STRING("GREEN:"),       FLAG_POKEGEAR_GREEN },
+    { COMPOUND_STRING("ETHAN:"),       FLAG_POKEGEAR_HERO },
+    { COMPOUND_STRING("LYRA:"),        FLAG_POKEGEAR_HERO },
+    { COMPOUND_STRING("{STR_VAR_2}:"), FLAG_POKEGEAR_HERO },
+    { COMPOUND_STRING("MR. POKéMON:"), FLAG_POKEGEAR_MR_POKEMON },
+    { COMPOUND_STRING("PROF. BIRCH:"), FLAG_ENABLE_PROF_BIRCH_MATCH_CALL },
+};
+
+static void Pokegear_RegisterCaller(const u8 *msg)
+{
+    u32 i;
+
+    for (i = 0; i < ARRAY_COUNT(sPokegearCallers); i++)
+    {
+        const u8 *a = msg, *b = sPokegearCallers[i].prefix;
+
+        while (*b != EOS && *a == *b)
+            a++, b++;
+        if (*b == EOS)
+        {
+            FlagSet(sPokegearCallers[i].flag);
+            return;
+        }
+    }
+}
+#endif
+
 bool8 ScrCmd_pokenavcall(struct ScriptContext *ctx)
 {
     const u8 *msg = (const u8 *)ScriptReadWord(ctx);
@@ -2354,6 +2390,9 @@ bool8 ScrCmd_pokenavcall(struct ScriptContext *ctx)
 
     if (msg == NULL)
         msg = (const u8 *)ctx->data[0];
+#if IS_HNS
+    Pokegear_RegisterCaller(msg);
+#endif
     ShowPokenavFieldMessage(msg);
     return FALSE;
 }

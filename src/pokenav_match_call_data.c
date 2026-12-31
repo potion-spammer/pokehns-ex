@@ -160,6 +160,17 @@ static void MatchCall_BufferCallMessageText(const match_call_text_data_t *, u8 *
 static void MatchCall_BufferCallMessageTextByRematchTeam(const match_call_text_data_t *, u16, u8 *);
 static void MatchCall_GetNameAndDescByRematchIdx(u32, const u8 **, const u8 **);
 
+#if IS_HNS
+// The other New Bark hero: ETHAN for a female player, LYRA for a male player.
+static const u8 sHeroNameLyra[] = _("LYRA");
+static const u8 sHeroNameEthan[] = _("ETHAN");
+
+static const u8 *HeroContactName(void)
+{
+    return gSaveBlock2Ptr->playerGender == MALE ? sHeroNameLyra : sHeroNameEthan;
+}
+#endif
+
 #define ALWAYS_AVAILABLE 0xFFFF
 #define NO_FLAG_TO_SET   0xFFFF
 #define MATCH_CALL_TEXT_END {NULL, ALWAYS_AVAILABLE, NO_FLAG_TO_SET}
@@ -665,6 +676,115 @@ static const struct MatchCallStructTrainer sWallaceMatchCallHeader =
     .textData = sWallaceTextScripts
 };
 
+// PokeGear contacts that are registered by their first call (Pokegear_RegisterCaller in scrcmd.c)
+static const match_call_text_data_t sElmTextScripts[] = {
+    { MatchCall_Text_Elm1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Elm2, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_Elm3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    MATCH_CALL_TEXT_END
+};
+
+static const struct MatchCallStructNPC sElmMatchCallHeader =
+{
+    .type = MC_TYPE_NPC,
+    .mapSec = MAPSEC_NEW_BARK_TOWN,
+    .flag = FLAG_POKEGEAR_ELM,
+    .desc = COMPOUND_STRING("PROFESSOR"),
+    .name = COMPOUND_STRING("PROF.ELM"),
+    .textData = sElmTextScripts
+};
+
+static const match_call_text_data_t sOakTextScripts[] = {
+    { MatchCall_Text_Oak1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Oak2, FLAG_IS_KANTO_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_Oak3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    MATCH_CALL_TEXT_END
+};
+
+static const struct MatchCallStructNPC sOakMatchCallHeader =
+{
+    .type = MC_TYPE_NPC,
+    .mapSec = MAPSEC_PALLET_TOWN,
+    .flag = FLAG_POKEGEAR_OAK,
+    .desc = COMPOUND_STRING("PROFESSOR"),
+    .name = COMPOUND_STRING("PROF.OAK"),
+    .textData = sOakTextScripts
+};
+
+static const match_call_text_data_t sSilverTextScripts[] = {
+    { MatchCall_Text_Silver1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Silver2, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_Silver3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    MATCH_CALL_TEXT_END
+};
+
+static const struct MatchCallStructNPC sSilverMatchCallHeader =
+{
+    .type = MC_TYPE_NPC,
+    .mapSec = MAPSEC_MT_SILVER,
+    .flag = FLAG_POKEGEAR_SILVER,
+    .desc = COMPOUND_STRING("PROUD & DRIVEN"),
+    .name = COMPOUND_STRING("SILVER"),
+    .textData = sSilverTextScripts
+};
+
+static const match_call_text_data_t sGreenTextScripts[] = {
+    { MatchCall_Text_Green1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Green2, FLAG_RETURNED_MACHINE_PART, NO_FLAG_TO_SET },
+    { MatchCall_Text_Green3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    MATCH_CALL_TEXT_END
+};
+
+static const struct MatchCallStructNPC sGreenMatchCallHeader =
+{
+    .type = MC_TYPE_NPC,
+    .mapSec = MAPSEC_PALLET_TOWN,
+    .flag = FLAG_POKEGEAR_GREEN,
+    .desc = COMPOUND_STRING("COOL & SHARP"),
+    .name = COMPOUND_STRING("GREEN"),
+    .textData = sGreenTextScripts
+};
+
+static const match_call_text_data_t sHeroTextScripts[] = {
+    { MatchCall_Text_HeroEthan1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroEthan2, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroEthan3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    MATCH_CALL_TEXT_END
+};
+
+static const match_call_text_data_t sHeroLyraTextScripts[] = {
+    { MatchCall_Text_HeroLyra1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroLyra2, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroLyra3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    MATCH_CALL_TEXT_END
+};
+
+static const struct MatchCallStructNPC sHeroMatchCallHeader =
+{
+    .type = MC_TYPE_NPC,
+    .mapSec = MAPSEC_NEW_BARK_TOWN,
+    .flag = FLAG_POKEGEAR_HERO,
+    .desc = COMPOUND_STRING("NEIGHBOR"),
+    .name = NULL /* set per player gender */,
+    .textData = sHeroTextScripts
+};
+
+static const match_call_text_data_t sMrPokemonTextScripts[] = {
+    { MatchCall_Text_MrPokemon1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_MrPokemon2, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    MATCH_CALL_TEXT_END
+};
+
+static const struct MatchCallStructNPC sMrPokemonMatchCallHeader =
+{
+    .type = MC_TYPE_NPC,
+    .mapSec = MAPSEC_CHERRYGROVE_CITY,
+    .flag = FLAG_POKEGEAR_MR_POKEMON,
+    .desc = COMPOUND_STRING("ENTHUSIASTIC"),
+    .name = COMPOUND_STRING("MR.POKéMON"),
+    .textData = sMrPokemonTextScripts
+};
+
 static const match_call_t sMatchCallHeaders[] = {
     [MC_HEADER_MR_STONE]   = {.npc    = &sMrStoneMatchCallHeader},
     [MC_HEADER_PROF_BIRCH] = {.birch  = &sProfBirchMatchCallHeader},
@@ -688,7 +808,13 @@ static const match_call_t sMatchCallHeaders[] = {
     [MC_HEADER_PHOEBE]     = {.leader = &sPhoebeMatchCallHeader},
     [MC_HEADER_GLACIA]     = {.leader = &sGlaciaMatchCallHeader},
     [MC_HEADER_DRAKE]      = {.leader = &sDrakeMatchCallHeader},
-    [MC_HEADER_WALLACE]    = {.leader = &sWallaceMatchCallHeader}
+    [MC_HEADER_WALLACE]    = {.leader = &sWallaceMatchCallHeader},
+    [MC_HEADER_ELM]        = {.npc    = &sElmMatchCallHeader},
+    [MC_HEADER_OAK]        = {.npc    = &sOakMatchCallHeader},
+    [MC_HEADER_SILVER]     = {.npc    = &sSilverMatchCallHeader},
+    [MC_HEADER_GREEN]      = {.npc    = &sGreenMatchCallHeader},
+    [MC_HEADER_HERO]       = {.npc    = &sHeroMatchCallHeader},
+    [MC_HEADER_MR_POKEMON] = {.npc    = &sMrPokemonMatchCallHeader}
 };
 
 #else // Emerald
@@ -1563,6 +1689,11 @@ void MatchCall_GetMessage(u32 idx, u8 *dest)
 static void MatchCall_GetMessage_NPC(match_call_t matchCall, u8 *dest)
 {
 #if IS_HNS
+    if (matchCall.npc == &sHeroMatchCallHeader && gSaveBlock2Ptr->playerGender == MALE)
+    {
+        MatchCall_BufferCallMessageText(sHeroLyraTextScripts, dest);
+        return;
+    }
     if (matchCall.npc == &sPartnerMatchCallHeader && FlagGet(FLAG_PARTNER_DECLINED))
     {
         MatchCall_BufferCallMessageText(sPartnerFriendTextScripts, dest);
@@ -1669,6 +1800,10 @@ static void MatchCall_GetNameAndDesc_NPC(match_call_t matchCall, const u8 **desc
 {
     *desc = matchCall.npc->desc;
     *name = matchCall.npc->name;
+#if IS_HNS
+    if (matchCall.npc == &sHeroMatchCallHeader)
+        *name = HeroContactName();
+#endif
 }
 
 static void MatchCall_GetNameAndDesc_Trainer(match_call_t matchCall, const u8 **desc, const u8 **name)

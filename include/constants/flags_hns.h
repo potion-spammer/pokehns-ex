@@ -1699,6 +1699,14 @@
 #define FLAG_TOURIST_HIDE_7                          (HOENN_FLAGS_START + 1006)
 #define FLAG_TOURIST_HIDE_8                          (HOENN_FLAGS_START + 1007)
 
+// PokeGear contacts: set the first time that person phones you (see Pokegear_RegisterCaller in scrcmd.c)
+#define FLAG_POKEGEAR_ELM                            (HOENN_FLAGS_START + 1008)
+#define FLAG_POKEGEAR_OAK                            (HOENN_FLAGS_START + 1009)
+#define FLAG_POKEGEAR_SILVER                         (HOENN_FLAGS_START + 1010)
+#define FLAG_POKEGEAR_GREEN                          (HOENN_FLAGS_START + 1011)
+#define FLAG_POKEGEAR_HERO                           (HOENN_FLAGS_START + 1012)
+#define FLAG_POKEGEAR_MR_POKEMON                     (HOENN_FLAGS_START + 1013)
+
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)
 #define FLAG_FOSSIL_RESTORER_MET                   (HOENN_FLAGS_START + 851)
 #define FLAG_MET_DIVING_TREASURE_HUNTER             (HOENN_FLAGS_START + 98)
