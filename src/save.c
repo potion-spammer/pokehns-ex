@@ -91,7 +91,9 @@ STATIC_ASSERT(sizeof(struct SaveBlock3) <= SAVE_BLOCK_3_CHUNK_SIZE * NUM_SECTORS
 // to skip the tail of a partly-filled byte, plus the 8 bits of trailing padding.
 // If this fires, that headroom is gone and the new setting needs a save
 // migration rather than another field.
-STATIC_ASSERT(sizeof(struct ChallengeSettings) == 32, ChallengeSettingsLayoutPinned);
+// Hoenn Nuzlocke zones: nuzlockeEncounterFlags grew from 16 to 24 bytes (32 -> 40 bytes),
+// so saves made before that change must be started fresh.
+STATIC_ASSERT(sizeof(struct ChallengeSettings) == 40, ChallengeSettingsLayoutPinned);
 STATIC_ASSERT(sizeof(struct SaveBlock2) <= SECTOR_DATA_SIZE, SaveBlock2FreeSpace);
 STATIC_ASSERT(sizeof(struct SaveBlock1) <= SECTOR_DATA_SIZE * (SECTOR_ID_SAVEBLOCK1_END - SECTOR_ID_SAVEBLOCK1_START + 1), SaveBlock1FreeSpace);
 STATIC_ASSERT(sizeof(struct PokemonStorage) <= SECTOR_DATA_SIZE * (SECTOR_ID_PKMN_STORAGE_END - SECTOR_ID_PKMN_STORAGE_START + 1), PokemonStorageFreeSpace);

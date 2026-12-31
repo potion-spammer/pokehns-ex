@@ -24,7 +24,7 @@ EWRAM_DATA u8 OneTypeChallengeCaptureBlocked = FALSE;
 // Only locations with wild encounters should be listed.
 // Egg hatching counts as an encounter in the hatching zone.
 // Special/gift Pokemon do NOT consume the zone's encounter.
-static const u8 sNuzlockeLUT[] =
+static const u8 sNuzlockeLUT[MAPSEC_COUNT] =
 {
 #if IS_HNS
     // Kanto Routes
@@ -149,8 +149,74 @@ static const u8 sNuzlockeLUT[] =
     [MAPSEC_ROUTE_50] = 0x6D,
     [MAPSEC_NEW_SINJOH] = 0x6E,
     [MAPSEC_SINJOH_RUINS] = 0x6F,
-    // Max bit index: 0x6F (112 bits). nuzlockeEncounterFlags[16] supports up to 0x7F (128 bits).
-    // If you exceed 0x7F, grow nuzlockeEncounterFlags in include/global.h.
+    // Hoenn Routes
+    [MAPSEC_ROUTE_101] = 0x70,
+    [MAPSEC_ROUTE_102] = 0x71,
+    [MAPSEC_ROUTE_103] = 0x72,
+    [MAPSEC_ROUTE_104] = 0x73,
+    [MAPSEC_ROUTE_105] = 0x74,
+    [MAPSEC_ROUTE_106] = 0x75,
+    [MAPSEC_ROUTE_107] = 0x76,
+    [MAPSEC_ROUTE_108] = 0x77,
+    [MAPSEC_ROUTE_109] = 0x78,
+    [MAPSEC_ROUTE_110] = 0x79,
+    [MAPSEC_ROUTE_111] = 0x7A,
+    [MAPSEC_ROUTE_112] = 0x7B,
+    [MAPSEC_ROUTE_113] = 0x7C,
+    [MAPSEC_ROUTE_114] = 0x7D,
+    [MAPSEC_ROUTE_115] = 0x7E,
+    [MAPSEC_ROUTE_116] = 0x7F,
+    [MAPSEC_ROUTE_117] = 0x80,
+    [MAPSEC_ROUTE_118] = 0x81,
+    [MAPSEC_ROUTE_119] = 0x82,
+    [MAPSEC_ROUTE_120] = 0x83,
+    [MAPSEC_ROUTE_121] = 0x84,
+    [MAPSEC_ROUTE_122] = 0x85,
+    [MAPSEC_ROUTE_123] = 0x86,
+    [MAPSEC_ROUTE_124] = 0x87,
+    [MAPSEC_ROUTE_125] = 0x88,
+    [MAPSEC_ROUTE_126] = 0x89,
+    [MAPSEC_ROUTE_127] = 0x8A,
+    [MAPSEC_ROUTE_128] = 0x8B,
+    [MAPSEC_ROUTE_129] = 0x8C,
+    [MAPSEC_ROUTE_130] = 0x8D,
+    [MAPSEC_ROUTE_131] = 0x8E,
+    [MAPSEC_ROUTE_132] = 0x8F,
+    [MAPSEC_ROUTE_133] = 0x90,
+    [MAPSEC_ROUTE_134] = 0x91,
+    // Hoenn Towns and Cities (surfing and fishing)
+    [MAPSEC_DEWFORD_TOWN] = 0x92,
+    [MAPSEC_EVER_GRANDE_CITY] = 0x93,
+    [MAPSEC_LILYCOVE_CITY] = 0x94,
+    [MAPSEC_MOSSDEEP_CITY] = 0x95,
+    [MAPSEC_PACIFIDLOG_TOWN] = 0x96,
+    [MAPSEC_PETALBURG_CITY] = 0x97,
+    [MAPSEC_SLATEPORT_CITY] = 0x98,
+    [MAPSEC_SOOTOPOLIS_CITY] = 0x99,
+    // Hoenn Dungeons and Underwater
+    [MAPSEC_ABANDONED_SHIP] = 0x9A,
+    [MAPSEC_ALTERING_CAVE] = 0x9B,
+    [MAPSEC_ARTISAN_CAVE] = 0x9C,
+    [MAPSEC_CAVE_OF_ORIGIN] = 0x9D,
+    [MAPSEC_DESERT_UNDERPASS] = 0x9E,
+    [MAPSEC_FIERY_PATH] = 0x9F,
+    [MAPSEC_GRANITE_CAVE] = 0xA0,
+    [MAPSEC_JAGGED_PASS] = 0xA1,
+    [MAPSEC_MAGMA_HIDEOUT] = 0xA2,
+    [MAPSEC_METEOR_FALLS] = 0xA3,
+    [MAPSEC_MIRAGE_TOWER] = 0xA4,
+    [MAPSEC_MT_PYRE] = 0xA5,
+    [MAPSEC_NEW_MAUVILLE] = 0xA6,
+    [MAPSEC_PETALBURG_WOODS] = 0xA7,
+    [MAPSEC_RUSTURF_TUNNEL] = 0xA8,
+    [MAPSEC_SEAFLOOR_CAVERN] = 0xA9,
+    [MAPSEC_SHOAL_CAVE] = 0xAA,
+    [MAPSEC_SKY_PILLAR] = 0xAB,
+    [MAPSEC_UNDERWATER_124] = 0xAC,
+    [MAPSEC_UNDERWATER_126] = 0xAD,
+    [MAPSEC_VICTORY_ROAD] = 0xAE,
+    // Max bit index: 0xAE (175 bits). nuzlockeEncounterFlags[24] supports up to 0xBF (192 bits).
+    // If you exceed 0xBF, grow nuzlockeEncounterFlags in include/global.h.
 
 #else
     // Hoenn Routes
@@ -313,8 +379,26 @@ bool8 IsNuzlockeNicknamingActive(void)
     return cs->tx_Nuzlocke_Nicknaming;
 }
 
+// The table is zero-filled, and 0 is also the first zone's bit. A section that is not in the
+// table (towns, gyms, anything without wild encounters) therefore has no zone: it must not
+// read, set or clear another zone's bit, and a section past the table must not be read at all.
+#if IS_HNS
+#define NUZLOCKE_FIRST_ZONE_MAPSEC MAPSEC_ROUTE_1
+#else
+#define NUZLOCKE_FIRST_ZONE_MAPSEC MAPSEC_ROUTE_101
+#endif
+
+static bool8 NuzlockeHasZone(u16 mapsec)
+{
+    if (mapsec >= MAPSEC_COUNT)
+        return FALSE;
+    return sNuzlockeLUT[mapsec] != 0 || mapsec == NUZLOCKE_FIRST_ZONE_MAPSEC;
+}
+
 u8 NuzlockeFlagSet(u16 mapsec)
 {
+    if (!NuzlockeHasZone(mapsec))
+        return 0;
     u16 id = sNuzlockeLUT[mapsec];
     u8 *ptr = &gSaveBlock3Ptr->challengeSettings.nuzlockeEncounterFlags[id / 8];
 
@@ -324,6 +408,8 @@ u8 NuzlockeFlagSet(u16 mapsec)
 
 u8 NuzlockeFlagClear(u16 mapsec)
 {
+    if (!NuzlockeHasZone(mapsec))
+        return 0;
     u16 id = sNuzlockeLUT[mapsec];
     u8 *ptr = &gSaveBlock3Ptr->challengeSettings.nuzlockeEncounterFlags[id / 8];
 
@@ -333,6 +419,8 @@ u8 NuzlockeFlagClear(u16 mapsec)
 
 u8 NuzlockeFlagGet(u16 mapsec)
 {
+    if (!NuzlockeHasZone(mapsec))
+        return 0;
     u16 id = sNuzlockeLUT[mapsec];
     u8 *ptr = &gSaveBlock3Ptr->challengeSettings.nuzlockeEncounterFlags[id / 8];
 
