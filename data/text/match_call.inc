@@ -3164,20 +3164,30 @@ MatchCall_Text_PartnerHnsRumor2::
 	.string "MAXIE anymore.\p"
 	.string "Something's off. Watch your back.$"
 
-@ ---- PokeGear contacts registered by their first call (Elm, Oak, Silver, Green, the other hero, Mr. Pokemon) ----
+@ ---- PokeGear call-back tables: a few lines per contact; one is picked at random from those unlocked so far ----
 MatchCall_Text_Elm1::
-	.string "PROF.ELM: {PLAYER}! Good, you saved\n"
-	.string "my number. Call any time.\p"
-	.string "Your POKéMON's health comes first.\n"
-	.string "Everything else can wait.$"
+	.string "PROF.ELM: {PLAYER}! Good timing.\n"
+	.string "I was just updating my notes.\p"
+	.string "How are your POKéMON? Keep them\n"
+	.string "well fed and well rested.$"
 
 MatchCall_Text_Elm2::
-	.string "PROF.ELM: {PLAYER}, the whole lab is\n"
+	.string "PROF.ELM: Hello? Oh, it's you!\p"
+	.string "Remember to heal at POKéMON\n"
+	.string "CENTERS. Prevention beats cure.$"
+
+MatchCall_Text_Elm3::
+	.string "PROF.ELM: Any new discoveries?\p"
+	.string "Send me notes, even small ones.\n"
+	.string "The small ones add up!$"
+
+MatchCall_Text_Elm4::
+	.string "PROF.ELM: The whole lab is still\n"
 	.string "talking about your League win!\p"
 	.string "You've given my research more data\n"
 	.string "than I ever hoped for.$"
 
-MatchCall_Text_Elm3::
+MatchCall_Text_Elm5::
 	.string "PROF.ELM: HOENN? That's a long way\n"
 	.string "from NEW BARK, {PLAYER}.\p"
 	.string "Send me notes on any POKéMON you\n"
@@ -3190,44 +3200,77 @@ MatchCall_Text_Oak1::
 	.string "project. Keep filling it in!$"
 
 MatchCall_Text_Oak2::
+	.string "OAK: Hm? Oh, {PLAYER}!\p"
+	.string "I was just reading about POKéMON\n"
+	.string "habitats. Fascinating field.$"
+
+MatchCall_Text_Oak3::
+	.string "OAK: Remember, a POKéMON is a\n"
+	.string "partner, not a tool.\p"
+	.string "Treat yours with respect, and\n"
+	.string "they'll do the same.$"
+
+MatchCall_Text_Oak4::
 	.string "OAK: A KANTO champion! My old\n"
 	.string "rival's grandson would be proud.\p"
 	.string "Well, he'd never say so.\n"
 	.string "But I will.$"
 
-MatchCall_Text_Oak3::
+MatchCall_Text_Oak5::
 	.string "OAK: HOENN, now! Even PROF. BIRCH\n"
 	.string "writes to me about you.\p"
 	.string "Three regions in one journey.\n"
 	.string "Remarkable.$"
 
 MatchCall_Text_Silver1::
-	.string "SILVER: …What. You called me.\p"
-	.string "Don't expect a long talk.\n"
-	.string "I'm training.$"
+	.string "SILVER: …What. You called me?\p"
+	.string "I'm training. Don't call again\n"
+	.string "for no reason.$"
 
 MatchCall_Text_Silver2::
-	.string "SILVER: You beat the JOHTO LEAGUE.\p"
-	.string "Fine. I noticed.\n"
-	.string "Don't let it go to your head.$"
+	.string "SILVER: …I have nothing to say\n"
+	.string "to you.\p"
+	.string "…Click.$"
 
 MatchCall_Text_Silver3::
+	.string "SILVER: We're not friends.\n"
+	.string "I don't know why you keep\l"
+	.string "trying.\p"
+	.string "…Click.$"
+
+MatchCall_Text_Silver4::
+	.string "SILVER: You won the JOHTO LEAGUE.\n"
+	.string "I noticed. Don't expect more.\p"
+	.string "…Click.$"
+
+MatchCall_Text_Silver5::
 	.string "SILVER: I keep hearing your name,\n"
 	.string "even this far from home.\p"
-	.string "…Keep winning. I'm still catching\n"
-	.string "up.$"
+	.string "…Don't read into it.\n"
+	.string "…Click.$"
 
 MatchCall_Text_Green1::
 	.string "GREEN: {PLAYER}. It's you.\p"
-	.string "I'm busy at the PALLET lab, but I\n"
-	.string "can spare a minute.$"
+	.string "I'm busy, but I can spare a\n"
+	.string "minute. What's up?$"
 
 MatchCall_Text_Green2::
+	.string "GREEN: Hey! I was just about to\n"
+	.string "play a prank on someone.\p"
+	.string "Want to hear it? …Too late,\n"
+	.string "I'll tell you next time.$"
+
+MatchCall_Text_Green3::
+	.string "GREEN: Don't slack off, {PLAYER}.\n"
+	.string "I'm keeping an eye on your\l"
+	.string "progress, you know.$"
+
+MatchCall_Text_Green4::
 	.string "GREEN: The MAGNET TRAIN keeps\n"
 	.string "JOHTO and KANTO close, {PLAYER}.\p"
 	.string "That's your doing. Good work.$"
 
-MatchCall_Text_Green3::
+MatchCall_Text_Green5::
 	.string "GREEN: HOENN, huh? Don't let the\n"
 	.string "heat slow you down.\p"
 	.string "And watch for TEAM ROCKET. They\n"
@@ -3239,11 +3282,23 @@ MatchCall_Text_HeroEthan1::
 	.string "Come visit when you can!$"
 
 MatchCall_Text_HeroEthan2::
-	.string "ETHAN: You're the JOHTO\n"
-	.string "champion! I knew it, {PLAYER}!\p"
-	.string "Everyone back home is so proud.$"
+	.string "ETHAN: Oh! {PLAYER}!\p"
+	.string "I just caught something new.\n"
+	.string "I'll show you next time!$"
 
 MatchCall_Text_HeroEthan3::
+	.string "ETHAN: Are you eating properly?\n"
+	.string "Don't forget to heal your\l"
+	.string "POKéMON!\p"
+	.string "My mom nags me, so now I'm\n"
+	.string "nagging you.$"
+
+MatchCall_Text_HeroEthan4::
+	.string "ETHAN: You're the JOHTO champion!\n"
+	.string "I knew it, {PLAYER}!\p"
+	.string "Everyone back home is so proud.$"
+
+MatchCall_Text_HeroEthan5::
 	.string "ETHAN: KANTO, HOENN… you're\n"
 	.string "going everywhere, {PLAYER}!\p"
 	.string "Send me a postcard from every town.$"
@@ -3254,11 +3309,23 @@ MatchCall_Text_HeroLyra1::
 	.string "Come visit when you can!$"
 
 MatchCall_Text_HeroLyra2::
-	.string "LYRA: You're the JOHTO\n"
-	.string "champion! I knew it, {PLAYER}!\p"
-	.string "Everyone back home is so proud.$"
+	.string "LYRA: Oh! {PLAYER}!\p"
+	.string "I just caught something new.\n"
+	.string "I'll show you next time!$"
 
 MatchCall_Text_HeroLyra3::
+	.string "LYRA: Are you eating properly?\n"
+	.string "Don't forget to heal your\l"
+	.string "POKéMON!\p"
+	.string "My mom nags me, so now I'm\n"
+	.string "nagging you.$"
+
+MatchCall_Text_HeroLyra4::
+	.string "LYRA: You're the JOHTO champion!\n"
+	.string "I knew it, {PLAYER}!\p"
+	.string "Everyone back home is so proud.$"
+
+MatchCall_Text_HeroLyra5::
 	.string "LYRA: KANTO, HOENN… you're\n"
 	.string "going everywhere, {PLAYER}!\p"
 	.string "Send me a postcard from every town.$"
@@ -3269,6 +3336,19 @@ MatchCall_Text_MrPokemon1::
 	.string "show you. Visit any time.$"
 
 MatchCall_Text_MrPokemon2::
+	.string "MR. POKéMON: Ah, my favorite\n"
+	.string "trainer! Still collecting\l"
+	.string "curiosities?\p"
+	.string "Bring me anything strange you find.$"
+
+MatchCall_Text_MrPokemon3::
 	.string "MR. POKéMON: Champion {PLAYER}!\p"
 	.string "My research needs a trainer like\n"
 	.string "you. Come by when you can.$"
+
+MatchCall_Text_MrPokemon4::
+	.string "MR. POKéMON: Between us, I think\n"
+	.string "there's more to this region's\l"
+	.string "history than the books say.\p"
+	.string "I'll tell you more in person.$"
+

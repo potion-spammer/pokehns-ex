@@ -679,8 +679,10 @@ static const struct MatchCallStructTrainer sWallaceMatchCallHeader =
 // PokeGear contacts that are registered by their first call (Pokegear_RegisterCaller in scrcmd.c)
 static const match_call_text_data_t sElmTextScripts[] = {
     { MatchCall_Text_Elm1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
-    { MatchCall_Text_Elm2, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
-    { MatchCall_Text_Elm3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    { MatchCall_Text_Elm2, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Elm3, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Elm4, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_Elm5, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
     MATCH_CALL_TEXT_END
 };
 
@@ -696,8 +698,10 @@ static const struct MatchCallStructNPC sElmMatchCallHeader =
 
 static const match_call_text_data_t sOakTextScripts[] = {
     { MatchCall_Text_Oak1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
-    { MatchCall_Text_Oak2, FLAG_IS_KANTO_CHAMPION, NO_FLAG_TO_SET },
-    { MatchCall_Text_Oak3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    { MatchCall_Text_Oak2, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Oak3, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Oak4, FLAG_IS_KANTO_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_Oak5, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
     MATCH_CALL_TEXT_END
 };
 
@@ -713,8 +717,10 @@ static const struct MatchCallStructNPC sOakMatchCallHeader =
 
 static const match_call_text_data_t sSilverTextScripts[] = {
     { MatchCall_Text_Silver1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
-    { MatchCall_Text_Silver2, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
-    { MatchCall_Text_Silver3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    { MatchCall_Text_Silver2, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Silver3, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Silver4, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_Silver5, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
     MATCH_CALL_TEXT_END
 };
 
@@ -730,8 +736,10 @@ static const struct MatchCallStructNPC sSilverMatchCallHeader =
 
 static const match_call_text_data_t sGreenTextScripts[] = {
     { MatchCall_Text_Green1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
-    { MatchCall_Text_Green2, FLAG_RETURNED_MACHINE_PART, NO_FLAG_TO_SET },
-    { MatchCall_Text_Green3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    { MatchCall_Text_Green2, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Green3, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_Green4, FLAG_RETURNED_MACHINE_PART, NO_FLAG_TO_SET },
+    { MatchCall_Text_Green5, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
     MATCH_CALL_TEXT_END
 };
 
@@ -747,15 +755,19 @@ static const struct MatchCallStructNPC sGreenMatchCallHeader =
 
 static const match_call_text_data_t sHeroTextScripts[] = {
     { MatchCall_Text_HeroEthan1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
-    { MatchCall_Text_HeroEthan2, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
-    { MatchCall_Text_HeroEthan3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroEthan2, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroEthan3, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroEthan4, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroEthan5, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
     MATCH_CALL_TEXT_END
 };
 
 static const match_call_text_data_t sHeroLyraTextScripts[] = {
     { MatchCall_Text_HeroLyra1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
-    { MatchCall_Text_HeroLyra2, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
-    { MatchCall_Text_HeroLyra3, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroLyra2, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroLyra3, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroLyra4, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_HeroLyra5, FLAG_VISITED_LILYCOVE_CITY, NO_FLAG_TO_SET },
     MATCH_CALL_TEXT_END
 };
 
@@ -771,7 +783,9 @@ static const struct MatchCallStructNPC sHeroMatchCallHeader =
 
 static const match_call_text_data_t sMrPokemonTextScripts[] = {
     { MatchCall_Text_MrPokemon1, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
-    { MatchCall_Text_MrPokemon2, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_MrPokemon2, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
+    { MatchCall_Text_MrPokemon3, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
+    { MatchCall_Text_MrPokemon4, FLAG_IS_CHAMPION, NO_FLAG_TO_SET },
     MATCH_CALL_TEXT_END
 };
 
@@ -1686,12 +1700,36 @@ void MatchCall_GetMessage(u32 idx, u8 *dest)
     sMatchCall_GetMessageFunctions[i](matchCall, dest);
 }
 
+// The new contacts have several lines each: one is picked at random from those the story has unlocked.
+static void MatchCall_BufferRandomCallText(const match_call_text_data_t *textData, u8 *dest)
+{
+    u32 i, n = 0;
+    u8 ok[16];
+
+    for (i = 0; textData[i].text != NULL && n < ARRAY_COUNT(ok); i++)
+        if (textData[i].availabilityFlag == ALWAYS_AVAILABLE || FlagGet(textData[i].availabilityFlag))
+            ok[n++] = i;
+    StringExpandPlaceholders(dest, textData[ok[Random() % n]].text);
+}
+
+static bool32 MatchCall_IsRandomLineContact(match_call_t matchCall)
+{
+    return matchCall.npc == &sElmMatchCallHeader || matchCall.npc == &sOakMatchCallHeader
+        || matchCall.npc == &sSilverMatchCallHeader || matchCall.npc == &sGreenMatchCallHeader
+        || matchCall.npc == &sHeroMatchCallHeader || matchCall.npc == &sMrPokemonMatchCallHeader;
+}
+
 static void MatchCall_GetMessage_NPC(match_call_t matchCall, u8 *dest)
 {
 #if IS_HNS
     if (matchCall.npc == &sHeroMatchCallHeader && gSaveBlock2Ptr->playerGender == MALE)
     {
-        MatchCall_BufferCallMessageText(sHeroLyraTextScripts, dest);
+        MatchCall_BufferRandomCallText(sHeroLyraTextScripts, dest);
+        return;
+    }
+    if (MatchCall_IsRandomLineContact(matchCall))
+    {
+        MatchCall_BufferRandomCallText(matchCall.npc->textData, dest);
         return;
     }
     if (matchCall.npc == &sPartnerMatchCallHeader && FlagGet(FLAG_PARTNER_DECLINED))

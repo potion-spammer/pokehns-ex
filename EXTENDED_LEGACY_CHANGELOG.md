@@ -194,3 +194,7 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - The other New Bark hero is registered the first time you talk to them in New Bark Town. This needs the PokeGear first. The Goldenrod meeting is the backup.
 - GREEN is registered the first time you meet her (Cherrygrove, Pallet, Goldenrod, Mt. Moon, Lavender or Mt. Silver). Each registration plays the same fanfare and message as the partner's.
 - Registering at the first call still works as a fallback for any caller.
+
+### PokeGear: call-back lines
+- Each new contact has a small table of lines. When you call them, one is picked at random from the lines unlocked so far (start, League champion, KANTO champion for Oak, Hoenn).
+- SILVER is the exception. You aren't friends, so he's curt and hangs up on you ("We're not friends… Click.").
