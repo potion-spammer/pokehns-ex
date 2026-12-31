@@ -32,7 +32,7 @@
   ],
   "object_events": [
     {
-      "graphics_id": "OBJ_EVENT_GFX_SAILOR",
+      "graphics_id": "OBJ_EVENT_GFX_SAILOR_HNS",
       "x": 38,
       "y": 12,
       "elevation": 5,
@@ -84,7 +84,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_GIRL_1",
+      "graphics_id": "OBJ_EVENT_GFX_GIRL_1_HNS",
       "x": 45,
       "y": 18,
       "elevation": 7,
@@ -123,7 +123,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_WOMAN_1",
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_1_HNS",
       "x": 56,
       "y": 21,
       "elevation": 7,
@@ -136,7 +136,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_BOY_2",
+      "graphics_id": "OBJ_EVENT_GFX_BOY_2_HNS",
       "x": 23,
       "y": 13,
       "elevation": 5,
@@ -219,7 +219,7 @@
       "flag": "FLAG_HIDE_MOSSDEEP_CITY_TEAM_MAGMA"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT",
+      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_HNS",
       "x": 19,
       "y": 25,
       "elevation": 3,
@@ -233,7 +233,7 @@
     },
     {
       "local_id": "LOCALID_MOSSDEEP_SCOTT",
-      "graphics_id": "OBJ_EVENT_GFX_SCOTT",
+      "graphics_id": "OBJ_EVENT_GFX_SCOTT_HNS",
       "x": 61,
       "y": 29,
       "elevation": 5,
@@ -246,7 +246,7 @@
       "flag": "FLAG_HIDE_MOSSDEEP_CITY_SCOTT"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT",
+      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_HNS",
       "x": 31,
       "y": 29,
       "elevation": 3,

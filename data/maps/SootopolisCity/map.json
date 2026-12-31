@@ -100,7 +100,7 @@
     },
     {
       "local_id": "LOCALID_SOOTOPOLIS_STEVEN",
-      "graphics_id": "OBJ_EVENT_GFX_STEVEN",
+      "graphics_id": "OBJ_EVENT_GFX_STEVEN_HNS",
       "x": 20,
       "y": 36,
       "elevation": 3,
@@ -198,7 +198,7 @@
     },
     {
       "local_id": "LOCALID_SOOTOPOLIS_BLACK_BELT",
-      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT",
+      "graphics_id": "OBJ_EVENT_GFX_BLACK_BELT_HNS",
       "x": 17,
       "y": 40,
       "elevation": 3,
@@ -212,7 +212,7 @@
     },
     {
       "local_id": "LOCALID_SOOTOPOLIS_BOY_2",
-      "graphics_id": "OBJ_EVENT_GFX_BOY_2",
+      "graphics_id": "OBJ_EVENT_GFX_BOY_2_HNS",
       "x": 19,
       "y": 37,
       "elevation": 3,

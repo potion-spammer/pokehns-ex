@@ -216,3 +216,7 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - Department stores (Celadon, Goldenrod, Lilycove) and the Goldenrod Radio Tower use the Silph Co. picture (tools/gen_location_previews.py).
 - Added missing region map sections so these Hoenn areas have a name: Aqua/Magma Hideout, Mirage Tower, Artisan/Marine/Terra/Altering Caves, Desert Underpass, Navel Rock, underwater areas.
 - Saffron's Silph Co. uses the Silph Co. picture, and Lavender's Radio Tower (the old Pokémon Tower) uses the Pokémon Tower picture.
+
+## Hoenn townsfolk use the Heart & Soul sprites
+- 729 Hoenn characters on 238 maps now use the Heart & Soul version of their sprite when one exists (sailors, fishermen, hikers, nurses, Mart clerks, Steven, and so on), so they match Johto and Kanto.
+- Left on the original art on purpose: Aqua and Magma members, Archie, Maxie, and field objects that moves check by sprite (cuttable trees, smashable rocks, boulders, item balls).

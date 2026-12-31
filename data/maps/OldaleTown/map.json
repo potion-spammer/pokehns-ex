@@ -46,7 +46,7 @@
     },
     {
       "local_id": "LOCALID_OLDALE_MART_EMPLOYEE",
-      "graphics_id": "OBJ_EVENT_GFX_MART_EMPLOYEE",
+      "graphics_id": "OBJ_EVENT_GFX_MART_EMPLOYEE_HNS",
       "x": 13,
       "y": 7,
       "elevation": 3,

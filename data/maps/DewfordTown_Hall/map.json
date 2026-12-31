@@ -29,7 +29,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2_HNS",
       "x": 1,
       "y": 5,
       "elevation": 0,
@@ -70,7 +70,7 @@
     },
     {
       "local_id": "LOCALID_DEWFORD_HALL_TWIN",
-      "graphics_id": "OBJ_EVENT_GFX_TWIN",
+      "graphics_id": "OBJ_EVENT_GFX_TWIN_HNS",
       "x": 5,
       "y": 2,
       "elevation": 3,
@@ -83,7 +83,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_LITTLE_BOY",
+      "graphics_id": "OBJ_EVENT_GFX_LITTLE_BOY_HNS",
       "x": 14,
       "y": 7,
       "elevation": 0,
@@ -111,7 +111,7 @@
     },
     {
       "local_id": "LOCALID_DEWFORD_HALL_PSYCHIC_M",
-      "graphics_id": "OBJ_EVENT_GFX_PSYCHIC_M",
+      "graphics_id": "OBJ_EVENT_GFX_PSYCHIC_M_HNS",
       "x": 15,
       "y": 3,
       "elevation": 3,

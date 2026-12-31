@@ -17,7 +17,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_LILYCOVE_HARBOR_ATTENDANT",
-      "graphics_id": "OBJ_EVENT_GFX_BEAUTY",
+      "graphics_id": "OBJ_EVENT_GFX_BEAUTY_HNS",
       "x": 8,
       "y": 10,
       "elevation": 3,
@@ -44,7 +44,7 @@
       "flag": "FLAG_HIDE_LILYCOVE_HARBOR_SSTIDAL"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SAILOR",
+      "graphics_id": "OBJ_EVENT_GFX_SAILOR_HNS",
       "x": 3,
       "y": 13,
       "elevation": 3,
@@ -58,7 +58,7 @@
     },
     {
       "local_id": "LOCALID_LILYCOVE_HARBOR_FERRY_SAILOR",
-      "graphics_id": "OBJ_EVENT_GFX_SAILOR",
+      "graphics_id": "OBJ_EVENT_GFX_SAILOR_HNS",
       "x": 8,
       "y": 10,
       "elevation": 3,
@@ -85,7 +85,7 @@
       "flag": "FLAG_HIDE_LILYCOVE_HARBOR_EVENT_TICKET_TAKER"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SAILOR",
+      "graphics_id": "OBJ_EVENT_GFX_SAILOR_HNS",
       "x": 6,
       "y": 12,
       "elevation": 0,

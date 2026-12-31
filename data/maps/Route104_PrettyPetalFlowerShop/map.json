@@ -17,7 +17,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_FLOWER_SHOP_OWNER",
-      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2_HNS",
       "x": 0,
       "y": 3,
       "elevation": 3,
@@ -43,7 +43,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_GIRL_1",
+      "graphics_id": "OBJ_EVENT_GFX_GIRL_1_HNS",
       "x": 11,
       "y": 6,
       "elevation": 4,

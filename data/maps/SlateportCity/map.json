@@ -33,7 +33,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_SLATEPORT_FAT_MAN",
-      "graphics_id": "OBJ_EVENT_GFX_FAT_MAN",
+      "graphics_id": "OBJ_EVENT_GFX_FAT_MAN_HNS",
       "x": 21,
       "y": 11,
       "elevation": 3,
@@ -102,7 +102,7 @@
     },
     {
       "local_id": "LOCALID_SLATEPORT_COOK",
-      "graphics_id": "OBJ_EVENT_GFX_COOK",
+      "graphics_id": "OBJ_EVENT_GFX_COOK_HNS",
       "x": 5,
       "y": 43,
       "elevation": 3,
@@ -116,7 +116,7 @@
     },
     {
       "local_id": "LOCALID_SLATEPORT_OLD_WOMAN",
-      "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN",
+      "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN_HNS",
       "x": 20,
       "y": 37,
       "elevation": 3,
@@ -130,7 +130,7 @@
     },
     {
       "local_id": "LOCALID_SLATEPORT_GIRL",
-      "graphics_id": "OBJ_EVENT_GFX_GIRL_1",
+      "graphics_id": "OBJ_EVENT_GFX_GIRL_1_HNS",
       "x": 8,
       "y": 42,
       "elevation": 3,
@@ -185,7 +185,7 @@
       "flag": "FLAG_HIDE_SLATEPORT_CITY_CAPTAIN_STERN"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SAILOR",
+      "graphics_id": "OBJ_EVENT_GFX_SAILOR_HNS",
       "x": 37,
       "y": 41,
       "elevation": 3,
@@ -198,7 +198,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_SAILOR",
+      "graphics_id": "OBJ_EVENT_GFX_SAILOR_HNS",
       "x": 28,
       "y": 46,
       "elevation": 3,
@@ -291,7 +291,7 @@
       "flag": "FLAG_HIDE_SLATEPORT_CITY_TEAM_AQUA"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MART_EMPLOYEE",
+      "graphics_id": "OBJ_EVENT_GFX_MART_EMPLOYEE_HNS",
       "x": 6,
       "y": 38,
       "elevation": 3,
@@ -304,7 +304,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MART_EMPLOYEE",
+      "graphics_id": "OBJ_EVENT_GFX_MART_EMPLOYEE_HNS",
       "x": 5,
       "y": 51,
       "elevation": 3,
@@ -343,7 +343,7 @@
       "flag": "0"
     },
     {
-      "graphics_id": "OBJ_EVENT_GFX_MART_EMPLOYEE",
+      "graphics_id": "OBJ_EVENT_GFX_MART_EMPLOYEE_HNS",
       "x": 11,
       "y": 47,
       "elevation": 3,
@@ -495,7 +495,7 @@
     },
     {
       "local_id": "LOCALID_SLATEPORT_SCOTT",
-      "graphics_id": "OBJ_EVENT_GFX_SCOTT",
+      "graphics_id": "OBJ_EVENT_GFX_SCOTT_HNS",
       "x": 10,
       "y": 12,
       "elevation": 0,

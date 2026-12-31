@@ -17,7 +17,7 @@
   "object_events": [
     {
       "local_id": "LOCALID_CONTEST_MC",
-      "graphics_id": "OBJ_EVENT_GFX_WOMAN_3",
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_3_HNS",
       "x": 6,
       "y": 4,
       "elevation": 3,
