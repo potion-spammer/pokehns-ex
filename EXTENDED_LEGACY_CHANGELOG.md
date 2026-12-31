@@ -209,3 +209,9 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 
 ## Hoenn location tab themes
 All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean, cave, historic, underwater) instead of the default wooden sign.
+
+## Location preview pictures
+- Entering certain dungeons, towers and big buildings now shows a full-screen picture with the place name (every time you enter from outside, A/B skips after half a second). The pictures are the FireRed/LeafGreen location previews, reused by mood; some have recolored palettes (Ice Path/Snowswept Cavern icy, Fiery Path/Mt. Chimney/Scorched Slab volcanic, Seafloor Cavern deep blue, Sky Pillar/Navel Rock sky, Aqua/Magma Hideouts blue/red).
+- Kanto: Viridian Forest, Mt. Moon, Diglett's Cave, Rock Tunnel, Seafoam, Safari Zone, Rocket Hideout (also Mahogany's), Victory Road, Cerulean Cave, Power Plant. Johto: Union Cave, Dark Cave, Cliff Cave, Mt. Mortar, Slowpoke Well, Tohjo Falls, Whirl Islands, Ice Path, Dragon's Den, Mt. Silver, Ilex Forest, Burned/Sprout/Tin/Embedded Towers, Ruins of Alph, Olivine Lighthouse. Hoenn: caves, ruins, Mt. Pyre, Sky Pillar, Victory Road, Petalburg Woods, hideouts, New Mauville.
+- Department stores (Celadon, Goldenrod, Lilycove) and the Goldenrod Radio Tower use the Silph Co. picture (tools/gen_location_previews.py).
+- Added missing region map sections so these Hoenn areas have a name: Aqua/Magma Hideout, Mirage Tower, Artisan/Marine/Terra/Altering Caves, Desert Underpass, Navel Rock, underwater areas.

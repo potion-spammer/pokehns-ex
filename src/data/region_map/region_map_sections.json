@@ -1656,6 +1656,7 @@
     },
     {
       "id": "MAPSEC_AQUA_HIDEOUT",
+      "hoenn_in_hns": true,
       "name": "AQUA HIDEOUT",
       "x": 19,
       "y": 3,
@@ -1664,6 +1665,7 @@
     },
     {
       "id": "MAPSEC_MAGMA_HIDEOUT",
+      "hoenn_in_hns": true,
       "name": "MAGMA HIDEOUT",
       "x": 6,
       "y": 3,
@@ -1672,6 +1674,7 @@
     },
     {
       "id": "MAPSEC_MIRAGE_TOWER",
+      "hoenn_in_hns": true,
       "name": "MIRAGE TOWER",
       "x": 8,
       "y": 2,
@@ -1690,6 +1693,7 @@
     },
     {
       "id": "MAPSEC_ARTISAN_CAVE",
+      "hoenn_in_hns": true,
       "name": "ARTISAN CAVE",
       "x": 22,
       "y": 12,
@@ -1698,18 +1702,22 @@
     },
     {
       "id": "MAPSEC_MARINE_CAVE",
+      "hoenn_in_hns": true,
       "name": "MARINE CAVE"
     },
     {
       "id": "MAPSEC_UNDERWATER_MARINE_CAVE",
+      "hoenn_in_hns": true,
       "name": "UNDERWATER"
     },
     {
       "id": "MAPSEC_TERRA_CAVE",
+      "hoenn_in_hns": true,
       "name": "TERRA CAVE"
     },
     {
       "id": "MAPSEC_UNDERWATER_105",
+      "hoenn_in_hns": true,
       "name": "UNDERWATER",
       "x": 0,
       "y": 10,
@@ -1718,6 +1726,7 @@
     },
     {
       "id": "MAPSEC_UNDERWATER_125",
+      "hoenn_in_hns": true,
       "name": "UNDERWATER",
       "x": 24,
       "y": 3,
@@ -1726,6 +1735,7 @@
     },
     {
       "id": "MAPSEC_UNDERWATER_129",
+      "hoenn_in_hns": true,
       "name": "UNDERWATER",
       "x": 24,
       "y": 10,
@@ -1734,6 +1744,7 @@
     },
     {
       "id": "MAPSEC_DESERT_UNDERPASS",
+      "hoenn_in_hns": true,
       "name": "DESERT UNDERPASS",
       "x": 2,
       "y": 0,
@@ -1742,6 +1753,7 @@
     },
     {
       "id": "MAPSEC_ALTERING_CAVE",
+      "hoenn_in_hns": true,
       "name": "ALTERING CAVE",
       "x": 6,
       "y": 8,
@@ -1750,6 +1762,7 @@
     },
     {
       "id": "MAPSEC_NAVEL_ROCK",
+      "hoenn_in_hns": true,
       "name": "NAVEL ROCK"
     },
     {

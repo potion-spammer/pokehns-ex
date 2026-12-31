@@ -37,6 +37,7 @@
 #include "link.h"
 #include "link_rfu.h"
 #include "load_save.h"
+#include "location_preview.h"
 #include "main.h"
 #include "malloc.h"
 #include "m4a.h"
@@ -2048,6 +2049,10 @@ void CB2_BugContestWhiteOut(void)
 
 void CB2_LoadMap(void)
 {
+#if IS_HNS
+    if (LocationPreview_TryStart())
+        return;
+#endif
     FieldClearVBlankHBlankCallbacks();
     ScriptContext_Init();
     UnlockPlayerFieldControls();
