@@ -249,3 +249,8 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - The Seafloor Cavern is now the awakening: Archie (BLUE ORB, as it should be) wakes Kyogre and asks you to prove you can stop a titan; the titan ignores him and answers Giovanni's signal. Maxie arrives with Aqua crew, says the RED ORB is burning and Groudon has risen too, and they send you outside to see the clash.
 - The Seafloor Cavern entrance guard talks about the truce.
 - After you beat Giovanni, the Orbs are delivered with Archie's and Maxie's messages (for now still after the Space Center fight; the Sootopolis rework will make them hand them over in person).
+
+## One of each legendary
+- No duplicate legendaries: Groudon, Kyogre and Rayquaza are now only catchable in Hoenn (Terra Cave, Marine Cave, Sky Pillar). The Seafoam secret cave, Route 19 cave and Embedded Tower copies stay locked, and the Hall of Fame / SS Aqua no longer unlock them.
+- Terra Cave and Marine Cave stay empty until Giovanni's final is done (the freed titans return to wait for you).
+- Mew, Deoxys, Lugia and Ho-Oh each have several spawn spots (two Faraway Islands, three Birth Islands, three Lugia and three Ho-Oh spots). Once you have caught one in the Pokédex, the other spots show a short "echo" message instead of starting a battle.

@@ -29,6 +29,9 @@ NavelRock_Bottom_EventScript_TryRemoveLugia::
 
 NavelRock_Bottom_EventScript_Lugia::
 	lock
+	setvar VAR_0x8004, SPECIES_LUGIA
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, TRUE, LegendGuard_EventScript_Owned
 	faceplayer
 	waitse
 	delay 20

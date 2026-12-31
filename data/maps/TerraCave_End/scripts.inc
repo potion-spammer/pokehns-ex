@@ -14,8 +14,17 @@ TerraCave_End_EventScript_TryRemoveGroudon::
 	return
 
 TerraCave_End_OnTransition:
-	call_if_unset FLAG_DEFEATED_GROUDON, TerraCave_End_EventScript_ShowGroudon
+	call_if_unset FLAG_DEFEATED_GROUDON, TerraCave_End_EventScript_CheckShowGroudon
 	end
+
+@ GROUDON returns to its cave only after GIOVANNI's final (the titans are freed to wait for a trainer).
+TerraCave_End_EventScript_CheckShowGroudon::
+	goto_if_unset FLAG_GIOVANNI_FINAL_DONE, TerraCave_End_EventScript_HideGroudon
+	goto TerraCave_End_EventScript_ShowGroudon
+
+TerraCave_End_EventScript_HideGroudon::
+	setflag FLAG_HIDE_TERRA_CAVE_GROUDON
+	return
 
 TerraCave_End_EventScript_ShowGroudon::
 	clearflag FLAG_HIDE_TERRA_CAVE_GROUDON

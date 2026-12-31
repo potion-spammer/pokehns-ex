@@ -14,8 +14,17 @@ MarineCave_End_EventScript_TryRemoveKyogre::
 	return
 
 MarineCave_End_OnTransition:
-	call_if_unset FLAG_DEFEATED_KYOGRE, MarineCave_End_EventScript_ShowKyogre
+	call_if_unset FLAG_DEFEATED_KYOGRE, MarineCave_End_EventScript_CheckShowKyogre
 	end
+
+@ KYOGRE returns to its cave only after GIOVANNI's final (the titans are freed to wait for a trainer).
+MarineCave_End_EventScript_CheckShowKyogre::
+	goto_if_unset FLAG_GIOVANNI_FINAL_DONE, MarineCave_End_EventScript_HideKyogre
+	goto MarineCave_End_EventScript_ShowKyogre
+
+MarineCave_End_EventScript_HideKyogre::
+	setflag FLAG_HIDE_MARINE_CAVE_KYOGRE
+	return
 
 MarineCave_End_EventScript_ShowKyogre::
 	clearflag FLAG_HIDE_MARINE_CAVE_KYOGRE

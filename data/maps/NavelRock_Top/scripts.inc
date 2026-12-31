@@ -32,6 +32,9 @@ NavelRock_Top_EventScript_TryRemoveHoOh::
 
 NavelRock_Top_EventScript_HoOh::
 	lockall
+	setvar VAR_0x8004, SPECIES_HO_OH
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, TRUE, LegendGuard_EventScript_Owned
 	setvar VAR_TEMP_1, 1
 	special SpawnCameraObject
 	setvar VAR_0x8004, 3  @ num loops

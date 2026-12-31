@@ -266,3 +266,19 @@ LegendHub_Text_Kubfu:
 LegendHub_Text_NoRoomMon:
 	.string "You have no room for another\n"
 	.string "POKéMON. Come back to me later.$"
+
+
+@ One capture per legendary. A scripted encounter sets VAR_0x8004 to its species, then
+@   specialvar VAR_RESULT, LegendOwned
+@   goto_if_eq VAR_RESULT, TRUE, LegendGuard_EventScript_Owned
+@ so a species that is already in the player's POKéDEX as caught (from any region) can't be met a second time.
+LegendGuard_EventScript_Owned::
+	msgbox LegendGuard_Text_Owned, MSGBOX_DEFAULT
+	releaseall
+	end
+
+LegendGuard_Text_Owned:
+	.string "…\p"
+	.string "The presence here feels faint, like\n"
+	.string "an echo. You already carry the real\l"
+	.string "thing with you.$"

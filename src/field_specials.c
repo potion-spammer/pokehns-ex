@@ -6156,3 +6156,8 @@ void GivePartyMonNationalRibbon(void)
             TryPutSpotTheCutiesOnAir(mon, MON_DATA_NATIONAL_RIBBON);
     }
 }
+// One capture per legendary: scripts set gSpecialVar_0x8004 to a species and skip the encounter if it was already caught.
+bool8 LegendOwned(void)
+{
+    return GetSetPokedexFlag(SpeciesToNationalPokedexNum(gSpecialVar_0x8004), FLAG_GET_CAUGHT) ? TRUE : FALSE;
+}

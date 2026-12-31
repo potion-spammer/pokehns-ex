@@ -168,6 +168,9 @@ TinTower_RoofDay_EventScript_TalkToKimono::
 
 TinTower_RoofDay_EventScript_HoOh::
 	lockall
+	setvar VAR_0x8004, SPECIES_HO_OH
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, TRUE, LegendGuard_EventScript_Owned
 	goto_if_eq VAR_COMPLETED_HO_OH, 4, TinTower_RoofDay_EventScript_HoOhPostgame
 	waitse
 	playmoncry SPECIES_HO_OH, CRY_MODE_ENCOUNTER
@@ -197,6 +200,9 @@ TinTower_RoofDay_EventScript_HoOh::
 	end
 
 TinTower_RoofDay_EventScript_HoOhPostgame::
+	setvar VAR_0x8004, SPECIES_HO_OH
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, TRUE, LegendGuard_EventScript_Owned
 	playmoncry SPECIES_HO_OH, CRY_MODE_ENCOUNTER
 	delay 30
 	waitmoncry

@@ -112,6 +112,9 @@ FarawayIsland_Interior_Movement_MewFloatUpEast:
 
 FarawayIsland_Interior_EventScript_Mew::
 	lock
+	setvar VAR_0x8004, SPECIES_MEW
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, TRUE, LegendGuard_EventScript_Owned
 	faceplayer
 	applymovement LOCALID_FARAWAY_ISLAND_MEW, FarawayIsland_Interior_Movement_MewAppear
 	waitmovement 0

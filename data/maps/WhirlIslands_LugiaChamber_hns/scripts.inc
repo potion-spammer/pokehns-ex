@@ -171,6 +171,9 @@ WhirlIslands_LugiaChamber_EventScript_TalkToKimono::
 
 WhirlIslands_LugiaChamber_EventScript_Lugia::
 	lockall
+	setvar VAR_0x8004, SPECIES_LUGIA
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, TRUE, LegendGuard_EventScript_Owned
 	goto_if_eq VAR_COMPLETED_LUGIA, 4, WhirlIslands_LugiaChamber_EventScript_LugiaPostgame
 	waitse
 	playmoncry SPECIES_LUGIA, CRY_MODE_ENCOUNTER
@@ -200,6 +203,9 @@ WhirlIslands_LugiaChamber_EventScript_Lugia::
 	end
 
 WhirlIslands_LugiaChamber_EventScript_LugiaPostgame::
+	setvar VAR_0x8004, SPECIES_LUGIA
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, TRUE, LegendGuard_EventScript_Owned
 	playmoncry SPECIES_LUGIA, CRY_MODE_ENCOUNTER
 	delay 30
 	waitmoncry

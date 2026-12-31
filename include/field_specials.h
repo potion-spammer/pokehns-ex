@@ -39,4 +39,6 @@ bool32 CheckPartyHasSpecies(u32);
 bool8 CutMoveRuinValleyCheck(void);
 void CutMoveOpenDottedHoleDoor(void);
 
+bool8 LegendOwned(void);
+
 #endif // GUARD_FIELD_SPECIALS_H

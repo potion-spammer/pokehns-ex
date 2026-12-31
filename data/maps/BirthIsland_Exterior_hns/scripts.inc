@@ -64,6 +64,9 @@ BirthIsland_Exterior_hns_EventScript_Complete::
 	end
 
 BirthIsland_Exterior_hns_EventScript_Deoxys::
+	setvar VAR_0x8004, SPECIES_DEOXYS
+	specialvar VAR_RESULT, LegendOwned
+	goto_if_eq VAR_RESULT, TRUE, LegendGuard_EventScript_Owned
 	waitse
 	setfieldeffectargument 0, LOCALID_BIRTH_ISLAND_EXTERIOR_HNS_ROCK
 	setfieldeffectargument 1, MAP_NUM(MAP_BIRTH_ISLAND_EXTERIOR_HNS)

@@ -75,9 +75,9 @@ PokemonLeague_HallOfFame_EventScript_SetGameClearFlags::
 	clearflag FLAG_HIDE_AZALEA_TOWN_TAILED_SLOWPOKES
 	clearflag FLAG_HIDE_LATIOS
 	clearflag FLAG_HIDE_LATIAS
-	clearflag FLAG_HIDE_RAYQUAZA
-	clearflag FLAG_HIDE_GROUDON
-	clearflag FLAG_HIDE_KYOGRE
+	@ FLAG_HIDE_RAYQUAZA stays set: the early copy is locked, the Hoenn encounter is the only one
+	@ FLAG_HIDE_GROUDON stays set: the early copy is locked, the Hoenn encounter is the only one
+	@ FLAG_HIDE_KYOGRE stays set: the early copy is locked, the Hoenn encounter is the only one
 	clearflag FLAG_HIDE_MEWTWO
 	clearflag FLAG_HIDE_VERMILION_SNORLAX
 	clearflag FLAG_HIDE_UNION_CAVE_LAPRAS
