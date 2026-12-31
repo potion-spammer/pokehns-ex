@@ -180,3 +180,36 @@ FriendCall_Partner_2_Direct::
 
 FriendCall_Partner_2_Text:
 	.string "{PARTNER}: I saw the news. Every region's\nbest, beaten by the same trainer.\pI'm proud of you. And a little\njealous. We should train together\lagain soon.$"
+
+@ ---- PokeGear registration when you meet someone in person (the call-based registration in scrcmd.c is the fallback) ----
+PokeGear_RegisterHero::
+	goto_if_unset FLAG_ADDED_MATCH_CALL_TO_POKENAV, PokeGear_RegisterReturn
+	goto_if_set FLAG_POKEGEAR_HERO, PokeGear_RegisterReturn
+	call HeroCameo_BufferName
+	setflag FLAG_POKEGEAR_HERO
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox PokeGear_Text_RegisteredHero, MSGBOX_DEFAULT
+	waitfanfare
+	closemessage
+	return
+
+PokeGear_RegisterGreen::
+	goto_if_unset FLAG_ADDED_MATCH_CALL_TO_POKENAV, PokeGear_RegisterReturn
+	goto_if_set FLAG_POKEGEAR_GREEN, PokeGear_RegisterReturn
+	setflag FLAG_POKEGEAR_GREEN
+	playfanfare MUS_REGISTER_MATCH_CALL
+	msgbox PokeGear_Text_RegisteredGreen, MSGBOX_DEFAULT
+	waitfanfare
+	closemessage
+	return
+
+PokeGear_RegisterReturn::
+	return
+
+PokeGear_Text_RegisteredHero:
+	.string "Registered {STR_VAR_2} in the\n"
+	.string "POKéGEAR.$"
+
+PokeGear_Text_RegisteredGreen:
+	.string "Registered GREEN in the\n"
+	.string "POKéGEAR.$"

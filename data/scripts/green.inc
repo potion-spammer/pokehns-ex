@@ -34,6 +34,7 @@ Green_EventScript_Pallet::
 	faceplayer
 	goto_if_set FLAG_GREEN_GIFT_PALLET, Green_Pallet_Again
 	msgbox Green_Text_PalletIntro, MSGBOX_DEFAULT
+	call PokeGear_RegisterGreen
 	giveitem ITEM_SMOKE_BALL
 	goto_if_eq VAR_RESULT, FALSE, Green_NoRoom
 	setflag FLAG_GREEN_GIFT_PALLET
@@ -58,6 +59,7 @@ Green_EventScript_Lavender::
 	faceplayer
 	goto_if_set FLAG_GREEN_GIFT_LAVENDER, Green_Lavender_Again
 	msgbox Green_Text_LavenderIntro, MSGBOX_DEFAULT
+	call PokeGear_RegisterGreen
 	giveitem ITEM_SPELL_TAG
 	goto_if_eq VAR_RESULT, FALSE, Green_NoRoom
 	setflag FLAG_GREEN_GIFT_LAVENDER
@@ -100,6 +102,7 @@ Green_EventScript_Cherrygrove::
 	lock
 	faceplayer
 	msgbox Green_Text_Cherrygrove, MSGBOX_DEFAULT
+	call PokeGear_RegisterGreen
 	release
 	end
 
@@ -108,6 +111,7 @@ Green_EventScript_Goldenrod::
 	faceplayer
 	goto_if_set FLAG_GREEN_GIFT_GOLDENROD, Green_Goldenrod_Again
 	msgbox Green_Text_Goldenrod, MSGBOX_DEFAULT
+	call PokeGear_RegisterGreen
 	giveitem ITEM_REVIVE, 3
 	goto_if_eq VAR_RESULT, FALSE, Green_NoRoom
 	setflag FLAG_GREEN_GIFT_GOLDENROD
@@ -124,9 +128,11 @@ Green_EventScript_MtMoon::
 	lock
 	faceplayer
 	msgbox Green_Text_MtMoon, MSGBOX_DEFAULT
+	call PokeGear_RegisterGreen
 	giveitem ITEM_RAZOR_CLAW
 	goto_if_eq VAR_RESULT, FALSE, Green_NoRoom
 	msgbox Green_Text_MtMoonGift, MSGBOX_DEFAULT
+	call PokeGear_RegisterGreen
 	closemessage
 	setflag FLAG_GREEN_MTMOON_DONE
 	setflag FLAG_HIDE_GREEN_MTMOON
@@ -140,6 +146,7 @@ Green_EventScript_MtSilver::
 	lock
 	faceplayer
 	msgbox Green_Text_MtSilver, MSGBOX_DEFAULT
+	call PokeGear_RegisterGreen
 	release
 	end
 

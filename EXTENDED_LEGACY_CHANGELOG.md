@@ -189,3 +189,8 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Each contact can be called back and answers with a line that follows the story (champion titles, Hoenn).
 - The contact list was too small for the new entries, so it is larger now.
 - Registration is automatic: any call that starts with the caller's name registers that caller, including calls added later.
+
+### PokeGear: meeting-time registration for the new characters
+- The other New Bark hero is registered the first time you talk to them in New Bark Town. This needs the PokeGear first. The Goldenrod meeting is the backup.
+- GREEN is registered the first time you meet her (Cherrygrove, Pallet, Goldenrod, Mt. Moon, Lavender or Mt. Silver). Each registration plays the same fanfare and message as the partner's.
+- Registering at the first call still works as a fallback for any caller.

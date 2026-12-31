@@ -58,6 +58,7 @@ NewBarkTown_EventScript_Lass::
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 3, NewBarkTown_EventScript_LassState3
 	goto_if_eq VAR_NEWBARK_TOWN_STATE, 4, NewBarkTown_EventScript_LassState4
 	msgbox NewBarkTown_Text_LassState5, MSGBOX_DEFAULT
+	call PokeGear_RegisterHero
 	closemessage
 	release
 	end
@@ -70,12 +71,14 @@ NewBarkTown_EventScript_LassState2::
 	faceplayer
 	waitmovement 0
 	msgbox NewBarkTown_Text_LassState2, MSGBOX_DEFAULT
+	call PokeGear_RegisterHero
 	closemessage
 	release
 	end
 
 NewBarkTown_EventScript_LassState3::
 	msgbox NewBarkTown_Text_LassState3, MSGBOX_DEFAULT
+	call PokeGear_RegisterHero
 	closemessage
 	release
 	end
@@ -88,6 +91,7 @@ NewBarkTown_EventScript_LassState4::
 	faceplayer
 	waitmovement 0
 	msgbox NewBarkTown_Text_LassState4, MSGBOX_DEFAULT
+	call PokeGear_RegisterHero
 	closemessage
 	release
 	end
@@ -120,6 +124,7 @@ NewBarkTown_EventScript_LeaveTriggersState2::
 	applymovement LOCALID_LASS, NewBarkTown_Movement_FaceDown
 	waitmovement 0
 	msgbox NewBarkTown_Text_LassState2, MSGBOX_DEFAULT
+	call PokeGear_RegisterHero
 	closemessage
 	return
 
@@ -132,6 +137,7 @@ NewBarkTown_EventScript_LeaveTriggersState4::
 	applymovement LOCALID_LASS, NewBarkTown_Movement_FaceDown
 	waitmovement 0
 	msgbox NewBarkTown_Text_LassState4, MSGBOX_DEFAULT
+	call PokeGear_RegisterHero
 	closemessage
 	return 
 

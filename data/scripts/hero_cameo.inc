@@ -149,6 +149,7 @@ HeroCameo_GoldenrodEthan::
 	goto HeroCameo_GoldenrodEnd
 
 HeroCameo_GoldenrodEnd::
+	call PokeGear_RegisterHero
 	closemessage
 	setflag FLAG_HERO_GOLDENROD_DONE
 	setflag FLAG_HIDE_HERO_GOLDENROD
