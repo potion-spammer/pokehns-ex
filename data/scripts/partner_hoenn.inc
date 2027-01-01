@@ -300,65 +300,14 @@ PartnerHoenn_EventScript_GiovanniFinal::
 	call PartnerJohto_SetGfx
 	msgbox PartnerHoenn_Text_FinalIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, PartnerHoenn_EventScript_FinalNotReady
-	clearflag FLAG_HIDE_PARTNER_SPACE_CENTER
-	addobject LOCALID_SPACE_CENTER_PARTNER_FINAL
-	applymovement LOCALID_SPACE_CENTER_PARTNER_FINAL, Common_Movement_FaceUp
-	waitmovement 0
-	msgbox PartnerHoenn_Text_FinalPartnerJoins, MSGBOX_DEFAULT
-	closemessage
-	special SavePlayerParty
-	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
-	waitstate
-	goto_if_eq VAR_RESULT, 0, PartnerHoenn_EventScript_FinalCancel
-	partner_multi TRAINER_GIOVANNI_FINAL_1, PartnerHoenn_Text_Giovanni1Defeat, TRAINER_ARCHER_FINAL, PartnerHoenn_Text_ArcherDefeat, PartnerHoenn_EventScript_FinalRound1Done
+	call FinalBattle_Run
+	goto_if_eq VAR_TEMP_F, 0, PartnerHoenn_EventScript_FinalNotReady
+	goto PartnerHoenn_EventScript_FinalWon
 
 PartnerHoenn_EventScript_FinalNotReady::
 	msgbox PartnerHoenn_Text_FinalNotReady, MSGBOX_DEFAULT
 	release
 	end
-
-PartnerHoenn_EventScript_FinalCancel::
-	special LoadPlayerParty
-	removeobject LOCALID_SPACE_CENTER_PARTNER_FINAL
-	setflag FLAG_HIDE_PARTNER_SPACE_CENTER
-	release
-	end
-
-PartnerHoenn_EventScript_FinalRound1Done::
-	switch VAR_RESULT
-	case 1, PartnerHoenn_EventScript_FinalRound1Won
-	fadescreen FADE_TO_BLACK
-	special SetCB2WhiteOut
-	waitstate
-
-PartnerHoenn_EventScript_FinalRound1Won::
-	special LoadPlayerParty
-	special HealPlayerParty
-	msgbox PartnerHoenn_Text_FinalBetween, MSGBOX_DEFAULT
-	closemessage
-	special SavePlayerParty
-	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
-	waitstate
-	goto_if_eq VAR_RESULT, 0, PartnerHoenn_EventScript_FinalRound2Pick
-	partner_multi TRAINER_GIOVANNI_FINAL_2, PartnerHoenn_Text_Giovanni2Defeat, TRAINER_ARIANA_FINAL, PartnerHoenn_Text_ArianaDefeat, PartnerHoenn_EventScript_FinalRound2Done
-
-PartnerHoenn_EventScript_FinalRound2Pick::
-	special LoadPlayerParty
-	special SavePlayerParty
-	fadescreen FADE_TO_BLACK
-	special ChooseHalfPartyForBattle
-	waitstate
-	goto_if_eq VAR_RESULT, 0, PartnerHoenn_EventScript_FinalRound2Pick
-	partner_multi TRAINER_GIOVANNI_FINAL_2, PartnerHoenn_Text_Giovanni2Defeat, TRAINER_ARIANA_FINAL, PartnerHoenn_Text_ArianaDefeat, PartnerHoenn_EventScript_FinalRound2Done
-
-PartnerHoenn_EventScript_FinalRound2Done::
-	switch VAR_RESULT
-	case 1, PartnerHoenn_EventScript_FinalWon
-	fadescreen FADE_TO_BLACK
-	special SetCB2WhiteOut
-	waitstate
 
 PartnerHoenn_EventScript_FinalWon::
 	special LoadPlayerParty

@@ -16008,34 +16008,58 @@ Class: Rocket Admin Hns
 Pic: Giovanni Hns
 Gender: Male
 Music: Rocket
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 Mugshot: Dark Red
 Items: Full Restore / Full Restore
 
 Persian
-Level: 60
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
-- Slash
 - Night Slash
 - Thunderbolt
+- Taunt
 
-Kangaskhan @ Kangaskhanite
-Level: 60
+Kangaskhan
+Level: 72
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
 - Double-Edge
 - Earthquake
 - Sucker Punch
-- Power-Up Punch
 
-Mewtwo
-Level: 62
+Honchkrow
+Level: 73
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psystrike
-- Aura Sphere
-- Shadow Ball
-- Recover
+- Dark Pulse
+- Air Slash
+- Sucker Punch
+- Tailwind
+
+Nidoqueen
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earth Power
+- Sludge Wave
+- Ice Beam
+- Protect
+
+Ursaluna
+Level: 73
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Headlong Rush
+- Facade
+- Play Rough
+- Protect
+
+Nidoking
+Level: 74
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Earth Power
+- Sludge Wave
+- Thunderbolt
+- Ice Beam
 
 === TRAINER_ARCHER_FINAL ===
 Name: ARCHER
@@ -16078,13 +16102,45 @@ Class: Rocket Admin Hns
 Pic: Giovanni Hns
 Gender: Male
 Music: Rocket
-Double Battle: No
+Double Battle: Yes
 AI: Basic Trainer
 Mugshot: Dark Red
 Items: Full Restore / Full Restore
 
+Rhyperior
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Rock Wrecker
+- Earthquake
+- Megahorn
+- Protect
+
+Kangaskhan @ Kangaskhanite
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Double-Edge
+- Earthquake
+- Power-Up Punch
+
+Deoxys
+Level: 76
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psycho Boost
+- Superpower
+- Shadow Ball
+- Recover
+
+Mewtwo
+Level: 77
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psystrike
+- Aura Sphere
+- Shadow Ball
+- Recover
+
 Groudon @ Red Orb
-Level: 62
+Level: 78
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Precipice Blades
 - Fire Punch
@@ -16092,20 +16148,12 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Swords Dance
 
 Kyogre @ Blue Orb
-Level: 62
+Level: 78
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Origin Pulse
 - Ice Beam
 - Thunder
 - Calm Mind
-
-Deoxys
-Level: 62
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Psycho Boost
-- Superpower
-- Shadow Ball
-- Recover
 
 === TRAINER_ARIANA_FINAL ===
 Name: ARIANA

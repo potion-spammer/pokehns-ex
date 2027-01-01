@@ -1211,6 +1211,7 @@ EventScript_BackupMrBrineyLocation::
 	.include "data/scripts/rival_graphics.inc"
 	.include "data/scripts/partner_johto.inc"
 	.include "data/scripts/partner_hoenn.inc"
+	.include "data/scripts/final_battle.inc"
 	.include "data/scripts/defenders.inc"
 	.include "data/scripts/tiers.inc"
 	.include "data/scripts/hero_cameo.inc"
