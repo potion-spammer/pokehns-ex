@@ -3,6 +3,7 @@ MossdeepCity_MapScripts::
 	.byte 0
 
 MossdeepCity_OnTransition:
+	setflag FLAG_HIDE_MOSSDEEP_CITY_SCOTT
 	special TouristOnTransition
 	call Defenders_Sync
 	clearflag FLAG_MOSSDEEP_GYM_SWITCH_1

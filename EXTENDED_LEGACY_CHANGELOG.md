@@ -371,3 +371,10 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - The island's Mart sells the **basics** (Poké Ball, Great Ball, Potion, Super Potion, status heals, Repel) until the finale (`FLAG_GIOVANNI_FINAL_DONE`), then adds the **TREE HOUSE specials**: Luxury Ball, Heal Ball, Hyper Potion, Max Potion, Revive, Soothe Bell, Sweet Heart, Big Malasada, Lemonade, Soda Pop, Moomoo Milk, Sun Stone and Moon Stone. No move tutors on the island. Prices are the game's own.
 - Tested in the emulator: both stock lists and the buy menu.
 - GREEN's replay offer now reads as an in-person conversation (it was worded as a phone call: "Hey, it's me", "I'll call", "Call you again later").
+
+## SCOTT is gone from the Hoenn story
+- **Removed every scripted Scott appearance in Hoenn**: the Petalburg talent-scout scene, the Rustboro school teacher, Mauville (after Wally), Route 119 (after the Fly HM), both Slateport scenes (outside the museum and the Battle Tent door), the Verdanturf and Fallarbor tents and Fiery Path, Lilycove motel, Mossdeep, Ever Grande Pokémon Center and the S.S. Tidal invitation. His objects are hidden on every map load (so saves that already passed them are safe), and the Fortree and Battle Frontier phone calls, the PokéNav match-call registration and the ferry's vanilla Frontier destination can no longer trigger.
+- **Slateport museum chain**: the museum scene now sets the city state straight to "done" (it used to hand over to Scott's two scenes). Nothing else reads it.
+- **Battle Frontier is not affected.** It is still reached from the Vermilion and Olivine ports, and Scott keeps his own role inside it (reception gate, his house). His house used to pay 1-4 Battle Points depending on how often you met him in Hoenn; it now always pays the top reward of 4.
+- Left in place but unreachable: the old Scott scripts and texts in those maps.
+- Tested in the emulator: the Rustboro school, Mossdeep City and the S.S. Tidal corridor (no Scott, no scene). The Wally, Route 119 and Slateport flows are built but not played through yet.

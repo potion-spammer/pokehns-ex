@@ -1,5 +1,10 @@
 RustboroCity_PokemonSchool_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, RustboroCity_PokemonSchool_OnTransition
 	.byte 0
+
+RustboroCity_PokemonSchool_OnTransition:
+	setflag FLAG_HIDE_RUSTBORO_CITY_POKEMON_SCHOOL_SCOTT
+	end
 
 RustboroCity_PokemonSchool_EventScript_Blackboard::
 	lockall
