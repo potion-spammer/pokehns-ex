@@ -288,8 +288,8 @@ Route103_EventScript_Isabelle::
 
 Route103_Text_MayRoute103Pokemon:
 	.string "MAY: …Wild POKéMON data. Same as always.\n"
-	.string "I slept in a tree last night. Best bed\l"
-	.string "in HOENN. Try it.$"
+	.string "Neat notes are half the science.\l"
+	.string "Beautiful handwriting, if I say so.$"
 
 Route103_Text_MayLetsBattle:
 	.string "…Oh. Hi, {PLAYER}.\p"
@@ -317,8 +317,8 @@ Route103_Text_MayTimeToHeadBack:
 
 Route103_Text_BrendanRoute103Pokemon:
 	.string "BRENDAN: …Wild POKéMON data. Same as always.\n"
-	.string "Neat notes are half the science.\l"
-	.string "Beautiful handwriting, if I say so.$"
+	.string "I slept in a tree last night. Best bed\l"
+	.string "in HOENN. Try it.$"
 
 Route103_Text_BrendanLetsBattle:
 	.string "…Oh. Hi, {PLAYER}.\p"

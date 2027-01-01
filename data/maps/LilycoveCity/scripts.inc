@@ -491,8 +491,8 @@ LilycoveCity_Text_BrendanDefeat:
 	.string "That's almost worse.\p"
 	.string "Okay, I'll say it: I'm not mad. I'm\n"
 	.string "just tired of losing to you, {PLAYER}.$\p"
-	.string "…And you scuffed my boots. Beautiful.\n"
-	.string "Just beautiful.$"
+	.string "Next time I'm coming at you from a\n"
+	.string "tree. You won't see it coming.$"
 
 LilycoveCity_Text_BrendanGoingBackToLittleroot:
 	.string "BRENDAN: I'm thinking of going back to\n"
