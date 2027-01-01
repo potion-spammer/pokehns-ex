@@ -99,8 +99,9 @@ AquaHideout_B2F_Text_OurBossGotThroughHisPreparations:
 	.string "PETREL: Heh heh heh…\p"
 	.string "Our BOSS's preparations are done.\n"
 	.string "He's got what he needed.\p"
-	.string "Thanks for the lovely submarine,\n"
-	.string "AQUA! We'll bring it back. Maybe!$"
+	.string "The submarine was the last piece.\p"
+	.string "And you followed it all the way\n"
+	.string "here to watch it leave. Thoughtful!$"
 
 AquaHideout_B2F_Text_MattPostBattle:
 	.string "PETREL: You can't catch up to us.\p"
