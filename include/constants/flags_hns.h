@@ -1710,6 +1710,9 @@
 #define FLAG_HIDE_SKY_PILLAR_TOP_MEW                 (HOENN_FLAGS_START + 1016) // Mew hovers at the Sky Pillar top after Rayquaza, until it has given the Old Sea Map
 #define FLAG_STEVEN_TICKETS_GIVEN                    (HOENN_FLAGS_START + 1017) // Steven handed over the Eon Ticket (and the Aurora Ticket if it was missed)
 #define FLAG_RECEIVED_WISHING_PIECE                  (HOENN_FLAGS_START + 1018) // Prof. Cozmo gave the WISHING PIECE (needed to wake JIRACHI at Mt. Moon)
+// Town Crowds "already battled" bits that do not fit in the record variables (src/tourists.c)
+#define FLAG_TOURIST_BATTLED_2_BASE                  (HOENN_FLAGS_START + 861) // 861..897: third tourist trainer of town 0..36
+#define FLAG_TOURIST_BATTLED_ALOLA_BASE              (HOENN_FLAGS_START + 898) // 898..909: ALOLA isle * 3 + slot (shared pool)
 #define FLAG_HOENN_MOVE_PENDING                      (HOENN_FLAGS_START + 1014) // set by the first KANTO Hall of Fame; CONTINUE then starts the moving truck
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)

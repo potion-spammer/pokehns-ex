@@ -109,15 +109,8 @@
 #define VAR_TRIGGER_ELM_ROCKET_CALL                            0x40B3
 // --- Free in the HnS build. Verified: no C in src/ and no script that runs in
 // --- the HnS build reads or writes these addresses. Safe to claim.
-#define VAR_TOURIST_TOWN_6 0x40B4 // Town Crowds record, was VAR_SS_TIDAL_STATE
-#define VAR_TOURIST_TOWN_0 0x40C2 // Town Crowds record, was VAR_PACIFIDLOG_TM_RECEIVED_DAY
 #define VAR_UNUSED_HNS_0x40C6                            0x40C6 // Emerald VAR_STEVENS_HOUSE_STATE - written in hall_of_fame.inc, reached only from EverGrandeCity_HallOfFame
-#define VAR_TOURIST_TOWN_1 0x40C9 // Town Crowds record, was VAR_SCOTT_PETALBURG_ENCOUNTER
-#define VAR_TOURIST_TOWN_7 0x40CA // Town Crowds record, was VAR_SKY_PILLAR_STATE
 
-#define VAR_TOURIST_TOWN_2 0x40D8 // Town Crowds record, was VAR_SOOTOPOLIS_WALLACE_STATE
-#define VAR_TOURIST_TOWN_3 0x40D9 // Town Crowds record, was VAR_HAS_TALKED_TO_SEAFLOOR_CAVERN_ENTRANCE_GRUNT
-#define VAR_TOURIST_TOWN_4 0x40DA // Town Crowds record, was VAR_REGISTER_BIRCH_STATE
 #define VAR_VERMILION_CITY_SAMSON                           0x40DB // Emerald VAR_UNUSED_0x40DB - no references in any build
 #define VAR_ROUTE28_SCIENTIST                           0x40DC // Emerald VAR_UNUSED_0x40DC - no references in any build
 
@@ -125,10 +118,6 @@
 // --- in src/event_data.c, which sits inside #if FREE_MYSTERY_GIFT == FALSE.
 // --- include/config/save.h currently has FREE_MYSTERY_GIFT TRUE, so nothing
 // --- writes these. Turning Mystery Gift back on zeroes all 8 on gift clear.
-#define VAR_TOURIST_TOWN_8 0x40F7 // Town Crowds: third tourist trainer's battled bits (towns 0-15), was unused
-#define VAR_TOURIST_TOWN_9 0x40F8 // (towns 16-31)
-#define VAR_TOURIST_TOWN_10 0x40F9 // (towns 32-39)
-#define VAR_TOURIST_TOWN_5 0x40DD // Town Crowds record, was VAR_GIFT_PICHU_SLOT
 #define VAR_FRIEND_CALL_STEPS                           0x40DE // post-story friend calls: steps since the last one
 #define VAR_FRIEND_CALL_TURN                            0x40DF // post-story friend calls: whose turn is next (0-3)
 #define VAR_FRIEND_CALL_PROGRESS                        0x40E0 // post-story friend calls: 4 bits per contact = lines already heard
@@ -138,7 +127,7 @@
 #define VAR_UNUSED_HNS_0x40E3                            0x40E3 // Emerald VAR_GIFT_UNUSED_6 - see Mystery Gift block above
 #define VAR_UNUSED_HNS_0x40E4                            0x40E4 // Emerald VAR_GIFT_UNUSED_7 - see Mystery Gift block above
 
-#define VAR_UNUSED_HNS_0x40E5                            0x40E5 // Emerald VAR_UNUSED_0x40E5 - no references in any build
+#define VAR_TOURIST_TOWN_0 0x40E5 // Town Crowds record (src/tourists.c); was unused in every build
 
 // !!! UNSAFE: daily counters. Written by universal engine code that runs during
 // !!! normal HnS gameplay. Do NOT claim these addresses for HnS content.
@@ -172,19 +161,19 @@
 #define VAR_UNUSED_HNS_0x40F5                            0x40F5 // Emerald VAR_SCOTT_BF_CALL_STEP_COUNTER - gated on FLAG_ENABLE_SCOTT_BATTLE_FRONTIER_CALL
 #define VAR_UNUSED_HNS_0x40F6                            0x40F6 // Emerald VAR_RIVAL_RAYQUAZA_CALL_STEP_COUNTER - gated on FLAG_ENABLE_RIVAL_MATCH_CALL
 
-#define VAR_UNUSED_HNS_0x40F7                            0x40F7 // Emerald VAR_UNUSED_0x40F7 - no references in any build
-#define VAR_UNUSED_HNS_0x40F8                            0x40F8 // Emerald VAR_UNUSED_0x40F8 - no references in any build
-#define VAR_UNUSED_HNS_0x40F9                            0x40F9 // Emerald VAR_UNUSED_0x40F9 - no references in any build
-#define VAR_UNUSED_HNS_0x40FA                            0x40FA // Emerald VAR_UNUSED_0x40FA - no references in any build
-#define VAR_UNUSED_HNS_0x40FB                            0x40FB // Emerald VAR_UNUSED_0x40FB - no references in any build
-#define VAR_UNUSED_HNS_0x40FC                            0x40FC // Emerald VAR_UNUSED_0x40FC - no references in any build
+#define VAR_TOURIST_TOWN_1 0x40F7 // Town Crowds record (src/tourists.c); was unused in every build
+#define VAR_TOURIST_TOWN_2 0x40F8 // Town Crowds record (src/tourists.c); was unused in every build
+#define VAR_TOURIST_TOWN_3 0x40F9 // Town Crowds record (src/tourists.c); was unused in every build
+#define VAR_TOURIST_TOWN_4 0x40FA // Town Crowds record (src/tourists.c); was unused in every build
+#define VAR_TOURIST_TOWN_5 0x40FB // Town Crowds record (src/tourists.c); was unused in every build
+#define VAR_TOURIST_TOWN_6 0x40FC // Town Crowds record (src/tourists.c); was unused in every build
 
 // !!! UNSAFE: live surf-blob engine state, written every time the player surfs.
 // !!! These were previously listed here as unused - they are not.
 #define VAR_UNUSED_HNS_0x40FD                            0x40FD // UNSAFE - VAR_SURF_MON_SLOT, src/field_effect.c, src/surfable.c, src/party_menu.c
 #define VAR_UNUSED_HNS_0x40FE                            0x40FE // UNSAFE - VAR_FREEZE_SURF_BLOB, src/field_effect.c, src/surfable.c
 
-#define VAR_UNUSED_HNS_0x40FF                            0x40FF // Emerald VAR_UNUSED_0x40FF - no references in any build
+#define VAR_TOURIST_TOWN_7 0x40FF // Town Crowds record (src/tourists.c); was unused in every build
 
 // Alola Vars
 #define VAR_ALOLA_TRAVEL                                 0x40AD // var for setting up mapscripts when traveling to and from alola.

@@ -148,18 +148,24 @@ static const u16 sHideFlags[] = {
     FLAG_TOURIST_HIDE_5, FLAG_TOURIST_HIDE_6, FLAG_TOURIST_HIDE_7, FLAG_TOURIST_HIDE_8,
 };
 
-// Save variables used by the crowds (all eight were free):
+// Save variables used by the crowds (eight variables that no story script touches):
 //   [0] world record: entries (4 bits), epoch (8 bits), last Hall of Fame count (2 bits)
-//   [1..5] "already battled this refresh" bits, two per town (tourist trainers 0 and 1)
-//   [8..10] the same for tourist trainer 2, one bit per town (16 towns a variable)
-//   [6] the epoch the battled bits belong to (+1), so they all clear when the crowds refresh
-//   [7] a marker that the layout above has been initialised
+//   [1] low byte: the epoch the battled bits belong to; high byte: a marker that the layout has been initialised
+//   [2..6] "already battled this refresh" bits, two per town (tourist trainers 0 and 1), eight towns a variable
+//   [7] ALOLA (its four isles are one shared location with its own, slower refresh):
+//       bits 0-2 arrivals since the last refresh, bits 3-8 ALOLA epoch, bits 9-15 story-stage hash
+// and flags: FLAG_TOURIST_BATTLED_2_BASE + town = the third tourist trainer's bit, and
+// FLAG_TOURIST_BATTLED_ALOLA_BASE + isle * 3 + slot = ALOLA's battled bits (they only clear on an ALOLA refresh).
 static const u16 sTownVars[] = {
     VAR_TOURIST_TOWN_0, VAR_TOURIST_TOWN_1, VAR_TOURIST_TOWN_2, VAR_TOURIST_TOWN_3,
     VAR_TOURIST_TOWN_4, VAR_TOURIST_TOWN_5, VAR_TOURIST_TOWN_6, VAR_TOURIST_TOWN_7,
-    VAR_TOURIST_TOWN_8, VAR_TOURIST_TOWN_9, VAR_TOURIST_TOWN_10,
 };
-#define TOURIST_RECORD_MAGIC    0x5A18
+#define TOURIST_RECORD_MAGIC    0xA5
+#define TOURIST_ALOLA_ISLES     4
+#define TOURIST_ALOLA_REFRESH_ARRIVALS 3   // visits to ALOLA (from anywhere else) before its crowd changes
+#define ALOLA_ARRIVALS(r) ((r) & 0x7)
+#define ALOLA_EPOCH(r)    (((r) >> 3) & 0x3F)
+#define ALOLA_STAGE(r)    (((r) >> 9) & 0x7F)
 #define TOURIST_REFRESH_ENTRIES 5   // town entries (anywhere) before every crowd is reshuffled
 #define WORLD_ENTRIES(r) ((r) & 0xF)
 #define WORLD_EPOCH(r)   (((r) >> 4) & 0xFF)
@@ -168,19 +174,51 @@ static const u16 sTownVars[] = {
 STATIC_ASSERT(ARRAY_COUNT(sTowns) <= 40, TouristTownsFitTheBattledBits);
 STATIC_ASSERT(ARRAY_COUNT(sTownRoom) == ARRAY_COUNT(sTowns), TouristRoomTableMatchesTowns);
 
+#define ALOLA_FIRST_TOWN (ARRAY_COUNT(sTowns) - TOURIST_ALOLA_ISLES)
+
 static bool8 HasBattled(u8 town, u8 slot)
 {
+    if (town >= ALOLA_FIRST_TOWN)
+        return FlagGet(FLAG_TOURIST_BATTLED_ALOLA_BASE + (town - ALOLA_FIRST_TOWN) * 3 + slot);
     if (slot == 2)
-        return (VarGet(sTownVars[8 + town / 16]) >> (town % 16)) & 1;
-    return (VarGet(sTownVars[1 + town / 8]) >> ((town % 8) * 2 + slot)) & 1;
+        return FlagGet(FLAG_TOURIST_BATTLED_2_BASE + town);
+    return (VarGet(sTownVars[2 + town / 8]) >> ((town % 8) * 2 + slot)) & 1;
 }
 
 static void SetBattledBit(u8 town, u8 slot)
 {
-    u16 var = slot == 2 ? sTownVars[8 + town / 16] : sTownVars[1 + town / 8];
-    u8 bit = slot == 2 ? town % 16 : (town % 8) * 2 + slot;
+    if (town >= ALOLA_FIRST_TOWN)
+    {
+        FlagSet(FLAG_TOURIST_BATTLED_ALOLA_BASE + (town - ALOLA_FIRST_TOWN) * 3 + slot);
+        return;
+    }
+    if (slot == 2)
+    {
+        FlagSet(FLAG_TOURIST_BATTLED_2_BASE + town);
+        return;
+    }
+    {
+        u16 var = sTownVars[2 + town / 8];
+        VarSet(var, VarGet(var) | (1 << ((town % 8) * 2 + slot)));
+    }
+}
 
-    VarSet(var, VarGet(var) | (1 << bit));
+static void ClearWorldBattled(void)
+{
+    u32 i;
+
+    for (i = 2; i <= 6; i++)
+        VarSet(sTownVars[i], 0);
+    for (i = 0; i < ALOLA_FIRST_TOWN; i++)
+        FlagClear(FLAG_TOURIST_BATTLED_2_BASE + i);
+}
+
+static void ClearAlolaBattled(void)
+{
+    u32 i;
+
+    for (i = 0; i < TOURIST_ALOLA_ISLES * 3; i++)
+        FlagClear(FLAG_TOURIST_BATTLED_ALOLA_BASE + i);
 }
 
 struct TouristSlot
@@ -745,11 +783,13 @@ static const u8 *PickVipText(u8 slot)
     return table[idx];
 }
 
+// ALOLA's four isles are one place: one shared pool is dealt out across all of them, so nobody stands on two isles
+// at once. Every isle runs the same deal (same seed, same draws in the same order) and keeps only its own share.
 static void BuildAlolaCrowd(u32 town)
 {
-    u8 unlocked[ARRAY_COUNT(sVips)], fighters[ARRAY_COUNT(sVips)];
-    u16 usedGfx[TOURIST_SLOTS];
-    u32 n = 0, nf = 0, i, numPairs, numCrowd, used = 0;
+    u8 unlocked[ARRAY_COUNT(sVips)], fighters[ARRAY_COUNT(sVips)], taken[ARRAY_COUNT(sVips)] = {0};
+    u16 usedGfx[TOURIST_ALOLA_ISLES * TOURIST_SLOTS];
+    u32 n = 0, nf = 0, i, isle, used = 0, mine = town - ALOLA_FIRST_TOWN;
 
     for (i = 0; i < ARRAY_COUNT(sVips); i++)
     {
@@ -762,52 +802,64 @@ static void BuildAlolaCrowd(u32 town)
     if (n == 0)
         return;
 
-    numPairs = 2 + NextRng(2);
-    numCrowd = 1 + NextRng(2);
-    if (numPairs > sTownRoom[town].pairs)
-        numPairs = sTownRoom[town].pairs;
-    if (numCrowd > sTownRoom[town].crowd)
-        numCrowd = sTownRoom[town].crowd;
-    if (nf == 0)
-        numPairs = 0;
+    sRng = ((ALOLA_EPOCH(VarGet(sTownVars[7])) + 1) * 0x85EBCA6Bu) ^ ((GetStoryStage() + 1) * 0xC2B2AE35u)
+         ^ (GetGameStat(GAME_STAT_ENTERED_HOF) << 8) ^ 0x1B873593u;
+    NextRng(1);
 
-    for (i = 0; i < numPairs + numCrowd; i++)
+    for (isle = 0; isle < TOURIST_ALOLA_ISLES; isle++)
     {
-        bool8 pair = i < numPairs;
-        u32 tries = 0, k;
-        u8 pick;
-        bool8 dup;
-        u8 slot = pair ? i : TOURIST_PAIRS + (i - numPairs);
+        u32 t = ALOLA_FIRST_TOWN + isle;
+        u32 numPairs = 2 + NextRng(2);
+        u32 numCrowd = 1 + NextRng(2);
 
-        do
+        if (numPairs > sTownRoom[t].pairs)
+            numPairs = sTownRoom[t].pairs;
+        if (numCrowd > sTownRoom[t].crowd)
+            numCrowd = sTownRoom[t].crowd;
+        if (nf == 0)
+            numPairs = 0;
+
+        for (i = 0; i < numPairs + numCrowd; i++)
         {
-            pick = pair ? fighters[NextRng(nf)] : unlocked[NextRng(n)];
-            dup = FALSE;
-            for (k = 0; k < used; k++)
-                if (usedGfx[k] == sVips[pick].gfx)
-                    dup = TRUE;
-            tries++;
-        } while (dup && tries < 24);
-        if (dup)
-            continue;
-        usedGfx[used++] = sVips[pick].gfx;
-        sSlots[slot].kind = TOURIST_CAT_VIP;
-        sSlots[slot].origin = sVips[pick].region;
-        sSlots[slot].vip = pick;
-        sSlots[slot].trainerId = sVips[pick].trainerId;
-        sSlots[slot].species = 0;
-        sSlots[slot].lastLine = 0xFF;
-        if (pair)
-        {
-            sSlots[slot].species = GetVisitorLeadSpecies(sVips[pick].trainerId);
-            VarSet(sGfxVars[slot * 2], sVips[pick].gfx);
-            VarSet(sGfxVars[slot * 2 + 1], OBJ_EVENT_GFX_MON_BASE + sSlots[slot].species);
+            bool8 pair = i < numPairs;
+            u32 tries = 0, k;
+            u8 pick;
+            bool8 dup;
+            u8 slot = pair ? i : TOURIST_PAIRS + (i - numPairs);
+
+            do
+            {
+                pick = pair ? fighters[NextRng(nf)] : unlocked[NextRng(n)];
+                dup = taken[pick];
+                for (k = 0; k < used; k++)
+                    if (usedGfx[k] == sVips[pick].gfx)
+                        dup = TRUE;
+                tries++;
+            } while (dup && tries < 30);
+            if (dup)
+                continue;
+            taken[pick] = TRUE;
+            usedGfx[used++] = sVips[pick].gfx;
+            if (isle != mine)
+                continue;
+            sSlots[slot].kind = TOURIST_CAT_VIP;
+            sSlots[slot].origin = sVips[pick].region;
+            sSlots[slot].vip = pick;
+            sSlots[slot].trainerId = sVips[pick].trainerId;
+            sSlots[slot].species = 0;
+            sSlots[slot].lastLine = 0xFF;
+            if (pair)
+            {
+                sSlots[slot].species = GetVisitorLeadSpecies(sVips[pick].trainerId);
+                VarSet(sGfxVars[slot * 2], sVips[pick].gfx);
+                VarSet(sGfxVars[slot * 2 + 1], OBJ_EVENT_GFX_MON_BASE + sSlots[slot].species);
+            }
+            else
+            {
+                VarSet(sGfxVars[6 + slot - TOURIST_PAIRS], sVips[pick].gfx);
+            }
+            SetSlotHidden(slot, FALSE);
         }
-        else
-        {
-            VarSet(sGfxVars[6 + slot - TOURIST_PAIRS], sVips[pick].gfx);
-        }
-        SetSlotHidden(slot, FALSE);
     }
 }
 
@@ -827,7 +879,7 @@ void TouristOnTransition(void)
 {
     u32 town = FindTown(), i;
     u16 world, epoch, entries, hof, hofNow;
-    u8 region, originMask, lastSec;
+    u8 region, originMask, lastSec, hofChanged;
     const struct MapHeader *prev;
 
     sTown = town;
@@ -836,11 +888,13 @@ void TouristOnTransition(void)
     if (town == 0xFF)
         return;
 
-    if (VarGet(sTownVars[7]) != TOURIST_RECORD_MAGIC)
+    if ((VarGet(sTownVars[1]) >> 8) != TOURIST_RECORD_MAGIC)
     {
-        for (i = 0; i < 11; i++)
+        for (i = 0; i < 8; i++)
             VarSet(sTownVars[i], 0);
-        VarSet(sTownVars[7], TOURIST_RECORD_MAGIC);
+        ClearWorldBattled();
+        ClearAlolaBattled();
+        VarSet(sTownVars[1], TOURIST_RECORD_MAGIC << 8);
     }
 
     region = sTowns[town].region;
@@ -852,6 +906,7 @@ void TouristOnTransition(void)
 
     prev = Overworld_GetMapHeaderByGroupAndId(gLastUsedWarp.mapGroup, gLastUsedWarp.mapNum);
     lastSec = prev->regionMapSectionId;
+    hofChanged = hof != hofNow;
 
     if (hof != hofNow)
     {
@@ -870,14 +925,32 @@ void TouristOnTransition(void)
         }
     }
     VarSet(sTownVars[0], entries | (epoch << 4) | (hof << 12));
-    if (VarGet(sTownVars[6]) != epoch + 1u)
+    if ((VarGet(sTownVars[1]) & 0xFF) != epoch)
     {
-        // a new epoch: nobody has battled anybody yet
-        for (i = 1; i <= 5; i++)
-            VarSet(sTownVars[i], 0);
-        for (i = 8; i <= 10; i++)
-            VarSet(sTownVars[i], 0);
-        VarSet(sTownVars[6], epoch + 1);
+        // a new epoch: nobody has battled anybody yet (ALOLA keeps its own, slower count)
+        ClearWorldBattled();
+        VarSet(sTownVars[1], (TOURIST_RECORD_MAGIC << 8) | epoch);
+    }
+
+    if (region == 3)
+    {
+        // ALOLA refreshes slowly: every few visits from elsewhere, after a league clear, or when the story moves on
+        u16 st = VarGet(sTownVars[7]);
+        u32 arrivals = ALOLA_ARRIVALS(st), aEpoch = ALOLA_EPOCH(st);
+        u32 stage = (GetStoryStage() * 0x9E3779B1u) >> 25;
+        bool8 fresh = FALSE;
+
+        if (lastSec < MAPSEC_MELEMELE_ISLAND || lastSec > MAPSEC_PONI_ISLAND)
+            arrivals++;
+        if (hofChanged || arrivals >= TOURIST_ALOLA_REFRESH_ARRIVALS)
+        {
+            arrivals = 0;
+            aEpoch = (aEpoch + 1) & 0x3F;
+            fresh = TRUE;
+        }
+        if (fresh || stage != ALOLA_STAGE(st))
+            ClearAlolaBattled();
+        VarSet(sTownVars[7], arrivals | (aEpoch << 3) | (stage << 9));
     }
 
     sRng = ((town + 1) * 0x9E3779B1u) ^ ((epoch + 1) * 0x85EBCA6Bu) ^ ((GetStoryStage() + 1) * 0xC2B2AE35u)
