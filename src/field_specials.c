@@ -6161,3 +6161,63 @@ bool8 LegendOwned(void)
 {
     return GetSetPokedexFlag(SpeciesToNationalPokedexNum(gSpecialVar_0x8004), FLAG_GET_CAUGHT) ? TRUE : FALSE;
 }
+
+// VAR_0x8004 holds the party slot chosen with ChoosePartyMon. Sends that Pokemon to the PC and closes the gap in the party.
+void SendChosenPartyMonToPC(void)
+{
+    u8 slot = gSpecialVar_0x8004;
+
+    gSpecialVar_Result = FALSE;
+    if (slot >= PARTY_SIZE || GetMonData(&gPlayerParty[slot], MON_DATA_SPECIES) == SPECIES_NONE)
+        return;
+    if (CopyMonToPC(&gPlayerParty[slot]) == MON_GIVEN_TO_PC)
+    {
+        ZeroMonData(&gPlayerParty[slot]);
+        CompactPartySlots();
+        gPlayerPartyCount = CalculatePlayerPartyCount();
+        gSpecialVar_Result = TRUE;
+    }
+}
+
+// RAYQUAZA cannot Mega Evolve without DRAGON ASCENT, and its level-up moves push the Lv 1 move out of a high-level moveset.
+// Called after the player catches RAYQUAZA: makes sure every RAYQUAZA the player owns (party and PC) knows DRAGON ASCENT.
+static void EnsureBoxMonKnowsDragonAscent(struct BoxPokemon *boxMon)
+{
+    u32 i;
+
+    if (GetBoxMonData(boxMon, MON_DATA_SPECIES_OR_EGG) != SPECIES_RAYQUAZA)
+        return;
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        if (GetBoxMonData(boxMon, MON_DATA_MOVE1 + i) == MOVE_DRAGON_ASCENT)
+            return;
+    }
+    // Replace the last move; fill the first empty slot instead if there is one.
+    for (i = 0; i < MAX_MON_MOVES; i++)
+    {
+        if (GetBoxMonData(boxMon, MON_DATA_MOVE1 + i) == MOVE_NONE)
+            break;
+    }
+    if (i == MAX_MON_MOVES)
+        i = MAX_MON_MOVES - 1;
+    {
+        u16 move = MOVE_DRAGON_ASCENT;
+        u8 pp = GetMovePP(MOVE_DRAGON_ASCENT);
+
+        SetBoxMonData(boxMon, MON_DATA_MOVE1 + i, &move);
+        SetBoxMonData(boxMon, MON_DATA_PP1 + i, &pp);
+    }
+}
+
+void EnsureRayquazaKnowsDragonAscent(void)
+{
+    u32 box, slot;
+
+    for (slot = 0; slot < PARTY_SIZE; slot++)
+        EnsureBoxMonKnowsDragonAscent(&gPlayerParty[slot].box);
+    for (box = 0; box < TOTAL_BOXES_COUNT; box++)
+    {
+        for (slot = 0; slot < IN_BOX_COUNT; slot++)
+            EnsureBoxMonKnowsDragonAscent(&gPokemonStoragePtr->boxes[box][slot]);
+    }
+}

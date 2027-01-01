@@ -314,3 +314,10 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - The old Giovanni at the Mossdeep Space Center no longer appears. `FLAG_GIOVANNI_FINAL_DONE` is now set at the end of the Sootopolis scene.
 - Town residents and Steven now comment on Giovanni and the super-ancient POKéMON instead of Rayquaza. "Titans" is gone from all story text; GROUDON and KYOGRE are "super-ancient POKéMON".
 - Tested in the emulator: the arrival, the intro, talking to Giovanni, and the whole aftermath with the battle skipped (Silver, the release, the ticket, Green and the Looker voice, both Orbs, the warp out). Not tested: the full run from the Sky Pillar, the Rayquaza fight and catch paths, the Dive variant, and any battle inside the scene.
+
+## MEW is a gift; RAYQUAZA is Lv 75 and can Mega Evolve
+- After RAYQUAZA is beaten or caught at the top of the Sky Pillar, a worried **MEW (Lv 70)** drifts down, seems to know what is happening at SOOTOPOLIS, and joins you. There is no option to refuse. If your party is full you are asked "Would you like to add MEW to the team?" and choose who to send to the PC; answering no sends MEW to the PC. This replaces the OLD SEA MAP; FARAWAY ISLAND's MEW no longer appears once you have this one.
+- RAYQUAZA is now **Lv 75** (was 70). If you catch it, the game makes sure it knows **DRAGON ASCENT** (its level-up moves would otherwise push it out), so it can Mega Evolve. A wild RAYQUAZA never Mega Evolves in the encounter.
+- New special `SendChosenPartyMonToPC` (swap a party Pokémon to the PC) and `EnsureRayquazaKnowsDragonAscent` (checks the party and every box).
+- Tested in the emulator with a full party: the prompt, the swap, MEW joining and leaving the sprite. Not tested: the normal not-full path, the PC path, the Rayquaza catch hook, and Mega Evolving in a battle.
+- Note: the Hall of Fame still clears `FLAG_CAUGHT_MEW` for the next cycle, so FARAWAY ISLAND's MEW can return on a new cycle while this MEW stays in your team.

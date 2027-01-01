@@ -24,7 +24,7 @@ SkyPillar_Top_OnTransition:
 SkyPillar_Top_EventScript_UpdateMew::
 	setflag FLAG_HIDE_SKY_PILLAR_TOP_MEW
 	goto_if_unset FLAG_DEFEATED_RAYQUAZA, Common_EventScript_NopReturn
-	goto_if_set FLAG_RECEIVED_OLD_SEA_MAP, Common_EventScript_NopReturn
+	goto_if_set FLAG_MEW_GIFT_RECEIVED, Common_EventScript_NopReturn
 	clearflag FLAG_HIDE_SKY_PILLAR_TOP_MEW
 	return
 
@@ -55,7 +55,7 @@ SkyPillar_Top_EventScript_Rayquaza::
 	playmoncry SPECIES_RAYQUAZA, CRY_MODE_ENCOUNTER
 	delay 40
 	waitmoncry
-	setwildbattle SPECIES_RAYQUAZA, 70
+	setwildbattle SPECIES_RAYQUAZA, 75
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special BattleSetup_StartLegendaryBattle
 	waitstate
@@ -65,6 +65,7 @@ SkyPillar_Top_EventScript_Rayquaza::
 	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, SkyPillar_Top_EventScript_RanFromRayquaza
 	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, SkyPillar_Top_EventScript_RanFromRayquaza
 	setflag FLAG_DEFEATED_RAYQUAZA
+	special EnsureRayquazaKnowsDragonAscent @ caught: it must know DRAGON ASCENT so it can Mega Evolve
 	call SkyPillar_Top_EventScript_MewMapScene
 	releaseall
 	end
@@ -96,9 +97,10 @@ SkyPillar_Top_EventScript_RanFromRayquaza2::
 	releaseall
 	end
 
+@ MEW joins the player once RAYQUAZA is dealt with. No option to decline; with a full party the player is asked to swap someone out.
 SkyPillar_Top_EventScript_MewMapScene::
 	setvar VAR_SKY_PILLAR_STATE, 3 @ RAYQUAZA is dealt with: GIOVANNI's stand at SOOTOPOLIS is next
-	goto_if_set FLAG_RECEIVED_OLD_SEA_MAP, Common_EventScript_NopReturn
+	goto_if_set FLAG_MEW_GIFT_RECEIVED, Common_EventScript_NopReturn
 	delay 40
 	playse SE_PIN
 	clearflag FLAG_HIDE_SKY_PILLAR_TOP_MEW
@@ -110,73 +112,95 @@ SkyPillar_Top_EventScript_MewMapScene::
 	waitmoncry
 	msgbox SkyPillar_Top_Text_MewAppears, MSGBOX_DEFAULT
 	closemessage
-	goto SkyPillar_Top_EventScript_MewGiveMap
+	goto SkyPillar_Top_EventScript_MewJoins
 
 SkyPillar_Top_EventScript_MewTalk::
 	lock
 	faceplayer
-	goto_if_set FLAG_RECEIVED_OLD_SEA_MAP, SkyPillar_Top_EventScript_MewLeaves
+	goto_if_set FLAG_MEW_GIFT_RECEIVED, SkyPillar_Top_EventScript_MewTalkGone
 	playmoncry SPECIES_MEW, CRY_MODE_NORMAL
 	waitmoncry
 	msgbox SkyPillar_Top_Text_MewAgain, MSGBOX_DEFAULT
 	closemessage
-	call SkyPillar_Top_EventScript_MewGiveMap
+	call SkyPillar_Top_EventScript_MewJoins
 	release
 	end
 
-SkyPillar_Top_EventScript_MewGiveMap::
-	checkitemspace ITEM_OLD_SEA_MAP
-	goto_if_eq VAR_RESULT, FALSE, SkyPillar_Top_EventScript_MewBagFull
-	playfanfare MUS_OBTAIN_ITEM
-	giveitem ITEM_OLD_SEA_MAP
-	setflag FLAG_RECEIVED_OLD_SEA_MAP
-	setflag FLAG_ENABLE_SHIP_FARAWAY_ISLAND
-	msgbox SkyPillar_Top_Text_MewGaveMap, MSGBOX_DEFAULT
+SkyPillar_Top_EventScript_MewTalkGone::
+	call SkyPillar_Top_EventScript_MewLeaves
+	release
+	end
+
+SkyPillar_Top_EventScript_MewJoins::
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_MEW
+	msgbox SkyPillar_Top_Text_MewWorried, MSGBOX_DEFAULT
 	closemessage
+	getpartysize
+	goto_if_ne VAR_RESULT, PARTY_SIZE, SkyPillar_Top_EventScript_MewToParty
+SkyPillar_Top_EventScript_MewAskSwap::
+	msgbox SkyPillar_Top_Text_MewAddToTeam, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SkyPillar_Top_EventScript_MewToPC
+	msgbox SkyPillar_Top_Text_MewChooseSwap, MSGBOX_DEFAULT
+	special ChoosePartyMon
+	waitstate
+	goto_if_eq VAR_0x8004, PARTY_NOTHING_CHOSEN, SkyPillar_Top_EventScript_MewAskSwap
+	special SendChosenPartyMonToPC
+	goto_if_eq VAR_RESULT, FALSE, SkyPillar_Top_EventScript_MewAskSwap
+SkyPillar_Top_EventScript_MewToParty::
+	givemon SPECIES_MEW, 70
+	setflag FLAG_MEW_GIFT_RECEIVED
+	setflag FLAG_CAUGHT_MEW @ the one MEW is now with the player: FARAWAY ISLAND's MEW no longer appears
+	playfanfare MUS_OBTAIN_ITEM
+	message SkyPillar_Top_Text_MewReceived
+	waitmessage
+	waitfanfare
 	goto SkyPillar_Top_EventScript_MewLeaves
 
-SkyPillar_Top_EventScript_MewBagFull::
-	msgbox SkyPillar_Top_Text_MewBagFull, MSGBOX_DEFAULT
-	closemessage
-	return
+SkyPillar_Top_EventScript_MewToPC::
+	givemon SPECIES_MEW, 70
+	setflag FLAG_MEW_GIFT_RECEIVED
+	setflag FLAG_CAUGHT_MEW
+	playfanfare MUS_OBTAIN_ITEM
+	message SkyPillar_Top_Text_MewReceived
+	waitmessage
+	waitfanfare
+	call Common_EventScript_TransferredToPC
+	goto SkyPillar_Top_EventScript_MewLeaves
 
 SkyPillar_Top_EventScript_MewLeaves::
-	playmoncry SPECIES_MEW, CRY_MODE_NORMAL
-	applymovement LOCALID_SKY_PILLAR_TOP_MEW, Common_Movement_WalkInPlaceFasterUp
-	waitmoncry
-	fadescreenswapbuffers FADE_TO_WHITE
 	removeobject LOCALID_SKY_PILLAR_TOP_MEW
 	setflag FLAG_HIDE_SKY_PILLAR_TOP_MEW
-	fadescreenswapbuffers FADE_FROM_WHITE
 	return
 
 SkyPillar_Top_Text_MewAppears:
 	.string "A small pink shape drifts down out of\n"
-	.string "the clouds and circles you, curious.\p"
+	.string "the clouds and circles you.\p"
 	.string "It's MEW.\p"
-	.string "It looks at RAYQUAZA's empty perch,\n"
-	.string "then at you, and giggles.$"
+	.string "It looks at RAYQUAZA's perch, then\n"
+	.string "toward SOOTOPOLIS. It isn't giggling\l"
+	.string "this time. Its tiny face is worried.$"
 
 SkyPillar_Top_Text_MewAgain:
-	.string "MEW floats in front of you, holding\n"
-	.string "something old and creased.$"
+	.string "MEW floats in front of you, worried\n"
+	.string "eyes fixed on yours.$"
 
-SkyPillar_Top_Text_MewGaveMap:
-	.string "MEW pressed an OLD SEA MAP into your\n"
-	.string "hands!\p"
-	.string "A route is drawn across it in faded\n"
-	.string "ink, leading to a tiny island far out\l"
-	.string "at sea.\p"
-	.string "MEW's home? It giggles, as if that is\n"
-	.string "exactly right.\p"
-	.string "Show the map to a sailor at a port\n"
-	.string "to sail to FARAWAY ISLAND.$"
+SkyPillar_Top_Text_MewWorried:
+	.string "MEW presses close to you, trembling.\p"
+	.string "It seems to know exactly what is\n"
+	.string "happening below, and that it cannot\l"
+	.string "face it alone.\p"
+	.string "It is choosing to come with you.$"
 
-SkyPillar_Top_Text_MewBagFull:
-	.string "MEW holds out an OLD SEA MAP, but your\n"
-	.string "BAG is full.\p"
-	.string "It waits patiently. Make some room\n"
-	.string "and talk to it again.$"
+SkyPillar_Top_Text_MewAddToTeam:
+	.string "Your team is full.\p"
+	.string "Would you like to add MEW to the team?$"
+
+SkyPillar_Top_Text_MewChooseSwap:
+	.string "Choose the POKéMON to send to the PC\n"
+	.string "to make room for MEW.$"
+
+SkyPillar_Top_Text_MewReceived:
+	.string "{PLAYER} received MEW!$"
 
 SkyPillar_Top_EventScript_AwakenRayquaza::
 	lockall
