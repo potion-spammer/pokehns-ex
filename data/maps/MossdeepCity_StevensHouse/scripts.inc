@@ -140,6 +140,8 @@ MossdeepCity_StevensHouse_EventScript_Steven::
 	faceplayer
 	goto_if_unset FLAG_GIOVANNI_FINAL_DONE, MossdeepCity_StevensHouse_EventScript_StevenNormal
 	goto_if_set FLAG_STEVEN_TICKETS_GIVEN, MossdeepCity_StevensHouse_EventScript_StevenTicketsDone
+	checkitem ITEM_EON_TICKET
+	goto_if_eq VAR_RESULT, TRUE, MossdeepCity_StevensHouse_EventScript_StevenHasEon
 	msgbox MossdeepCity_StevensHouse_Text_StevenEonTicket, MSGBOX_DEFAULT
 	checkitemspace ITEM_EON_TICKET
 	goto_if_eq VAR_RESULT, FALSE, MossdeepCity_StevensHouse_EventScript_StevenBagFull
@@ -154,6 +156,18 @@ MossdeepCity_StevensHouse_EventScript_Steven::
 	giveitem ITEM_AURORA_TICKET
 	setflag FLAG_RECEIVED_AURORA_TICKET
 	setflag FLAG_ENABLE_SHIP_BIRTH_ISLAND
+MossdeepCity_StevensHouse_EventScript_StevenHasEon::
+	setflag FLAG_ENABLE_SHIP_SOUTHERN_ISLAND
+	goto_if_set FLAG_RECEIVED_AURORA_TICKET, MossdeepCity_StevensHouse_EventScript_StevenTicketsFinish
+	checkitemspace ITEM_AURORA_TICKET
+	goto_if_eq VAR_RESULT, FALSE, MossdeepCity_StevensHouse_EventScript_StevenBagFull
+	msgbox MossdeepCity_StevensHouse_Text_StevenAuroraTicket, MSGBOX_DEFAULT
+	playfanfare MUS_OBTAIN_ITEM
+	giveitem ITEM_AURORA_TICKET
+	setflag FLAG_RECEIVED_AURORA_TICKET
+	setflag FLAG_ENABLE_SHIP_BIRTH_ISLAND
+	goto MossdeepCity_StevensHouse_EventScript_StevenTicketsFinish
+
 MossdeepCity_StevensHouse_EventScript_StevenTicketsFinish::
 	setflag FLAG_STEVEN_TICKETS_GIVEN
 	msgbox MossdeepCity_StevensHouse_Text_StevenTicketsOutro, MSGBOX_DEFAULT

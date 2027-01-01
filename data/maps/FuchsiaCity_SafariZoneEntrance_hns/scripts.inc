@@ -84,6 +84,7 @@ FuchsiaCity_SafariZoneEntrance_Steven::
 FuchsiaCity_SafariZoneEntrance_StevenChamp::
 	msgbox FuchsiaCity_SafariZoneEntrance_Text_StevenChamp, MSGBOX_DEFAULT
 	giveitem ITEM_EON_TICKET
+	setflag FLAG_ENABLE_SHIP_SOUTHERN_ISLAND
 	closemessage
 	release
 	end

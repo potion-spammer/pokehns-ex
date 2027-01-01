@@ -266,3 +266,7 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - Giovanni's Aurora Ticket now actually enables the Birth Island ship option (it used to give the item but not the ship choice), and handles a full bag.
 - After the finale, Steven (in his Mossdeep house) gives you the Eon Ticket for Southern Island (Latias/Latios) and, if you missed it, the Aurora Ticket too.
 - Jirachi needs no ticket: touch the white rock at Mt. Moon Square at night.
+
+## Event-item audit
+- Eon Ticket from Steven at the Fuchsia Safari Zone and from the Hoenn Hall of Fame now enables the Southern Island ferry (before, the item was given but the ferry option stayed hidden). Steven in Mossdeep only gives a missing Eon Ticket and never duplicates it.
+- Wishing Piece: Prof. Cozmo (Fallarbor) gives it after the Hoenn finale. The white rock at Mt. Moon now needs it to wake Jirachi.

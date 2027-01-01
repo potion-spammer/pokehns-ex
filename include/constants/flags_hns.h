@@ -1709,6 +1709,7 @@
 #define FLAG_SILVER_MOON_INVITE                      (HOENN_FLAGS_START + 1015) // set after the Hoenn finale if the player skipped Silver's Mt. Moon fight; unlocks his invite call
 #define FLAG_HIDE_SKY_PILLAR_TOP_MEW                 (HOENN_FLAGS_START + 1016) // Mew hovers at the Sky Pillar top after Rayquaza, until it has given the Old Sea Map
 #define FLAG_STEVEN_TICKETS_GIVEN                    (HOENN_FLAGS_START + 1017) // Steven handed over the Eon Ticket (and the Aurora Ticket if it was missed)
+#define FLAG_RECEIVED_WISHING_PIECE                  (HOENN_FLAGS_START + 1018) // Prof. Cozmo gave the WISHING PIECE (needed to wake JIRACHI at Mt. Moon)
 #define FLAG_HOENN_MOVE_PENDING                      (HOENN_FLAGS_START + 1014) // set by the first KANTO Hall of Fame; CONTINUE then starts the moving truck
 
 #define FLAG_HIDE_HOME_PET                         (HOENN_FLAGS_START + 935)

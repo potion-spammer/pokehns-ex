@@ -4,6 +4,9 @@ FallarborTown_CozmosHouse_MapScripts::
 FallarborTown_CozmosHouse_EventScript_ProfCozmo::
 	lock
 	faceplayer
+	goto_if_unset FLAG_GIOVANNI_FINAL_DONE, FallarborTown_CozmosHouse_EventScript_CozmoNoWish
+	goto_if_unset FLAG_RECEIVED_WISHING_PIECE, FallarborTown_CozmosHouse_EventScript_GiveWishingPiece
+FallarborTown_CozmosHouse_EventScript_CozmoNoWish::
 	goto_if_set FLAG_RECEIVED_TM_RETURN, FallarborTown_CozmosHouse_EventScript_GaveMeteorite
 	checkitem ITEM_METEORITE
 	goto_if_eq VAR_RESULT, TRUE, FallarborTown_CozmosHouse_EventScript_PlayerHasMeteorite
@@ -24,6 +27,48 @@ FallarborTown_CozmosHouse_EventScript_PlayerHasMeteorite::
 	msgbox FallarborTown_CozmosHouse_Text_ReallyGoingToHelpMyResearch, MSGBOX_DEFAULT
 	release
 	end
+
+FallarborTown_CozmosHouse_EventScript_GiveWishingPiece::
+	checkitemspace ITEM_WISHING_PIECE
+	goto_if_eq VAR_RESULT, FALSE, FallarborTown_CozmosHouse_EventScript_WishBagFull
+	msgbox FallarborTown_CozmosHouse_Text_WishingPiece, MSGBOX_DEFAULT
+	giveitem ITEM_WISHING_PIECE
+	setflag FLAG_RECEIVED_WISHING_PIECE
+	msgbox FallarborTown_CozmosHouse_Text_WishingPieceAfter, MSGBOX_DEFAULT
+	release
+	end
+
+FallarborTown_CozmosHouse_EventScript_WishBagFull::
+	msgbox FallarborTown_CozmosHouse_Text_WishBagFull, MSGBOX_DEFAULT
+	release
+	end
+
+FallarborTown_CozmosHouse_Text_WishingPiece:
+	.string "PROF. COZMO: {PLAYER}! I heard what\n"
+	.string "fell from the sky over SOOTOPOLIS.\p"
+	.string "Meteors, always meteors! The old\n"
+	.string "records in this house speak of one\l"
+	.string "that carries a sleeper inside.\p"
+	.string "A small being that wakes for seven\n"
+	.string "days, once in a thousand years, and\l"
+	.string "grants a wish to whoever calls it.\p"
+	.string "I inherited this little fragment from\n"
+	.string "my grandfather. It has never done\l"
+	.string "anything for me…\p"
+	.string "But you just carried the fate of two\n"
+	.string "regions. Take it. You deserve a wish.$"
+
+FallarborTown_CozmosHouse_Text_WishingPieceAfter:
+	.string "PROF. COZMO: The legend says the\n"
+	.string "sleeper answers at night, near a\l"
+	.string "white stone, where a star once fell.\p"
+	.string "KANTO's MT. MOON has just such a\n"
+	.string "place, I'm told. Make a wish for me!$"
+
+FallarborTown_CozmosHouse_Text_WishBagFull:
+	.string "PROF. COZMO: I have something for\n"
+	.string "you, but your BAG is full!\p"
+	.string "Make some room and come back.$"
 
 FallarborTown_CozmosHouse_EventScript_NoticeMeteorite::
 	msgbox FallarborTown_CozmosHouse_Text_MeteoriteWillNeverBeMineNow, MSGBOX_DEFAULT

@@ -138,6 +138,7 @@ EverGrandeCity_HallOfFame_EventScript_CheckMysticTicket::
 
 EverGrandeCity_HallOfFame_EventScript_GiveEonTicket::
 	giveitem ITEM_EON_TICKET
+	setflag FLAG_ENABLE_SHIP_SOUTHERN_ISLAND
 	goto EverGrandeCity_HallOfFame_EventScript_CheckMysticTicket
 
 EverGrandeCity_HallOfFame_EventScript_GiveMysticTicket::

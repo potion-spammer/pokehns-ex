@@ -24,6 +24,8 @@ MtMoon_Outside_EventScript_WhiteRock::
 	msgbox MtMoon_Outside_Text_WhiteRockTouchIt, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, FALSE, MtMoon_Outside_EventScript_WhiteRockNoOp
 	goto_if_set FLAG_SUMMONED_MTMOON_JIRACHI, MtMoon_OutsideEventScript_WhiteRockNoReaction
+	checkitem ITEM_WISHING_PIECE
+	goto_if_eq VAR_RESULT, FALSE, MtMoon_OutsideEventScript_WhiteRockNoReaction
 	goto_if_unset FLAG_NIGHT_POKEMON, MtMoon_Outside_EventScript_WhiteRockSpawnJirachi
 MtMoon_OutsideEventScript_WhiteRockNoReaction::
 	msgbox MtMoon_Outside_Text_WhiteRockTouchDay, MSGBOX_DEFAULT
