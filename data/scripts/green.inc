@@ -1,5 +1,6 @@
-@ GREEN: the FRLG girl. A prankster who brings some humor to KANTO (PALLET and LAVENDER) and has mellowed by the time she
-@ reaches MT. SILVER. She is also part of the Johto/Kanto champion rotation (see PokemonLeague_ChampionsRoom_hns).
+@ GREEN: the FRLG girl. Her arc across the game: the older sister who looks after SILVER (JOHTO), then the one who tracks
+@ "figures in black" (KANTO; never named as ROCKET), then a composed leader in law enforcement (HOENN; what she is doing
+@ stays vague until GIOVANNI falls). A former prankster who has mellowed by the time she reaches MT. SILVER. She is also part of the Johto/Kanto champion rotation (see PokemonLeague_ChampionsRoom_hns).
 
 Green_UpdatePallet::
 	goto_if_set FLAG_BADGE12_GET, Green_HidePallet
@@ -175,7 +176,10 @@ Green_Text_PalletAgain:
 	.string "whenever I carry a POKé BALL out of the\l"
 	.string "lab. I can't blame him.\p"
 	.string "…Have you seen {RIVAL} lately? I keep\n"
-	.string "looking for a boy with red hair.$"
+	.string "looking for a boy with red hair.\p"
+	.string "And if you notice people in black near\n"
+	.string "the docks, tell me. I'm asking\l"
+	.string "everyone.$"
 
 Green_Text_LavenderIntro:
 	.string "Ooooooh! I am the ghost of\n"
@@ -199,7 +203,10 @@ Green_Text_LavenderAgain:
 	.string "GREEN: Boo! …Okay, that was weak.\n"
 	.string "The kids laughed, though. That counts.\p"
 	.string "I laugh because it helps. {RIVAL} never\n"
-	.string "learned that. I keep hoping he will.$"
+	.string "learned that. I keep hoping he will.\p"
+	.string "Some people in black came through here\n"
+	.string "last week. They didn't buy anything.\l"
+	.string "Nobody here likes that.$"
 
 Green_Text_NoRoom:
 	.string "GREEN: Your BAG is full! Come back when\n"

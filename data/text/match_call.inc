@@ -3275,10 +3275,9 @@ MatchCall_Text_Green1::
 	.string "minute. What's up?$"
 
 MatchCall_Text_Green2::
-	.string "GREEN: Hey! I was just about to\n"
-	.string "play a prank on someone.\p"
-	.string "Want to hear it? …Too late,\n"
-	.string "I'll tell you next time.$"
+	.string "GREEN: Hey. Have you eaten?\n"
+	.string "I ask everyone. Occupational habit.\p"
+	.string "…Fine. I ask SILVER twice.$"
 
 MatchCall_Text_Green3::
 	.string "GREEN: Don't slack off, {PLAYER}.\n"
@@ -3288,13 +3287,17 @@ MatchCall_Text_Green3::
 MatchCall_Text_Green4::
 	.string "GREEN: The MAGNET TRAIN keeps\n"
 	.string "JOHTO and KANTO close, {PLAYER}.\p"
-	.string "That's your doing. Good work.$"
+	.string "That's your doing. Good work.\p"
+	.string "I'm reading its passenger lists now.\n"
+	.string "Some names don't add up.$"
 
 MatchCall_Text_Green5::
 	.string "GREEN: HOENN, huh? Don't let the\n"
 	.string "heat slow you down.\p"
-	.string "And watch for TEAM ROCKET. They\n"
-	.string "never really stay gone.$"
+	.string "I have people over there now. No, I\n"
+	.string "can't say more.\p"
+	.string "If you see anyone in black, tell me\n"
+	.string "before you do anything about it.$"
 
 MatchCall_Text_HeroEthan1::
 	.string "ETHAN: Hi, {PLAYER}! It's me!\p"

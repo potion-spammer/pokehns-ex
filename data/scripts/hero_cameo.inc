@@ -930,7 +930,8 @@ ExRivalCall_Text:
 
 @ GREEN's PokeGear calls during the HOENN story (she looks after SILVER, Pokemon Adventures): H1 early, H2 after the truce,
 @ and a final one after SILVER leaves with GIOVANNI.
-@ KANTO trail calls (src/tiers.c): GREEN, then the other hero, then GREEN again. ROCKET has left KANTO.
+@ KANTO trail calls (src/tiers.c): GREEN, then the other hero, then GREEN again. The "figures in black" have left KANTO
+@ (GREEN never names them here; she is the older sister turning into the one who tracks them).
 TrailCall_EventScript_1::
 	lockall
 	goto_if_eq VAR_0x8004, 1, TrailCall_1_Direct
@@ -971,9 +972,9 @@ TrailCall_3_Direct::
 TrailCall_Text_1:
 	.string "GREEN: {PLAYER}, it's GREEN. The MAGNET\n"
 	.string "TRAIN is running again. Good work.\p"
-	.string "I rode it to SAFFRON. The old ROCKET\n"
-	.string "offices in SILPH CO. are empty, cleared\l"
-	.string "out in a hurry.\p"
+	.string "I rode it to SAFFRON. The top floors\n"
+	.string "of SILPH CO. are empty. Figures in\l"
+	.string "black cleared them out in a hurry.\p"
 	.string "They left a shipping slip behind.\n"
 	.string "Crates for the port, no destination.\p"
 	.string "I'm following it. Still no sign of\n"
@@ -992,11 +993,12 @@ TrailCall_Text_2:
 
 TrailCall_Text_3:
 	.string "GREEN: {PLAYER}, it's GREEN again.\p"
-	.string "BLAINE told me ROCKET bought a tanker\n"
-	.string "of fuel before the eruption. Nobody\l"
-	.string "knew why. Now I do.\p"
-	.string "ROCKET is gone from KANTO. I think\n"
-	.string "GIOVANNI took everyone overseas, to\l"
+	.string "BLAINE told me some figures in black\n"
+	.string "bought a tanker of fuel before the\l"
+	.string "eruption. Nobody knew why. Now I\l"
+	.string "think I do.\p"
+	.string "They're gone from KANTO. Whoever gives\n"
+	.string "their orders took everyone overseas,\l"
 	.string "somewhere nobody is watching.\p"
 	.string "Those AQUA and MAGMA scouts in the\n"
 	.string "cities are chasing the same rumor.\l"
@@ -1088,16 +1090,23 @@ GreenCall_Hoenn_Direct::
 	goto HeroCall_End
 
 GreenCall_Text_H1:
-	.string "GREEN: {PLAYER}, it's GREEN. Is it true\n"
-	.string "TEAM ROCKET is in HOENN?\p"
-	.string "If you run into {RIVAL}, please keep an\n"
-	.string "eye on him. He doesn't know how to ask\l"
-	.string "for help.\p"
-	.string "Thanks. I'll be here, worrying.$"
+	.string "GREEN: {PLAYER}, it's GREEN. I'll keep\n"
+	.string "this short.\p"
+	.string "The people in black have turned up in\n"
+	.string "HOENN. I'm not surprised.\p"
+	.string "I can't say what I'm doing about it\n"
+	.string "yet. But people of mine are watching,\l"
+	.string "and I'd rather you stayed behind them.\p"
+	.string "If you run into {RIVAL}, keep an eye\n"
+	.string "on him. He doesn't know how to ask\l"
+	.string "for help.$"
 
 GreenCall_Text_H2:
-	.string "GREEN: {PLAYER}! I heard about the\n"
-	.string "truce. That's wonderful news.\p"
+	.string "GREEN: {PLAYER}. I heard about the\n"
+	.string "truce. Smart. Two storms are easier\l"
+	.string "to handle when they point the same way.\p"
+	.string "My people are in position. I'll\n"
+	.string "explain when I'm able to.\p"
 	.string "Still no word from {RIVAL}. I keep\n"
 	.string "telling myself that's a good sign.\p"
 	.string "Take care of yourself. I mean it.$"
@@ -1109,8 +1118,9 @@ GreenCall_Text_Hoenn:
 	.string "I'm not angry. I'm scared for him. I\n"
 	.string "know what it's like to want to run\l"
 	.string "toward the one person who hurt you.\p"
-	.string "I'm going to find him, {PLAYER}. Maybe\n"
-	.string "I can't change his mind, but I can be\l"
-	.string "there when he's ready.\p"
+	.string "I'm going to find him, {PLAYER}. My\n"
+	.string "team is already moving, and I'm done\l"
+	.string "waiting. Maybe I can't change his mind,\l"
+	.string "but I can be there when he's ready.\p"
 	.string "Thank you for being kind to him. It\n"
 	.string "mattered more than you know.$"
