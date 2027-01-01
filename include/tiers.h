@@ -49,7 +49,6 @@ bool8 Tier_TryTriggerCall(void);              // step hook: Mr. Pokemon calls wh
 bool8 HeroCall_TryTrigger(void);
 bool8 FriendCall_TryTrigger(void);
 bool8 SquirtleCall_TryTrigger(void);
-bool8 GreenReplayCall_TryTrigger(void);
 u16 MomDelivery_PickSpecies(void);
 void Tier_TryAddWildGen(u16 *species, bool8 water);
 bool8 Tier_SpeciesInUnlockedWildPool(u16 species, u32 mapSec, bool8 water); // Pokedex area map

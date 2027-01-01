@@ -214,11 +214,11 @@ PokeGear_Text_RegisteredGreen:
 	.string "Registered GREEN in the\n"
 	.string "POKéGEAR.$"
 
-@ ---- GREEN's replay of the Sootopolis battle (occasional, after the finale; see GreenReplayCall_TryTrigger) ----
+@ ---- GREEN's replay of the Sootopolis battle: offered when you talk to her on FARAWAY ISLAND after the finale ----
 @ ArceOS kept a recording: your current team against Giovanni's finale teams, his levels shifted up to yours.
 @ Nothing counts (no EXP, no prize money, no whiteout) and it can be replayed as often as you like.
 GreenReplayCall::
-	lockall
+	@ (no lockall: called from Green's NPC script)
 	getpartysize
 	goto_if_lt VAR_RESULT, 2, GreenReplayCall_NeedTwo
 	goto_if_set FLAG_GREEN_REPLAY_INTRO, GreenReplayCall_Short

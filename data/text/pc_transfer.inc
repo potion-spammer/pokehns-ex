@@ -6,7 +6,9 @@ gText_PkmnTransferredSomeonesPC::
 
 gText_PkmnTransferredLanettesPC::
 	.string "{STR_VAR_2} was transferred to\n"
-#if IS_FRLG || IS_HNS
+#if IS_HNS
+	.string "ArceOS.\p"
+#elif IS_FRLG
 	.string "BILL'S PC.\p"
 #else
 	.string "LANETTE'S PC.\p"
@@ -22,7 +24,9 @@ gText_PkmnTransferredSomeonesPCBoxFull::
 
 gText_PkmnTransferredLanettesPCBoxFull::
 	.string "BOX “{STR_VAR_3}” on\n"
-#if IS_FRLG || IS_HNS
+#if IS_HNS
+	.string "ArceOS was full.\p"
+#elif IS_FRLG
 	.string "BILL'S PC was full.\p"
 #else
 	.string "LANETTE'S PC was full.\p"

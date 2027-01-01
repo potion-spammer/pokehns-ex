@@ -472,24 +472,6 @@ bool8 SquirtleCall_TryTrigger(void)
     return TRUE;
 }
 
-extern const u8 GreenReplayCall[];
-
-// After the Giovanni finale GREEN occasionally calls to offer a replay of the Sootopolis battle (ArceOS kept a recording).
-bool8 GreenReplayCall_TryTrigger(void)
-{
-    u8 mapType = gMapHeader.mapType;
-
-    if (!FlagGet(FLAG_GIOVANNI_FINAL_DONE))
-        return FALSE;
-    if (mapType != MAP_TYPE_ROUTE && mapType != MAP_TYPE_OCEAN_ROUTE
-     && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
-        return FALSE;
-    if (Random() % 1200 != 0)
-        return FALSE;
-    ScriptContext_SetupScript(GreenReplayCall);
-    return TRUE;
-}
-
 extern const u8 TierCall_EventScript_Tier2[];
 extern const u8 TierCall_EventScript_Tier3[];
 

@@ -146,7 +146,7 @@ VioletCity_PokeCenter_Text_ElmsAideEggToPC:
 	.string "Oh, but you can't carry any more\n"
 	.string "POKéMON with you.\p"
 	.string "Don't worry--I sent the EGG to\n"
-	.string "BILL'S PC for you.$"
+	.string "ArceOS for you.$"
 
 VioletCity_PokeCenter_Text_ElmsAideRefuse:
 	.string "B-but… PROF.ELM asked for you…$"

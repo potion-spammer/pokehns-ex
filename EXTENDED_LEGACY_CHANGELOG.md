@@ -336,3 +336,7 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - New special `SendChosenPartyMonToPC` (swap a party Pokémon to the PC) and `EnsureRayquazaKnowsDragonAscent` (checks the party and every box).
 - Tested in the emulator with a full party: the prompt, the swap, MEW joining and leaving the sprite. Not tested: the normal not-full path, the PC path, the Rayquaza catch hook, and Mega Evolving in a battle.
 - Note: the Hall of Fame still clears `FLAG_CAUGHT_MEW` for the next cycle, so FARAWAY ISLAND's MEW can return on a new cycle while this MEW stays in your team.
+
+## ArceOS, and the Giovanni replay moves to Green
+- **"Bill's PC" is now "ArceOS"** everywhere in HNS text (PC menu, transfer messages, Violet and Azalea Pokémon Centers). Behavior is unchanged.
+- The random Green phone call that offered the Giovanni replay is gone. The replay will be offered by Green in person on FARAWAY ISLAND; her script (`GreenReplayCall`) no longer locks the player itself, so her island NPC has to `lock`/`release` around it.

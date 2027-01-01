@@ -541,7 +541,11 @@ const u8 gText_Treasures[] = _("TREASURES");
 #endif
 const u8 gText_SomeonesPC[] = _("SOMEONE'S PC");
 const u8 gText_LanettesPC[] = _("LANETTE'S PC");
+#if IS_HNS
+const u8 gText_BillsPc[] = _("ArceOS"); // BILL's PC is called ArceOS in HNS
+#else
 const u8 gText_BillsPc[] = _("BILL'S PC");
+#endif
 const u8 gText_PlayersPC[] = _("{PLAYER}'s PC");
 const u8 gText_HallOfFame[] = _("HALL OF FAME");
 const u8 gText_LogOff[] = _("LOG OFF");
