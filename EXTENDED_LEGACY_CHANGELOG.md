@@ -291,3 +291,7 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - Each talk picks a category (own life, holiday, island, weather) and a line, and never repeats the exact line just heard. Weather comes up much more often while it is raining or storming. Island comments follow the isle you are standing on.
 - Edit everything in `tools/vip_vacation.py`, then run `python3 tools/vip_vacation.py .`. Every row was checked to fit the text box (36 characters).
 - Headless check: the crowd still spawns with the new save layout. The new lines themselves were not seen in play (a PELIPPER news scene interrupted both test runs).
+
+## Alola: refresh every 7 entrances, a smaller shared pool
+- Alola's crowd now changes every **7 entrances** into any isle, counting sailing in from the sea and hopping from isle to isle (going in and out of houses does not count). It still also changes after a league clear or when the story unlocks someone new. (This replaces the earlier "every 3 visits from elsewhere".)
+- The shared pool is now **8 to 10 people across all four isles** (it was 11 to 15). With fewer people unlocked, the pool is just as many as are unlocked, shared out over the isles at about two or three per isle. Which isle gets the first and spare places changes every refresh, so a tiny early pool does not always land on Melemele.

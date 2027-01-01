@@ -162,8 +162,9 @@ static const u16 sTownVars[] = {
 };
 #define TOURIST_RECORD_MAGIC    0xA5
 #define TOURIST_ALOLA_ISLES     4
-#define TOURIST_ALOLA_REFRESH_ARRIVALS 3   // visits to ALOLA (from anywhere else) before its crowd changes
-#define ALOLA_ARRIVALS(r) ((r) & 0x7)
+#define TOURIST_ALOLA_REFRESH_ENTRIES 7    // entrances into any ALOLA isle (from the sea or another isle) before its crowd changes
+#define TOURIST_ALOLA_POOL_MIN        8    // people out across all four isles at once: 8 to 10 (fewer while fewer are unlocked)
+#define ALOLA_ENTRIES(r)  ((r) & 0x7)
 #define ALOLA_EPOCH(r)    (((r) >> 3) & 0x3F)
 #define ALOLA_STAGE(r)    (((r) >> 9) & 0x7F)
 #define TOURIST_REFRESH_ENTRIES 5   // town entries (anywhere) before every crowd is reshuffled
@@ -840,7 +841,7 @@ static void BuildAlolaCrowd(u32 town)
 {
     u8 unlocked[ARRAY_COUNT(sVips)], fighters[ARRAY_COUNT(sVips)], taken[ARRAY_COUNT(sVips)] = {0};
     u16 usedGfx[TOURIST_ALOLA_ISLES * TOURIST_SLOTS];
-    u32 n = 0, nf = 0, i, isle, used = 0, mine = town - ALOLA_FIRST_TOWN;
+    u32 n = 0, nf = 0, i, isle, k2, used = 0, total, start, mine = town - ALOLA_FIRST_TOWN;
 
     for (i = 0; i < ARRAY_COUNT(sVips); i++)
     {
@@ -857,11 +858,22 @@ static void BuildAlolaCrowd(u32 town)
          ^ (GetGameStat(GAME_STAT_ENTERED_HOF) << 8) ^ 0x1B873593u;
     NextRng(1);
 
-    for (isle = 0; isle < TOURIST_ALOLA_ISLES; isle++)
+    // One pool for the whole archipelago: 8 to 10 people (never more than are unlocked), shared out over the isles.
+    // The isle that gets the first (and any spare) places changes every refresh, so a small early pool does not
+    // always land on MELEMELE.
+    total = TOURIST_ALOLA_POOL_MIN + NextRng(3);
+    if (total > n)
+        total = n;
+    start = NextRng(TOURIST_ALOLA_ISLES);
+
+    for (k2 = 0; k2 < TOURIST_ALOLA_ISLES; k2++)
     {
+        isle = (start + k2) % TOURIST_ALOLA_ISLES;
+        {
         u32 t = ALOLA_FIRST_TOWN + isle;
-        u32 numPairs = 2 + NextRng(2);
-        u32 numCrowd = 1 + NextRng(2);
+        u32 quota = total / TOURIST_ALOLA_ISLES + (k2 < total % TOURIST_ALOLA_ISLES ? 1 : 0);
+        u32 numPairs = (quota + 1) / 2;
+        u32 numCrowd = quota - numPairs;
 
         if (numPairs > sTownRoom[t].pairs)
             numPairs = sTownRoom[t].pairs;
@@ -910,6 +922,7 @@ static void BuildAlolaCrowd(u32 town)
                 VarSet(sGfxVars[6 + slot - TOURIST_PAIRS], sVips[pick].gfx);
             }
             SetSlotHidden(slot, FALSE);
+        }
         }
     }
 }
@@ -985,15 +998,15 @@ void TouristOnTransition(void)
 
     if (region == 3)
     {
-        // ALOLA refreshes slowly: every few visits from elsewhere, after a league clear, or when the story moves on
+        // ALOLA refreshes slowly: every 7 entrances into an isle, after a league clear, or when the story moves on
         u16 st = VarGet(sTownVars[7]);
-        u32 arrivals = ALOLA_ARRIVALS(st), aEpoch = ALOLA_EPOCH(st);
+        u32 arrivals = ALOLA_ENTRIES(st), aEpoch = ALOLA_EPOCH(st);
         u32 stage = (GetStoryStage() * 0x9E3779B1u) >> 25;
         bool8 fresh = FALSE;
 
-        if (lastSec < MAPSEC_MELEMELE_ISLAND || lastSec > MAPSEC_PONI_ISLAND)
+        if (lastSec != gMapHeader.regionMapSectionId)   // sea to isle and isle to isle count; houses share their isle's section
             arrivals++;
-        if (hofChanged || arrivals >= TOURIST_ALOLA_REFRESH_ARRIVALS)
+        if (hofChanged || arrivals >= TOURIST_ALOLA_REFRESH_ENTRIES)
         {
             arrivals = 0;
             aEpoch = (aEpoch + 1) & 0x3F;
