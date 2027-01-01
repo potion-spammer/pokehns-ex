@@ -185,6 +185,8 @@ gSpecials::
 	def_special SendChosenPartyMonToPC
 	def_special SeaMapSaveReturn
 	def_special SeaMapReturnWarp
+	def_special FarawayRoamersSetup
+	def_special FarawayRoamerTalk
 	def_special EnsureRayquazaKnowsDragonAscent
 	def_special GetFirstFreePokeblockSlot
 	def_special DoBerryBlending

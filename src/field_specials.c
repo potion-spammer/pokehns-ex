@@ -18,6 +18,7 @@
 #include "field_player_avatar.h"
 #include "field_screen_effect.h"
 #include "field_specials.h"
+#include "faraway_roam.h"
 #include "field_weather.h"
 #include "graphics.h"
 #include "international_string_util.h"

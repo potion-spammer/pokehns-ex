@@ -622,6 +622,19 @@ void SetObjEventTemplateCoords(u8 localId, s16 x, s16 y)
     }
 }
 
+void SetObjEventTemplateRoam(u8 localId, s16 x, s16 y, u8 elevation, u8 rangeX, u8 rangeY)
+{
+    struct ObjectEventTemplate *objectEventTemplate = GetObjectEventTemplate(localId);
+    if (objectEventTemplate)
+    {
+        objectEventTemplate->x = x;
+        objectEventTemplate->y = y;
+        objectEventTemplate->elevation = elevation;
+        objectEventTemplate->movementRangeX = rangeX;
+        objectEventTemplate->movementRangeY = rangeY;
+    }
+}
+
 void SetObjEventTemplateMovementType(u8 localId, u8 movementType)
 {
     struct ObjectEventTemplate *objectEventTemplate = GetObjectEventTemplate(localId);

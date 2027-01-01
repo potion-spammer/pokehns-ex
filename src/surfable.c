@@ -263,3 +263,103 @@ static bool8 IsDiveRiderActive(void)
 {
     return sDiveRiderActive;
 }
+
+#if IS_HNS
+// ---- FARAWAY ISLE roamers: water POKéMON that are in the water show their surf art, whatever their size ----
+
+// Index into gSurfablePokemon for this species, or 0xFFFF when there is no surf art.
+u16 RoamerSurfIndex(u16 species)
+{
+    u16 i;
+
+    for (i = 0; i < ARRAY_COUNT(gSurfablePokemon); i++)
+        if (gSurfablePokemon[i].species == species)
+            return i;
+    return 0xFFFF;
+}
+
+// The front half of the mount follows the back half, drawn just in front of it.
+static void UpdateRoamerSurfOverlay(struct Sprite *sprite)
+{
+    struct Sprite *main = &gSprites[sprite->data[0]];
+
+    if (!main->inUse || main->callback != UpdateSurfBlobFieldEffect)
+    {
+        DestroySprite(sprite);
+        return;
+    }
+    sprite->x = main->x;
+    sprite->y = main->y;
+    sprite->x2 = main->x2;
+    sprite->y2 = main->y2;
+    sprite->invisible = main->invisible;
+    sprite->oam.priority = main->oam.priority;
+    sprite->subpriority = main->subpriority ? main->subpriority - 1 : 0;
+    StartSpriteAnimIfDifferent(sprite, main->animNum);
+}
+
+// ids[0] = mount sprite, ids[1] = front overlay (MAX_SPRITES when there is none)
+void RoamerSurfCreate(struct ObjectEvent *obj, u16 idx, bool8 shiny, u8 *ids)
+{
+    u8 palette, spriteId;
+    s16 x, y;
+    struct Sprite *sprite;
+    u16 objId = obj - gObjectEvents;
+
+    ids[0] = ids[1] = MAX_SPRITES;
+    if (shiny == TRUE && gSaveBlock3Ptr != NULL && gSaveBlock3Ptr->challengeSettings.tx_Features_ShinyColors)
+        palette = LoadSpritePalette(&sSurfablePokemonShinyModernPalettes[idx]);
+    else if (shiny == TRUE)
+        palette = LoadSpritePalette(&sSurfablePokemonShinyPalettes[idx]);
+    else
+        palette = LoadSpritePalette(&sSurfablePokemonPalettes[idx]);
+    UpdateSpritePaletteWithWeather(palette, TRUE);
+
+    x = obj->currentCoords.x;
+    y = obj->currentCoords.y;
+    SetSpritePosToOffsetMapCoords(&x, &y, 8, 8);
+    if (shiny == TRUE)
+        spriteId = CreateSpriteAtEnd(&gSurfablePokemonOverworldShinySprites[idx], x, y, gSprites[obj->spriteId].subpriority);
+    else
+        spriteId = CreateSpriteAtEnd(&gSurfablePokemonOverworldSprites[idx], x, y, gSprites[obj->spriteId].subpriority);
+    if (spriteId == MAX_SPRITES)
+        return;
+    sprite = &gSprites[spriteId];
+    sprite->coordOffsetEnabled = TRUE;
+    sprite->data[2] = objId;
+    sprite->data[3] = -1;
+    sprite->data[6] = -1;
+    sprite->data[7] = -1;
+    SetSurfBlob_BobState(spriteId, BOB_JUST_MON);
+    ids[0] = spriteId;
+
+    if (gSurfablePokemonOverlaySprites[idx].tileTag == 0xFFFF)
+    {
+        u8 overlayId;
+
+        if (shiny == TRUE)
+            overlayId = CreateSpriteAtEnd(&gSurfablePokemonOverlayShinySprites[idx], x, y, 0);
+        else
+            overlayId = CreateSpriteAtEnd(&gSurfablePokemonOverlaySprites[idx], x, y, 0);
+        if (overlayId != MAX_SPRITES)
+        {
+            gSprites[overlayId].coordOffsetEnabled = TRUE;
+            gSprites[overlayId].callback = UpdateRoamerSurfOverlay;
+            gSprites[overlayId].data[0] = spriteId;
+            ids[1] = overlayId;
+        }
+    }
+}
+
+void RoamerSurfDestroy(u8 *ids)
+{
+    u8 i;
+
+    for (i = 0; i < 2; i++)
+    {
+        if (ids[i] < MAX_SPRITES && gSprites[ids[i]].inUse)
+            DestroySprite(&gSprites[ids[i]]);
+        ids[i] = MAX_SPRITES;
+    }
+}
+#endif

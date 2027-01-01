@@ -351,3 +351,12 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 ## The Tree House
 - The Tree House interior now holds **PROF. OAK, PROF. ELM, PROF. BIRCH and BILL**, each with an island-specific line (Elm explains the "ELM, OAK, BIRCH... Trees" joke; Bill tells you this is his testing ground for ArceOS; Birch introduces himself). Oak, Birch and Bill have a second line once Giovanni has fallen (`FLAG_GIOVANNI_FINAL_DONE`).
 - Tested: the room and all four sprites; talking to Elm. Not tested in game: the other three professors' lines and the after-finale variants.
+
+## Roaming POKéMON on FARAWAY ISLAND
+- Each time you arrive, **six POKéMON from your boxes** (not your party, no Eggs) roam the island. Their sprites, shiny colors and genders come from the box; each gets a random spot away from the harbor and the doors. At most **two large ones** (2 m or taller, or 200 kg or heavier) are picked. Fewer than six boxed POKéMON means fewer roamers.
+- **Land POKéMON stay on land. Large water POKéMON stay in the water. Small water POKéMON** (Water type) can be on land or in the water and cross at the shoreline. The decorative lamp posts on the island were cut to two to make room for the roamers (a map holds 15 objects).
+- **Water POKéMON that are in the water show their surf art instead of their walking sprite**, whatever their size (139 species have surf art; others keep the walking sprite). On land they use the walking sprite again.
+- **Talking to one** plays its cry and gives +1 friendship, **up to +2 per POKéMON per visit**; after that it is just content. The counter resets when you arrive.
+- MEW: if it is in your party it follows you as usual; if it is boxed it can roam like any other.
+- Tiny footprint: 6 x 6 bytes of EWRAM, nothing else. New file `src/faraway_roam.c`.
+- Tested in the emulator: spawning from boxes, walking, the land and water rules (Gyarados, Lapras, Wailord, Squirtle, Goldeen, Psyduck, Marill) and the surf art in the water, talking, and the +2 cap. Not tested: a box with very few POKéMON, shinies, and a long idle session.
