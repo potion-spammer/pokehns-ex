@@ -27,12 +27,19 @@ SootopolisCity_EventScript_ShowStandObjects::
 
 SootopolisCity_EventScript_StartStand::
 	lockall
+	goto_if_unset FLAG_DEFEATED_RAYQUAZA, SootopolisCity_EventScript_StandNeedsRayquaza
 	msgbox SootopolisCity_Text_StandSomethingWrong, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_SKY_PILLAR_STATE, 4
 	setvar VAR_SOOTOPOLIS_CITY_STATE, 7
 	warpsilent MAP_SOOTOPOLIS_CITY, 31, 36
 	waitstate
+	end
+
+@ Safety net: the stand never starts until RAYQUAZA has been beaten or caught at the top of the Sky Pillar.
+SootopolisCity_EventScript_StandNeedsRayquaza::
+	setvar VAR_SKY_PILLAR_STATE, 2
+	releaseall
 	end
 
 SootopolisCity_EventScript_StandScene::
