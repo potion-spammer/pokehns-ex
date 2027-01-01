@@ -244,7 +244,10 @@ Defender_Oldale1_AfterText:
 	.string "berries this morning. Berries! For\l"
 	.string "me!\p"
 	.string "Maybe doing right by people is not\n"
-	.string "so bad after all.$"
+	.string "so bad after all.\p"
+	.string "That GREEN lady in the police coat\n"
+	.string "says good work could clear my record.\l"
+	.string "She writes everything down.$"
 
 Defender_Petalburg1_Before:
 	.string "TEAM MAGMA: I'm on watch for any\n"
@@ -297,7 +300,9 @@ Defender_Slateport1_AfterText:
 	.string "started giving me samples.\l"
 	.string "Samples!\p"
 	.string "The captain said I was alright. I\n"
-	.string "nearly cried.$"
+	.string "nearly cried.\p"
+	.string "GREEN's people come by to check our\n"
+	.string "paperwork. Strict, but fair.$"
 
 Defender_Mauville1_Before:
 	.string "TEAM MAGMA: MAXIE says the roads\n"
@@ -310,7 +315,8 @@ Defender_Mauville1_AfterText:
 	.string "TEAM MAGMA: A kid asked to take a\n"
 	.string "picture with me. His mom said no,\l"
 	.string "but she smiled.\p"
-	.string "I'll take it.$"
+	.string "I'll take it. GREEN says smiles\n"
+	.string "count toward the record.$"
 
 Defender_Verdanturf1_Before:
 	.string "TEAM MAGMA: This town is so quiet.\n"
@@ -440,7 +446,10 @@ Defender_Archie_AfterText:
 	.string "safe, and so is the land.\p"
 	.string "Don't tell MAXIE I said it, but\n"
 	.string "his roads were almost as well kept\l"
-	.string "as my harbor.$"
+	.string "as my harbor.\p"
+	.string "And that GREEN lass was true to her\n"
+	.string "word. The paperwork came through. My\l"
+	.string "crew's record starts clean. Aye.$"
 
 Defender_Maxie_Before:
 	.string "MAXIE: I am holding the roads.\n"
@@ -454,4 +463,7 @@ Defender_Maxie_AfterText:
 	.string "MAXIE: HOENN stands because\n"
 	.string "everyone chose to stand together.\p"
 	.string "ARCHIE and I still disagree about\n"
-	.string "most things. But we agree on this.$"
+	.string "most things. But we agree on this.\p"
+	.string "GREEN honored her side of the deal.\n"
+	.string "My people answer to the INTERNATIONAL\l"
+	.string "POLICE now. I find I do not mind.$"
