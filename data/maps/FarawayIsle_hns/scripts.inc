@@ -3,6 +3,7 @@ FarawayIsle_hns_MapScripts::
 	.byte 0
 
 FarawayIsle_hns_OnTransition:
+	call FarawayIsle_SetStaffGfx
 	special FarawayRoamersSetup
 	end
 

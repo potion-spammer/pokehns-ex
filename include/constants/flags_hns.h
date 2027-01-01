@@ -1615,6 +1615,7 @@
 #define FLAG_ELITE_SWAP_PHOEBE                             (HOENN_FLAGS_START + 922)
 #define FLAG_ELITE_SWAP_GLACIA                             (HOENN_FLAGS_START + 923)
 #define FLAG_ELITE_SWAP_DRAKE                              (HOENN_FLAGS_START + 924)
+#define FLAG_FARAWAY_GREEN_MET                             (HOENN_FLAGS_START + 925) // GREEN introduced herself on FARAWAY ISLAND
 #define FLAG_HERO_CALL1                            (HOENN_FLAGS_START + 930)
 #define FLAG_HERO_CALL2                            (HOENN_FLAGS_START + 931)
 #define FLAG_HERO_CALL3                            (HOENN_FLAGS_START + 932)
