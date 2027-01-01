@@ -49,6 +49,15 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Kanto trail: three PokeGear calls give the Kanto errands a purpose. After the Magnet Train repair, Green reports Rocket's emptied Silph offices and a shipping slip. After the Snorlax, the other hero reports a night ship out of Vermilion. After Blaine's gym, Green concludes Rocket has left Kanto for overseas and mentions the Aqua/Magma scouts. In Oak's lab the other hero then points to the clue map. Silver does not appear.
 - After you become Hoenn champion, the other hero keeps Oak's private reserve (the starter zone) and offers to take you in, as Oak does.
 
+## Giovanni replay (GREEN) and ally menu
+
+- **Lance removed** from the Sootopolis final-battle ally menu (partner, Steven, Green or solo remain).
+- After the finale GREEN occasionally calls (about once per 1200 steps on routes, towns and cities) to offer a replay of the Sootopolis fight: "do you remember that battle against GIOVANNI?". It is ArceOS' recording of it.
+- The replay is solo (no teammate menu): your current team against Giovanni's same two finale teams, his levels shifted up to your team's level rounded down to a multiple of 5 (never below his real finale levels; species and moves stay). It reuses the Town Crowds level-shift code (`ReplayGetLevelDelta`).
+- **Nothing counts:** `FLAG_DISABLE_EXP_GAIN` for the duration (no EXP), `FLAG_FINAL_REPLAY` makes prize money 0 and is also `B_FLAG_NO_WHITEOUT` (losing does not white you out; the party is healed). The battle text still says you got $0.
+- Win: "Huh. That was quite the battle." Loss: "I don't think that's how it went down." Either way she offers to run it again, as many times as you like. With only one Pokemon she asks you to come back with two.
+- Tested in the emulator (trigger forced on): the call, the intro text, "Loading the recording...", Giovanni's intro and phase-1 double battle start against the current team. NOT tested: finishing either phase, the win/loss lines, the replay loop, that money and EXP really stay put, the level shift with a high-level team, or the natural trigger rate. EVs may still be gained.
+
 ## PC storage: stays at 14 boxes
 
 - A 16-box PC was built and then rolled back (commits d437cf91 and its revert). It worked (save round trip and the BOX16 screen were tested) but EWRAM is full: the two extra boxes needed ~4.8 KB and only ~0.9 KB was free, so the heap had to shrink by 4 KB, leaving ~190 bytes of EWRAM spare. Not worth it.

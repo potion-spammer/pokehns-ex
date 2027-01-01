@@ -6247,6 +6247,8 @@ static void Cmd_getmoneyreward(void)
         money = GetTrainerMoneyToGive(TRAINER_BATTLE_PARAM.opponentA);
         if (gBattleTypeFlags & BATTLE_TYPE_TWO_OPPONENTS)
             money += GetTrainerMoneyToGive(TRAINER_BATTLE_PARAM.opponentB);
+        if (FlagGet(FLAG_FINAL_REPLAY))
+            money = 0; // GREEN's replay of the Giovanni battle pays nothing
         AddMoney(&gSaveBlock1Ptr->money, money);
 #if IS_HNS
         if (Mom_IsSavingEnabled())
@@ -6282,6 +6284,8 @@ static void Cmd_getmoneyreward(void)
             }
             money = sWhiteOutBadgeMoney[count] * sPartyLevel;
         }
+        if (FlagGet(FLAG_FINAL_REPLAY))
+            money = 0; // ...and costs nothing to lose
         if (!IsEnoughMoney(&gSaveBlock1Ptr->money, money))
             money = GetMoney(&gSaveBlock1Ptr->money);
         RemoveMoney(&gSaveBlock1Ptr->money, money);

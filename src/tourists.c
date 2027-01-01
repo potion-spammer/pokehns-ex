@@ -431,6 +431,22 @@ s32 TouristGetLevelDelta(u16 trainerId)
     return (s32)GetPlayerTargetLevel() - (s32)top;
 }
 
+// GREEN's replay of the Giovanni battle: his team is shifted up to the player's level, rounded down to a multiple of 5,
+// and never sits below the levels he really had in the finale.
+s32 ReplayGetLevelDelta(u16 trainerId)
+{
+    const struct Trainer *trainer = GetTrainerStructFromId(trainerId);
+    u32 top = 1, k, target = GetPlayerTargetLevel();
+    s32 delta;
+
+    for (k = 0; k < trainer->partySize; k++)
+        if (trainer->party[k].lvl > top)
+            top = trainer->party[k].lvl;
+    target -= target % 5;
+    delta = (s32)target - (s32)top;
+    return delta > 0 ? delta : 0;
+}
+
 // Fits a species to a level: evolves it past its evolution levels, or steps it back down when the level is
 // too low for it (only plain level-up evolutions count, so Eevee, stone and trade families stay put).
 u16 TouristFitSpecies(u16 species, u32 level)

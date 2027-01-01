@@ -10,6 +10,7 @@ void TouristAfterBattle(void);
 
 // Scaling of a visitor's team to the player's party (used while the battle team is built).
 s32 TouristGetLevelDelta(u16 trainerId);
+s32 ReplayGetLevelDelta(u16 trainerId);
 u16 TouristFitSpecies(u16 species, u32 level);
 void TouristFixMoveset(struct Pokemon *mon);
 

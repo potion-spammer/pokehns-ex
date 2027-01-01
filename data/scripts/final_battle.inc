@@ -4,7 +4,6 @@
 
 	.macro final_multi trainer:req, lose:req, after:req
 	goto_if_eq VAR_TEMP_E, PARTNER_STEVEN_FINAL_HNS, FinalMulti_Steven_\@
-	goto_if_eq VAR_TEMP_E, PARTNER_LANCE_FINAL_HNS, FinalMulti_Lance_\@
 	goto_if_eq VAR_TEMP_E, PARTNER_GREEN_FINAL_HNS, FinalMulti_Green_\@
 	goto_if_eq VAR_TEMP_E, PARTNER_MAY_FIRE_FINAL_HNS, FinalMulti_MayFire_\@
 	goto_if_eq VAR_TEMP_E, PARTNER_MAY_WATER_FINAL_HNS, FinalMulti_MayWater_\@
@@ -15,9 +14,6 @@
 	goto \after
 FinalMulti_Steven_\@:
 	multi_2_vs_1 \trainer, \lose, PARTNER_STEVEN_FINAL_HNS
-	goto \after
-FinalMulti_Lance_\@:
-	multi_2_vs_1 \trainer, \lose, PARTNER_LANCE_FINAL_HNS
 	goto \after
 FinalMulti_Green_\@:
 	multi_2_vs_1 \trainer, \lose, PARTNER_GREEN_FINAL_HNS
@@ -48,18 +44,14 @@ FinalBattle_Run::
 FinalBattle_SkipPartnerOption::
 	dynmultipush FinalBattle_Text_Steven, 2
 	dynmultipush FinalBattle_Text_Green, 3
-	goto_if_unset FLAG_IS_CHAMPION, FinalBattle_SkipLanceOption
-	dynmultipush FinalBattle_Text_Lance, 4
-FinalBattle_SkipLanceOption::
 	dynmultipush FinalBattle_Text_NotYet, 5
-	dynmultistack 0, 0, FALSE, 6, 0, 0, DYN_MULTICHOICE_CB_NONE
+	dynmultistack 0, 0, FALSE, 5, 0, 0, DYN_MULTICHOICE_CB_NONE
 	closemessage
 	switch VAR_RESULT
 	case 0, FinalBattle_ChooseSolo
 	case 1, FinalBattle_ChoosePartner
 	case 2, FinalBattle_ChooseSteven
 	case 3, FinalBattle_ChooseGreen
-	case 4, FinalBattle_ChooseLance
 	case 5, FinalBattle_NotYet
 	goto FinalBattle_NotYet
 
@@ -81,11 +73,6 @@ FinalBattle_ChooseSteven::
 FinalBattle_ChooseGreen::
 	setvar VAR_TEMP_E, PARTNER_GREEN_FINAL_HNS
 	msgbox FinalBattle_Text_GreenJoins, MSGBOX_DEFAULT
-	goto FinalBattle_Phase1
-
-FinalBattle_ChooseLance::
-	setvar VAR_TEMP_E, PARTNER_LANCE_FINAL_HNS
-	msgbox FinalBattle_Text_LanceJoins, MSGBOX_DEFAULT
 	goto FinalBattle_Phase1
 
 FinalBattle_ChoosePartner::
@@ -130,8 +117,10 @@ FinalBattle_Phase1::
 	final_multi TRAINER_GIOVANNI_FINAL_1, FinalBattle_Text_Phase1Defeat, FinalBattle_Phase1Done
 
 FinalBattle_Phase1Solo::
+	cleartrainerflag TRAINER_GIOVANNI_FINAL_1
 	trainerbattle_double TRAINER_GIOVANNI_FINAL_1, FinalBattle_Text_Phase1Intro, FinalBattle_Text_Phase1Defeat, FinalBattle_Text_NeedTwo
-	goto FinalBattle_Between
+	goto_if_defeated TRAINER_GIOVANNI_FINAL_1, FinalBattle_Between
+	goto FinalBattle_ReplayLostSolo
 
 FinalBattle_Phase1Done::
 	switch VAR_RESULT
@@ -161,8 +150,10 @@ FinalBattle_Phase2::
 	final_multi TRAINER_GIOVANNI_FINAL_2, FinalBattle_Text_Phase2Defeat, FinalBattle_Phase2Done
 
 FinalBattle_Phase2Solo::
+	cleartrainerflag TRAINER_GIOVANNI_FINAL_2
 	trainerbattle_double TRAINER_GIOVANNI_FINAL_2, FinalBattle_Text_Phase2Intro, FinalBattle_Text_Phase2Defeat, FinalBattle_Text_NeedTwo
-	goto FinalBattle_AllWon
+	goto_if_defeated TRAINER_GIOVANNI_FINAL_2, FinalBattle_AllWon
+	goto FinalBattle_ReplayLostSolo
 
 FinalBattle_Phase2Done::
 	switch VAR_RESULT
@@ -179,6 +170,25 @@ FinalBattle_AllWon::
 	setvar VAR_TEMP_F, 1
 	return
 
+@ ---- GREEN's replay (ArceOS recording): your current team against the same Giovanni teams, solo, his levels shifted
+@ up to yours (ReplayGetLevelDelta). Nothing counts: no EXP (FLAG_DISABLE_EXP_GAIN), no prize money and no whiteout
+@ (FLAG_FINAL_REPLAY, see Cmd_getmoneyreward and B_FLAG_NO_WHITEOUT). VAR_TEMP_F is 1 when both phases were won. ----
+FinalBattle_Replay::
+	setflag FLAG_FINAL_REPLAY
+	setflag FLAG_DISABLE_EXP_GAIN
+	setvar VAR_TEMP_E, 0
+	setvar VAR_TEMP_F, 0
+	call FinalBattle_Phase1
+	clearflag FLAG_FINAL_REPLAY
+	clearflag FLAG_DISABLE_EXP_GAIN
+	special HealPlayerParty
+	return
+
+FinalBattle_ReplayLostSolo::
+	special HealPlayerParty
+	setvar VAR_TEMP_F, 0
+	return
+
 FinalBattle_Text_WhoComes:
 	.string "Who will stand beside you?$"
 
@@ -193,9 +203,6 @@ FinalBattle_Text_Steven:
 
 FinalBattle_Text_Green:
 	.string "GREEN$"
-
-FinalBattle_Text_Lance:
-	.string "LANCE$"
 
 FinalBattle_Text_NotYet:
 	.string "Not yet$"
@@ -224,11 +231,6 @@ FinalBattle_Text_GreenJoins:
 	.string "start without me.\p"
 	.string "I've been chasing this man for\n"
 	.string "longer than you have.$"
-
-FinalBattle_Text_LanceJoins:
-	.string "LANCE: The Champion at your side.\n"
-	.string "ROCKET has cost me enough already.\p"
-	.string "Let's finish it.$"
 
 FinalBattle_Text_NeedTwo:
 	.string "You need at least two POKéMON\n"

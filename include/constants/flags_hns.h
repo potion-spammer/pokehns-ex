@@ -1715,6 +1715,8 @@
 #define FLAG_HIDE_SOOTOPOLIS_STAND_SILVER (HOENN_FLAGS_START + 858)
 #define FLAG_HIDE_SOOTOPOLIS_STAND_GREEN (HOENN_FLAGS_START + 859)
 #define FLAG_MEW_GIFT_RECEIVED (HOENN_FLAGS_START + 916) // MEW joined the player at the top of the Sky Pillar
+#define FLAG_FINAL_REPLAY (HOENN_FLAGS_START + 917) // GREEN's replay of the Giovanni battle is running: no money, no whiteout
+#define FLAG_GREEN_REPLAY_INTRO (HOENN_FLAGS_START + 918) // GREEN has explained the replay once
 #define FLAG_RECEIVED_WISHING_PIECE                  (HOENN_FLAGS_START + 1018) // Prof. Cozmo gave the WISHING PIECE (needed to wake JIRACHI at Mt. Moon)
 // Town Crowds "already battled" bits that do not fit in the record variables (src/tourists.c)
 #define FLAG_TOURIST_BATTLED_2_BASE                  (HOENN_FLAGS_START + 861) // 861..897: third tourist trainer of town 0..36

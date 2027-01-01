@@ -2008,6 +2008,7 @@ void CustomTrainerPartyAssignMoves(struct Pokemon *mon, const struct TrainerMon 
 // Set by CreateNPCTrainerParty while building a Hoenn trainer's team, so its levels follow the player's badges.
 static bool8 sFixHoennMoves; // Hoenn trainers: levels are fixed in the data, moves are rebuilt to suit them
 static s32 sTouristLevelDelta;
+static bool8 sReplayScale; // GREEN's Giovanni replay: levels shift, species and moves stay
 #endif
 
 u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer *trainer, bool32 firstTrainer, u32 battleTypeFlags)
@@ -2080,6 +2081,11 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
                     s32 lv = (s32)monLevel + sTouristLevelDelta;
                     monLevel = lv < 5 ? 5 : (lv > MAX_LEVEL ? MAX_LEVEL : lv);
                     species = TouristFitSpecies(species, monLevel); // evolve or step back to suit the new level
+                }
+                else if (sReplayScale)
+                {
+                    s32 lv = (s32)monLevel + sTouristLevelDelta;
+                    monLevel = lv < 5 ? 5 : (lv > MAX_LEVEL ? MAX_LEVEL : lv);
                 }
                 #endif
                 CreateMon(&party[i], species, monLevel, personalityValue, otId);
@@ -2210,6 +2216,12 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum, bool8 fir
     sFixHoennMoves = (trainerNum >= HNS_HOENN_TRAINER_ID_BASE && trainerNum < TRAINER_EX_RIVAL_BRENDAN
                       && Tier_MapTrainerId(trainerNum) == trainerNum);
     sTouristLevelDelta = 0;
+    sReplayScale = FALSE;
+    if (FlagGet(FLAG_FINAL_REPLAY) && (trainerNum == TRAINER_GIOVANNI_FINAL_1 || trainerNum == TRAINER_GIOVANNI_FINAL_2))
+    {
+        sReplayScale = TRUE;
+        sTouristLevelDelta = ReplayGetLevelDelta(trainerNum);
+    }
     if (gTouristBattle)
     {
         // town-crowd visitors: shift the whole team so its best member matches the player's strongest three
@@ -2238,6 +2250,7 @@ static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum, bool8 fir
 #if IS_HNS
     sFixHoennMoves = FALSE;
     sTouristLevelDelta = 0;
+    sReplayScale = FALSE;
 #endif
     return retVal;
 }

@@ -213,3 +213,99 @@ PokeGear_Text_RegisteredHero:
 PokeGear_Text_RegisteredGreen:
 	.string "Registered GREEN in the\n"
 	.string "POKéGEAR.$"
+
+@ ---- GREEN's replay of the Sootopolis battle (occasional, after the finale; see GreenReplayCall_TryTrigger) ----
+@ ArceOS kept a recording: your current team against Giovanni's finale teams, his levels shifted up to yours.
+@ Nothing counts (no EXP, no prize money, no whiteout) and it can be replayed as often as you like.
+GreenReplayCall::
+	lockall
+	getpartysize
+	goto_if_lt VAR_RESULT, 2, GreenReplayCall_NeedTwo
+	goto_if_set FLAG_GREEN_REPLAY_INTRO, GreenReplayCall_Short
+	setflag FLAG_GREEN_REPLAY_INTRO
+	msgbox GreenReplayCall_Text_Intro, MSGBOX_YESNO
+	goto GreenReplayCall_Answer
+
+GreenReplayCall_Short::
+	msgbox GreenReplayCall_Text_Short, MSGBOX_YESNO
+
+GreenReplayCall_Answer::
+	goto_if_eq VAR_RESULT, NO, GreenReplayCall_No
+	msgbox GreenReplayCall_Text_Go, MSGBOX_DEFAULT
+	closemessage
+	call FinalBattle_Replay
+	goto_if_eq VAR_TEMP_F, 1, GreenReplayCall_Won
+	msgbox GreenReplayCall_Text_Lost, MSGBOX_YESNO
+	goto GreenReplayCall_Again
+
+GreenReplayCall_Won::
+	msgbox GreenReplayCall_Text_Won, MSGBOX_YESNO
+
+GreenReplayCall_Again::
+	goto_if_eq VAR_RESULT, YES, GreenReplayCall_Answer_Go
+	msgbox GreenReplayCall_Text_Bye, MSGBOX_DEFAULT
+	releaseall
+	end
+
+GreenReplayCall_Answer_Go::
+	msgbox GreenReplayCall_Text_Go, MSGBOX_DEFAULT
+	closemessage
+	call FinalBattle_Replay
+	goto_if_eq VAR_TEMP_F, 1, GreenReplayCall_Won
+	msgbox GreenReplayCall_Text_Lost, MSGBOX_YESNO
+	goto GreenReplayCall_Again
+
+GreenReplayCall_No::
+	msgbox GreenReplayCall_Text_No, MSGBOX_DEFAULT
+	releaseall
+	end
+
+GreenReplayCall_NeedTwo::
+	msgbox GreenReplayCall_Text_NeedTwo, MSGBOX_DEFAULT
+	releaseall
+	end
+
+GreenReplayCall_Text_Intro:
+	.string "GREEN: Hey, it's me.\p"
+	.string "BILL and the PROFESSORS rigged ArceOS\n"
+	.string "to keep a recording of the fight at\l"
+	.string "SOOTOPOLIS. Every move, every team.\p"
+	.string "So… do you remember that battle\n"
+	.string "against GIOVANNI? Who was fighting\l"
+	.string "beside you?\p"
+	.string "I can run it again with the team you\n"
+	.string "have now. It's only a simulation, so\l"
+	.string "nothing counts. No prize money, no EXP.\p"
+	.string "Up for it?$"
+
+GreenReplayCall_Text_Short:
+	.string "GREEN: Hey. ArceOS still has the\n"
+	.string "SOOTOPOLIS fight saved.\p"
+	.string "Want to run it again with your\n"
+	.string "current team? Nothing counts: no\l"
+	.string "money, no EXP.$"
+
+GreenReplayCall_Text_Go:
+	.string "GREEN: Loading the recording…$"
+
+GreenReplayCall_Text_Won:
+	.string "GREEN: Huh. That was quite the battle.\p"
+	.string "Want to run it again?$"
+
+GreenReplayCall_Text_Lost:
+	.string "GREEN: Hmm. I don't think that's how\n"
+	.string "it went down.\p"
+	.string "Want to run it again?$"
+
+GreenReplayCall_Text_Bye:
+	.string "GREEN: Okay, shutting it down. Any\n"
+	.string "time you want another go, I'll call.$"
+
+GreenReplayCall_Text_No:
+	.string "GREEN: No worries. The recording\n"
+	.string "isn't going anywhere.$"
+
+GreenReplayCall_Text_NeedTwo:
+	.string "GREEN: Oh, the simulation needs at\n"
+	.string "least two POKéMON on your team.\p"
+	.string "Call you again later!$"
