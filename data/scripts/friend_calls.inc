@@ -59,7 +59,7 @@ FriendCall_Green_0_Direct::
 	goto HeroCall_End
 
 FriendCall_Green_0_Text:
-	.string "GREEN: {PLAYER}! Quick update. I found\nSILVER. He's alive, he's stubborn, and\lhe pretended not to be glad to see me.\pThat's progress. Thank you for your\npart in it.$"
+	.string "GREEN: {PLAYER}! Quick update. I found\nSILVER. He's alive, he's stubborn, and\lhe pretended not to be glad to see me.\pThat's progress. Thank you for your\npart in it. You're pretty handy, you know. Tell nobody I said so.$"
 
 FriendCall_Green_1::
 	lockall
@@ -89,7 +89,7 @@ FriendCall_Green_2_Direct::
 	goto HeroCall_End
 
 FriendCall_Green_2_Text:
-	.string "GREEN: Tough trainers everywhere, huh?\nThe champions I know are all talking\labout you.\pCome visit PALLET sometime. I'll behave.\n…Mostly.$"
+	.string "GREEN: Tough trainers everywhere, huh?\nThe champions I know are all talking\labout you.\pCome visit PALLET sometime. I'll behave.\n…Mostly. I'll even cook. Try not to look so nervous.$"
 
 FriendCall_Wally_0::
 	lockall
@@ -180,6 +180,134 @@ FriendCall_Partner_2_Direct::
 
 FriendCall_Partner_2_Text:
 	.string "{PARTNER}: I saw the news. Every region's\nbest, beaten by the same trainer.\pI'm proud of you. And a little\njealous. We should train together\lagain soon.$"
+
+@ ---- The other New Bark hero (5th friend-call contact): three lines, gated like the others ----
+FriendCall_Hero_0::
+	lockall
+	call HeroCameo_BufferName
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, FriendCall_Hero_0_E
+	goto_if_eq VAR_0x8004, 1, FriendCall_Hero_0_LDirect
+	pokenavcall FriendCall_Hero_0_LText
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+FriendCall_Hero_0_E::
+	goto_if_eq VAR_0x8004, 1, FriendCall_Hero_0_EDirect
+	pokenavcall FriendCall_Hero_0_EText
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+FriendCall_Hero_0_EDirect::
+	msgbox FriendCall_Hero_0_EText, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Hero_0_LDirect::
+	msgbox FriendCall_Hero_0_LText, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Hero_0_EText:
+	.string "ETHAN: Yo, {PLAYER}! Starter Zone report:\n"
+	.string "every starter fed, none missing, and one\l"
+	.string "tried to eat my goggles.\p"
+	.string "I spend a lot of time at LANETTE's lab\n"
+	.string "now. For the PC system. Totally for the\l"
+	.string "PC system. Stop laughing, I can hear it.$"
+
+FriendCall_Hero_0_LText:
+	.string "LYRA: {PLAYER}! Starter Zone check-in:\n"
+	.string "every starter accounted for, and every\l"
+	.string "one of them is a brave little thing.\p"
+	.string "LANETTE helped me sort them by\n"
+	.string "temperament. Also, I heard about\l"
+	.string "SOOTOPOLIS. Facing GIOVANNI with a\n"
+	.string "legend on each side? That's the bravest\l"
+	.string "thing I've ever heard. I mean it.$"
+
+FriendCall_Hero_1::
+	lockall
+	call HeroCameo_BufferName
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, FriendCall_Hero_1_E
+	goto_if_eq VAR_0x8004, 1, FriendCall_Hero_1_LDirect
+	pokenavcall FriendCall_Hero_1_LText
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+FriendCall_Hero_1_E::
+	goto_if_eq VAR_0x8004, 1, FriendCall_Hero_1_EDirect
+	pokenavcall FriendCall_Hero_1_EText
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+FriendCall_Hero_1_EDirect::
+	msgbox FriendCall_Hero_1_EText, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Hero_1_LDirect::
+	msgbox FriendCall_Hero_1_LText, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Hero_1_EText:
+	.string "ETHAN: You cleared the gyms again? And\n"
+	.string "they're harder this time? Good. I refuse\l"
+	.string "to lose to you, so I'm training twice as\n"
+	.string "hard.\p"
+	.string "Also I just ate six sandwiches. Totally\n"
+	.string "unrelated. Just thought you should know.$"
+
+FriendCall_Hero_1_LText:
+	.string "LYRA: Round two of the gyms? I saw your\n"
+	.string "team on the news. Nerves of steel!\p"
+	.string "I caught three new species this week\n"
+	.string "just trying to keep up. A tip: a steady\l"
+	.string "throw beats a fast one. Kick it, don't toss\n"
+	.string "it.\p"
+	.string "…Don't actually kick it. I'm kidding.$"
+
+FriendCall_Hero_2::
+	lockall
+	call HeroCameo_BufferName
+	call HeroCameo_IsEthan
+	goto_if_eq VAR_RESULT, TRUE, FriendCall_Hero_2_E
+	goto_if_eq VAR_0x8004, 1, FriendCall_Hero_2_LDirect
+	pokenavcall FriendCall_Hero_2_LText
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+FriendCall_Hero_2_E::
+	goto_if_eq VAR_0x8004, 1, FriendCall_Hero_2_EDirect
+	pokenavcall FriendCall_Hero_2_EText
+	waitmessage
+	delay 30
+	goto HeroCall_End
+
+FriendCall_Hero_2_EDirect::
+	msgbox FriendCall_Hero_2_EText, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Hero_2_LDirect::
+	msgbox FriendCall_Hero_2_LText, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Hero_2_EText:
+	.string "ETHAN: Tier three?! You're unbelievable.\n"
+	.string "I'd be jealous, but I'm busy bragging\l"
+	.string "that I taught you to catch.\p"
+	.string "Remember? ROUTE 29. You owe me a\n"
+	.string "sandwich. Probably several.$"
+
+FriendCall_Hero_2_LText:
+	.string "LYRA: You did all three tiers? …I'm\n"
+	.string "speechless, and that almost never\l"
+	.string "happens.\p"
+	.string "I want a rematch, {PLAYER}. A proper one.\n"
+	.string "Bring everything you've got.$"
 
 @ ---- PokeGear registration when you meet someone in person (the call-based registration in scrcmd.c is the fallback) ----
 PokeGear_RegisterHero::

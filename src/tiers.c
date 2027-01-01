@@ -390,12 +390,17 @@ u16 MomDelivery_PickSpecies(void)
 
 #define FRIEND_CALL_COOLDOWN_STEPS 3000
 
-static const u8 *const sFriendScripts[4][3] =
+extern const u8 FriendCall_Hero_0[];
+extern const u8 FriendCall_Hero_1[];
+extern const u8 FriendCall_Hero_2[];
+
+static const u8 *const sFriendScripts[5][3] =
 {
     { FriendCall_Silver_0, FriendCall_Silver_1, FriendCall_Silver_2 },
     { FriendCall_Green_0, FriendCall_Green_1, FriendCall_Green_2 },
     { FriendCall_Wally_0, FriendCall_Wally_1, FriendCall_Wally_2 },
     { FriendCall_Partner_0, FriendCall_Partner_1, FriendCall_Partner_2 },
+    { FriendCall_Hero_0, FriendCall_Hero_1, FriendCall_Hero_2 },
 };
 
 static bool8 FriendCall_MilestoneMet(u32 line)
@@ -429,17 +434,20 @@ bool8 FriendCall_TryTrigger(void)
      && mapType != MAP_TYPE_CITY && mapType != MAP_TYPE_TOWN)
         return FALSE;
 
-    turn = VarGet(VAR_FRIEND_CALL_TURN) & 3;
+    turn = VarGet(VAR_FRIEND_CALL_TURN) % 5;
     progress = VarGet(VAR_FRIEND_CALL_PROGRESS);
-    for (i = 0; i < 4; i++)
+    for (i = 0; i < 5; i++)
     {
-        u32 who = (turn + i) & 3;
-        u32 line = (progress >> (who * 4)) & 0xF;
+        u32 who = (turn + i) % 5;
+        u32 line = (who == 4) ? VarGet(VAR_FRIEND_CALL_HERO) : ((progress >> (who * 4)) & 0xF);
 
         if (line >= 3 || (who == 3 && FlagGet(FLAG_PARTNER_DECLINED)) || !FriendCall_MilestoneMet(line))
             continue;
-        VarSet(VAR_FRIEND_CALL_PROGRESS, progress + (1 << (who * 4)));
-        VarSet(VAR_FRIEND_CALL_TURN, (who + 1) & 3);
+        if (who == 4)
+            VarSet(VAR_FRIEND_CALL_HERO, line + 1);
+        else
+            VarSet(VAR_FRIEND_CALL_PROGRESS, progress + (1 << (who * 4)));
+        VarSet(VAR_FRIEND_CALL_TURN, (who + 1) % 5);
         VarSet(VAR_FRIEND_CALL_STEPS, 0);
         VarSet(VAR_0x8004, gSaveBlock3Ptr->challengeSettings.disableMatchCall);
         ScriptContext_SetupScript(sFriendScripts[who][line]);

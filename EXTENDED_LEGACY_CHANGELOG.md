@@ -412,3 +412,14 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - **Snorlax scene:** after the SNORLAX is woken (and after GREEN's first call), the other hero waits on the Vermilion road by the Snorlax's old spot and gives the harbormaster clue (the ship that left at night) in person. This replaces the old PokéGear call 2 (the call no longer fires; the scene sets the same flag, so call 3 still follows).
 - Three new flags (1019-1021, see `flags_hns.h`); two Hoenn flag slots are left (1022, 1023).
 - Tested in the emulator: the Vermilion scene (position, full dialogue). Not tested: the Saffron station scene (the map does not render in my test harness; I checked the tile collision instead, and the hero stands in the open hall at (138,22)).
+
+## ETHAN/LYRA in Hoenn, and a personality pass
+- **Lanette's lab (ROUTE 114):** after the Giovanni finale the other hero works there, cataloguing the Starter Zone starters with LANETTE. First chat gives 2 PP MAX (one time); later chats have a short in-character line. ETHAN is stubbornly "there for the PC system" and quietly smitten with LANETTE; LYRA admires your courage at Sootopolis and reads LANETTE's handwriting. Uses a temp flag to hide and one new flag (1022) for the gift; one Hoenn flag slot (1023) is left.
+- **5th PokéGear friend contact:** ETHAN/LYRA now call after the finale, alongside Silver, Green, Wally and the partner (same 3000-step cooldown; lines 2 and 3 need tier 2 and tier 3 clears). It uses `VAR_FRIEND_CALL_HERO` (the old unused `0x40FF`), and the friend-call rotation now cycles through 5 contacts.
+- **Personalities, from the manga characters:**
+  - ETHAN (Gold): stubborn (every loss is "a fluke" or "a draw in my head"), hungry all the time (sandwich jokes), and easily distracted by pretty faces (ERIKA's gym "for the flowers", LANETTE).
+  - LYRA (Crystal): a serious catcher (kicks Poké Balls, "a steady throw beats a fast one") who admires bravery; her battle-win lines now praise courage.
+  - GREEN (Blue): a little more teasing (you "look good on TV", "I'll cook, try not to look so nervous", "you're pretty handy") on top of the prank and big-sister lines.
+  - The rival (Birch's child, Sapphire-style): blunt and outdoorsy ("I slept in a tree last night, best bed in HOENN").
+  - The partner (Norman's child, Ruby-style): loves presentation ("Beautiful, isn't it? Fresh costumes, perfect lighting…") at the Contest Hall.
+- Tested in the emulator: the Lanette's-lab scene (placement, dialogue). Not tested: the 5-contact friend-call rotation, the new calls, the other personality lines (text only; build is clean).

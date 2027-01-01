@@ -351,10 +351,10 @@ HeroCameo_Text_Intro1Ethan:
 	.string "Let's see how yours stacks up!$"
 
 HeroCameo_Text_Win1Ethan:
-	.string "ETHAN: Whoa! You really are strong,\n"
-	.string "{PLAYER}!\p"
-	.string "I guess the student has become the\n"
-	.string "teacher.$"
+	.string "ETHAN: Whoa! …That was a fluke. I'm\n"
+	.string "saying it was a fluke.\p"
+	.string "Okay, fine, you're strong, {PLAYER}. I'll\n"
+	.string "still want a rematch. Obviously.$"
 
 HeroCameo_Text_After1Ethan:
 	.string "ETHAN: A breeder always shares.\n"
@@ -375,8 +375,8 @@ HeroCameo_Text_Intro1Lyra:
 	.string "ROUTE 29!$"
 
 HeroCameo_Text_Win1Lyra:
-	.string "LYRA: Wow! You really have learned a\n"
-	.string "lot, {PLAYER}!\p"
+	.string "LYRA: Wow! You didn't flinch once,\n"
+	.string "{PLAYER}. I love that.\p"
 	.string "That was a great battle.$"
 
 HeroCameo_Text_After1Lyra:
@@ -442,16 +442,19 @@ HeroCameo_Scene2End::
 HeroCameo_Text_Intro2Ethan:
 	.string "ETHAN: {PLAYER}! Of all places!\p"
 	.string "I only came to CELADON for the\n"
-	.string "GAME CORNER, but a breeder has\l"
-	.string "principles. I'm leaving with\l"
-	.string "nothing but a good rematch.\p"
+	.string "GAME CORNER. Also ERIKA's gym. For the\l"
+	.string "flowers. Purely for the flowers.\p"
+	.string "A breeder has principles, and I'm\n"
+	.string "leaving with nothing but a good\l"
+	.string "rematch.\p"
 	.string "I've been raising a new batch since\n"
 	.string "VERMILION. Let's see who's ahead!$"
 
 HeroCameo_Text_Win2Ethan:
-	.string "ETHAN: Hah! Still a step behind you!\p"
+	.string "ETHAN: Hah! …Hah. Still a step behind\n"
+	.string "you. But only one step!\p"
 	.string "That's what I get for gambling on\n"
-	.string "VOLTORB FLIP.$"
+	.string "VOLTORB FLIP. I blame the Voltorb.$"
 
 HeroCameo_Text_After2Ethan:
 	.string "ETHAN: Here, a LUCKY EGG! One of my\n"
@@ -471,8 +474,8 @@ HeroCameo_Text_Intro2Lyra:
 	.string "for yours!$"
 
 HeroCameo_Text_Win2Lyra:
-	.string "LYRA: Ooh! You've gotten really\n"
-	.string "good at this!$"
+	.string "LYRA: Ooh! Charging in like that takes\n"
+	.string "guts. You've gotten really good at this!$"
 
 HeroCameo_Text_After2Lyra:
 	.string "LYRA: Here, take these QUICK BALLS!\p"
@@ -566,8 +569,10 @@ HeroCameo_Text_Intro3Ethan:
 	.string "Don't hold back!$"
 
 HeroCameo_Text_Win3Ethan:
-	.string "ETHAN: Ha! That's my friend!\p"
-	.string "Now go win this thing!$"
+	.string "ETHAN: …Fine. I lost. I'm calling it a\n"
+	.string "draw in my head, but I lost.\p"
+	.string "That's my friend, though! Now go win\n"
+	.string "this thing!$"
 
 HeroCameo_Text_After3Ethan:
 	.string "ETHAN: Take these RARE CANDIES. A\n"
@@ -598,7 +603,8 @@ HeroCameo_Text_Intro3Lyra:
 	.string "Don't hold back!$"
 
 HeroCameo_Text_Win3Lyra:
-	.string "LYRA: That's my friend!\p"
+	.string "LYRA: That was brave. Really brave.\n"
+	.string "That's my friend!\p"
 	.string "Now go win this thing!$"
 
 HeroCameo_Text_After3Lyra:
@@ -1079,6 +1085,86 @@ HeroCameo_Text_Snorlax:
 	.string "I told GREEN. She said, and I quote,\n"
 	.string "“That's them.” Be careful, okay?$"
 
+@ ---- HOENN: after the Giovanni finale the other hero works with LANETTE at her lab (ROUTE 114), cataloguing starters for the Starter Zone ----
+HeroCameo_UpdateLanette::
+	call HeroCameo_SetGfx
+	goto_if_unset FLAG_GIOVANNI_FINAL_DONE, HeroCameo_HideLanette
+	clearflag FLAG_TEMP_2
+	return
+
+HeroCameo_HideLanette::
+	setflag FLAG_TEMP_2
+	return
+
+HeroCameo_EventScript_Lanette::
+	lock
+	faceplayer
+	call HeroCameo_BufferName
+	call HeroCameo_IsEthan
+	goto_if_set FLAG_HERO_LANETTE_GIFT, HeroCameo_LanetteAgain
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_LanetteEthan
+	msgbox HeroCameo_Text_LanetteLyra, MSGBOX_DEFAULT
+	goto HeroCameo_LanetteGift
+
+HeroCameo_LanetteEthan::
+	msgbox HeroCameo_Text_LanetteEthan, MSGBOX_DEFAULT
+	goto HeroCameo_LanetteGift
+
+HeroCameo_LanetteGift::
+	checkitemspace ITEM_PP_MAX, 2
+	goto_if_eq VAR_RESULT, FALSE, HeroCameo_LabNoRoom
+	giveitem ITEM_PP_MAX, 2
+	setflag FLAG_HERO_LANETTE_GIFT
+	release
+	end
+
+HeroCameo_LanetteAgain::
+	goto_if_eq VAR_RESULT, TRUE, HeroCameo_LanetteAgainEthan
+	msgbox HeroCameo_Text_LanetteAgainLyra, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_LanetteAgainEthan::
+	msgbox HeroCameo_Text_LanetteAgainEthan, MSGBOX_DEFAULT
+	release
+	end
+
+HeroCameo_Text_LanetteEthan:
+	.string "ETHAN: {PLAYER}! You found my secret\n"
+	.string "hideout. Okay, it's LANETTE's lab. I\l"
+	.string "just hang around.\p"
+	.string "She built the whole PC system, you\n"
+	.string "know. Brilliant. Kind. And, uh, very\l"
+	.string "good at explaining things slowly.\p"
+	.string "I'm here for the research! Every\n"
+	.string "starter at the STARTER ZONE gets a\l"
+	.string "checkup here. Stubbornly. By me.\p"
+	.string "Here, take these. LANETTE found them\n"
+	.string "in the couch. Don't ask.$"
+
+HeroCameo_Text_LanetteLyra:
+	.string "LYRA: {PLAYER}! I'm cataloguing the\n"
+	.string "STARTER ZONE with LANETTE. Every\l"
+	.string "starter gets a BOX slot and a\l"
+	.string "temperament note.\p"
+	.string "She says I'm the only one brave enough\n"
+	.string "to read her handwriting.\p"
+	.string "I heard about SOOTOPOLIS, too. You\n"
+	.string "stood up to GIOVANNI with legends at\l"
+	.string "his side. I admire that. Truly.\p"
+	.string "Take these. A good catcher rewards\n"
+	.string "courage.$"
+
+HeroCameo_Text_LanetteAgainEthan:
+	.string "ETHAN: LANETTE says my notes are\n"
+	.string "“enthusiastic”. I think that's a\l"
+	.string "compliment. It's a compliment, right?$"
+
+HeroCameo_Text_LanetteAgainLyra:
+	.string "LYRA: LANETTE's boxes are nearly\n"
+	.string "organized. Mine are organized by who\l"
+	.string "I'd trust in a fight. Don't tell her.$"
+
 @ Oak's lab, once the player is HOENN champion: the other hero looks after OAK's private reserve.
 HeroCameo_LabKeeper::
 	msgbox HeroCameo_Text_LabKeeper, MSGBOX_YESNO
@@ -1173,7 +1259,9 @@ GreenCall_Text_H1:
 	.string "and I'd rather you stayed behind them.\p"
 	.string "If you run into {RIVAL}, keep an eye\n"
 	.string "on him. He doesn't know how to ask\l"
-	.string "for help.$"
+	.string "for help.\p"
+	.string "And {PLAYER}? You look good on TV. Tell\n"
+	.string "nobody I said that.$"
 
 GreenCall_Text_H2:
 	.string "GREEN: {PLAYER}. I heard about the\n"

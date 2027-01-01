@@ -158,7 +158,9 @@ LilycoveCity_ContestLobby_Text_MayCallsOut:
 
 LilycoveCity_ContestLobby_Text_MayIntroPartner:
 	.string "MAY: I was hoping you'd come through\n"
-	.string "LILYCOVE. This is the CONTEST HALL.\p"
+	.string "LILYCOVE. Beautiful, isn't it? Fresh\l"
+	.string "costumes, perfect lighting…\p"
+	.string "This is the CONTEST HALL.\p"
 	.string "Back home, my mom always said battles\n"
 	.string "show how strong a POKéMON is. CONTESTS\l"
 	.string "show how well you know it.$"
@@ -175,7 +177,8 @@ LilycoveCity_ContestLobby_Text_MayIntroExRival:
 	.string "MAY: …Oh. It's you.\p"
 	.string "Don't look so surprised. This is the one\n"
 	.string "place where nobody asks me about\l"
-	.string "my ex or the LEAGUE.\p"
+	.string "a certain one-summer thing or the\n"
+	.string "LEAGUE.\p"
 	.string "This is the CONTEST HALL. Battles show\n"
 	.string "how strong a POKéMON is. CONTESTS show\l"
 	.string "how well you know it.\p"

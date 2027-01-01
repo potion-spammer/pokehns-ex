@@ -4,6 +4,7 @@ Route114_LanettesHouse_MapScripts::
 
 Route114_LanettesHouse_OnTransition:
 	setflag FLAG_LANDMARK_LANETTES_HOUSE
+	call HeroCameo_UpdateLanette
 	end
 
 Route114_LanettesHouse_EventScript_Lanette::
