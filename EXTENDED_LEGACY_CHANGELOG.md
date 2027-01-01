@@ -377,7 +377,7 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - **Slateport museum chain**: the museum scene now sets the city state straight to "done" (it used to hand over to Scott's two scenes). Nothing else reads it.
 - **Battle Frontier is not affected.** It is still reached from the Vermilion and Olivine ports, and Scott keeps his own role inside it (reception gate, his house). His house used to pay 1-4 Battle Points depending on how often you met him in Hoenn; it now always pays the top reward of 4.
 - Left in place but unreachable: the old Scott scripts and texts in those maps.
-- Tested in the emulator: the Rustboro school, Mossdeep City and the S.S. Tidal corridor (no Scott, no scene). The Wally, Route 119 and Slateport flows are built but not played through yet.
+- Tested in the emulator: the Rustboro school, Mossdeep City and the S.S. Tidal corridor (no Scott, no scene); the Mauville Wally epilogue and the Route 119 rival exit (each ends cleanly and hands control back); Slateport with the old museum-state values 1 and 2 (no scene, no lock); and walking across Petalburg's old trigger line (nothing fires).
 
 ## The museum and the stolen submarine
 - **Museum (Archie's first appearance):** the real ARCHIE now asks "You're not one of TEAM MAGMA? Nor one of THEM? The ones in black?" and says something is pushing AQUA out of its own places. It keeps the original mistaken-identity joke and ties to the Kanto rumors.
