@@ -63,7 +63,7 @@ KantoScout_EventScript_Saffron::
 
 KantoScout_Text_Saffron:
 	.string "TEAM AQUA is on a quiet job. We're\n"
-	.string "checking out SILPH CO.\p"
+	.string "just looking around this city.\p"
 	.string "TEAM ROCKET held this whole city once,\n"
 	.string "and what they did here still makes\l"
 	.string "our bosses nervous.\p"

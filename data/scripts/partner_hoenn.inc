@@ -384,8 +384,9 @@ PartnerHoenn_Text_GiovanniReleases:
 	.string "MEWTWO will return to its cave in\n"
 	.string "CERULEAN. DEOXYS will fly back to\l"
 	.string "BIRTH ISLAND.\p"
-	.string "And the titans will return to their\n"
-	.string "own places, with their orbs.\p"
+	.string "And the super-ancient POKéMON will\n"
+	.string "return to their own places, with\l"
+	.string "their orbs.\p"
 	.string "Take this, {PLAYER}. It's the ticket\n"
 	.string "to BIRTH ISLAND. I won't need it.$"
 
@@ -399,8 +400,9 @@ PartnerHoenn_Text_GiovanniTicket:
 PartnerHoenn_Text_FinalIntro:
 	.string "GIOVANNI: You came. And with the\n"
 	.string "HOENN CHAMPION's blessing, no doubt.\p"
-	.string "The titans answer to MEWTWO's mind\n"
-	.string "and DEOXYS's signal. My signal.\p"
+	.string "The super-ancient POKéMON answer to\n"
+	.string "MEWTWO's mind and DEOXYS's signal.\l"
+	.string "My signal.\p"
 	.string "Are you ready to face them?$"
 
 PartnerHoenn_Text_FinalNotReady:
@@ -432,7 +434,7 @@ PartnerHoenn_Text_FinalBetween:
 	.string "Pick your next three. This is it.$"
 
 PartnerHoenn_Text_Giovanni2Defeat:
-	.string "Impossible… The titans…\n"
+	.string "Impossible… The super-ancient ones…\n"
 	.string "The signal… it was perfect!$"
 
 PartnerHoenn_Text_ArianaDefeat:

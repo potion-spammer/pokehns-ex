@@ -392,7 +392,7 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 
 ## GREEN's arc: big sister, then tracker, then leader
 - **Stage 1 (JOHTO and early KANTO):** unchanged in spirit. She is the big sister looking after SILVER. Her Pallet and Lavender chats now plant the first hint: she asks you to tell her about "people in black" at the docks, and says some came through Lavender and bought nothing.
-- **Stage 2 (late KANTO):** the three Magnet Train / Snorlax / Blaine trail calls no longer say "ROCKET". GREEN talks about "figures in black" clearing out the top floors of SILPH CO. and buying fuel before the eruption, and says whoever gives their orders took everyone overseas. The PokéNav chat about the Magnet Train now has her reading passenger lists ("some names don't add up").
+- **Stage 2 (late KANTO):** the three Magnet Train / Snorlax / Blaine trail calls no longer say "ROCKET". GREEN talks about "figures in black" hauling crates out from under the old GAME CORNER in CELADON and buying fuel before the eruption, and says whoever gives their orders took everyone overseas. The PokéNav chat about the Magnet Train now has her reading passenger lists ("some names don't add up").
 - **Stage 3 (HOENN, until GIOVANNI falls):** her three Hoenn calls are composed and brief. She has "people of mine" watching, asks you to stay behind them, says she'll explain when able, and in the last call says her team is already moving to find SILVER. She never says what she does. Her Hoenn PokéNav chat asks you to tell her about anyone in black before acting. The "watch for TEAM ROCKET" line is gone, and the prank line in her early PokéNav chat became "Have you eaten? I ask everyone. …Fine. I ask SILVER twice."
 - Text only; builds clean. Not tested in the emulator.
 
@@ -443,3 +443,7 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - The stand at SOOTOPOLIS only starts when `VAR_SKY_PILLAR_STATE` reaches 3, and that only happens at the top of the Sky Pillar after RAYQUAZA has been beaten or caught (running away leaves it unset, so you can try again). The old city scenes that also set 3 are never called.
 - New safety net in `StartStand`: if `FLAG_DEFEATED_RAYQUAZA` is not set, the stand does not start and the state falls back to 2.
 - Tested in the emulator: stand trigger with the flag unset (nothing happens) and set (stand text plays); Giovanni's phase 2 with a Mega Ring (Kangaskhan Mega Evolves: "KANGASKHANITE is reacting to GIOVANNI's Mega Ring!"; without the ring opposing trainers never Mega Evolve, by design); the Rayquaza Dragon Ascent hook (a Rayquaza without it gets it); the Petrel scene (dialogue and the submarine leaving); the after-finale harbor greeting.
+
+## Audit clean-up (text only)
+- The last "titans" in the old, unreachable Space Center finale script (`partner_hoenn.inc`) now say "super-ancient POKéMON". The KANTO scout in SAFFRON no longer says her team is "checking out SILPH CO."
+- Earlier "still to do" notes in this file are out of date: the Mew/Old Sea Map hand-over, the Sootopolis stand, the Tree House people, Green's replay and Lanette's island comment are all built.
