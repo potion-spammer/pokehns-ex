@@ -17,6 +17,137 @@ PartnerJohto_SetGfxMale::
 	setvar VAR_OBJ_GFX_ID_C, OBJ_EVENT_GFX_MAY_NORMAL
 	return
 
+@ ---- Name-aware voice: MAY is neat and stylish (Ruby-like), BRENDAN is blunt and outdoorsy (Sapphire-like). The partner is MAY for a
+@ male player, BRENDAN for a female player. VAR_0x8004 = which short aside (1 OLIVINE, 2 CIANWOOD, 3 MAHOGANY, 4 BLACKTHORN, 5 HOME, 6 MOVE-IN). ----
+PartnerVoice_Aside::
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, PartnerVoice_May
+	goto_if_eq VAR_0x8004, 1, PartnerVoice_Brendan1
+	goto_if_eq VAR_0x8004, 2, PartnerVoice_Brendan2
+	goto_if_eq VAR_0x8004, 3, PartnerVoice_Brendan3
+	goto_if_eq VAR_0x8004, 4, PartnerVoice_Brendan4
+	goto_if_eq VAR_0x8004, 5, PartnerVoice_Brendan5
+	goto_if_eq VAR_0x8004, 6, PartnerVoice_Brendan6
+	return
+
+PartnerVoice_May::
+	goto_if_eq VAR_0x8004, 1, PartnerVoice_May1
+	goto_if_eq VAR_0x8004, 2, PartnerVoice_May2
+	goto_if_eq VAR_0x8004, 3, PartnerVoice_May3
+	goto_if_eq VAR_0x8004, 4, PartnerVoice_May4
+	goto_if_eq VAR_0x8004, 5, PartnerVoice_May5
+	goto_if_eq VAR_0x8004, 6, PartnerVoice_May6
+	return
+
+PartnerVoice_May1::
+	msgbox PartnerVoice_TextMay1, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_Brendan1::
+	msgbox PartnerVoice_TextBrendan1, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_May2::
+	msgbox PartnerVoice_TextMay2, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_Brendan2::
+	msgbox PartnerVoice_TextBrendan2, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_May3::
+	msgbox PartnerVoice_TextMay3, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_Brendan3::
+	msgbox PartnerVoice_TextBrendan3, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_May4::
+	msgbox PartnerVoice_TextMay4, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_Brendan4::
+	msgbox PartnerVoice_TextBrendan4, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_May5::
+	msgbox PartnerVoice_TextMay5, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_Brendan5::
+	msgbox PartnerVoice_TextBrendan5, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_May6::
+	msgbox PartnerVoice_TextMay6, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_Brendan6::
+	msgbox PartnerVoice_TextBrendan6, MSGBOX_DEFAULT
+	return
+
+PartnerVoice_TextMay1:
+	.string "{PARTNER}: Sorry about my hair. Ferry\n"
+	.string "wind. I packed a comb and a spare\l"
+	.string "ribbon and neither survived.$"
+
+PartnerVoice_TextBrendan1:
+	.string "{PARTNER}: I slept on the ferry deck.\n"
+	.string "Best night since HOENN. The crew was\l"
+	.string "less thrilled.$"
+
+PartnerVoice_TextMay2:
+	.string "{PARTNER}: Lovely sea air. Shame about\n"
+	.string "the salt on my outfit. I packed three\l"
+	.string "spares. Don't laugh.$"
+
+PartnerVoice_TextBrendan2:
+	.string "{PARTNER}: Salt air, open water, maybe\n"
+	.string "a swim later. This is my kind of town.$"
+
+PartnerVoice_TextMay3:
+	.string "{PARTNER}: Rough place. I refuse to\n"
+	.string "walk through that mud in these shoes.\l"
+	.string "…I'll hold my own, but I'm not happy\n"
+	.string "about the mud.$"
+
+PartnerVoice_TextBrendan3:
+	.string "{PARTNER}: I would have marched right\n"
+	.string "in. Tell me next time. I hate sitting\l"
+	.string "things out.$"
+
+PartnerVoice_TextMay4:
+	.string "{PARTNER}: I wrapped it myself.\n"
+	.string "Ribbon, tissue paper, the works.\l"
+	.string "Beautiful, right?$"
+
+PartnerVoice_TextBrendan4:
+	.string "{PARTNER}: I wrapped it in a leaf.\n"
+	.string "Don't look at me like that. It's a\l"
+	.string "good leaf.$"
+
+PartnerVoice_TextMay5:
+	.string "{PARTNER}: Your room is coming\n"
+	.string "together. I may have moved a few\l"
+	.string "things. The lamp needed to face the\n"
+	.string "window. Obviously.$"
+
+PartnerVoice_TextBrendan5:
+	.string "{PARTNER}: Your room is great. I may\n"
+	.string "have hung a hammock in the corner.\l"
+	.string "Just in case.$"
+
+PartnerVoice_TextMay6:
+	.string "{PARTNER}: I've already planned the\n"
+	.string "curtains. Don't panic. They're\l"
+	.string "beautiful.$"
+
+PartnerVoice_TextBrendan6:
+	.string "{PARTNER}: I've already picked the\n"
+	.string "best tree in the yard. For\l"
+	.string "emergencies.$"
+
 PartnerJohto_UpdateOlivine::
 	call PartnerJohto_SetGfx
 	setflag FLAG_HIDE_PARTNER_OLIVINE_GATE
@@ -101,6 +232,8 @@ PartnerJohto_Olivine_AlreadyMet::
 	msgbox PartnerJohto_Text_OlivineThanks, MSGBOX_DEFAULT
 PartnerJohto_Olivine_Sea::
 	msgbox PartnerJohto_Text_Olivine, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 1
+	call PartnerVoice_Aside
 	closemessage
 	setflag FLAG_PARTNER_SCENE_OLIVINE_DONE
 	setflag FLAG_HIDE_PARTNER_OLIVINE
@@ -121,6 +254,8 @@ PartnerJohto_EventScript_Cianwood::
 	closemessage
 	call Common_EventScript_OutOfCenterPartyHeal
 	msgbox PartnerJohto_Text_CianwoodAfter, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 2
+	call PartnerVoice_Aside
 	closemessage
 	setflag FLAG_PARTNER_SCENE_CIANWOOD_DONE
 	setflag FLAG_HIDE_PARTNER_CIANWOOD
@@ -140,6 +275,8 @@ PartnerJohto_EventScript_Mahogany::
 	lock
 	faceplayer
 	msgbox PartnerJohto_Text_Mahogany, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 3
+	call PartnerVoice_Aside
 	closemessage
 	setflag FLAG_PARTNER_SCENE_MAHOGANY_DONE
 	setflag FLAG_HIDE_PARTNER_MAHOGANY
@@ -154,6 +291,8 @@ PartnerJohto_EventScript_Blackthorn::
 	lock
 	faceplayer
 	msgbox PartnerJohto_Text_Blackthorn, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 4
+	call PartnerVoice_Aside
 	giveitem ITEM_SWEET_HEART
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	msgbox PartnerJohto_Text_BlackthornAfter, MSGBOX_DEFAULT
@@ -423,6 +562,8 @@ PartnerJohto_EventScript_HomeScene::
 	goto_if_set FLAG_BADGE12_GET, PartnerJohto_HomeChat2
 	call PartnerJohto_BufferStarter
 	msgbox PartnerJohto_Text_HomeChat1, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 5
+	call PartnerVoice_Aside
 	release
 	end
 
@@ -675,6 +816,8 @@ PartnerJohto_MoveIn_Ask::
 	msgbox PartnerJohto_Text_MoveInAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, PartnerJohto_MoveIn_No
 	msgbox PartnerJohto_Text_MoveInYes, MSGBOX_DEFAULT
+	setvar VAR_0x8004, 6
+	call PartnerVoice_Aside
 	goto PartnerJohto_MoveIn_Done
 
 PartnerJohto_MoveIn_No::
