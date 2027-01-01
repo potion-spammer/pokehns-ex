@@ -49,6 +49,12 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Kanto trail: three PokeGear calls give the Kanto errands a purpose. After the Magnet Train repair, Green reports Rocket's emptied Silph offices and a shipping slip. After the Snorlax, the other hero reports a night ship out of Vermilion. After Blaine's gym, Green concludes Rocket has left Kanto for overseas and mentions the Aqua/Magma scouts. In Oak's lab the other hero then points to the clue map. Silver does not appear.
 - After you become Hoenn champion, the other hero keeps Oak's private reserve (the starter zone) and offers to take you in, as Oak does.
 
+## PC storage: stays at 14 boxes
+
+- A 16-box PC was built and then rolled back (commits d437cf91 and its revert). It worked (save round trip and the BOX16 screen were tested) but EWRAM is full: the two extra boxes needed ~4.8 KB and only ~0.9 KB was free, so the heap had to shrink by 4 KB, leaving ~190 bytes of EWRAM spare. Not worth it.
+- **Remember:** EWRAM has ~900 bytes free. New systems should allocate from the heap while active rather than add permanent RAM.
+- Still planned: Lanette's box sorting service and the PC rename.
+
 ## Pokedex area map and tier unlocks
 - Newer-generation Pokemon that a region's tier unlocks (for example Starly after the Johto tier 2 clear) now appear on the Pokedex area map, on the routes and caves of that region that have land or water encounters. Before the unlock they show no location, and they follow the same Johto/Kanto/Hoenn split as the wild encounters themselves. (Not playtested.)
 
