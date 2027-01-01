@@ -97,6 +97,7 @@ SkyPillar_Top_EventScript_RanFromRayquaza2::
 	end
 
 SkyPillar_Top_EventScript_MewMapScene::
+	setvar VAR_SKY_PILLAR_STATE, 3 @ RAYQUAZA is dealt with: GIOVANNI's stand at SOOTOPOLIS is next
 	goto_if_set FLAG_RECEIVED_OLD_SEA_MAP, Common_EventScript_NopReturn
 	delay 40
 	playse SE_PIN
@@ -210,14 +211,17 @@ SkyPillar_Top_EventScript_AwakenRayquaza::
 	removeobject LOCALID_RAYQUAZA_SLEEPING
 	msgbox SkyPillar_Top_Text_RayquazaFlewOff, MSGBOX_DEFAULT
 	closemessage
+	msgbox SkyPillar_Top_Text_RayquazaReturns, MSGBOX_DEFAULT
+	closemessage
+	clearflag FLAG_HIDE_SKY_PILLAR_TOP_RAYQUAZA_STILL
+	addobject LOCALID_SKY_PILLAR_TOP_RAYQUAZA_STILL
 	delay 20
 	fadeinbgm 1
 	special SpawnCameraObject
 	applymovement LOCALID_CAMERA, SkyPillar_Top_Movement_CameraPanDown
 	waitmovement 0
 	special RemoveCameraObject
-	setvar VAR_SOOTOPOLIS_CITY_STATE, 5
-	setvar VAR_SKY_PILLAR_STATE, 1
+	setvar VAR_SKY_PILLAR_STATE, 2
 	setvar VAR_SKY_PILLAR_RAYQUAZA_CRY_DONE, 1
 	releaseall
 	end
@@ -272,4 +276,10 @@ SkyPillar_Top_Movement_CameraPanDown:
 
 SkyPillar_Top_Text_RayquazaFlewOff:
 	.string "The awakened RAYQUAZA flew off…$"
+
+SkyPillar_Top_Text_RayquazaReturns:
+	.string "But not far.\p"
+	.string "Wounded by the clash at SOOTOPOLIS,\n"
+	.string "RAYQUAZA wheels back and settles on\l"
+	.string "the pillar, glaring down at you.$"
 

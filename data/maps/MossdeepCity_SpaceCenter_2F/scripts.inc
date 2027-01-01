@@ -518,8 +518,9 @@ MossdeepCity_SpaceCenter_2F_Text_GiovanniReveal1:
 MossdeepCity_SpaceCenter_2F_Text_GiovanniReveal2:
 	.string "GIOVANNI: Listen carefully.\p"
 	.string "MEWTWO's mind and DEOXYS's signal\n"
-	.string "can command the two titans that\l"
-	.string "AQUA and MAGMA dreamed of.\p"
+	.string "can command the two super-ancient\n"
+	.string "POKéMON that AQUA and MAGMA\l"
+	.string "dreamed of.\p"
 	.string "GROUDON and KYOGRE will answer to me.\n"
 	.string "The land and the sea, in one hand.\p"
 	.string "Come find me when you dare.\n"

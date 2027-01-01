@@ -239,7 +239,8 @@ SeafloorCavern_Room9_Text_ArchieBeholdKyogre:
 SeafloorCavern_Room9_Text_ArchieYouMustDisappear:
 	.string "ARCHIE: If GIOVANNI's signal is half\n"
 	.string "what those men in black claimed, I\l"
-	.string "need to know someone can stop a titan.\p"
+	.string "need to know someone can stop a\n"
+	.string "super-ancient POKéMON.\p"
 	.string "So show me what you've got!\n"
 	.string "Don't you dare hold back!$"
 

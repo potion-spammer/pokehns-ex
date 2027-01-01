@@ -280,18 +280,15 @@ PartnerHoenn_Text_TruceC:
 	.string "ARCHIE: My crew will hold the harbor.\n"
 	.string "MAXIE: Mine will hold the roads.\p"
 	.string "ARCHIE: The ORBS stay with us. If he\n"
-	.string "gets one, he gets a titan.\p"
+	.string "gets one, he gets a legend.\p"
 	.string "MAXIE: Whatever happens, GIOVANNI must\n"
 	.string "not reach them first.\p"
 	.string "{PARTNER}: I'll keep in touch, {PLAYER}.\n"
 	.string "We finish this together.$"
 
 @ ---- MOSSDEEP SPACE CENTER 2F: GIOVANNI waits for the final battle ----
+@ The final battle now takes place at SOOTOPOLIS (data/scripts/sootopolis_stand.inc). GIOVANNI no longer waits at the Space Center.
 PartnerHoenn_EventScript_ShowGiovanniIfReady::
-	goto_if_unset FLAG_HOENN_TRUCE_DONE, PartnerHoenn_EventScript_Nop
-	goto_if_lt VAR_SKY_PILLAR_STATE, 2, PartnerHoenn_EventScript_Nop
-	goto_if_set FLAG_GIOVANNI_FINAL_DONE, PartnerHoenn_EventScript_Nop
-	clearflag FLAG_HIDE_SPACE_CENTER_GIOVANNI
 	return
 
 PartnerHoenn_EventScript_GiovanniFinal::
