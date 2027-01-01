@@ -725,7 +725,8 @@ struct Vip
     u16 gfx;
     u8 kind;
     u8 region;       // 0 Johto, 1 Kanto, 2 Hoenn
-    const u8 *line;
+    const u8 *vacation;   // their own holiday line
+    const u8 *life[2];    // two lines about their own life
 };
 
 #include "data/vip_vacation.h"
@@ -747,40 +748,90 @@ static bool8 VipUnlocked(const struct Vip *v)
     }
 }
 
-static const u8 *PickVipText(u8 slot)
+// Talk categories, rotated at random (never the exact line just heard): the person's own life, their holiday, the
+// islands, and the weather (mentioned much more often when it is raining or storming).
+enum { VIP_TALK_LIFE, VIP_TALK_VACATION, VIP_TALK_ISLAND, VIP_TALK_WEATHER };
+
+static const u8 *GetVipLine(u8 slot, u32 category, u32 *code)
 {
     const struct Vip *v = &sVips[sSlots[slot].vip];
+    u32 isle = sTown - ALOLA_FIRST_TOWN;
     u8 w = GetCurrentWeather();
-    u32 roll = Random() % 100, idx;
-    const u8 *const *table;
-    u32 count;
+    u32 r;
 
-    if ((w == WEATHER_RAIN || w == WEATHER_DOWNPOUR) && roll < 45)
+    switch (category)
     {
-        table = sVipRain;  count = ARRAY_COUNT(sVipRain);
+    case VIP_TALK_LIFE:
+        r = Random() % 2;
+        *code = 0x00 | r;
+        return v->life[r];
+    case VIP_TALK_VACATION:
+        if (Random() % 2)
+        {
+            *code = 0x10;
+            return v->vacation;
+        }
+        r = Random() % ARRAY_COUNT(sVipVacation);
+        *code = 0x20 | r;
+        return sVipVacation[r];
+    case VIP_TALK_ISLAND:
+        if (Random() % 100 < 60)
+        {
+            r = Random() % 4;
+            *code = 0x30 | r;
+            return sVipIsland[isle][r];
+        }
+        r = Random() % ARRAY_COUNT(sVipIslandShared);
+        *code = 0x40 | r;
+        return sVipIslandShared[r];
+    default:
+        if (w == WEATHER_RAIN || w == WEATHER_DOWNPOUR)
+        {
+            r = Random() % ARRAY_COUNT(sVipRain);
+            *code = 0x50 | r;
+            return sVipRain[r];
+        }
+        if (w == WEATHER_RAIN_THUNDERSTORM)
+        {
+            r = Random() % ARRAY_COUNT(sVipStorm);
+            *code = 0x60 | r;
+            return sVipStorm[r];
+        }
+        if (w == WEATHER_SUNNY_CLOUDS)
+        {
+            r = Random() % ARRAY_COUNT(sVipCloud);
+            *code = 0x70 | r;
+            return sVipCloud[r];
+        }
+        r = Random() % ARRAY_COUNT(sVipClear);
+        *code = 0x80 | r;
+        return sVipClear[r];
     }
-    else if (w == WEATHER_RAIN_THUNDERSTORM && roll < 60)
+}
+
+static const u8 *PickVipText(u8 slot)
+{
+    u8 w = GetCurrentWeather();
+    bool8 wet = w == WEATHER_RAIN || w == WEATHER_DOWNPOUR || w == WEATHER_RAIN_THUNDERSTORM;
+    u32 tries, code = 0, roll, category;
+    const u8 *line = NULL;
+
+    for (tries = 0; tries < 4; tries++)
     {
-        table = sVipStorm; count = ARRAY_COUNT(sVipStorm);
+        roll = Random() % 100;
+        if (roll < (wet ? 40 : 18))
+            category = VIP_TALK_WEATHER;
+        else
+        {
+            roll = Random() % 100;
+            category = roll < 40 ? VIP_TALK_LIFE : roll < 65 ? VIP_TALK_VACATION : VIP_TALK_ISLAND;
+        }
+        line = GetVipLine(slot, category, &code);
+        if (code != sSlots[slot].lastLine)
+            break;
     }
-    else if ((w == WEATHER_SUNNY || w == WEATHER_NONE) && roll < 20)
-    {
-        table = sVipClear; count = ARRAY_COUNT(sVipClear);
-    }
-    else if (w == WEATHER_SUNNY_CLOUDS && roll < 25)
-    {
-        table = sVipCloud; count = ARRAY_COUNT(sVipCloud);
-    }
-    else if (roll < 75)
-    {
-        return v->line;
-    }
-    else
-    {
-        table = sVipGeneric; count = ARRAY_COUNT(sVipGeneric);
-    }
-    idx = Random() % count;
-    return table[idx];
+    sSlots[slot].lastLine = code;
+    return line;
 }
 
 // ALOLA's four isles are one place: one shared pool is dealt out across all of them, so nobody stands on two isles
