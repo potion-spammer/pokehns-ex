@@ -2538,14 +2538,15 @@ u8 GetSavedWeather(void)
 static const u16 sLanePeriod[NUM_FRONT_LANES] = { 83, 127, 191 };
 // Drift per minute in 1/16 tiles for the 8 compass headings.
 static const s8 sFrontDir[8][2] = { {6, 0}, {4, 4}, {0, 6}, {-4, 4}, {-6, 0}, {-4, -4}, {0, -6}, {4, -4} };
-// Percent chance a lane has a front in a cycle, per region (Johto, Kanto, Hoenn).
-static const u8 sFrontChance[3] = { 85, 70, 80 };
+// Percent chance a lane has a front in a cycle, per region (Johto, Kanto, Hoenn, Alola).
+static const u8 sFrontChance[4] = { 85, 70, 80, 75 };
 // Cumulative kind table (out of 1000) per region: clouds, fog, rain, thunderstorm, downpour, snow.
 // Snow is a rare treat: about one front in 200 in JOHTO and KANTO, one in 330 in tropical HOENN.
-static const u16 sFrontKinds[3][6] = {
+static const u16 sFrontKinds[4][6] = {
     { 150, 550, 945, 995, 995, 1000 }, // Johto: fog and drizzle
     { 250, 300, 700, 995, 995, 1000 }, // Kanto: some rain, real thunderstorms
     { 200, 200, 650, 850, 997, 1000 }, // Hoenn: rain, storms, the odd downpour
+    { 250, 250, 700, 900, 1000, 1000 }, // Alola: warm showers and the odd tropical storm, never snow or fog
 };
 static const u8 sFrontKindWeather[6] = { WEATHER_SUNNY_CLOUDS, WEATHER_FOG_HORIZONTAL, WEATHER_RAIN, WEATHER_RAIN_THUNDERSTORM, WEATHER_DOWNPOUR, WEATHER_SNOW };
 static const u8 sFrontSeverity[6] = { 1, 2, 3, 4, 5, 6 };
@@ -2573,6 +2574,8 @@ static bool8 IsRoamableMap(u32 *region)
         *region = 1;
     else if (sec >= JOHTO_MAPSEC_START && sec <= JOHTO_MAPSEC_END)
         *region = 0;
+    else if (sec >= MAPSEC_MELEMELE_ISLAND && sec <= MAPSEC_PONI_ISLAND)
+        *region = 3;
     else
         return FALSE;
     return TRUE;
@@ -2657,6 +2660,8 @@ u8 GetRoamingWeatherForMapSec(u32 sec)
         region = 1;
     else if (sec >= JOHTO_MAPSEC_START && sec <= JOHTO_MAPSEC_END)
         region = 0;
+    else if (sec >= MAPSEC_MELEMELE_ISLAND && sec <= MAPSEC_PONI_ISLAND)
+        region = 3;
     else
         return WEATHER_NONE;
     RtcCalcLocalTime();

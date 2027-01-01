@@ -32,3 +32,7 @@
     {MAPSEC_MOSSDEEP_CITY, 2, 1}, // Mossdeep
     {MAPSEC_SOOTOPOLIS_CITY, 2, 1}, // Sootopolis
     {MAPSEC_PACIFIDLOG_TOWN, 2, 0}, // Pacifidlog
+    {MAPSEC_MELEMELE_ISLAND, 3, 0}, // Melemele Isle
+    {MAPSEC_AKALA_ISLAND, 3, 0}, // Akala Isle
+    {MAPSEC_ULAULA_ISLAND, 3, 0}, // Ula-ula Isle
+    {MAPSEC_PONI_ISLAND, 3, 0}, // Poni Isle

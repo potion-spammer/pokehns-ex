@@ -32,3 +32,7 @@
     {3, 3}, // Mossdeep
     {1, 3}, // Sootopolis
     {0, 0}, // Pacifidlog
+    {3, 1}, // Melemele Isle
+    {3, 1}, // Akala Isle
+    {3, 3}, // Ula-ula Isle
+    {2, 0}, // Poni Isle

@@ -5,6 +5,7 @@ MelemeleIsle_hns_MapScripts::
 	.byte 0
 
 MelemeleIsle_hns_MapScripts_MAP_SCRIPT_ON_TRANSITION:
+	special TouristOnTransition
 	setrespawn HEAL_LOCATION_MELEMELE_ISLE_HNS
 	gettimeofday
 	compare VAR_0x8000, TIME_MORNING

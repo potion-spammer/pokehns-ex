@@ -1,4 +1,5 @@
 UlaulaIsle_hns_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, UlaulaIsle_TouristTransition
 	.byte 0
 
 Alola_Ulaula_FindItem1::
@@ -713,3 +714,6 @@ Alola_Ulaula_Text_TutorMove_WorkUp:
 Alola_Ulaula_Text_TutorMove_Cancel:
 	.string "CANCEL$"
 
+UlaulaIsle_TouristTransition::
+	special TouristOnTransition
+	end

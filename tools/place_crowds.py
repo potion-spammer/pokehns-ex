@@ -33,6 +33,7 @@ TOWN_MAPS = [
     'OldaleTown', 'PetalburgCity', 'RustboroCity', 'DewfordTown', 'SlateportCity', 'MauvilleCity',
     'VerdanturfTown', 'FallarborTown', 'LavaridgeTown', 'FortreeCity', 'MossdeepCity', 'SootopolisCity',
     'PacifidlogTown',
+    'MelemeleIsle_hns', 'AkalaIsle_hns', 'UlaulaIsle_hns', 'PoniIsle_hns',
 ]
 
 LAYOUTS = {l['id']: l for l in json.load(open('data/layouts/layouts.json'))['layouts']}
@@ -327,12 +328,25 @@ def place(tm):
         out.sort(key=lambda c: (c[1], c[2], c[3]))
         return out
 
+    def open_pair_cands():
+        """ALOLA has no Pokemon Centers or Marts to stand beside: a pair stands in open ground with the POKeMON next to it."""
+        out = []
+        for c in crowd_cands():
+            x, y = c[2], c[3]
+            for sx in (1, -1):
+                m = (x + sx, y)
+                if tm.free(*m) and tm.ground(*m):
+                    out.append((0, c[1], x, y, m))
+                    break
+        return out
+
     sec = tm.j['region_map_section']
     key = next((k for k, n, r, m in TL.TOWN_LIST if m == sec), None)
-    plan = ('pair', 'pair', 'pair', 'crowd', 'crowd', 'crowd') if key in TL.LARGE_TOWNS else ('pair', 'pair', 'crowd', 'crowd')
+    alola = next((r for k, n, r, m in TL.TOWN_LIST if m == sec), None) == 'A'
+    plan = ('pair', 'pair', 'pair', 'crowd', 'crowd', 'crowd') if (key in TL.LARGE_TOWNS or alola) else ('pair', 'pair', 'crowd', 'crowd')
     for kind in plan:
         pick = None
-        for c in (pair_cands() if kind == 'pair' else crowd_cands()):
+        for c in ((open_pair_cands() if alola else pair_cands()) if kind == 'pair' else crowd_cands()):
             x, y, m = c[2], c[3], c[4]
             tiles = [(x, y)] + ([m] if m else [])
             if any(not far_enough(tx, ty) for tx, ty in tiles):

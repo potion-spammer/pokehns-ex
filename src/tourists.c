@@ -190,6 +190,7 @@ struct TouristSlot
     u16 trainerId;
     u16 species;
     u8 lastLine;
+    u8 vip;       // ALOLA vacationers: index into sVips
 };
 
 EWRAM_DATA static struct TouristSlot sSlots[TOURIST_SLOTS] = {0};
@@ -227,6 +228,8 @@ static u8 GetOriginMask(u8 region)
     u8 mask = 0;
     switch (region)
     {
+    case 3: // ALOLA has its own vacationers (see BuildAlolaCrowd)
+        return 0;
     case 0: // Johto: Hoenn visitors after OLIVINE, Kanto ones once the train runs
         if (FlagGet(FLAG_VISITED_OLIVINE_CITY) || FlagGet(FLAG_VISITED_LILYCOVE_CITY))
             mask |= 1 << TOURIST_ORIGIN_H;
@@ -667,6 +670,147 @@ void TouristFixMoveset(struct Pokemon *mon)
     }
 }
 
+static u16 GetVisitorLeadSpecies(u16 trainerId);
+
+// ---- ALOLA: gym leaders, Elite Four, champions and professors on holiday ----
+//
+// ALOLA's four isles use the same crowd slots, but every person is a vacationer from the story instead of a route
+// trainer. They arrive as the story unlocks them: a gym leader once you have beaten them, the Elite Four and the
+// champion once that region's league is cleared, a professor once you have met them. The fighters battle with
+// their own signature team, scaled to your party and with rebuilt movesets like every other visitor.
+#define TOURIST_CAT_VIP 5
+enum { VIP_LEADER, VIP_E4, VIP_CHAMP, VIP_PROF };
+
+struct Vip
+{
+    u16 trainerId;   // 0 for professors (they only chat)
+    u16 gfx;
+    u8 kind;
+    u8 region;       // 0 Johto, 1 Kanto, 2 Hoenn
+    const u8 *line;
+};
+
+#include "data/vip_vacation.h"
+
+static bool8 VipUnlocked(const struct Vip *v)
+{
+    switch (v->kind)
+    {
+    case VIP_LEADER:
+        return HasTrainerBeenFought(v->trainerId);
+    case VIP_PROF:
+        if (v->region == 0)
+            return TRUE;                          // ELM: you start at his lab
+        if (v->region == 1)
+            return FlagGet(FLAG_IS_CHAMPION);     // OAK: met in the Champions Room
+        return FlagGet(FLAG_BADGE17_GET);         // BIRCH: once you are in HOENN
+    default:
+        return FlagGet(v->region == 0 ? FLAG_IS_CHAMPION : v->region == 1 ? FLAG_IS_KANTO_CHAMPION : FLAG_IS_HOENN_CHAMPION);
+    }
+}
+
+static const u8 *PickVipText(u8 slot)
+{
+    const struct Vip *v = &sVips[sSlots[slot].vip];
+    u8 w = GetCurrentWeather();
+    u32 roll = Random() % 100, idx;
+    const u8 *const *table;
+    u32 count;
+
+    if ((w == WEATHER_RAIN || w == WEATHER_DOWNPOUR) && roll < 45)
+    {
+        table = sVipRain;  count = ARRAY_COUNT(sVipRain);
+    }
+    else if (w == WEATHER_RAIN_THUNDERSTORM && roll < 60)
+    {
+        table = sVipStorm; count = ARRAY_COUNT(sVipStorm);
+    }
+    else if ((w == WEATHER_SUNNY || w == WEATHER_NONE) && roll < 20)
+    {
+        table = sVipClear; count = ARRAY_COUNT(sVipClear);
+    }
+    else if (w == WEATHER_SUNNY_CLOUDS && roll < 25)
+    {
+        table = sVipCloud; count = ARRAY_COUNT(sVipCloud);
+    }
+    else if (roll < 75)
+    {
+        return v->line;
+    }
+    else
+    {
+        table = sVipGeneric; count = ARRAY_COUNT(sVipGeneric);
+    }
+    idx = Random() % count;
+    return table[idx];
+}
+
+static void BuildAlolaCrowd(u32 town)
+{
+    u8 unlocked[ARRAY_COUNT(sVips)], fighters[ARRAY_COUNT(sVips)];
+    u16 usedGfx[TOURIST_SLOTS];
+    u32 n = 0, nf = 0, i, numPairs, numCrowd, used = 0;
+
+    for (i = 0; i < ARRAY_COUNT(sVips); i++)
+    {
+        if (!VipUnlocked(&sVips[i]))
+            continue;
+        unlocked[n++] = i;
+        if (sVips[i].kind != VIP_PROF)
+            fighters[nf++] = i;
+    }
+    if (n == 0)
+        return;
+
+    numPairs = 2 + NextRng(2);
+    numCrowd = 1 + NextRng(2);
+    if (numPairs > sTownRoom[town].pairs)
+        numPairs = sTownRoom[town].pairs;
+    if (numCrowd > sTownRoom[town].crowd)
+        numCrowd = sTownRoom[town].crowd;
+    if (nf == 0)
+        numPairs = 0;
+
+    for (i = 0; i < numPairs + numCrowd; i++)
+    {
+        bool8 pair = i < numPairs;
+        u32 tries = 0, k;
+        u8 pick;
+        bool8 dup;
+        u8 slot = pair ? i : TOURIST_PAIRS + (i - numPairs);
+
+        do
+        {
+            pick = pair ? fighters[NextRng(nf)] : unlocked[NextRng(n)];
+            dup = FALSE;
+            for (k = 0; k < used; k++)
+                if (usedGfx[k] == sVips[pick].gfx)
+                    dup = TRUE;
+            tries++;
+        } while (dup && tries < 24);
+        if (dup)
+            continue;
+        usedGfx[used++] = sVips[pick].gfx;
+        sSlots[slot].kind = TOURIST_CAT_VIP;
+        sSlots[slot].origin = sVips[pick].region;
+        sSlots[slot].vip = pick;
+        sSlots[slot].trainerId = sVips[pick].trainerId;
+        sSlots[slot].species = 0;
+        sSlots[slot].lastLine = 0xFF;
+        if (pair)
+        {
+            sSlots[slot].species = GetVisitorLeadSpecies(sVips[pick].trainerId);
+            VarSet(sGfxVars[slot * 2], sVips[pick].gfx);
+            VarSet(sGfxVars[slot * 2 + 1], OBJ_EVENT_GFX_MON_BASE + sSlots[slot].species);
+        }
+        else
+        {
+            VarSet(sGfxVars[6 + slot - TOURIST_PAIRS], sVips[pick].gfx);
+        }
+        SetSlotHidden(slot, FALSE);
+    }
+}
+
 static u16 GetVisitorLeadSpecies(u16 trainerId)
 {
     const struct Trainer *trainer = GetTrainerStructFromId(trainerId);
@@ -744,6 +888,11 @@ void TouristOnTransition(void)
     // nobody is out until the first visitors can travel; then small towns show three people and larger cities five
     for (i = 0; i < TOURIST_SLOTS; i++)
         SetSlotHidden(i, TRUE);
+    if (region == 3)
+    {
+        BuildAlolaCrowd(town);
+        return;
+    }
     if (originMask == 0)
         return;
     {
@@ -841,6 +990,16 @@ void TouristPrepareTalk(void)
     if (slot >= TOURIST_SLOTS || sTown == 0xFF || sSlots[slot].kind == 0xFF)
     {
         StringCopy(gStringVar4, gText_EmptyString3);
+        return;
+    }
+    if (sSlots[slot].kind == TOURIST_CAT_VIP)
+    {
+        StringExpandPlaceholders(gStringVar4, PickVipText(slot));
+        if (slot < TOURIST_PAIRS)
+        {
+            gSpecialVar_Result = HasBattled(sTown, slot) ? 2 : 1;
+            StringCopy(gStringVar1, GetSpeciesName(sSlots[slot].species));
+        }
         return;
     }
     line = PickLine(sSlots[slot].kind, sSlots[slot].origin, sTown, sTowns[sTown].region, slot);

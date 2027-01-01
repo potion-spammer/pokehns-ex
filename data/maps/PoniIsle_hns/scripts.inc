@@ -4,6 +4,7 @@ PoniIsle_hns_MapScripts::
 	.byte 0
 
 PoniIsle_hns_MapScripts_MAP_SCRIPT_ON_TRANSITION:
+	special TouristOnTransition
 	call PoniIsle_hns_SetTotemSignWarpFacing
 	return
 

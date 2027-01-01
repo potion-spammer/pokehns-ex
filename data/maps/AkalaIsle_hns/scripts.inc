@@ -4,6 +4,7 @@ AkalaIsle_hns_MapScripts::
 	.byte 0
 
 AkalaIsle_hns_MapScripts_MAP_SCRIPT_ON_TRANSITION:
+	special TouristOnTransition
 	gettimeofday
 	compare VAR_0x8000, TIME_MORNING
 	goto_if_eq AkalaIsle_hns_MapScripts_MAP_SCRIPT_ON_TRANSITION_1
