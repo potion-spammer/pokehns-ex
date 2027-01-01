@@ -403,14 +403,15 @@ Route101_Text_TyrantrumHauledAway:
 	.string "rumbles in. Handlers wrap the TYRANTRUM\l"
 	.string "in nets and haul it away.\p"
 	.string "PROF. BIRCH: Fossil POKéMON, loose on\n"
-	.string "ROUTE 101… Well, I suppose life\l"
-	.string "finds a way.$"
+	.string "ROUTE 101…\p"
+	.string "I guess life… uh… finds a way.$"
 
 Route101_Text_TyrantrumCaught:
 	.string "PROF. BIRCH: You… caught it?!\p"
 	.string "Well! That's one way to keep it from\n"
 	.string "eating me. The FOSSIL PARK will want\l"
-	.string "a word, but thank you!$"
+	.string "a word, but thank you!\p"
+	.string "I guess life… uh… finds a way.$"
 
 Route101_Text_DontLeaveMe:
 	.string "Wh-Where are you going?!\n"

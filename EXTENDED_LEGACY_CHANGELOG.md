@@ -462,3 +462,7 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 ## Route 101: the Tyrantrum can be caught
 - The "no wild catching" flag around Birch's Tyrantrum fight is gone, so you can catch it. If you do, Birch reacts ("You… caught it?!") and then thanks you; if you beat it or it is knocked out without a catch, the FOSSIL PARK truck hauls it away, as before. Both paths end in the same thank-you scene.
 - Tested in the emulator: the "caught" reaction lines play. Not tested: actually catching it in a battle (the test setup can't throw balls).
+
+## Route 101: "life finds a way"
+- Birch now says "I guess life… uh… finds a way." after the Tyrantrum, on both endings (caught or hauled away by the truck). The "FOSSIL PARK" is only a joke in those lines: there is no such place on the map.
+- Tested in the emulator: catching the Tyrantrum with a Master Ball (R shortcut works), "Gotcha! TYRANTRUM was caught!", the nickname prompt and Birch's caught reaction, then the new line on the caught path. The hauled-away ending shares the same wording and was checked for text width only.
