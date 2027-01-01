@@ -36,6 +36,7 @@ FarawayIsland_Interior_hns_OnTransition:
 	setflag FLAG_TEMP_HIDE_FOLLOWER
 	setvar VAR_FARAWAY_ISLAND_STEP_COUNTER, 0
 	setvar VAR_TEMP_1, 1
+	call_if_set FLAG_MEW_GIFT_RECEIVED, FarawayIsland_Interior_hns_EventScript_MewAlreadyWithYou
 	call_if_unset FLAG_CAUGHT_MEW, FarawayIsland_Interior_hns_EventScript_TryShowMew
 	end
 
@@ -191,3 +192,8 @@ FarawayIsland_Interior_hns_EventScript_HideMewWhenGrassCut::
 
 FarawayIsland_Interior_hns_Text_TheFeelingOfBeingWatchedFaded:
 	.string "The feeling of being watched faded…$"
+
+FarawayIsland_Interior_hns_EventScript_MewAlreadyWithYou::
+	setflag FLAG_CAUGHT_MEW @ the Sky Pillar MEW is yours; Hall of Fame clears this flag each cycle, so re-assert it
+	setflag FLAG_HIDE_MEW @ and hide an island MEW that an earlier visit may have revealed
+	return

@@ -162,8 +162,8 @@ LilycoveCity_ContestLobby_Text_MayIntroPartner:
 	.string "costumes, perfect lighting…\p"
 	.string "This is the CONTEST HALL.\p"
 	.string "Back home, my mom always said battles\n"
-	.string "show how strong a POKéMON is. CONTESTS\l"
-	.string "show how well you know it.$"
+	.string "show how strong a POKéMON is.\l"
+	.string "CONTESTS show how well you know it.$"
 
 LilycoveCity_ContestLobby_Text_MayIntroPartnerSolo:
 	.string "MAY: I know you're traveling alone,\n"
@@ -175,15 +175,15 @@ LilycoveCity_ContestLobby_Text_MayIntroPartnerSolo:
 
 LilycoveCity_ContestLobby_Text_MayIntroExRival:
 	.string "MAY: …Oh. It's you.\p"
-	.string "Don't look so surprised. This is the one\n"
-	.string "place where nobody asks me about\l"
-	.string "a certain one-summer thing or the\n"
+	.string "Don't look so surprised. This is the\n"
+	.string "one place where nobody asks me about\l"
+	.string "a certain one-summer thing or the\l"
 	.string "LEAGUE.\p"
-	.string "This is the CONTEST HALL. Battles show\n"
-	.string "how strong a POKéMON is. CONTESTS show\l"
-	.string "how well you know it.\p"
-	.string "You've beaten me enough to have earned\n"
-	.string "a lesson in the other half.$"
+	.string "This is the CONTEST HALL. Battles\n"
+	.string "show how strong a POKéMON is.\l"
+	.string "CONTESTS show how well you know it.\p"
+	.string "You've beaten me enough to have\n"
+	.string "earned a lesson in the other half.$"
 
 LilycoveCity_ContestLobby_Text_MayExplainContests:
 	.string "MAY: That's a CONTEST PASS. You pick\n"

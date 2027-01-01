@@ -780,9 +780,9 @@ Route110_EventScript_BrendanIntroTextFriend::
 Route110_Text_MayLetsBattleFriend:
 	.string "MAY: Oh, {PLAYER}{KUN}. Of all the roads.\p"
 	.string "So you're the friend {PARTNER} keeps\n"
-	.string "mentioning. Good. I like hearing they're\l"
-	.string "doing well. It was one summer, and\l"
-	.string "we're cool.\p"
+	.string "mentioning. Good. I like hearing\l"
+	.string "they're doing well. It was one summer,\l"
+	.string "and we're cool.\p"
 	.string "Still, I'm curious. Battle me!$"
 
 Route110_Text_BrendanLetsBattleFriend:

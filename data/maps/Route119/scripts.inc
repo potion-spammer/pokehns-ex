@@ -491,9 +491,9 @@ Route119_EventScript_BrendanIntroTextFriend::
 
 Route119_Text_MayIntroFriend:
 	.string "MAY: {PLAYER}{KUN}! There you are.\p"
-	.string "{PARTNER} says the two of you are\n"
-	.string "just friends. Funny how often your name\l"
-	.string "comes up for that.\p"
+	.string "{PARTNER} says the two of you are just friends.\n"
+	.string "Funny how often your name comes up\l"
+	.string "for that.\p"
 	.string "Me? One summer and done. So I'll just\n"
 	.string "ask for a battle. Show me what you've\l"
 	.string "got!$"

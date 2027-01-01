@@ -129,3 +129,74 @@ FarawayIsle_Text_PatrolBefore:
 FarawayIsle_Text_PatrolAfter:
 	.string "Quiet island, calm POKéMON.\n"
 	.string "Exactly how I like my shifts.$"
+
+@ ---- GREEN over the harbor speakers: plays once, the first time you step onto the island ----
+@ Armed in FarawayIsle_hns_OnTransition (VAR_TEMP_1 = 0 means "not yet played"); the frame table fires it.
+
+FarawayIsle_EventScript_ArmGreeting::
+	setvar VAR_TEMP_1, 0
+	return
+
+FarawayIsle_EventScript_HarborGreeting::
+	lockall
+	setflag FLAG_FARAWAY_GREETED
+	setvar VAR_TEMP_1, 1
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, FarawayIsle_EventScript_HarborGreetingAfter
+	msgbox FarawayHarbor_Text_GreetingBefore, MSGBOX_DEFAULT
+	releaseall
+	end
+
+FarawayIsle_EventScript_HarborGreetingAfter::
+	msgbox FarawayHarbor_Text_GreetingAfter, MSGBOX_DEFAULT
+	releaseall
+	end
+
+FarawayHarbor_Text_GreetingBefore:
+	.string "The harbor speakers crackle.\p"
+	.string "GREEN: Welcome to FARAWAY ISLAND.\n"
+	.string "The TREE HOUSE and my office are\l"
+	.string "up the road.\p"
+	.string "Please keep to the marked paths and\n"
+	.string "stay out of the restricted areas.\l"
+	.string "Thank you.$"
+
+FarawayHarbor_Text_GreetingAfter:
+	.string "The harbor speakers crackle.\p"
+	.string "GREEN: Oh, it's you. Welcome to\n"
+	.string "FARAWAY ISLAND, {PLAYER}.\p"
+	.string "Yes, I'm using the harbor speakers\n"
+	.string "to say hello. No, I'm not sorry.\p"
+	.string "Come by my house when you're ready\n"
+	.string "for the replay.$"
+
+@ ---- LANETTE in the island POKéMON CENTER: she sorts the boxes the roamers come from ----
+
+FarawayCenter_EventScript_Lanette::
+	lock
+	faceplayer
+	goto_if_set FLAG_GIOVANNI_FINAL_DONE, FarawayCenter_EventScript_LanetteAfter
+	msgbox FarawayCenter_Text_LanetteBefore, MSGBOX_DEFAULT
+	release
+	end
+
+FarawayCenter_EventScript_LanetteAfter::
+	msgbox FarawayCenter_Text_LanetteAfter, MSGBOX_DEFAULT
+	release
+	end
+
+FarawayCenter_Text_LanetteBefore:
+	.string "LANETTE: Oh, hello! I'm sorting\n"
+	.string "boxes. The island borrows a few\l"
+	.string "POKéMON from ArceOS to stretch\l"
+	.string "their legs outside.\p"
+	.string "Six at a time, never your party.\n"
+	.string "They always go home tidy.$"
+
+FarawayCenter_Text_LanetteAfter:
+	.string "LANETTE: I'm at the island on my\n"
+	.string "days off, sorting boxes. Old habit.\p"
+	.string "My two assistants mind the lab at\n"
+	.string "HOENN, so I can take my time.\p"
+	.string "Have you seen the roamers out\n"
+	.string "there? Some of those are yours.\l"
+	.string "They look so happy.$"

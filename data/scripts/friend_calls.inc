@@ -44,7 +44,12 @@ FriendCall_Silver_2_Direct::
 	goto HeroCall_End
 
 FriendCall_Silver_2_Text:
-	.string "SILVER: I heard you beat the strongest\ntrainers again. Of course you did.\pI'm not done getting stronger. When I\nam, you'll hear it from me first.\p…Thanks. For not giving up on me.$"
+	.string "SILVER: I heard you beat the\n"
+	.string "strongest trainers again. Of course\l"
+	.string "you did.\p"
+	.string "I'm not done getting stronger. When\n"
+	.string "I am, you'll hear it from me first.\p"
+	.string "…Thanks. For not giving up on me.$"
 
 FriendCall_Green_0::
 	lockall
@@ -59,7 +64,13 @@ FriendCall_Green_0_Direct::
 	goto HeroCall_End
 
 FriendCall_Green_0_Text:
-	.string "GREEN: {PLAYER}! Quick update. I found\nSILVER. He's alive, he's stubborn, and\lhe pretended not to be glad to see me.\pThat's progress. Thank you for your\npart in it. You're pretty handy, you know. Tell nobody I said so.$"
+	.string "GREEN: {PLAYER}! Quick update. I\n"
+	.string "found SILVER. He's alive, he's\l"
+	.string "stubborn, and he pretended not to be\l"
+	.string "glad to see me.\p"
+	.string "That's progress. Thank you for your\n"
+	.string "part in it. You're pretty handy, you\l"
+	.string "know. Tell nobody I said so.$"
 
 FriendCall_Green_1::
 	lockall
@@ -89,7 +100,12 @@ FriendCall_Green_2_Direct::
 	goto HeroCall_End
 
 FriendCall_Green_2_Text:
-	.string "GREEN: Tough trainers everywhere, huh?\nThe champions I know are all talking\labout you.\pCome visit PALLET sometime. I'll behave.\n…Mostly. I'll even cook. Try not to look so nervous.$"
+	.string "GREEN: Tough trainers everywhere,\n"
+	.string "huh? The champions I know are all\l"
+	.string "talking about you.\p"
+	.string "Come visit PALLET sometime. I'll\n"
+	.string "behave. …Mostly. I'll even cook. Try\l"
+	.string "not to look so nervous.$"
 
 FriendCall_Wally_0::
 	lockall
@@ -119,7 +135,11 @@ FriendCall_Wally_1_Direct::
 	goto HeroCall_End
 
 FriendCall_Wally_1_Text:
-	.string "WALLY: I've been studying type match-ups\nevery night. My team is getting better\lall the time.\pWhen you're back in HOENN, I'd love to\nshow you what I've learned.$"
+	.string "WALLY: I've been studying type\n"
+	.string "match-ups every night. My team is\l"
+	.string "getting better all the time.\p"
+	.string "When you're back in HOENN, I'd love\n"
+	.string "to show you what I've learned.$"
 
 FriendCall_Wally_2::
 	lockall
@@ -134,7 +154,12 @@ FriendCall_Wally_2_Direct::
 	goto HeroCall_End
 
 FriendCall_Wally_2_Text:
-	.string "WALLY: I heard the toughest trainers\nin every region have been beaten by you.\pI'm not there yet. But I'm going to be.\nThank you for believing in me, {PLAYER}!$"
+	.string "WALLY: I heard the toughest trainers\n"
+	.string "in every region have been beaten by\l"
+	.string "you.\p"
+	.string "I'm not there yet. But I'm going to\n"
+	.string "be. Thank you for believing in me,\l"
+	.string "{PLAYER}!$"
 
 FriendCall_Partner_0::
 	lockall
@@ -196,7 +221,14 @@ FriendCall_Partner_1_TextMay:
 	.string "{PARTNER}: Dad's been asking when you're\nvisiting again. He pretends he isn't\lcurious about the journey. He is.\pI told him all of it. He cried a\nlittle. Don't tell him I said so.\pI ironed Dad's shirts while we talked.\nHe pretended not to notice.$"
 
 FriendCall_Partner_1_TextBrendan:
-	.string "{PARTNER}: Dad's been asking when you're\nvisiting again. He pretends he isn't\lcurious about the journey. He is.\pI told him all of it. He cried a\nlittle. Don't tell him I said so.\pDad and I camped up the ridge last\nweek. He pretended he wasn't having fun.$"
+	.string "{PARTNER}: Dad's been asking when you're\n"
+	.string "visiting again. He pretends he isn't\l"
+	.string "curious about the journey. He is.\p"
+	.string "I told him all of it. He cried a little.\n"
+	.string "Don't tell him I said so.\p"
+	.string "Dad and I camped up the ridge last\n"
+	.string "week. He pretended he wasn't having\l"
+	.string "fun.$"
 
 FriendCall_Partner_2::
 	lockall
@@ -257,22 +289,26 @@ FriendCall_Hero_0_LDirect::
 	goto HeroCall_End
 
 FriendCall_Hero_0_EText:
-	.string "ETHAN: Yo, {PLAYER}! Starter Zone report:\n"
-	.string "every starter fed, none missing, and one\l"
-	.string "tried to eat my goggles.\p"
-	.string "I spend a lot of time at LANETTE's lab\n"
-	.string "now. For the PC system. Totally for the\l"
-	.string "PC system. Stop laughing, I can hear it.$"
+	.string "ETHAN: Yo, {PLAYER}! Starter Zone\n"
+	.string "report: every starter fed, none\l"
+	.string "missing, and one tried to eat my\l"
+	.string "goggles.\p"
+	.string "I spend a lot of time at LANETTE's\n"
+	.string "lab now. For the PC system. Totally\l"
+	.string "for the PC system. Stop laughing, I\l"
+	.string "can hear it.$"
 
 FriendCall_Hero_0_LText:
-	.string "LYRA: {PLAYER}! Starter Zone check-in:\n"
-	.string "every starter accounted for, and every\l"
-	.string "one of them is a brave little thing.\p"
+	.string "LYRA: {PLAYER}! Starter Zone\n"
+	.string "check-in: every starter accounted\l"
+	.string "for, and every one of them is a brave\l"
+	.string "little thing.\p"
 	.string "LANETTE helped me sort them by\n"
 	.string "temperament. Also, I heard about\l"
-	.string "SOOTOPOLIS. Facing GIOVANNI with a\n"
-	.string "legend on each side? That's the bravest\l"
-	.string "thing I've ever heard. I mean it.$"
+	.string "SOOTOPOLIS. Facing GIOVANNI with a\l"
+	.string "legend on each side? That's the\l"
+	.string "bravest thing I've ever heard. I mean\l"
+	.string "it.$"
 
 FriendCall_Hero_1::
 	lockall
@@ -301,20 +337,22 @@ FriendCall_Hero_1_LDirect::
 	goto HeroCall_End
 
 FriendCall_Hero_1_EText:
-	.string "ETHAN: You cleared the gyms again? And\n"
-	.string "they're harder this time? Good. I refuse\l"
-	.string "to lose to you, so I'm training twice as\n"
-	.string "hard.\p"
-	.string "Also I just ate six sandwiches. Totally\n"
-	.string "unrelated. Just thought you should know.$"
+	.string "ETHAN: You cleared the gyms again?\n"
+	.string "And they're harder this time? Good. I\l"
+	.string "refuse to lose to you, so I'm training\l"
+	.string "twice as hard.\p"
+	.string "Also I just ate six sandwiches.\n"
+	.string "Totally unrelated. Just thought you\l"
+	.string "should know.$"
 
 FriendCall_Hero_1_LText:
-	.string "LYRA: Round two of the gyms? I saw your\n"
-	.string "team on the news. Nerves of steel!\p"
+	.string "LYRA: Round two of the gyms? I saw\n"
+	.string "your team on the news. Nerves of\l"
+	.string "steel!\p"
 	.string "I caught three new species this week\n"
-	.string "just trying to keep up. A tip: a steady\l"
-	.string "throw beats a fast one. Kick it, don't toss\n"
-	.string "it.\p"
+	.string "just trying to keep up. A tip: a\l"
+	.string "steady throw beats a fast one. Kick\l"
+	.string "it, don't toss it.\p"
 	.string "…Don't actually kick it. I'm kidding.$"
 
 FriendCall_Hero_2::
@@ -344,9 +382,10 @@ FriendCall_Hero_2_LDirect::
 	goto HeroCall_End
 
 FriendCall_Hero_2_EText:
-	.string "ETHAN: Tier three?! You're unbelievable.\n"
-	.string "I'd be jealous, but I'm busy bragging\l"
-	.string "that I taught you to catch.\p"
+	.string "ETHAN: Tier three?! You're\n"
+	.string "unbelievable. I'd be jealous, but I'm\l"
+	.string "busy bragging that I taught you to\l"
+	.string "catch.\p"
 	.string "Remember? ROUTE 29. You owe me a\n"
 	.string "sandwich. Probably several.$"
 
@@ -354,8 +393,8 @@ FriendCall_Hero_2_LText:
 	.string "LYRA: You did all three tiers? …I'm\n"
 	.string "speechless, and that almost never\l"
 	.string "happens.\p"
-	.string "I want a rematch, {PLAYER}. A proper one.\n"
-	.string "Bring everything you've got.$"
+	.string "I want a rematch, {PLAYER}. A proper\n"
+	.string "one. Bring everything you've got.$"
 
 @ ---- PokeGear registration when you meet someone in person (the call-based registration in scrcmd.c is the fallback) ----
 PokeGear_RegisterHero::
@@ -443,15 +482,17 @@ GreenReplayCall_NeedTwo::
 
 GreenReplayCall_Text_Intro:
 	.string "GREEN: Got a minute?\p"
-	.string "BILL and the PROFESSORS rigged ArceOS\n"
-	.string "to keep a recording of the fight at\l"
-	.string "SOOTOPOLIS. Every move, every team.\p"
+	.string "BILL and the PROFESSORS rigged\n"
+	.string "ArceOS to keep a recording of the\l"
+	.string "fight at SOOTOPOLIS. Every move,\l"
+	.string "every team.\p"
 	.string "So… do you remember that battle\n"
 	.string "against GIOVANNI? Who was fighting\l"
 	.string "beside you?\p"
 	.string "I can run it again with the team you\n"
 	.string "have now. It's only a simulation, so\l"
-	.string "nothing counts. No prize money, no EXP.\p"
+	.string "nothing counts. No prize money, no\l"
+	.string "EXP.\p"
 	.string "Up for it?$"
 
 GreenReplayCall_Text_Short:

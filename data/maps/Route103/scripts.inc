@@ -287,20 +287,22 @@ Route103_EventScript_Isabelle::
 	end
 
 Route103_Text_MayRoute103Pokemon:
-	.string "MAY: …Wild POKéMON data. Same as always.\n"
-	.string "Neat notes are half the science.\l"
-	.string "Beautiful handwriting, if I say so.$"
+	.string "MAY: …Wild POKéMON data. Same as\n"
+	.string "always. Neat notes are half the\l"
+	.string "science. Beautiful handwriting, if I\l"
+	.string "say so.$"
 
 Route103_Text_MayLetsBattle:
 	.string "…Oh. Hi, {PLAYER}.\p"
 	.string "My dad told me about you. League\n"
-	.string "champion twice over, the way he tells it.\p"
-	.string "So you're the one moving in next door.\n"
-	.string "Small region. Everyone ends up knowing\l"
-	.string "everyone's business.\p"
-	.string "Relax. I'm not here to start anything.\n"
-	.string "{PARTNER} and I had one summer. It was\l"
-	.string "fun, and it ended. That's all.\p"
+	.string "champion twice over, the way he tells\l"
+	.string "it.\p"
+	.string "So you're the one moving in next\n"
+	.string "door. Small region. Everyone ends up\l"
+	.string "knowing everyone's business.\p"
+	.string "Relax. I'm not here to start\n"
+	.string "anything. {PARTNER} and I had one summer. It\l"
+	.string "was fun, and it ended. That's all.\p"
 	.string "But I am curious. Battle me? Show me\n"
 	.string "what those medals are worth!$"
 
@@ -316,20 +318,21 @@ Route103_Text_MayTimeToHeadBack:
 	.string "drama. Just hi.$"
 
 Route103_Text_BrendanRoute103Pokemon:
-	.string "BRENDAN: …Wild POKéMON data. Same as always.\n"
-	.string "I camped on a ridge last night. Best\l"
-	.string "view in HOENN. Try it.$"
+	.string "BRENDAN: …Wild POKéMON data. Same as\n"
+	.string "always. I camped on a ridge last\l"
+	.string "night. Best view in HOENN. Try it.$"
 
 Route103_Text_BrendanLetsBattle:
 	.string "…Oh. Hi, {PLAYER}.\p"
 	.string "My dad told me about you. League\n"
-	.string "champion twice over, the way he tells it.\p"
-	.string "So you're the one moving in next door.\n"
-	.string "Small region. Everyone ends up knowing\l"
-	.string "everyone's business.\p"
-	.string "Relax. I'm not here to start anything.\n"
-	.string "{PARTNER} and I had one summer. It was\l"
-	.string "fun, and it ended. That's all.\p"
+	.string "champion twice over, the way he tells\l"
+	.string "it.\p"
+	.string "So you're the one moving in next\n"
+	.string "door. Small region. Everyone ends up\l"
+	.string "knowing everyone's business.\p"
+	.string "Relax. I'm not here to start\n"
+	.string "anything. {PARTNER} and I had one summer. It\l"
+	.string "was fun, and it ended. That's all.\p"
 	.string "But I am curious. Battle me? Show me\n"
 	.string "what those medals are worth!$"
 
@@ -338,11 +341,11 @@ Route103_Text_BrendanDefeated:
 	.string "as they say.$"
 
 Route103_Text_BrendanTimeToHeadBack:
-	.string "BRENDAN: Ha! Okay. Those medals are real.\p"
+	.string "BRENDAN: Ha! Okay. Those medals are\n"
+	.string "real.\p"
 	.string "My dad wants us both at the LAB, so\n"
 	.string "let's go. Race you there.\p"
-	.string "And tell {PARTNER} I said hi. No\n"
-	.string "drama. Just hi.$"
+	.string "And tell {PARTNER} I said hi. No drama. Just hi.$"
 
 Route103_Text_ShouldHaveBroughtPotion:
 	.string "My POKéMON is staggeringly tired…\n"

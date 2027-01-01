@@ -1072,21 +1072,21 @@ LittlerootTown_EventScript_ExRivalAfterBattle::
 
 LittlerootTown_Text_ExRivalIntro:
 	.string "{EXRIVAL}: Oh. It's you, {PLAYER}.\p"
-	.string "So you're the one {PARTNER} has been\n"
-	.string "seeing. I heard. Good for both of you.\p"
-	.string "Don't look so worried. It was one summer\n"
-	.string "for us, and we're fine.\p"
-	.string "But you can have the whole LEAGUE bow\n"
-	.string "to you and I'll still want a battle.\l"
-	.string "Ready?$"
+	.string "So you're the one {PARTNER} has been seeing. I\n"
+	.string "heard. Good for both of you.\p"
+	.string "Don't look so worried. It was one\n"
+	.string "summer for us, and we're fine.\p"
+	.string "But you can have the whole LEAGUE\n"
+	.string "bow to you and I'll still want a\l"
+	.string "battle. Ready?$"
 
 LittlerootTown_Text_ExRivalDefeat:
 	.string "…Ha. Of course you won.$"
 
 LittlerootTown_Text_ExRivalAfter:
 	.string "{EXRIVAL}: Fine. You win.\p"
-	.string "…Take care of them, {PLAYER}. I mean it.\n"
-	.string "They're good people.\p"
+	.string "…Take care of them, {PLAYER}. I mean\n"
+	.string "it. They're good people.\p"
 	.string "And don't think I'll stop trying to\n"
 	.string "beat you. This isn't over!$"
 
@@ -1299,13 +1299,13 @@ LittlerootTown_EventScript_SayExRivalAfter_Declined::
 
 LittlerootTown_Text_ExRivalIntroDeclined:
 	.string "{EXRIVAL}: Oh. It's you, {PLAYER}.\p"
-	.string "So you're the one {PARTNER} asked to\n"
-	.string "move in with. I heard how that went.\p"
+	.string "So you're the one {PARTNER} asked to move in\n"
+	.string "with. I heard how that went.\p"
 	.string "I had one summer with them, so I know\n"
 	.string "how they get when they care. Be kind,\l"
 	.string "okay?\p"
-	.string "Anyway. Battle me. Let's see if you can\n"
-	.string "back up that smug face!$"
+	.string "Anyway. Battle me. Let's see if you\n"
+	.string "can back up that smug face!$"
 
 LittlerootTown_Text_ExRivalAfterDeclined:
 	.string "{EXRIVAL}: Fine. You win.\p"

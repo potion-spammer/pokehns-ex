@@ -173,8 +173,8 @@ Green_Text_PalletGift:
 
 Green_Text_PalletAgain:
 	.string "GREEN: PROF. OAK still gives me a look\n"
-	.string "whenever I carry a POKé BALL out of the\l"
-	.string "lab. I can't blame him.\p"
+	.string "whenever I carry a POKé BALL out of\l"
+	.string "the lab. I can't blame him.\p"
 	.string "…Have you seen {RIVAL} lately? I keep\n"
 	.string "looking for a boy with red hair.\p"
 	.string "And if you notice people in black near\n"
@@ -194,19 +194,19 @@ Green_Text_LavenderIntro:
 	.string "these.$"
 
 Green_Text_LavenderGift:
-	.string "GREEN: A SPELL TAG. GHOST-type moves hit\n"
-	.string "harder when a POKéMON holds it.\p"
+	.string "GREEN: A SPELL TAG. GHOST-type moves\n"
+	.string "hit harder when a POKéMON holds it.\p"
 	.string "Go easy on the old ghost-hunter, okay?\n"
 	.string "I'm still learning.$"
 
 Green_Text_LavenderAgain:
-	.string "GREEN: Boo! …Okay, that was weak.\n"
-	.string "The kids laughed, though. That counts.\p"
+	.string "GREEN: Boo! …Okay, that was weak. The\n"
+	.string "kids laughed, though. That counts.\p"
 	.string "I laugh because it helps. {RIVAL} never\n"
 	.string "learned that. I keep hoping he will.\p"
-	.string "Some people in black came through here\n"
-	.string "last week. They didn't buy anything.\l"
-	.string "Nobody here likes that.$"
+	.string "Some people in black came through\n"
+	.string "here last week. They didn't buy\l"
+	.string "anything. Nobody here likes that.$"
 
 Green_Text_NoRoom:
 	.string "GREEN: Your BAG is full! Come back when\n"

@@ -465,5 +465,6 @@ Defender_Maxie_AfterText:
 	.string "ARCHIE and I still disagree about\n"
 	.string "most things. But we agree on this.\p"
 	.string "GREEN honored her side of the deal.\n"
-	.string "My people answer to the INTERNATIONAL\l"
-	.string "POLICE now. I find I do not mind.$"
+	.string "My people answer to the\l"
+	.string "INTERNATIONAL POLICE now. I find I\l"
+	.string "do not mind.$"

@@ -353,8 +353,8 @@ HeroCameo_Text_Intro1Ethan:
 HeroCameo_Text_Win1Ethan:
 	.string "ETHAN: Whoa! …That was a fluke. I'm\n"
 	.string "saying it was a fluke.\p"
-	.string "Okay, fine, you're strong, {PLAYER}. I'll\n"
-	.string "still want a rematch. Obviously.$"
+	.string "Okay, fine, you're strong, {PLAYER}.\n"
+	.string "I'll still want a rematch. Obviously.$"
 
 HeroCameo_Text_After1Ethan:
 	.string "ETHAN: A breeder always shares.\n"
@@ -441,8 +441,8 @@ HeroCameo_Scene2End::
 
 HeroCameo_Text_Intro2Ethan:
 	.string "ETHAN: {PLAYER}! Of all places!\p"
-	.string "I only came to CELADON for the\n"
-	.string "GAME CORNER. Also ERIKA's gym. For the\l"
+	.string "I only came to CELADON for the GAME\n"
+	.string "CORNER. Also ERIKA's gym. For the\l"
 	.string "flowers. Purely for the flowers.\p"
 	.string "A breeder has principles, and I'm\n"
 	.string "leaving with nothing but a good\l"
@@ -475,7 +475,8 @@ HeroCameo_Text_Intro2Lyra:
 
 HeroCameo_Text_Win2Lyra:
 	.string "LYRA: Ooh! Charging in like that takes\n"
-	.string "guts. You've gotten really good at this!$"
+	.string "guts. You've gotten really good at\l"
+	.string "this!$"
 
 HeroCameo_Text_After2Lyra:
 	.string "LYRA: Here, take these QUICK BALLS!\p"
@@ -916,10 +917,10 @@ ExRivalCall0_Direct::
 ExRivalCall0_Text:
 	.string "{EXRIVAL}: Hey, {PLAYER}. Listen.\p"
 	.string "Dad told me about the WEATHER\n"
-	.string "INSTITUTE. TEAM AQUA and TEAM MAGMA, both\l"
-	.string "at once.\p"
-	.string "Is {PARTNER} okay? Dad keeps asking. So\n"
-	.string "do I, a little. One summer counts.\p"
+	.string "INSTITUTE. TEAM AQUA and TEAM MAGMA,\l"
+	.string "both at once.\p"
+	.string "Is {PARTNER} okay? Dad keeps asking. So do I, a\n"
+	.string "little. One summer counts.\p"
 	.string "…Don't tell them I called.$"
 
 ExRivalCall_Text:
@@ -974,16 +975,17 @@ TrailCall_3_Direct::
 	goto HeroCall_End
 
 TrailCall_Text_1:
-	.string "GREEN: {PLAYER}, it's GREEN. The MAGNET\n"
-	.string "TRAIN is running again. Good work.\p"
+	.string "GREEN: {PLAYER}, it's GREEN. The\n"
+	.string "MAGNET TRAIN is running again. Good\l"
+	.string "work.\p"
 	.string "I rode it to SAFFRON, then walked to\n"
 	.string "CELADON. Some figures in black were\l"
 	.string "hauling crates out from under the old\l"
 	.string "GAME CORNER, in a hurry.\p"
 	.string "They dropped a shipping slip. Crates\n"
 	.string "for the port, no destination.\p"
-	.string "I'm following it. Still no sign of\n"
-	.string "{RIVAL}. I hope he's thinking.$"
+	.string "I'm following it. Still no sign of {RIVAL}. I\n"
+	.string "hope he's thinking.$"
 
 TrailCall_Text_2:
 	.string "{STR_VAR_2}: {PLAYER}! It's {STR_VAR_2}!\p"
@@ -1002,9 +1004,10 @@ TrailCall_Text_3:
 	.string "bought a tanker of fuel before the\l"
 	.string "eruption. Nobody knew why. Now I\l"
 	.string "think I do.\p"
-	.string "They're gone from KANTO. Whoever gives\n"
-	.string "their orders took everyone overseas,\l"
-	.string "somewhere nobody is watching.\p"
+	.string "They're gone from KANTO. Whoever\n"
+	.string "gives their orders took everyone\l"
+	.string "overseas, somewhere nobody is\l"
+	.string "watching.\p"
 	.string "Those AQUA and MAGMA scouts in the\n"
 	.string "cities are chasing the same rumor.\l"
 	.string "Funny, isn't it? Whatever happens,\l"
@@ -1074,12 +1077,12 @@ HeroCameo_EventScript_Snorlax::
 	end
 
 HeroCameo_Text_Snorlax:
-	.string "{STR_VAR_2}: {PLAYER}! You woke the\n"
-	.string "SNORLAX? Nice. It's been snoring on\l"
-	.string "that road for years.\p"
-	.string "The harbormaster here finally talks to\n"
-	.string "people now. He says a ship left in the\l"
-	.string "middle of the night last week. No\l"
+	.string "{STR_VAR_2}: {PLAYER}! You woke the SNORLAX?\n"
+	.string "Nice. It's been snoring on that road\l"
+	.string "for years.\p"
+	.string "The harbormaster here finally talks\n"
+	.string "to people now. He says a ship left in\l"
+	.string "the middle of the night last week. No\l"
 	.string "lights, no manifest, heading out to\l"
 	.string "sea.\p"
 	.string "I told GREEN. She said, and I quote,\n"
@@ -1147,8 +1150,8 @@ HeroCameo_Text_LanetteLyra:
 	.string "STARTER ZONE with LANETTE. Every\l"
 	.string "starter gets a BOX slot and a\l"
 	.string "temperament note.\p"
-	.string "She says I'm the only one brave enough\n"
-	.string "to read her handwriting.\p"
+	.string "She says I'm the only one brave\n"
+	.string "enough to read her handwriting.\p"
 	.string "I heard about SOOTOPOLIS, too. You\n"
 	.string "stood up to GIOVANNI with legends at\l"
 	.string "his side. I admire that. Truly.\p"
@@ -1256,33 +1259,35 @@ GreenCall_Text_H1:
 	.string "HOENN. I'm not surprised.\p"
 	.string "I can't say what I'm doing about it\n"
 	.string "yet. But people of mine are watching,\l"
-	.string "and I'd rather you stayed behind them.\p"
-	.string "If you run into {RIVAL}, keep an eye\n"
-	.string "on him. He doesn't know how to ask\l"
-	.string "for help.\p"
-	.string "And {PLAYER}? You look good on TV. Tell\n"
-	.string "nobody I said that.$"
+	.string "and I'd rather you stayed behind\l"
+	.string "them.\p"
+	.string "If you run into {RIVAL}, keep an eye on him.\n"
+	.string "He doesn't know how to ask for help.\p"
+	.string "And {PLAYER}? You look good on TV.\n"
+	.string "Tell nobody I said that.$"
 
 GreenCall_Text_H2:
 	.string "GREEN: {PLAYER}. I heard about the\n"
 	.string "truce. Smart. Two storms are easier\l"
-	.string "to handle when they point the same way.\p"
-	.string "My people are in position. I'll\n"
-	.string "explain when I'm able to.\p"
-	.string "Still no word from {RIVAL}. I keep\n"
-	.string "telling myself that's a good sign.\p"
+	.string "to handle when they point the same\l"
+	.string "way.\p"
+	.string "My people are in position. I'll explain\n"
+	.string "when I'm able to.\p"
+	.string "Still no word from {RIVAL}. I keep telling\n"
+	.string "myself that's a good sign.\p"
 	.string "Take care of yourself. I mean it.$"
 
 GreenCall_Text_Hoenn:
 	.string "GREEN: {PLAYER}… I just heard.\p"
-	.string "{RIVAL} left with GIOVANNI. His own\n"
-	.string "father. After everything.\p"
+	.string "{RIVAL} left with GIOVANNI. His own father.\n"
+	.string "After everything.\p"
 	.string "I'm not angry. I'm scared for him. I\n"
 	.string "know what it's like to want to run\l"
 	.string "toward the one person who hurt you.\p"
 	.string "I'm going to find him, {PLAYER}. My\n"
 	.string "team is already moving, and I'm done\l"
-	.string "waiting. Maybe I can't change his mind,\l"
-	.string "but I can be there when he's ready.\p"
+	.string "waiting. Maybe I can't change his\l"
+	.string "mind, but I can be there when he's\l"
+	.string "ready.\p"
 	.string "Thank you for being kind to him. It\n"
 	.string "mattered more than you know.$"
