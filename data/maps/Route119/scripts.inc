@@ -491,24 +491,26 @@ Route119_EventScript_BrendanIntroTextFriend::
 
 Route119_Text_MayIntroFriend:
 	.string "MAY: {PLAYER}{KUN}! There you are.\p"
-	.string "My ex says the two of you are\n"
-	.string "“just friends”. Funny how often\l"
-	.string "your name comes up for that.\p"
-	.string "So let's settle it.\n"
-	.string "Show me what you've really got!$"
+	.string "{PARTNER} says the two of you are\n"
+	.string "just friends. Funny how often your name\l"
+	.string "comes up for that.\p"
+	.string "Me? One summer and done. So I'll just\n"
+	.string "ask for a battle. Show me what you've\l"
+	.string "got!$"
 
 Route119_Text_BrendanIntroFriend:
 	.string "BRENDAN: {PLAYER}. Finally.\p"
-	.string "My ex says the two of you are\n"
-	.string "“just friends”. Sure.\p"
-	.string "So let's see if you can back that up\n"
-	.string "in a battle. No holding back!$"
+	.string "{PARTNER} says the two of you are\n"
+	.string "just friends. Sure.\p"
+	.string "Me? One summer and done. So let's just\n"
+	.string "battle. No holding back!$"
 
 Route119_Text_MayIntroEx:
 	.string "MAY: {PLAYER}{KUN}! There you are.\p"
-	.string "I keep hearing how happy my ex is\n"
-	.string "with you. It's getting old.\p"
-	.string "So let's settle it.\n"
+	.string "I keep hearing how happy {PARTNER} is\n"
+	.string "with you. Good. Ours was one summer,\l"
+	.string "and I'm happy too.\p"
+	.string "So let's have a friendly battle.\n"
 	.string "Show me what you've really got!$"
 
 Route119_Text_MayIntro:
@@ -545,10 +547,11 @@ Route119_Text_MayExplainFly:
 
 Route119_Text_BrendanIntroEx:
 	.string "BRENDAN: {PLAYER}. Finally.\p"
-	.string "Everyone keeps telling me how well\n"
-	.string "you and my ex are doing.\p"
-	.string "So let's see if you can back it up.\n"
-	.string "No holding back!$"
+	.string "Everyone keeps telling me how well you\n"
+	.string "and {PARTNER} are doing. Good. Ours was\l"
+	.string "one summer, and that's fine.\p"
+	.string "So let's have a friendly battle. No\n"
+	.string "holding back!$"
 
 Route119_Text_BrendanIntro:
 	.string "BRENDAN: {PLAYER}! So this is where\n"

@@ -908,25 +908,23 @@ ExRivalCall0_Direct::
 	goto HeroCall_End
 
 ExRivalCall0_Text:
-	.string "{EXRIVAL}: …Is this {PLAYER}? Don't say\n"
-	.string "anything. Just listen.\p"
+	.string "{EXRIVAL}: Hey, {PLAYER}. Listen.\p"
 	.string "Dad told me about the WEATHER\n"
-	.string "INSTITUTE. TEAM AQUA and TEAM MAGMA,\l"
-	.string "both, at the same time.\p"
-	.string "Is {PARTNER} okay? I'm not asking for\n"
-	.string "me. Dad keeps asking.\p"
+	.string "INSTITUTE. TEAM AQUA and TEAM MAGMA, both\l"
+	.string "at once.\p"
+	.string "Is {PARTNER} okay? Dad keeps asking. So\n"
+	.string "do I, a little. One summer counts.\p"
 	.string "…Don't tell them I called.$"
 
 ExRivalCall_Text:
-	.string "{EXRIVAL}: …It's me. Don't hang up\n"
-	.string "this time.\p"
+	.string "{EXRIVAL}: Hey, it's me.\p"
 	.string "I watched what you did at the SPACE\n"
 	.string "CENTER on the news. All of it.\p"
-	.string "I said you weren't good enough for\n"
-	.string "them. I was wrong, and I hate that\l"
-	.string "I'm the one saying it.\p"
+	.string "I was a little snippy at first, wasn't\n"
+	.string "I? It was one summer, and you two look\l"
+	.string "great together. Or like great friends.\p"
 	.string "I'm still going to beat you someday.\n"
-	.string "But I'll do it as a friend. Deal?$"
+	.string "But as a friend. Deal?$"
 
 @ GREEN's PokeGear calls during the HOENN story (she looks after SILVER, Pokemon Adventures): H1 early, H2 after the truce,
 @ and a final one after SILVER leaves with GIOVANNI.
@@ -972,11 +970,11 @@ TrailCall_3_Direct::
 TrailCall_Text_1:
 	.string "GREEN: {PLAYER}, it's GREEN. The MAGNET\n"
 	.string "TRAIN is running again. Good work.\p"
-	.string "I rode it to SAFFRON. The top floors\n"
-	.string "of SILPH CO. are empty. Figures in\l"
-	.string "black cleared them out in a hurry.\p"
-	.string "They left a shipping slip behind.\n"
-	.string "Crates for the port, no destination.\p"
+	.string "I rode it to SAFFRON. Some figures in\n"
+	.string "black were loading crates onto a\l"
+	.string "truck in a hurry.\p"
+	.string "They dropped a shipping slip. Crates\n"
+	.string "for the port, no destination.\p"
 	.string "I'm following it. Still no sign of\n"
 	.string "{RIVAL}. I hope he's thinking.$"
 

@@ -778,33 +778,29 @@ Route110_EventScript_BrendanIntroTextFriend::
 	return
 
 Route110_Text_MayLetsBattleFriend:
-	.string "MAY: Oh. {PLAYER}{KUN}.\n"
-	.string "Of all the roads to be on.\p"
-	.string "You're the friend my ex keeps\n"
-	.string "talking about. The one who said no,\l"
-	.string "and still gets calls. Interesting.\p"
-	.string "I'm not bitter. I just want to see\n"
-	.string "what's so special.\p"
-	.string "Battle me!$"
+	.string "MAY: Oh, {PLAYER}{KUN}. Of all the roads.\p"
+	.string "So you're the friend {PARTNER} keeps\n"
+	.string "mentioning. Good. I like hearing they're\l"
+	.string "doing well. It was one summer, and\l"
+	.string "we're cool.\p"
+	.string "Still, I'm curious. Battle me!$"
 
 Route110_Text_BrendanLetsBattleFriend:
-	.string "BRENDAN: Well, well. {PLAYER}.\n"
-	.string "Fancy running into you.\p"
-	.string "You're the friend my ex keeps\n"
-	.string "talking about. Funny. Friends don't\l"
-	.string "usually get that much airtime.\p"
-	.string "I'm not jealous. I just want to see\n"
-	.string "what they see in you.\p"
-	.string "Let's battle!$"
+	.string "BRENDAN: Well, well. {PLAYER}. Fancy\n"
+	.string "running into you.\p"
+	.string "So you're the friend {PARTNER} keeps\n"
+	.string "mentioning. Good. It was one summer,\l"
+	.string "and we're cool.\p"
+	.string "Still, friends get a lot of airtime.\n"
+	.string "Let's see why. Battle me!$"
 
 Route110_Text_MayLetsBattleEx:
-	.string "MAY: Oh. {PLAYER}{KUN}.\n"
-	.string "Of all the roads to be on.\p"
-	.string "I heard about you and my ex.\n"
-	.string "Funny how fast you two got close.\p"
-	.string "I'm not bitter. I just want to see\n"
-	.string "if you're really worth it.\p"
-	.string "Battle me!$"
+	.string "MAY: Oh, {PLAYER}{KUN}. Of all the roads.\p"
+	.string "I heard you and {PARTNER} are together.\n"
+	.string "Good for you. Ours was a one-summer\l"
+	.string "thing, and I mean that.\p"
+	.string "But don't think that means I'll go\n"
+	.string "easy. Battle me!$"
 
 Route110_Text_MayLetsBattle:
 	.string "MAY: {PLAYER}. Out on the road, too.\p"
@@ -830,12 +826,12 @@ Route110_Text_MayExplainItemfinder:
 	.string "winning.$"
 
 Route110_Text_BrendanLetsBattleEx:
-	.string "BRENDAN: Well, well. {PLAYER}.\n"
-	.string "Fancy running into you.\p"
-	.string "So you're the one dating my ex.\n"
-	.string "I'd heard. I didn't believe it.\p"
-	.string "I'm not jealous. I just want to see\n"
-	.string "what they see in you.\p"
+	.string "BRENDAN: Well, well. {PLAYER}. Fancy\n"
+	.string "running into you.\p"
+	.string "I heard you and {PARTNER} are together.\n"
+	.string "Good for you. Ours was a one-summer\l"
+	.string "thing, and I mean that.\p"
+	.string "Doesn't mean I'll go easy, though.\n"
 	.string "Let's battle!$"
 
 Route110_Text_BrendanLetsBattle:

@@ -400,3 +400,8 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - **Lavaridge (Go-Goggles):** the partner's ex (May or Brendan) is now cool and clipped. They mention "my ex talks about you a lot", say the gift "isn't a favor", and head off to challenge NORMAN "because somebody should win on their own". Same item, same flow, new text only.
 - **Route 119 solo path:** already covered by the existing "just friends" line (the solo/declined path has its own text), so nothing new was needed.
 - **Defenders after the finale:** ARCHIE says the paperwork came through and his crew's record starts clean; MAXIE says his people now answer to the INTERNATIONAL POLICE; the Oldale, Slateport and Mauville defenders mention GREEN checking their paperwork. Text only; builds clean; not tested in the emulator.
+
+## The Hoenn rival: "one summer" tone, and no story at SILPH CO.
+- **SILPH CO.** has no story hook any more: GREEN's first trail call now says figures in black were loading crates onto a truck in SAFFRON (no reference to the SILPH CO. offices).
+- **The rival (May/Brendan) is light, not bitter.** The relationship with the partner was "one summer", they are fine, and the rival is a teasing, competitive friend-to-be. Reworded: Route 103 (first meeting and the lab walk-off), Route 110 and Route 119 (partner, friend/solo and default variants), Lavaridge (gift), the Weather Institute call, the post-finale call, the Lilycove defeat line, and the Littleroot fight (partner and declined variants). The grudge lines on the solo path are now a gentle "be kind to them".
+- Text only; builds clean; not tested in the emulator.

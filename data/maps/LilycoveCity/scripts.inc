@@ -432,10 +432,10 @@ LilycoveCity_Text_MayWontBeBeaten:
 
 LilycoveCity_Text_MayDefeat:
 	.string "… … … … … … … …\p"
-	.string "I keep losing, and you never gloat.\n"
+	.string "I keep losing and you never gloat.\n"
 	.string "That's almost worse.\p"
-	.string "I'm not angry at you anymore,\n"
-	.string "{PLAYER}. I'm angry at myself.$"
+	.string "Okay, I'll say it: I'm not mad. I'm\n"
+	.string "just tired of losing to you, {PLAYER}.$"
 
 LilycoveCity_Text_MayGoingBackToLittleroot:
 	.string "MAY: I'm thinking of going back to\n"
@@ -485,10 +485,10 @@ LilycoveCity_Text_BrendanWontBeBeaten:
 
 LilycoveCity_Text_BrendanDefeat:
 	.string "… … … … … … … …\p"
-	.string "I keep losing, and you never gloat.\n"
+	.string "I keep losing and you never gloat.\n"
 	.string "That's almost worse.\p"
-	.string "I'm not angry at you anymore,\n"
-	.string "{PLAYER}. I'm angry at myself.$"
+	.string "Okay, I'll say it: I'm not mad. I'm\n"
+	.string "just tired of losing to you, {PLAYER}.$"
 
 LilycoveCity_Text_BrendanGoingBackToLittleroot:
 	.string "BRENDAN: I'm thinking of going back to\n"

@@ -1072,26 +1072,21 @@ LittlerootTown_EventScript_ExRivalAfterBattle::
 
 LittlerootTown_Text_ExRivalIntro:
 	.string "{EXRIVAL}: Oh. It's you, {PLAYER}.\p"
-	.string "So you're the one my ex has been\n"
-	.string "seeing. I heard the rumors.\p"
-	.string "I didn't think they'd be true.\p"
-	.string "Don't give me that look. I'm not\n"
-	.string "jealous. I just don't think you're\l"
-	.string "good enough.\p"
-	.string "You can have the whole LEAGUE\n"
-	.string "bow to you. That doesn't make you\l"
-	.string "right for them.\p"
-	.string "Battle me. Let's see if you can back\n"
-	.string "up that smug face!$"
+	.string "So you're the one {PARTNER} has been\n"
+	.string "seeing. I heard. Good for both of you.\p"
+	.string "Don't look so worried. It was one summer\n"
+	.string "for us, and we're fine.\p"
+	.string "But you can have the whole LEAGUE bow\n"
+	.string "to you and I'll still want a battle.\l"
+	.string "Ready?$"
 
 LittlerootTown_Text_ExRivalDefeat:
-	.string "…Tch.\n"
-	.string "Of course. Of course you won.$"
+	.string "…Ha. Of course you won.$"
 
 LittlerootTown_Text_ExRivalAfter:
 	.string "{EXRIVAL}: Fine. You win.\p"
-	.string "…Take care of them, {PLAYER}.\n"
-	.string "I mean it.\p"
+	.string "…Take care of them, {PLAYER}. I mean it.\n"
+	.string "They're good people.\p"
 	.string "And don't think I'll stop trying to\n"
 	.string "beat you. This isn't over!$"
 
@@ -1304,21 +1299,17 @@ LittlerootTown_EventScript_SayExRivalAfter_Declined::
 
 LittlerootTown_Text_ExRivalIntroDeclined:
 	.string "{EXRIVAL}: Oh. It's you, {PLAYER}.\p"
-	.string "So you're the one who said no to my\n"
-	.string "ex. I heard the whole story.\p"
-	.string "Don't give me that look. I'm not\n"
-	.string "gloating. They're my friend, and\l"
-	.string "you hurt them.\p"
-	.string "You can have the whole LEAGUE\n"
-	.string "bow to you. That doesn't excuse it.\p"
-	.string "Battle me. Let's see if you can back\n"
-	.string "up that smug face!$"
+	.string "So you're the one {PARTNER} asked to\n"
+	.string "move in with. I heard how that went.\p"
+	.string "I had one summer with them, so I know\n"
+	.string "how they get when they care. Be kind,\l"
+	.string "okay?\p"
+	.string "Anyway. Battle me. Let's see if you can\n"
+	.string "back up that smug face!$"
 
 LittlerootTown_Text_ExRivalAfterDeclined:
 	.string "{EXRIVAL}: Fine. You win.\p"
-	.string "…I'm not going to pretend I forgive\n"
-	.string "you. Not yet.\p"
-	.string "But they'd still want you to do well.\n"
-	.string "Don't make me regret saying that.\p"
+	.string "…They'd still want you to do well.\n"
+	.string "So I guess I do too.\p"
 	.string "And don't think I'll stop trying to\n"
 	.string "beat you. This isn't over!$"
