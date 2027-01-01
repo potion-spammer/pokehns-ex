@@ -778,7 +778,9 @@ static void Task_UseOldSeaMap(u8 taskId)
 void ItemUseOutOfBattle_OldSeaMap(u8 taskId)
 {
     u8 mapType = gMapHeader.mapType;
-    bool8 ok = (mapType == MAP_TYPE_TOWN || mapType == MAP_TYPE_CITY)
+    u16 here = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+    bool8 ok = (mapType == MAP_TYPE_TOWN || mapType == MAP_TYPE_CITY || here == MAP_CINNABAR_ISLAND_HNS)
+            && here != MAP_SAFARI_ZONE_GATE_HNS && here != MAP_NEW_SINJOH_HNS && here != MAP_SINJOH_RUINS_HNS
             && gMapHeader.regionMapSectionId != MAPSEC_FARAWAY_ISLAND
             && !(gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_SURFING | PLAYER_AVATAR_FLAG_UNDERWATER));
 
