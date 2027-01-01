@@ -392,7 +392,7 @@ AI: Basic Trainer
 
 Metang
 Brave Nature
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 Atk / 252 Def / 6 SpA
 - Light Screen
@@ -402,7 +402,7 @@ EVs: 252 Atk / 252 Def / 6 SpA
 
 Skarmory
 Impish Nature
-Level: 71
+Level: 81
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 6 SpA / 252 SpD
 - Toxic
@@ -412,7 +412,7 @@ EVs: 252 HP / 6 SpA / 252 SpD
 
 Aggron
 Adamant Nature
-Level: 72
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 Atk / 252 SpA / 6 SpD
 - Thunder
@@ -431,7 +431,7 @@ AI: Basic Trainer
 
 Dragonite
 Adamant Nature
-Level: 72
+Level: 84
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 0 HP / 252 Atk / 252 Def / 0 SpA / 6 SpD / 0 Spe
 - Hyper Beam
@@ -441,7 +441,7 @@ EVs: 0 HP / 252 Atk / 252 Def / 0 SpA / 6 SpD / 0 Spe
 
 Dragonair
 Adamant Nature
-Level: 65
+Level: 77
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 6 SpD / 252 Spe
 - Blizzard
@@ -451,7 +451,7 @@ EVs: 252 HP / 0 Atk / 0 Def / 0 SpA / 6 SpD / 252 Spe
 
 Charizard
 Adamant Nature
-Level: 66
+Level: 78
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 0 HP / 252 Atk / 0 Def / 0 SpA / 252 SpD / 6 Spe
 - Flamethrower
@@ -469,7 +469,7 @@ Back Pic: May
 AI: Basic Trainer
 
 Blaziken
-Level: 72
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flare Blitz
 - Close Combat
@@ -477,7 +477,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 Gardevoir
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Moonblast
@@ -485,7 +485,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Calm Mind
 
 Altaria
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Hurricane
@@ -502,7 +502,7 @@ Back Pic: May
 AI: Basic Trainer
 
 Swampert
-Level: 72
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Waterfall
 - Earthquake
@@ -510,7 +510,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 Gardevoir
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Moonblast
@@ -518,7 +518,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Calm Mind
 
 Altaria
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Hurricane
@@ -535,7 +535,7 @@ Back Pic: May
 AI: Basic Trainer
 
 Sceptile
-Level: 72
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Leaf Blade
 - Dragon Claw
@@ -543,7 +543,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 Gardevoir
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Moonblast
@@ -551,7 +551,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Calm Mind
 
 Altaria
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Hurricane
@@ -568,7 +568,7 @@ Back Pic: Brendan
 AI: Basic Trainer
 
 Blaziken
-Level: 72
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flare Blitz
 - Close Combat
@@ -576,7 +576,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 Gardevoir
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Moonblast
@@ -584,7 +584,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Calm Mind
 
 Altaria
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Hurricane
@@ -601,7 +601,7 @@ Back Pic: Brendan
 AI: Basic Trainer
 
 Swampert
-Level: 72
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Waterfall
 - Earthquake
@@ -609,7 +609,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 Gardevoir
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Moonblast
@@ -617,7 +617,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Calm Mind
 
 Altaria
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Hurricane
@@ -634,7 +634,7 @@ Back Pic: Brendan
 AI: Basic Trainer
 
 Sceptile
-Level: 72
+Level: 82
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Leaf Blade
 - Dragon Claw
@@ -642,7 +642,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Protect
 
 Gardevoir
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Psychic
 - Moonblast
@@ -650,7 +650,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Calm Mind
 
 Altaria
-Level: 70
+Level: 80
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Dragon Pulse
 - Hurricane
@@ -668,7 +668,7 @@ AI: Basic Trainer
 
 Blastoise @ Blastoisinite
 Ability: Torrent
-Level: 72
+Level: 82
 Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
@@ -679,7 +679,7 @@ EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe
 
 Clefable @ Leftovers
 Ability: Magic Guard
-Level: 71
+Level: 81
 Nature: Bold
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
@@ -690,7 +690,7 @@ EVs: 252 HP / 0 Atk / 128 Def / 0 SpA / 128 SpD / 0 Spe
 
 Nidoqueen @ Life Orb
 Ability: Sheer Force
-Level: 71
+Level: 81
 Nature: Modest
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 EVs: 4 HP / 0 Atk / 0 Def / 252 SpA / 0 SpD / 252 Spe

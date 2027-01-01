@@ -447,3 +447,9 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 ## Audit clean-up (text only)
 - The last "titans" in the old, unreachable Space Center finale script (`partner_hoenn.inc`) now say "super-ancient POKéMON". The KANTO scout in SAFFRON no longer says her team is "checking out SILPH CO."
 - Earlier "still to do" notes in this file are out of date: the Mew/Old Sea Map hand-over, the Sootopolis stand, the Tree House people, Green's replay and Lanette's island comment are all built.
+
+## Finale levels raised; the old Space Center finale is removed
+- **Giovanni's stand is now tuned to the badge count you have when it happens** (about 22 badges): phase 1 is Lv 80-82 (was 72-74) and phase 2 is Lv 84-88 (was 76-78), so the final boss is no longer weaker than PETREL (Lv 83) or the gym leaders around it. Green's replay still scales to your own levels.
+- **Allies:** May, Brendan, Green and Steven are now Lv 80-82 (were 70-72), and Lance Lv 77-84 (was 65-72).
+- **The old Giovanni final at the Mossdeep Space Center is deleted** (about 150 lines of script and text in `partner_hoenn.inc`, plus its call in the Space Center map). The Space Center reveal cutscene stays; afterwards Giovanni leaves and the Sootopolis stand is the only finale. The Aurora Ticket script is kept because the stand uses it.
+- Tested: phase 2 in the emulator shows Rhyperior and Kangaskhan at Lv 84; everything builds.
