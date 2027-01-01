@@ -1709,6 +1709,9 @@
 #define FLAG_POKEGEAR_MR_POKEMON                     (HOENN_FLAGS_START + 1013)
 #define FLAG_SILVER_MOON_INVITE                      (HOENN_FLAGS_START + 1015) // set after the Hoenn finale if the player skipped Silver's Mt. Moon fight; unlocks his invite call
 #define FLAG_HIDE_SKY_PILLAR_TOP_MEW                 (HOENN_FLAGS_START + 1016) // Mew hovers at the Sky Pillar top after Rayquaza, until it has given the Old Sea Map
+#define FLAG_HERO_MAGNET_DONE                        (HOENN_FLAGS_START + 1019) // the other hero's Magnet Train station chat is done
+#define FLAG_HIDE_HERO_MAGNET                        (HOENN_FLAGS_START + 1020)
+#define FLAG_HIDE_HERO_SNORLAX                       (HOENN_FLAGS_START + 1021) // the other hero at Vermilion after the Snorlax wakes (done = FLAG_TRAIL_CALL2)
 #define FLAG_STEVEN_TICKETS_GIVEN                    (HOENN_FLAGS_START + 1017) // Steven handed over the Eon Ticket (and the Aurora Ticket if it was missed)
 #define FLAG_HIDE_SOOTOPOLIS_STAND_GIOVANNI (HOENN_FLAGS_START + 855)
 #define FLAG_HIDE_SOOTOPOLIS_STAND_MEWTWO (HOENN_FLAGS_START + 856)

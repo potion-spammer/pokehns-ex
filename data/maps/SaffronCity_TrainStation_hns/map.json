@@ -80,6 +80,20 @@
       "script": "NULL",
       "flag": "0",
       "local_id": "LOCALID_SAFFRON_STATION_TRAIN"
+    },
+    {
+      "local_id": "LOCALID_HERO_MAGNET",
+      "x": 138,
+      "y": 22,
+      "script": "HeroCameo_EventScript_Magnet",
+      "flag": "FLAG_HIDE_HERO_MAGNET",
+      "graphics_id": "OBJ_EVENT_GFX_VAR_D",
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0"
     }
   ],
   "warp_events": [

@@ -405,3 +405,10 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - **SILPH CO.** has no story hook any more: GREEN's first trail call now says figures in black were loading crates onto a truck in SAFFRON (no reference to the SILPH CO. offices).
 - **The rival (May/Brendan) is light, not bitter.** The relationship with the partner was "one summer", they are fine, and the rival is a teasing, competitive friend-to-be. Reworded: Route 103 (first meeting and the lab walk-off), Route 110 and Route 119 (partner, friend/solo and default variants), Lavaridge (gift), the Weather Institute call, the post-finale call, the Lilycove defeat line, and the Littleroot fight (partner and declined variants). The grudge lines on the solo path are now a gentle "be kind to them".
 - Text only; builds clean; not tested in the emulator.
+
+## ETHAN/LYRA in person on the Kanto trail; the crates are from CELADON
+- **Celadon, not Saffron:** GREEN's first trail call now says figures in black were hauling crates out from under the old GAME CORNER (Rocket's old base) after she rode the Magnet Train to SAFFRON and walked to CELADON. SILPH CO. is not mentioned.
+- **Magnet Train scene:** once the train is fixed, the other hero (ETHAN for a female player, LYRA for a male player) stands in the SAFFRON station hall for one short chat (thanks for fixing it; GREEN told them about the crates; they're riding the line end to end). They leave after the chat.
+- **Snorlax scene:** after the SNORLAX is woken (and after GREEN's first call), the other hero waits on the Vermilion road by the Snorlax's old spot and gives the harbormaster clue (the ship that left at night) in person. This replaces the old PokéGear call 2 (the call no longer fires; the scene sets the same flag, so call 3 still follows).
+- Three new flags (1019-1021, see `flags_hns.h`); two Hoenn flag slots are left (1022, 1023).
+- Tested in the emulator: the Vermilion scene (position, full dialogue). Not tested: the Saffron station scene (the map does not render in my test harness; I checked the tile collision instead, and the hero stands in the open hall at (138,22)).

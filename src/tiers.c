@@ -329,11 +329,7 @@ bool8 HeroCall_TryTrigger(void)
         script = TrailCall_EventScript_1;
         flag = FLAG_TRAIL_CALL1;
     }
-    else if (FlagGet(FLAG_HIDE_VERMILION_SNORLAX) && FlagGet(FLAG_TRAIL_CALL1) && !FlagGet(FLAG_TRAIL_CALL2))
-    {
-        script = TrailCall_EventScript_2;
-        flag = FLAG_TRAIL_CALL2;
-    }
+    // Trail clue 2 (the Snorlax) is now an in-person scene at Vermilion (HeroCameo_EventScript_Snorlax), which sets FLAG_TRAIL_CALL2.
     else if (FlagGet(FLAG_DEFEATED_CINNABAR_ISLAND_GYM) && FlagGet(FLAG_TRAIL_CALL2) && !FlagGet(FLAG_TRAIL_CALL3))
     {
         script = TrailCall_EventScript_3;

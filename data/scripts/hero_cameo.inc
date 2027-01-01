@@ -970,9 +970,10 @@ TrailCall_3_Direct::
 TrailCall_Text_1:
 	.string "GREEN: {PLAYER}, it's GREEN. The MAGNET\n"
 	.string "TRAIN is running again. Good work.\p"
-	.string "I rode it to SAFFRON. Some figures in\n"
-	.string "black were loading crates onto a\l"
-	.string "truck in a hurry.\p"
+	.string "I rode it to SAFFRON, then walked to\n"
+	.string "CELADON. Some figures in black were\l"
+	.string "hauling crates out from under the old\l"
+	.string "GAME CORNER, in a hurry.\p"
 	.string "They dropped a shipping slip. Crates\n"
 	.string "for the port, no destination.\p"
 	.string "I'm following it. Still no sign of\n"
@@ -1002,6 +1003,81 @@ TrailCall_Text_3:
 	.string "cities are chasing the same rumor.\l"
 	.string "Funny, isn't it? Whatever happens,\l"
 	.string "stay sharp.$"
+
+@ ---- In-person Kanto trail scenes: the other hero at the fixed MAGNET TRAIN station (SAFFRON) and at VERMILION once the SNORLAX is gone ----
+HeroCameo_UpdateMagnet::
+	call HeroCameo_SetGfx
+	goto_if_set FLAG_HERO_MAGNET_DONE, HeroCameo_HideMagnet
+	goto_if_unset FLAG_RETURNED_MACHINE_PART, HeroCameo_HideMagnet
+	clearflag FLAG_HIDE_HERO_MAGNET
+	return
+
+HeroCameo_HideMagnet::
+	setflag FLAG_HIDE_HERO_MAGNET
+	return
+
+HeroCameo_EventScript_Magnet::
+	lock
+	faceplayer
+	call HeroCameo_BufferName
+	msgbox HeroCameo_Text_Magnet, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_HERO_MAGNET_DONE
+	setflag FLAG_HIDE_HERO_MAGNET
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_HERO_MAGNET
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+HeroCameo_Text_Magnet:
+	.string "{STR_VAR_2}: {PLAYER}! The MAGNET TRAIN is\n"
+	.string "running again. I was one of the first\l"
+	.string "aboard, right after a kid who only\l"
+	.string "wanted the driver's seat.\p"
+	.string "GREEN told me about the crates in\n"
+	.string "CELADON. I'm riding the line end to\l"
+	.string "end, in case anyone left more behind.\p"
+	.string "Thanks for fixing it. Seriously. See\n"
+	.string "you on the tracks!$"
+
+HeroCameo_UpdateSnorlax::
+	call HeroCameo_SetGfx
+	goto_if_set FLAG_TRAIL_CALL2, HeroCameo_HideSnorlaxHero
+	goto_if_unset FLAG_HIDE_VERMILION_SNORLAX, HeroCameo_HideSnorlaxHero
+	goto_if_unset FLAG_TRAIL_CALL1, HeroCameo_HideSnorlaxHero
+	clearflag FLAG_HIDE_HERO_SNORLAX
+	return
+
+HeroCameo_HideSnorlaxHero::
+	setflag FLAG_HIDE_HERO_SNORLAX
+	return
+
+HeroCameo_EventScript_Snorlax::
+	lock
+	faceplayer
+	call HeroCameo_BufferName
+	msgbox HeroCameo_Text_Snorlax, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_TRAIL_CALL2
+	setflag FLAG_HIDE_HERO_SNORLAX
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_HERO_SNORLAX
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+HeroCameo_Text_Snorlax:
+	.string "{STR_VAR_2}: {PLAYER}! You woke the\n"
+	.string "SNORLAX? Nice. It's been snoring on\l"
+	.string "that road for years.\p"
+	.string "The harbormaster here finally talks to\n"
+	.string "people now. He says a ship left in the\l"
+	.string "middle of the night last week. No\l"
+	.string "lights, no manifest, heading out to\l"
+	.string "sea.\p"
+	.string "I told GREEN. She said, and I quote,\n"
+	.string "“That's them.” Be careful, okay?$"
 
 @ Oak's lab, once the player is HOENN champion: the other hero looks after OAK's private reserve.
 HeroCameo_LabKeeper::

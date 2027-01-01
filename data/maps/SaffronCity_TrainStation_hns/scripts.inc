@@ -1,6 +1,11 @@
 SaffronCity_TrainStation_hns_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SaffronStation_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, SaffronStation_OnFrame
 	.byte 0
+
+SaffronStation_OnTransition::
+	call HeroCameo_UpdateMagnet
+	end
 
 SaffronStation_OnFrame::
 	map_script_2 VAR_TRAIN, 1, SaffronStation_EventScript_ExitTrain
