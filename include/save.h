@@ -23,16 +23,13 @@
 #define SECTOR_ID_SAVEBLOCK1_START    1
 #define SECTOR_ID_SAVEBLOCK1_END      4
 #define SECTOR_ID_PKMN_STORAGE_START  5
-#define SECTOR_ID_PKMN_STORAGE_END   14
-#define NUM_SECTORS_PER_SLOT         15
-// Save Slot 1: 0-14;  Save Slot 2: 15-29
-#define SECTOR_ID_HOF_1              30
-#define SECTOR_ID_HOF_2              31
-// The e-Reader Trainer Hill and Recorded Battle special sectors are gone (their two flash sectors now give every
-// save slot a 10th storage sector, i.e. 16 boxes). The ids stay only so the old callers still compile; the
-// special read/write functions always fail.
-#define SECTOR_ID_TRAINER_HILL       0xFE
-#define SECTOR_ID_RECORDED_BATTLE    0xFF
+#define SECTOR_ID_PKMN_STORAGE_END   13
+#define NUM_SECTORS_PER_SLOT         14
+// Save Slot 1: 0-13;  Save Slot 2: 14-27
+#define SECTOR_ID_HOF_1              28
+#define SECTOR_ID_HOF_2              29
+#define SECTOR_ID_TRAINER_HILL       30
+#define SECTOR_ID_RECORDED_BATTLE    31
 #define SECTORS_COUNT                32
 
 #define NUM_HOF_SECTORS 2

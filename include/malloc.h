@@ -41,10 +41,7 @@ struct MemBlock
     u8 data[0];
 };
 
-// EWRAM is completely full. The heap gave up 0x1000 bytes when the PC grew from 14 to 16 boxes (the whole storage
-// lives in EWRAM), so the heap is now smaller than stock Emerald (0x1C000). If a screen ever fails to allocate,
-// this is the first suspect.
-#define HEAP_SIZE 0x1B500
+#define HEAP_SIZE 0x1C500
 extern u8 gHeap[HEAP_SIZE];
 
 #if TESTING || !defined(NDEBUG)

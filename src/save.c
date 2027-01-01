@@ -74,8 +74,7 @@ struct
     SAVEBLOCK_CHUNK(struct PokemonStorage, 5),
     SAVEBLOCK_CHUNK(struct PokemonStorage, 6),
     SAVEBLOCK_CHUNK(struct PokemonStorage, 7),
-    SAVEBLOCK_CHUNK(struct PokemonStorage, 8),
-    SAVEBLOCK_CHUNK(struct PokemonStorage, 9), // SECTOR_ID_PKMN_STORAGE_END
+    SAVEBLOCK_CHUNK(struct PokemonStorage, 8), // SECTOR_ID_PKMN_STORAGE_END
 };
 
 // These will produce an error if a save struct is larger than the space
@@ -1016,16 +1015,50 @@ u16 GetSaveBlocksPointersBaseOffset(void)
     return 0;
 }
 
-// The e-Reader Trainer Hill and Recorded Battle special flash sectors were removed to make room for two more
-// PC boxes. Nothing is read or written any more; callers get the "no data" / "save failed" path.
 u32 TryReadSpecialSaveSector(u8 sector, u8 *dst)
 {
-    return SAVE_STATUS_ERROR;
+    s32 i;
+    s32 size;
+    u8 *savData;
+
+    if (sector != SECTOR_ID_TRAINER_HILL && sector != SECTOR_ID_RECORDED_BATTLE)
+        return SAVE_STATUS_ERROR;
+
+    ReadFlash(sector, 0, (u8 *)&gSaveDataBuffer, SECTOR_SIZE);
+    if (*(u32 *)(&gSaveDataBuffer.data[0]) != SPECIAL_SECTOR_SENTINEL)
+        return SAVE_STATUS_ERROR;
+
+    // Copies whole save sector except u32 counter
+    i = 0;
+    size = SECTOR_COUNTER_OFFSET - 1;
+    savData = &gSaveDataBuffer.data[4]; // data[4] to skip past SPECIAL_SECTOR_SENTINEL
+    for (; i <= size; i++)
+        dst[i] = savData[i];
+    return SAVE_STATUS_OK;
 }
 
 u32 TryWriteSpecialSaveSector(u8 sector, u8 *src)
 {
-    return SAVE_STATUS_ERROR;
+    s32 i;
+    s32 size;
+    u8 *savData;
+    void *savDataBuffer;
+
+    if (sector != SECTOR_ID_TRAINER_HILL && sector != SECTOR_ID_RECORDED_BATTLE)
+        return SAVE_STATUS_ERROR;
+
+    savDataBuffer = &gSaveDataBuffer;
+    *(u32 *)(savDataBuffer) = SPECIAL_SECTOR_SENTINEL;
+
+    // Copies whole save sector except u32 counter
+    i = 0;
+    size = SECTOR_COUNTER_OFFSET - 1;
+    savData = &gSaveDataBuffer.data[4]; // data[4] to skip past SPECIAL_SECTOR_SENTINEL
+    for (; i <= size; i++)
+        savData[i] = src[i];
+    if (ProgramFlashSectorAndVerify(sector, savDataBuffer) != 0)
+        return SAVE_STATUS_ERROR;
+    return SAVE_STATUS_OK;
 }
 
 #define tState         data[0]
