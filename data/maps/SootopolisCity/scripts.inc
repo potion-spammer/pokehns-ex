@@ -237,6 +237,7 @@ SootopolisCity_EventScript_LegendariesSceneFromPokeCenter::
 	applymovement LOCALID_SOOTOPOLIS_KYOGRE, SootopolisCity_Movement_KyogreMoveBack
 	applymovement LOCALID_SOOTOPOLIS_GROUDON, SootopolisCity_Movement_GroudonMoveBack
 	waitmovement 0
+	call SootopolisCity_EventScript_RayquazaCameo
 	special SpawnCameraObject
 	applymovement LOCALID_SOOTOPOLIS_KYOGRE, SootopolisCity_Movement_KyogreIdle
 	applymovement LOCALID_SOOTOPOLIS_GROUDON, SootopolisCity_Movement_GroudonIdle
@@ -247,6 +248,46 @@ SootopolisCity_EventScript_LegendariesSceneFromPokeCenter::
 	clearflag FLAG_HIDE_MAP_NAME_POPUP
 	releaseall
 	end
+
+@ RAYQUAZA answers the awakening, but it cannot quell GROUDON and KYOGRE. It is driven off toward the SKY PILLAR.
+SootopolisCity_EventScript_RayquazaCameo::
+	delay 30
+	playse SE_THUNDER
+	clearflag FLAG_HIDE_SOOTOPOLIS_CITY_RAYQUAZA
+	addobject LOCALID_SOOTOPOLIS_RAYQUAZA
+	waitse
+	playmoncry SPECIES_RAYQUAZA, CRY_MODE_ENCOUNTER
+	waitmoncry
+	playmoncry SPECIES_GROUDON, CRY_MODE_ENCOUNTER
+	applymovement LOCALID_SOOTOPOLIS_KYOGRE, SootopolisCity_Movement_KyogreAttack
+	applymovement LOCALID_SOOTOPOLIS_GROUDON, SootopolisCity_Movement_GroudonAttack
+	waitmovement 0
+	setvar VAR_0x8004, 1  @ vertical pan
+	setvar VAR_0x8005, 2  @ horizontal pan
+	setvar VAR_0x8006, 10  @ num shakes
+	setvar VAR_0x8007, 4  @ shake delay
+	special ShakeCamera
+	waitstate
+	applymovement LOCALID_SOOTOPOLIS_KYOGRE, SootopolisCity_Movement_KyogreMoveBack
+	applymovement LOCALID_SOOTOPOLIS_GROUDON, SootopolisCity_Movement_GroudonMoveBack
+	waitmovement 0
+	msgbox SootopolisCity_Text_RayquazaDrivenOff, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_SOOTOPOLIS_RAYQUAZA, SootopolisCity_Movement_RayquazaFlyOff
+	waitmovement 0
+	removeobject LOCALID_SOOTOPOLIS_RAYQUAZA
+	delay 30
+	return
+
+SootopolisCity_Text_RayquazaDrivenOff:
+	.string "A third shape tore down out of the\n"
+	.string "storm clouds, roaring.\p"
+	.string "RAYQUAZA dove between GROUDON and\n"
+	.string "KYOGRE, but the two titans were far\l"
+	.string "past hearing anything at all.\p"
+	.string "Their fury threw the sky dragon back.\p"
+	.string "It screamed once, wheeled away, and\n"
+	.string "vanished into the clouds.$"
 
 SootopolisCity_Movement_PanToActionFromPokeCenter:
 	walk_slow_diag_southwest
@@ -337,6 +378,7 @@ SootopolisCity_EventScript_LegendariesSceneFromDive::
 	applymovement LOCALID_SOOTOPOLIS_KYOGRE, SootopolisCity_Movement_KyogreMoveBack
 	applymovement LOCALID_SOOTOPOLIS_GROUDON, SootopolisCity_Movement_GroudonMoveBack
 	waitmovement 0
+	call SootopolisCity_EventScript_RayquazaCameo
 	special SpawnCameraObject
 	applymovement LOCALID_SOOTOPOLIS_KYOGRE, SootopolisCity_Movement_KyogreIdle
 	applymovement LOCALID_SOOTOPOLIS_GROUDON, SootopolisCity_Movement_GroudonIdle
@@ -1649,13 +1691,18 @@ SootopolisCity_Text_HereWereAreHelpWallace:
 	.string "help him…$"
 
 SootopolisCity_Text_KnowWhatsNeededToHelpHim:
-	.string "STEVEN: I think you have what's\n"
-	.string "needed to help him…$"
+	.string "STEVEN: Did you see it?\n"
+	.string "RAYQUAZA came, and even it couldn't\l"
+	.string "stop them.\p"
+	.string "WALLACE is in there. I think you have\n"
+	.string "what's needed to help him…$"
 
 SootopolisCity_Text_NeverBeenToSkyPillar:
 	.string "STEVEN: The SKY PILLAR…\p"
-	.string "I've never been there.\n"
-	.string "I wonder where it could be?$"
+	.string "RAYQUAZA flew off that way, if it is\n"
+	.string "where WALLACE thinks.\p"
+	.string "I've never been there myself.\n"
+	.string "Go and see what became of it.$"
 
 SootopolisCity_Text_SoThatsRayquaza:
 	.string "STEVEN: So that's RAYQUAZA…\p"

@@ -80,13 +80,17 @@ CaveOfOrigin_B1F_Text_WallaceStory:
 	.string "It's said that it was RAYQUAZA that\n"
 	.string "becalmed the two combatants in\l"
 	.string "the distant past.\p"
-	.string "But even I have no clue as to\n"
-	.string "RAYQUAZA's whereabouts…$"
+	.string "And just now, RAYQUAZA came. I saw it\n"
+	.string "dive at them from my window.\p"
+	.string "It could not quell them. It was driven\n"
+	.string "off, wounded, and where it went…\p"
+	.string "Even I have no clue as to RAYQUAZA's\n"
+	.string "whereabouts.$"
 
 CaveOfOrigin_B1F_Text_WhereIsRayquaza:
-	.string "WALLACE: {PLAYER}{KUN}, do you perhaps\n"
-	.string "know where RAYQUAZA is now?\p"
-	.string "If you do, please tell me.$"
+	.string "WALLACE: {PLAYER}{KUN}, where would a\n"
+	.string "wounded sky dragon go to recover?\p"
+	.string "If you know, please tell me.$"
 
 CaveOfOrigin_B1F_Text_ButWereInCaveOfOrigin:
 	.string "WALLACE: The CAVE OF ORIGIN?\p"

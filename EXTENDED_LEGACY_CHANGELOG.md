@@ -295,3 +295,9 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 ## Alola: refresh every 7 entrances, a smaller shared pool
 - Alola's crowd now changes every **7 entrances** into any isle, counting sailing in from the sea and hopping from isle to isle (going in and out of houses does not count). It still also changes after a league clear or when the story unlocks someone new. (This replaces the earlier "every 3 visits from elsewhere".)
 - The shared pool is now **8 to 10 people across all four isles** (it was 11 to 15). With fewer people unlocked, the pool is just as many as are unlocked, shared out over the isles at about two or three per isle. Which isle gets the first and spare places changes every refresh, so a tiny early pool does not always land on Melemele.
+
+## Sootopolis clash, part 1: Rayquaza tries and fails
+- At the end of the GROUDON vs. KYOGRE clash (whether you watch from the Pokémon Center or arrive by Dive), **RAYQUAZA now dives in** with a thunderclap and a roar. The titans hurl it back, it screams, and it flies off into the clouds. Nobody calms them yet.
+- **Steven and Wallace were retargeted** to match: Steven says even RAYQUAZA couldn't stop them; Wallace says it came, was driven off and nobody knows where it went, then asks where a wounded sky dragon would go to recover (the Sky Pillar answer still works).
+- Tested in the emulator from the Pokémon Center variant: the cameo plays, the text shows and the player is released. The Dive variant uses the same shared script but was not run.
+- Part 2 (Giovanni's stand at Sootopolis replacing the old "Rayquaza ends it" scene) is next. Until then, the old Rayquaza scene after the Sky Pillar still plays.
