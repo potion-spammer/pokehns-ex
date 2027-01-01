@@ -270,3 +270,4 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 ## Event-item audit
 - Eon Ticket from Steven at the Fuchsia Safari Zone and from the Hoenn Hall of Fame now enables the Southern Island ferry (before, the item was given but the ferry option stayed hidden). Steven in Mossdeep only gives a missing Eon Ticket and never duplicates it.
 - Wishing Piece: Prof. Cozmo (Fallarbor) gives it after the Hoenn finale. The white rock at Mt. Moon now needs it to wake Jirachi.
+- PROF. BIRCH now phones after the Hoenn finale to say PROF. COZMO has something for you. Once you collect the Wishing Piece, his calls go back to the usual Pokédex rating.

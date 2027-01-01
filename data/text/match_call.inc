@@ -3259,6 +3259,16 @@ MatchCall_Text_Silver6::
 	.string "Don't make me wait.\n"
 	.string "…Click.$"
 
+MatchCall_Text_BirchCozmo::
+	.string "PROF. BIRCH: {PLAYER}! Wonderful work\n"
+	.string "out there, I heard everything.\p"
+	.string "Actually, I'm calling because PROF.\n"
+	.string "COZMO in FALLARBOR TOWN rang me.\p"
+	.string "He says he has something for you,\n"
+	.string "an heirloom he wants you to have.\p"
+	.string "He was too shy to call himself!\n"
+	.string "Do drop by when you have a moment.$"
+
 MatchCall_Text_Green1::
 	.string "GREEN: {PLAYER}. It's you.\p"
 	.string "I'm busy, but I can spare a\n"

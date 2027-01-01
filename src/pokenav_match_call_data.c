@@ -1763,6 +1763,14 @@ static void MatchCall_GetMessage_Rival(match_call_t matchCall, u8 *dest)
 
 static void MatchCall_GetMessage_Birch(match_call_t matchCall, u8 *dest)
 {
+#if IS_HNS
+    // After the Hoenn finale, BIRCH passes on that PROF. COZMO has the WISHING PIECE waiting.
+    if (FlagGet(FLAG_GIOVANNI_FINAL_DONE) && !FlagGet(FLAG_RECEIVED_WISHING_PIECE))
+    {
+        StringExpandPlaceholders(dest, MatchCall_Text_BirchCozmo);
+        return;
+    }
+#endif
     BufferPokedexRatingForMatchCall(dest);
 }
 

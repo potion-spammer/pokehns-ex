@@ -1765,6 +1765,7 @@ extern const u8 MatchCall_Text_Silver3[];
 extern const u8 MatchCall_Text_Silver4[];
 extern const u8 MatchCall_Text_Silver5[];
 extern const u8 MatchCall_Text_Silver6[];
+extern const u8 MatchCall_Text_BirchCozmo[];
 extern const u8 MatchCall_Text_Green1[];
 extern const u8 MatchCall_Text_Green2[];
 extern const u8 MatchCall_Text_Green3[];
