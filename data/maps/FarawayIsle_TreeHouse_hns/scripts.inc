@@ -52,8 +52,8 @@ FarawayTreeHouse_Text_Oak:
 	.string "TREE HOUSE.\p"
 	.string "ELM, BIRCH and I needed a quiet\n"
 	.string "corner of the world to compare notes.\p"
-	.string "GREEN and her friends keep the island\n"
-	.string "safe, and BILL keeps us fed with\l"
+	.string "GREEN and her team run the island\n"
+	.string "smoothly, and BILL keeps us fed with\l"
 	.string "coffee and clever machines.$"
 
 FarawayTreeHouse_Text_OakAfter:

@@ -33,17 +33,18 @@ FarawayCopHouse_EventScript_BAfter::
 	end
 
 FarawayCopHouse_Text_ABefore:
-	.string "I'm just a lab assistant.\n"
-	.string "Please ignore the badge.$"
+	.string "I'm a lab assistant here. I log how\n"
+	.string "the POKéMON behave around each\l"
+	.string "other. Fascinating work.$"
 
 FarawayCopHouse_Text_AAfter:
 	.string "GIOVANNI's network is in pieces.\n"
 	.string "We're staying to keep it that way.$"
 
 FarawayCopHouse_Text_BBefore:
-	.string "I observe POKéMON behavior.\n"
-	.string "Closely. From a distance. With\l"
-	.string "binoculars. It's research.$"
+	.string "I handle feeding schedules and\n"
+	.string "health checks. Every POKéMON on the\l"
+	.string "island is in top condition.$"
 
 FarawayCopHouse_Text_BAfter:
 	.string "GREEN says this is the safest place\n"

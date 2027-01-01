@@ -20,9 +20,9 @@ FarawayLodge_EventScript_AAfter::
 	end
 
 FarawayLodge_Text_ABefore:
-	.string "Our dorm. The beds are comfy and\n"
-	.string "the coffee is terrible. BILL keeps\l"
-	.string "fixing the machine.$"
+	.string "This is the staff dorm. Long shifts,\n"
+	.string "so the beds are very welcome.\l"
+	.string "The coffee, though...$"
 
 FarawayLodge_Text_AAfter:
 	.string "Barracks, officially. The coffee\n"

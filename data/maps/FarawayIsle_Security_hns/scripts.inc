@@ -21,8 +21,8 @@ FarawaySecurity_EventScript_ChiefAfter::
 
 FarawaySecurity_Text_ChiefBefore:
 	.string "POKéMON RESEARCH SECURITY.\n"
-	.string "Nothing to see here. Just a lot of\l"
-	.string "very serious research.$"
+	.string "We make sure every person and every\l"
+	.string "POKéMON on the island stays safe.$"
 
 FarawaySecurity_Text_ChiefAfter:
 	.string "INTERPOL field office. Officially.\n"

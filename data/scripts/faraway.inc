@@ -113,8 +113,8 @@ FarawayIsle_EventScript_PatrolAfter::
 FarawayIsle_Text_GuardBefore:
 	.string "Sorry, you can't go up there.\p"
 	.string "The lab is running some very\n"
-	.string "delicate experiments. Restricted\l"
-	.string "area. Totally routine.$"
+	.string "delicate experiments. It's a\l"
+	.string "restricted area.$"
 
 FarawayIsle_Text_GuardAfter:
 	.string "Can't go in there.\p"
@@ -122,9 +122,9 @@ FarawayIsle_Text_GuardAfter:
 	.string "classified training.$"
 
 FarawayIsle_Text_PatrolBefore:
-	.string "I'm taking notes on POKéMON\n"
-	.string "movement patterns. That's all.\p"
-	.string "The radio on my belt? Weather.$"
+	.string "I'm recording how the POKéMON move\n"
+	.string "around the island. Nothing to worry\l"
+	.string "about.$"
 
 FarawayIsle_Text_PatrolAfter:
 	.string "Quiet island, calm POKéMON.\n"
