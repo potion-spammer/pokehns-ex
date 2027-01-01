@@ -49,6 +49,15 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - Kanto trail: three PokeGear calls give the Kanto errands a purpose. After the Magnet Train repair, Green reports Rocket's emptied Silph offices and a shipping slip. After the Snorlax, the other hero reports a night ship out of Vermilion. After Blaine's gym, Green concludes Rocket has left Kanto for overseas and mentions the Aqua/Magma scouts. In Oak's lab the other hero then points to the clue map. Silver does not appear.
 - After you become Hoenn champion, the other hero keeps Oak's private reserve (the starter zone) and offers to take you in, as Oak does.
 
+## PC storage: 16 boxes
+
+- The PC now has **16 boxes** (480 slots), up from 14.
+- The two extra flash sectors came from dropping the **e-Reader Trainer Hill** sector and the **Recorded Battle** sector. Each save slot now has 15 sectors (10 for the PC). Battle videos and e-Reader trainers no longer save; the read/write functions just report failure. Old saves are not compatible (there were none in play).
+- EWRAM was full, so the **heap shrank by 0x1000** (0x1C500 -> 0x1B500, about 3.5 KB under stock Emerald). EWRAM now has ~190 bytes spare. If a screen ever fails to allocate memory, look at `HEAP_SIZE` in `include/malloc.h` first.
+- The Hall of Fame stays at 30 teams / 2 sectors.
+- Tested in the emulator: wrote a Mew into box 15 and box 16 (slot 30), saved, wiped them, reloaded, and both came back; the PC screen opens and BOX16 shows its wallpaper and the Mew. NOT tested: switching boxes with the buttons, PC deposit/withdraw with the new boxes, a real Continue from the title screen, or memory pressure on other big screens (Pokedex, summary) with the smaller heap.
+- Planned: Lanette unlocks boxes 15-16 and offers box sorting; the PC gets a new name (Bill's PC goes away). The extra boxes are currently always available.
+
 ## Pokedex area map and tier unlocks
 - Newer-generation Pokemon that a region's tier unlocks (for example Starly after the Johto tier 2 clear) now appear on the Pokedex area map, on the routes and caves of that region that have land or water encounters. Before the unlock they show no location, and they follow the same Johto/Kanto/Hoenn split as the wild encounters themselves. (Not playtested.)
 
