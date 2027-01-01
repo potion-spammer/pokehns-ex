@@ -347,3 +347,7 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - Tested in the emulator: pickup on the ship, using the map in Oldale, arrival, the sailor (No and Yes), the return, and that the Center, Mart, Tree House and security interiors load. Not tested: walking through every door, the other three interiors in game.
 - Still to do: the Tree House professors, Green (and her Giovanni replay), the guard on the shrine-hill stairs, the Mart's stock, roaming Pokémon, Lanette's comment.
 - The OLD SEA MAP works in every town and city of Johto, Kanto and Hoenn, including CINNABAR ISLAND (its map is typed as an ocean route, so it is allowed by name). It does not work at the Safari Zone gate or in the Sinjoh areas. Tested in Oldale Town and on Cinnabar.
+
+## The Tree House
+- The Tree House interior now holds **PROF. OAK, PROF. ELM, PROF. BIRCH and BILL**, each with an island-specific line (Elm explains the "ELM, OAK, BIRCH... Trees" joke; Bill tells you this is his testing ground for ArceOS; Birch introduces himself). Oak, Birch and Bill have a second line once Giovanni has fallen (`FLAG_GIOVANNI_FINAL_DONE`).
+- Tested: the room and all four sprites; talking to Elm. Not tested in game: the other three professors' lines and the after-finale variants.
