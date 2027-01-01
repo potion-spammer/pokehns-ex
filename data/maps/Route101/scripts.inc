@@ -270,10 +270,8 @@ Route101_EventScript_BirchsBag::
 	special GiveHoennGiftMon
 	call Common_EventScript_GiftMon
 	fadescreen FADE_FROM_BLACK
-	setflag FLAG_NO_WILD_CATCHING
 	special SetBirchTyrantrumBattle
 	dowildbattle
-	clearflag FLAG_NO_WILD_CATCHING
 	specialvar VAR_RESULT, GetBattleOutcome
 	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_ROUTE101_ZIGZAGOON

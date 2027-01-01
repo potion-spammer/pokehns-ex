@@ -458,3 +458,7 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - **Birch's Tyrantrum is a static encounter at Lv 42.** It used to take its level from the player level cap, which would have been Lv 100 with the Level Cap challenge off. It stands in for the original Poochyena chase, so it no longer scales with you. Still cannot be caught during the chase (`FLAG_NO_WILD_CATCHING`).
 - **Birch's thank-you gift is Lv 20** (was Lv 5). At that level all three lines are still the first stage (Gible, Goomy, Deino).
 - Tested in the emulator: the Tyrantrum battle shows Lv 42. Not run: picking the gift in game (one-line level change).
+
+## Route 101: the Tyrantrum can be caught
+- The "no wild catching" flag around Birch's Tyrantrum fight is gone, so you can catch it. If you do, Birch reacts ("You… caught it?!") and then thanks you; if you beat it or it is knocked out without a catch, the FOSSIL PARK truck hauls it away, as before. Both paths end in the same thank-you scene.
+- Tested in the emulator: the "caught" reaction lines play. Not tested: actually catching it in a battle (the test setup can't throw balls).
