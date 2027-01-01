@@ -340,3 +340,9 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 ## ArceOS, and the Giovanni replay moves to Green
 - **"Bill's PC" is now "ArceOS"** everywhere in HNS text (PC menu, transfer messages, Violet and Azalea Pokémon Centers). Behavior is unchanged.
 - The random Green phone call that offered the Giovanni replay is gone. The replay will be offered by Green in person on FARAWAY ISLAND; her script (`GreenReplayCall`) no longer locks the player itself, so her island NPC has to `lock`/`release` around it.
+
+## FARAWAY ISLAND ("the Tree House"): the island exists
+- **OLD SEA MAP** is a found item again: pick it up in your cabin on the S.S. AQUA on the first trip from Johto to Kanto. It is a key item you use from the bag or a registered button. It only works outdoors in a town or city (not while surfing or diving, and not on the island itself). "Sail there now?" saves where you are and takes you to the island; the harbor sailor brings you back to the exact spot.
+- **The island** is a separate copy of Melemele's map (the real Alola is untouched): no wild encounters, no connections, its own name banner. Buildings: a Pokémon Center (it does not set your respawn point), a Mart, the Tree House, Green's house, a cop house, a lodge and a security office. The buildings use the Alola interiors; their people and stock are placeholders for now.
+- Tested in the emulator: pickup on the ship, using the map in Oldale, arrival, the sailor (No and Yes), the return, and that the Center, Mart, Tree House and security interiors load. Not tested: walking through every door, the other three interiors in game.
+- Still to do: the Tree House professors, Green (and her Giovanni replay), the guard on the shrine-hill stairs, the Mart's stock, roaming Pokémon, Lanette's comment.

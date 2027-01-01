@@ -1,0 +1,30 @@
+{
+  "id": "MAP_FARAWAY_ISLE_SECURITY_HNS",
+  "name": "FarawayIsle_Security_hns",
+  "layout": "LAYOUT_MELEMELE_PLAYER_HOUSE_HNS",
+  "music": "MUS_OCEANIC_MUSEUM",
+  "region_map_section": "MAPSEC_FARAWAY_ISLAND",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_INDOOR",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 3,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_FARAWAY_ISLE_HNS",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [],
+  "game_version": "hns",
+  "region": "REGION_ALOLA"
+}

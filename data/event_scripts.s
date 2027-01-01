@@ -1213,6 +1213,7 @@ EventScript_BackupMrBrineyLocation::
 	.include "data/scripts/partner_hoenn.inc"
 	.include "data/scripts/final_battle.inc"
 	.include "data/scripts/sootopolis_stand.inc"
+	.include "data/scripts/faraway.inc"
 	.include "data/scripts/defenders.inc"
 	.include "data/scripts/tiers.inc"
 	.include "data/scripts/hero_cameo.inc"
@@ -2415,5 +2416,13 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/UlaUla_Forest_hns/scripts.inc"
 	.include "data/maps/UlaUla_Cave_2_hns/scripts.inc"
 	.include "data/maps/Akala_Cave_hns/scripts.inc"
+	.include "data/maps/FarawayIsle_hns/scripts.inc"
+	.include "data/maps/FarawayIsle_Security_hns/scripts.inc"
+	.include "data/maps/FarawayIsle_PokemonCenter_hns/scripts.inc"
+	.include "data/maps/FarawayIsle_TreeHouse_hns/scripts.inc"
+	.include "data/maps/FarawayIsle_GreenHouse_hns/scripts.inc"
+	.include "data/maps/FarawayIsle_CopHouse_hns/scripts.inc"
+	.include "data/maps/FarawayIsle_Lodge_hns/scripts.inc"
+	.include "data/maps/FarawayIsle_Mart_hns/scripts.inc"
 
 .endif

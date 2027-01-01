@@ -764,6 +764,33 @@ static void Task_AccessPokemonBoxLink(u8 taskId)
     DestroyTask(taskId);
 }
 
+// OLD SEA MAP: sails to FARAWAY ISLAND, but only from outdoors in a town or city (so it cannot skip a Nuzlocke route).
+static const u8 sText_SeaMapNotHere[] = _("The OLD SEA MAP only works outdoors\nin a town or a city.{PAUSE_UNTIL_PRESS}");
+
+extern const u8 OldSeaMap_EventScript_Use[];
+
+static void Task_UseOldSeaMap(u8 taskId)
+{
+    ScriptContext_SetupScript(OldSeaMap_EventScript_Use);
+    DestroyTask(taskId);
+}
+
+void ItemUseOutOfBattle_OldSeaMap(u8 taskId)
+{
+    u8 mapType = gMapHeader.mapType;
+    bool8 ok = (mapType == MAP_TYPE_TOWN || mapType == MAP_TYPE_CITY)
+            && gMapHeader.regionMapSectionId != MAPSEC_FARAWAY_ISLAND
+            && !(gPlayerAvatar.flags & (PLAYER_AVATAR_FLAG_SURFING | PLAYER_AVATAR_FLAG_UNDERWATER));
+
+    if (!ok)
+    {
+        DisplayCannotUseItemMessage(taskId, gTasks[taskId].tUsingRegisteredKeyItem, sText_SeaMapNotHere);
+        return;
+    }
+    sItemUseOnFieldCB = Task_UseOldSeaMap;
+    SetUpItemUseOnFieldCallback(taskId);
+}
+
 void ItemUseOutOfBattle_CoinCase(u8 taskId)
 {
     ConvertIntToDecimalStringN(gStringVar1, GetCoins(), STR_CONV_MODE_LEFT_ALIGN, 4);

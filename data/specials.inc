@@ -183,6 +183,8 @@ gSpecials::
 	def_special ChangePokemonNickname
 	def_special ChoosePartyMon
 	def_special SendChosenPartyMonToPC
+	def_special SeaMapSaveReturn
+	def_special SeaMapReturnWarp
 	def_special EnsureRayquazaKnowsDragonAscent
 	def_special GetFirstFreePokeblockSlot
 	def_special DoBerryBlending

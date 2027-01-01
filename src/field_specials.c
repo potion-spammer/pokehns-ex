@@ -6221,3 +6221,26 @@ void EnsureRayquazaKnowsDragonAscent(void)
             EnsureBoxMonKnowsDragonAscent(&gPokemonStoragePtr->boxes[box][slot]);
     }
 }
+
+// ---- OLD SEA MAP (FARAWAY ISLAND): remember where the player left from, and sail back there ----
+void SeaMapSaveReturn(void)
+{
+    s16 x, y;
+
+    PlayerGetDestCoords(&x, &y);
+    VarSet(VAR_SEAMAP_RETURN_MAP, (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum);
+    VarSet(VAR_SEAMAP_RETURN_X, x);
+    VarSet(VAR_SEAMAP_RETURN_Y, y);
+}
+
+void SeaMapReturnWarp(void)
+{
+    u16 map = VarGet(VAR_SEAMAP_RETURN_MAP);
+
+    if (map == 0)
+        SetWarpDestinationToLastHealLocation(); // should never happen; a safe place anyway
+    else
+        SetWarpDestination(map >> 8, map & 0xFF, WARP_ID_NONE, VarGet(VAR_SEAMAP_RETURN_X), VarGet(VAR_SEAMAP_RETURN_Y));
+    DoWarp();
+    ResetInitialPlayerAvatarState();
+}

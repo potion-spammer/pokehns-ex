@@ -556,7 +556,8 @@
     "AkalaIsle_hns",
     "MelemeleIsle_hns",
     "AlolaWater_hns",
-    "UlaulaIsle_hns"
+    "UlaulaIsle_hns",
+    "FarawayIsle_hns"
   ],
   "gMapGroup_IndoorAlola_Hns": [
     "Melemele_PlayerHouse_hns",
@@ -573,7 +574,14 @@
     "UlaUla_Cave_hns",
     "UlaUla_Forest_hns",
     "UlaUla_Cave_2_hns",
-    "Akala_Cave_hns"
+    "Akala_Cave_hns",
+    "FarawayIsle_Security_hns",
+    "FarawayIsle_PokemonCenter_hns",
+    "FarawayIsle_TreeHouse_hns",
+    "FarawayIsle_GreenHouse_hns",
+    "FarawayIsle_CopHouse_hns",
+    "FarawayIsle_Lodge_hns",
+    "FarawayIsle_Mart_hns"
   ],
   "gMapGroup_IndoorDynamic_Hns": [
     "UnionRoom_hns"

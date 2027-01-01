@@ -278,3 +278,8 @@
 #define VAR_TEMP_MTSILVER_RESUME_BLIZZARD_SE  VAR_TEMP_B
 
 #endif // GUARD_CONSTANTS_VARS_HNS_H
+
+// Old Sea Map (FARAWAY ISLAND): where the player sailed from, so the island's harbor sails them back.
+#define VAR_SEAMAP_RETURN_MAP 0x4083 // mapGroup << 8 | mapNum (was VAR_UNUSED_0x4083)
+#define VAR_SEAMAP_RETURN_X   0x408B // (was VAR_UNUSED_0x408B)
+#define VAR_SEAMAP_RETURN_Y   0x4091 // (was VAR_UNUSED_0x4091)
