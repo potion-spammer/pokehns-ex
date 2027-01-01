@@ -548,7 +548,7 @@ Route119_Text_MayExplainFly:
 
 Route119_Text_BrendanIntroEx:
 	.string "BRENDAN: {PLAYER}. Finally. I've been\n"
-	.string "camped in the tall grass all day.\p"
+	.string "out on the route since dawn.\p"
 	.string "Everyone keeps telling me how well you\n"
 	.string "and {PARTNER} are doing. Good. Ours was\l"
 	.string "one summer, and that's fine.\p"

@@ -426,3 +426,8 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 ## The partner's voice follows the name too
 - Six short name-aware asides in the partner's Johto scenes, through one helper (`PartnerVoice_Aside`): the Olivine meeting, the Cianwood rest, Mahogany, the Blackthorn present, the first chat at the New Bark house, and the "yes" to moving in. MAY (partner for a male player) is neat and stylish ("I wrapped it myself. Ribbon, tissue paper, the works", "I've already planned the curtains"); BRENDAN (partner for a female player) is blunt and outdoorsy ("I wrapped it in a leaf", "I slept on the ferry deck", "I've already picked the best tree in the yard"). The main scene texts are unchanged.
 - Tested in the emulator: the helper itself (one aside). Not tested: the six scenes in sequence.
+
+## Maturity pass and the partner's Hoenn-side voice
+- **Adult tone:** the characters are adults by Hoenn, so the kid-like bits are gone. BRENDAN "camped on a ridge" (not slept in a tree), "spent a week on the cliffs" (not "from a tree"), "out on the route since dawn", the partner Brendan wraps gifts in oilcloth and wants a fire pit (not a leaf and a tree).
+- **Partner, Hoenn side, by name:** the three post-finale partner calls each get a name-specific closing line (MAY: lamp on your side, ironed Dad's shirts, rewatching the broadcast; BRENDAN: hammock on the roof, camped up the ridge with Dad, "meet me on the ridge trail"). The Sootopolis "I'm here" ally line is also split (MAY: "my hair is a disaster and I do not care"; BRENDAN: "I ran the whole ridge road").
+- Tested in the emulator: the partner call (May path) and the new Ethan/Lyra call (Lyra path). Not tested: the Brendan path, the ally line.

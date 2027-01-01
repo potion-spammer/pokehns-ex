@@ -138,48 +138,96 @@ FriendCall_Wally_2_Text:
 
 FriendCall_Partner_0::
 	lockall
-	goto_if_eq VAR_0x8004, 1, FriendCall_Partner_0_Direct
-	pokenavcall FriendCall_Partner_0_Text
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, FriendCall_Partner_0_May
+	goto_if_eq VAR_0x8004, 1, FriendCall_Partner_0_BDirect
+	pokenavcall FriendCall_Partner_0_TextBrendan
 	waitmessage
 	delay 30
 	goto HeroCall_End
 
-FriendCall_Partner_0_Direct::
-	msgbox FriendCall_Partner_0_Text, MSGBOX_DEFAULT
+FriendCall_Partner_0_May::
+	goto_if_eq VAR_0x8004, 1, FriendCall_Partner_0_MDirect
+	pokenavcall FriendCall_Partner_0_TextMay
+	waitmessage
+	delay 30
 	goto HeroCall_End
 
-FriendCall_Partner_0_Text:
-	.string "{PARTNER}: Hi, {PLAYER}. I just wanted\nto hear your voice. It's quiet here\lwithout you.\pNo emergency. Just… come home soon,\nokay?$"
+FriendCall_Partner_0_BDirect::
+	msgbox FriendCall_Partner_0_TextBrendan, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Partner_0_MDirect::
+	msgbox FriendCall_Partner_0_TextMay, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Partner_0_TextMay:
+	.string "{PARTNER}: Hi, {PLAYER}. I just wanted\nto hear your voice. It's quiet here\lwithout you.\pNo emergency. Just… come home soon,\nokay?\pI rearranged the living room. Don't\nworry, the lamp stays on your side.$"
+
+FriendCall_Partner_0_TextBrendan:
+	.string "{PARTNER}: Hi, {PLAYER}. I just wanted\nto hear your voice. It's quiet here\lwithout you.\pNo emergency. Just… come home soon,\nokay?\pI took the hammock up to the roof. The\nstars are better from here.$"
 
 FriendCall_Partner_1::
 	lockall
-	goto_if_eq VAR_0x8004, 1, FriendCall_Partner_1_Direct
-	pokenavcall FriendCall_Partner_1_Text
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, FriendCall_Partner_1_May
+	goto_if_eq VAR_0x8004, 1, FriendCall_Partner_1_BDirect
+	pokenavcall FriendCall_Partner_1_TextBrendan
 	waitmessage
 	delay 30
 	goto HeroCall_End
 
-FriendCall_Partner_1_Direct::
-	msgbox FriendCall_Partner_1_Text, MSGBOX_DEFAULT
+FriendCall_Partner_1_May::
+	goto_if_eq VAR_0x8004, 1, FriendCall_Partner_1_MDirect
+	pokenavcall FriendCall_Partner_1_TextMay
+	waitmessage
+	delay 30
 	goto HeroCall_End
 
-FriendCall_Partner_1_Text:
-	.string "{PARTNER}: Dad's been asking when you're\nvisiting again. He pretends he isn't\lcurious about the journey. He is.\pI told him all of it. He cried a\nlittle. Don't tell him I said so.$"
+FriendCall_Partner_1_BDirect::
+	msgbox FriendCall_Partner_1_TextBrendan, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Partner_1_MDirect::
+	msgbox FriendCall_Partner_1_TextMay, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Partner_1_TextMay:
+	.string "{PARTNER}: Dad's been asking when you're\nvisiting again. He pretends he isn't\lcurious about the journey. He is.\pI told him all of it. He cried a\nlittle. Don't tell him I said so.\pI ironed Dad's shirts while we talked.\nHe pretended not to notice.$"
+
+FriendCall_Partner_1_TextBrendan:
+	.string "{PARTNER}: Dad's been asking when you're\nvisiting again. He pretends he isn't\lcurious about the journey. He is.\pI told him all of it. He cried a\nlittle. Don't tell him I said so.\pDad and I camped up the ridge last\nweek. He pretended he wasn't having fun.$"
 
 FriendCall_Partner_2::
 	lockall
-	goto_if_eq VAR_0x8004, 1, FriendCall_Partner_2_Direct
-	pokenavcall FriendCall_Partner_2_Text
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, FriendCall_Partner_2_May
+	goto_if_eq VAR_0x8004, 1, FriendCall_Partner_2_BDirect
+	pokenavcall FriendCall_Partner_2_TextBrendan
 	waitmessage
 	delay 30
 	goto HeroCall_End
 
-FriendCall_Partner_2_Direct::
-	msgbox FriendCall_Partner_2_Text, MSGBOX_DEFAULT
+FriendCall_Partner_2_May::
+	goto_if_eq VAR_0x8004, 1, FriendCall_Partner_2_MDirect
+	pokenavcall FriendCall_Partner_2_TextMay
+	waitmessage
+	delay 30
 	goto HeroCall_End
 
-FriendCall_Partner_2_Text:
-	.string "{PARTNER}: I saw the news. Every region's\nbest, beaten by the same trainer.\pI'm proud of you. And a little\njealous. We should train together\lagain soon.$"
+FriendCall_Partner_2_BDirect::
+	msgbox FriendCall_Partner_2_TextBrendan, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Partner_2_MDirect::
+	msgbox FriendCall_Partner_2_TextMay, MSGBOX_DEFAULT
+	goto HeroCall_End
+
+FriendCall_Partner_2_TextMay:
+	.string "{PARTNER}: I saw the news. Every region's\nbest, beaten by the same trainer.\pI'm proud of you. And a little\njealous. We should train together\lagain soon.\pI'm rewatching the broadcast. The\nlighting was fine. You were better.$"
+
+FriendCall_Partner_2_TextBrendan:
+	.string "{PARTNER}: I saw the news. Every region's\nbest, beaten by the same trainer.\pI'm proud of you. And a little\njealous. We should train together\lagain soon.\pMeet me on the ridge trail soon. Bring\nyour team. Bring snacks.$"
 
 @ ---- The other New Bark hero (5th friend-call contact): three lines, gated like the others ----
 FriendCall_Hero_0::

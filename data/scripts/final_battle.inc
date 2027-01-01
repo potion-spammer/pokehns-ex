@@ -76,7 +76,9 @@ FinalBattle_ChooseGreen::
 	goto FinalBattle_Phase1
 
 FinalBattle_ChoosePartner::
-	msgbox FinalBattle_Text_PartnerJoins, MSGBOX_DEFAULT
+	checkplayergender
+	goto_if_eq VAR_RESULT, MALE, FinalBattle_PartnerJoinsMay
+	msgbox FinalBattle_Text_PartnerJoinsBrendan, MSGBOX_DEFAULT
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, FinalBattle_PartnerMay
 	setvar VAR_TEMP_E, PARTNER_BRENDAN_GRASS_FINAL_HNS
@@ -216,10 +218,26 @@ FinalBattle_Text_GoSolo:
 	.string "You step forward alone. The water\n"
 	.string "and the sky hold their breath.$"
 
+FinalBattle_PartnerJoinsMay::
+	msgbox FinalBattle_Text_PartnerJoinsMay, MSGBOX_DEFAULT
+	goto FinalBattle_PartnerMay
+
 FinalBattle_Text_PartnerJoins:
 	.string "{PARTNER}: I'm here, {PLAYER}.\n"
 	.string "Did you really think I'd let you\l"
 	.string "do this alone?$"
+
+FinalBattle_Text_PartnerJoinsMay:
+	.string "MAY: I'm here, {PLAYER}. My hair is a\n"
+	.string "disaster and I do not care.\p"
+	.string "Did you really think I'd let you do\n"
+	.string "this alone?$"
+
+FinalBattle_Text_PartnerJoinsBrendan:
+	.string "BRENDAN: I'm here, {PLAYER}. I ran the\n"
+	.string "whole ridge road to get here.\p"
+	.string "Did you really think I'd let you do\n"
+	.string "this alone?$"
 
 FinalBattle_Text_StevenJoins:
 	.string "STEVEN: I'll stand with you,\n"

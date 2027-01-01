@@ -317,8 +317,8 @@ Route103_Text_MayTimeToHeadBack:
 
 Route103_Text_BrendanRoute103Pokemon:
 	.string "BRENDAN: …Wild POKéMON data. Same as always.\n"
-	.string "I slept in a tree last night. Best bed\l"
-	.string "in HOENN. Try it.$"
+	.string "I camped on a ridge last night. Best\l"
+	.string "view in HOENN. Try it.$"
 
 Route103_Text_BrendanLetsBattle:
 	.string "…Oh. Hi, {PLAYER}.\p"

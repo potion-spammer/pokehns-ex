@@ -123,9 +123,9 @@ PartnerVoice_TextMay4:
 	.string "Beautiful, right?$"
 
 PartnerVoice_TextBrendan4:
-	.string "{PARTNER}: I wrapped it in a leaf.\n"
-	.string "Don't look at me like that. It's a\l"
-	.string "good leaf.$"
+	.string "{PARTNER}: I wrapped it in oilcloth\n"
+	.string "from my pack. Don't look at me like\l"
+	.string "that. It's waterproof.$"
 
 PartnerVoice_TextMay5:
 	.string "{PARTNER}: Your room is coming\n"
@@ -145,8 +145,8 @@ PartnerVoice_TextMay6:
 
 PartnerVoice_TextBrendan6:
 	.string "{PARTNER}: I've already picked the\n"
-	.string "best tree in the yard. For\l"
-	.string "emergencies.$"
+	.string "best spot in the yard for a fire pit.\l"
+	.string "For emergencies.$"
 
 PartnerJohto_UpdateOlivine::
 	call PartnerJohto_SetGfx
