@@ -506,7 +506,8 @@ Route119_Text_BrendanIntroFriend:
 	.string "battle. No holding back!$"
 
 Route119_Text_MayIntroEx:
-	.string "MAY: {PLAYER}{KUN}! There you are.\p"
+	.string "MAY: {PLAYER}{KUN}! There you are. I've\n"
+	.string "been camped in the tall grass all day.\p"
 	.string "I keep hearing how happy {PARTNER} is\n"
 	.string "with you. Good. Ours was one summer,\l"
 	.string "and I'm happy too.\p"
@@ -546,7 +547,8 @@ Route119_Text_MayExplainFly:
 	.string "Well, let's meet again somewhere!$"
 
 Route119_Text_BrendanIntroEx:
-	.string "BRENDAN: {PLAYER}. Finally.\p"
+	.string "BRENDAN: {PLAYER}. Finally. Beautiful day\n"
+	.string "for a battle, at least.\p"
 	.string "Everyone keeps telling me how well you\n"
 	.string "and {PARTNER} are doing. Good. Ours was\l"
 	.string "one summer, and that's fine.\p"

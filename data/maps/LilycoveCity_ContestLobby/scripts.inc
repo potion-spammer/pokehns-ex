@@ -158,8 +158,9 @@ LilycoveCity_ContestLobby_Text_MayCallsOut:
 
 LilycoveCity_ContestLobby_Text_MayIntroPartner:
 	.string "MAY: I was hoping you'd come through\n"
-	.string "LILYCOVE. Beautiful, isn't it? Fresh\l"
-	.string "costumes, perfect lighting…\p"
+	.string "LILYCOVE. Don't let the frilly\l"
+	.string "costumes fool you. Last time I climbed\l"
+	.string "the rafters to fix a light.\p"
 	.string "This is the CONTEST HALL.\p"
 	.string "Back home, my mom always said battles\n"
 	.string "show how strong a POKéMON is. CONTESTS\l"

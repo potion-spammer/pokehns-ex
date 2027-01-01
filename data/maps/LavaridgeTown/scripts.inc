@@ -287,7 +287,8 @@ LavaridgeTown_EventScript_HerbShopSign::
 
 LavaridgeTown_Text_MayNiceBadgesTakeThis:
 	.string "MAY: {PLAYER}{KUN}! Fancy meeting you in a\n"
-	.string "hot spring town.\p"
+	.string "hot spring town. I climbed the cliff\l"
+	.string "to get here. Faster than the road.\p"
 	.string "I heard you got the LAVARIDGE BADGE.\n"
 	.string "Nice. {PARTNER} would be proud.\p"
 	.string "Here. Consider it a gift from the\n"
@@ -303,10 +304,12 @@ LavaridgeTown_Text_MayExplainGoGogglesChallengeDad:
 
 LavaridgeTown_Text_BrendanNiceBadgesTakeThis:
 	.string "BRENDAN: {PLAYER}! Fancy meeting you in a\n"
-	.string "hot spring town.\p"
+	.string "hot spring town. Lovely steam, terrible\l"
+	.string "for hair.\p"
 	.string "I heard about the LAVARIDGE BADGE. Nice.\n"
 	.string "{PARTNER} would be proud.\p"
-	.string "Here. A gift from the one-summer friend.$"
+	.string "Here. A gift from the one-summer friend.\n"
+	.string "I wrapped it myself. Beautiful, right?$"
 
 LavaridgeTown_Text_BrendanExplainGoGogglesChallengeDad:
 	.string "BRENDAN: GO-GOGGLES. You'll need them in\n"
