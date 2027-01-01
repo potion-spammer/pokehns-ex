@@ -39,7 +39,7 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 - May introduces Pokémon Contests at the Lilycove Contest Lobby on your first visit (partner May for a male player, the ex-rival May for a female player) and gives the Contest Pass.
 - HM gating by Hoenn badge and substitute items for duplicate HMs were already in place.
 - Birch's rescue on Route 101 is now a Jurassic Park moment: a kid runs up shouting that a TYRANTRUM escaped from the POKéZON FOSSIL PARK and is chasing Birch. After the fight a Fossil Park truck hauls it away ("life finds a way"); if you catch it, Birch is just stunned.
-- Birch's bag is back in the Route 101 scene: during the Tyrantrum chase you take a Poké Ball from it (Gible, Goomy or Deino line, at level 5), then choose to add it to your team or send it to a box before the fight.
+- Birch's bag is back in the Route 101 scene: during the Tyrantrum chase you take a Poké Ball from it (Gible, Goomy or Deino line, at level 20), then choose to add it to your team or send it to a box before the fight.
 - Wild TM pickups in Hoenn no longer duplicate Johto/Kanto ones: ten TM item balls were swapped for held items, PP items or the two unused TMs (Swords Dance, Substitute).
 
 ### Kanto: no partner, Aqua and Magma scouts
@@ -453,3 +453,8 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - **Allies:** May, Brendan, Green and Steven are now Lv 80-82 (were 70-72), and Lance Lv 77-84 (was 65-72).
 - **The old Giovanni final at the Mossdeep Space Center is deleted** (about 150 lines of script and text in `partner_hoenn.inc`, plus its call in the Space Center map). The Space Center reveal cutscene stays; afterwards Giovanni leaves and the Sootopolis stand is the only finale. The Aurora Ticket script is kept because the stand uses it.
 - Tested: phase 2 in the emulator shows Rhyperior and Kangaskhan at Lv 84; everything builds.
+
+## Route 101: a fixed Tyrantrum, and a Lv 20 gift
+- **Birch's Tyrantrum is a static encounter at Lv 42.** It used to take its level from the player level cap, which would have been Lv 100 with the Level Cap challenge off. It stands in for the original Poochyena chase, so it no longer scales with you. Still cannot be caught during the chase (`FLAG_NO_WILD_CATCHING`).
+- **Birch's thank-you gift is Lv 20** (was Lv 5). At that level all three lines are still the first stage (Gible, Goomy, Deino).
+- Tested in the emulator: the Tyrantrum battle shows Lv 42. Not run: picking the gift in game (one-line level change).

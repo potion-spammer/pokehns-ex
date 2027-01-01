@@ -461,7 +461,7 @@ void SetHoennGiftMode(bool8 on)
 
 u32 GetHoennGiftLevel(void)
 {
-    return 5; // a fresh hatchling-level gift: the player raises it from the beginning
+    return 20; // BIRCH's gift POKéMON: Lv 20 (the evolution table below picks the matching stage)
 }
 
 u16 GetHoennGiftSpecies(u16 choice)

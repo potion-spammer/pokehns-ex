@@ -1306,12 +1306,12 @@ static void CB2_GiveHoennGift(void)
     SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
 }
 
-// Birch's Tyrantrum: level = the current level cap rounded to the nearest multiple of 5. Followed by dowildbattle.
+// Birch's Tyrantrum: a static encounter (it stands in for the Poochyena chase), fixed at Lv 42. Followed by dowildbattle.
+#define BIRCH_TYRANTRUM_LEVEL 42
+
 void SetBirchTyrantrumBattle(void)
 {
-    u32 level = ((GetCurrentLevelCap() + 2) / 5) * 5;
-
-    CreateScriptedWildMon(SPECIES_TYRANTRUM, level, ITEM_NONE);
+    CreateScriptedWildMon(SPECIES_TYRANTRUM, BIRCH_TYRANTRUM_LEVEL, ITEM_NONE);
 }
 
 // VAR_0x8004: 0 = add to the team (box if the team is full), 1 = send straight to the box.
