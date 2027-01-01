@@ -222,7 +222,9 @@ SeafloorCavern_Room9_Text_ArchieHoldItRightThere:
 	.string "ARCHIE: Hold it right there.\p"
 	.string "…Oh. It's you. Good. I'd rather the\n"
 	.string "one person who would tell me no be\l"
-	.string "here to see this.$"
+	.string "here to see this.\p"
+	.string "My crew says someone wore my face\n"
+	.string "at the door. That was not me.$"
 
 SeafloorCavern_Room9_Text_ArchieSoItWasYou:
 	.string "ARCHIE: Fufufu…\n"

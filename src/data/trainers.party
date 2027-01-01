@@ -10535,22 +10535,48 @@ SPECIES_CROBAT
 Level: 81
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 
-=== TRAINER_GRUNT_UNUSED ===
-Name: GRUNT
-Class: Team Magma
-Pic: Aqua Grunt F
-Gender: Female
-Music: Aqua
+=== TRAINER_PETREL_SEAFLOOR ===
+Name: PETREL
+Class: Rocket Admin Hns
+Pic: Petrel Hns
+Gender: Male
+Music: Rocket
+Mugshot: Dark Red
+Items: Full Restore / Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer
 
-SPECIES_WAILORD
-Level: 78
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Forretress
+Level: 83
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Gyro Ball
+- Explosion
+- Spikes
+- Earthquake
 
-SPECIES_CROBAT
-Level: 78
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Tyranitar
+Level: 83
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Stone Edge
+- Crunch
+- Earthquake
+- Fire Punch
+
+Magcargo
+Level: 83
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Flamethrower
+- Earth Power
+- Ancient Power
+- Recover
+
+Cloyster
+Level: 83
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Icicle Spear
+- Rock Blast
+- Surf
+- Shell Smash
 
 === TRAINER_GRUNT_MT_PYRE_4 ===
 Name: GRUNT
