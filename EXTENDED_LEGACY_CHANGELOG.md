@@ -366,3 +366,8 @@ All 89 Hoenn map sections now use themed location tabs (town, city, route, ocean
 - **Staff change clothes.** Before the finale the island staff wear lab coats and have lab-assistant lines; after it they become policemen with their real lines. One script (`FarawayIsle_SetStaffGfx`) swaps the sprites when a map loads. People: two in the cop house, one in the lodge, the chief in the security office, and one patrolling outside.
 - **The guard** stands beside the stairs up the central shrine hill (the island has no cave). Walking onto the two tiles below the stairs makes him stop you and step you back down. Before the finale: "The lab is running some very delicate experiments." After: "Can't go in there. Our officers are undergoing classified training."
 - Tested: Green's intro and her after-finale scene leading into the replay offer, the three staff interiors, and the guard stopping you before the finale. Not tested: the after-finale guard text, the step-back movement, and the replay battle itself from the island.
+
+## FARAWAY ISLE Mart
+- The island's Mart sells the **basics** (Poké Ball, Great Ball, Potion, Super Potion, status heals, Repel) until the finale (`FLAG_GIOVANNI_FINAL_DONE`), then adds the **TREE HOUSE specials**: Luxury Ball, Heal Ball, Hyper Potion, Max Potion, Revive, Soothe Bell, Sweet Heart, Big Malasada, Lemonade, Soda Pop, Moomoo Milk, Sun Stone and Moon Stone. No move tutors on the island. Prices are the game's own.
+- Tested in the emulator: both stock lists and the buy menu.
+- GREEN's replay offer now reads as an in-person conversation (it was worded as a phone call: "Hey, it's me", "I'll call", "Call you again later").

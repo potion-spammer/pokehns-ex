@@ -266,7 +266,7 @@ GreenReplayCall_NeedTwo::
 	end
 
 GreenReplayCall_Text_Intro:
-	.string "GREEN: Hey, it's me.\p"
+	.string "GREEN: Got a minute?\p"
 	.string "BILL and the PROFESSORS rigged ArceOS\n"
 	.string "to keep a recording of the fight at\l"
 	.string "SOOTOPOLIS. Every move, every team.\p"
@@ -279,7 +279,7 @@ GreenReplayCall_Text_Intro:
 	.string "Up for it?$"
 
 GreenReplayCall_Text_Short:
-	.string "GREEN: Hey. ArceOS still has the\n"
+	.string "GREEN: ArceOS still has the\n"
 	.string "SOOTOPOLIS fight saved.\p"
 	.string "Want to run it again with your\n"
 	.string "current team? Nothing counts: no\l"
@@ -299,7 +299,7 @@ GreenReplayCall_Text_Lost:
 
 GreenReplayCall_Text_Bye:
 	.string "GREEN: Okay, shutting it down. Any\n"
-	.string "time you want another go, I'll call.$"
+	.string "time you want another go, just ask.$"
 
 GreenReplayCall_Text_No:
 	.string "GREEN: No worries. The recording\n"
@@ -308,4 +308,4 @@ GreenReplayCall_Text_No:
 GreenReplayCall_Text_NeedTwo:
 	.string "GREEN: Oh, the simulation needs at\n"
 	.string "least two POKéMON on your team.\p"
-	.string "Call you again later!$"
+	.string "Come back with a bigger team!$"
