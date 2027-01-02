@@ -288,6 +288,7 @@ CherryGroveCity_Silver_AfterBattle::
 	applymovement LOCALID_CHERRYGROVE_GREEN, Common_Movement_FaceLeft
 	waitmovement 0
 	msgbox Green_Text_Cherrygrove, MSGBOX_DEFAULT
+	call PokeGear_RegisterGreen
 	closemessage
 	applymovement LOCALID_CHERRYGROVE_GREEN, CherryGroveCity_Movement_GreenChaseOn
 	waitmovement LOCALID_CHERRYGROVE_GREEN

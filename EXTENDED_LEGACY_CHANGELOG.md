@@ -3,6 +3,13 @@
 Personal fork of Pokémon Heart & Soul (`pokehns-expansion`) that adds Hoenn. Not for release.
 Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything below is untested in an emulator unless noted.
 
+## 2027-01-01
+
+### PokeGear and naming fixes
+- Only one PROF. ELM on the PokeGear: Elm now registers through his own entry (`FLAG_POKEGEAR_ELM`). The old Birch slot, which had been renamed "PROF. ELM" (and showed a garbled {PKMN} glyph in its description), is now "PROF. BIRCH" and stays hidden until Littleroot has been visited, so old saves lose the duplicate too.
+- Silver's name is "???" until the player names him. Reaching Goldenrod (where the news asks for his name) gives him the default SILVER if the player has not named him yet, so later scenes never show "???".
+- Green is registered in the PokeGear at her first meeting (Cherrygrove), not only at Pallet Town. The Pallet registration is skipped once she is registered.
+
 ## 2026-12-29
 
 ### Characters and story

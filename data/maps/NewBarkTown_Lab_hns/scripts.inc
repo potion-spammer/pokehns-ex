@@ -302,7 +302,7 @@ NewBarkTown_Lab_EventScript_MrPokemon::
 	playfanfare MUS_REGISTER_MATCH_CALL
 	msgbox NewBarkTown_Lab_Text_RegisteredElm, MSGBOX_DEFAULT
 	waitfanfare
-	setflag FLAG_ENABLE_PROF_BIRCH_MATCH_CALL
+	setflag FLAG_POKEGEAR_ELM
 	msgbox NewBarkTown_Lab_Text_ElmDirections2, MSGBOX_DEFAULT
 	closemessage
 	goto_if_eq VAR_FACING, DIR_EAST, NewBarkTown_Lab_EventScript_MrPokemonMovementSafe

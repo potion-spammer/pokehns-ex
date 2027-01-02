@@ -2263,6 +2263,14 @@ static void UNUSED Debug_NamingScreenNickname(void)
     DoNamingScreen(NAMING_SCREEN_NICKNAME, gSaveBlock2Ptr->playerName, gSaveBlock2Ptr->playerGender, 0, 0, 0, CB2_ReturnToFieldWithOpenMenu);
 }
 
+// The boy is "???" until the player names him. Reaching GOLDENROD (where the news asks for his name) gives him the
+// default name if the player has not named him yet, so later scenes never show "???".
+void SetDefaultRivalNameIfUnnamed(void)
+{
+    if (gSaveBlock2Ptr->rivalName[0] == CHAR_QUESTION_MARK)
+        StringCopy(gSaveBlock2Ptr->rivalName, gText_ExpandedPlaceholder_Silver);
+}
+
 void NameRival(void)
 {
     StringCopy(gSaveBlock2Ptr->rivalName, gText_ExpandedPlaceholder_Silver);

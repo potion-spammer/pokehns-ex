@@ -674,6 +674,7 @@ gSpecials::
 	def_special ShowBugContestChosenMon
 	def_special SwitchMonAbility
 	def_special NameRival
+	def_special SetDefaultRivalNameIfUnnamed
 	def_special IsNuzlockeNicknamingActive
 	def_special IsRandomMovesActivated
 	def_special IsPokecenterChallengeActivated

@@ -305,7 +305,8 @@ void NewGameInitData(void)
         FlagSet(FLAG_EVEN_FASTER_JOY);
 
 #if IS_HNS
-    StringCopy(gSaveBlock2Ptr->rivalName, gText_ExpandedPlaceholder_Silver);
+    // The red-haired boy has no name until the player names him (Goldenrod news scene, NameRival).
+    StringCopy(gSaveBlock2Ptr->rivalName, COMPOUND_STRING("???"));
     InitMomSavings();
 #endif
 }

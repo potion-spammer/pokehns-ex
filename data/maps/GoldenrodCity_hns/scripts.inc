@@ -4,6 +4,7 @@ GoldenrodCity_hns_MapScripts::
 
 GoldenrodCity_MapScript_OnTransition::
 	special TouristOnTransition
+	special SetDefaultRivalNameIfUnnamed
 	call Green_UpdateGoldenrod
 	call HeroCameo_UpdateGoldenrod
 	end

@@ -235,8 +235,8 @@ static const struct MatchCallBirch sProfBirchMatchCallHeader =
     .type = MC_TYPE_BIRCH,
     .mapSec = MAPSEC_NEW_BARK_TOWN,
     .flag = FLAG_ENABLE_PROF_BIRCH_MATCH_CALL,
-    .desc = COMPOUND_STRING("{PKMN} PROF."),
-    .name = COMPOUND_STRING("PROF. ELM")
+    .desc = COMPOUND_STRING("PROFESSOR"),
+    .name = COMPOUND_STRING("PROF. BIRCH")
 };
 
 static const match_call_text_data_t sMomTextScripts[] = {
@@ -1512,6 +1512,11 @@ static bool32 MatchCall_GetEnabled_Rival(match_call_t matchCall)
 
 static bool32 MatchCall_GetEnabled_Birch(match_call_t matchCall)
 {
+#if IS_HNS
+    // This slot is Birch's. Elm has his own entry (FLAG_POKEGEAR_ELM); old saves may still have this flag set from Johto.
+    if (!FlagGet(FLAG_VISITED_LITTLEROOT_TOWN))
+        return FALSE;
+#endif
     return FlagGet(matchCall.birch->flag);
 }
 
