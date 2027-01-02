@@ -29,9 +29,18 @@ enum {
     TAG_LOGO_SHINE,
 };
 
+#if IS_HNS
+// "HEART & SOUL EXTENDED" is wider than the original banner, so it is drawn with three 64x32 sprites.
+#define VERSION_BANNER_MID_TILEOFFSET 64
+#define VERSION_BANNER_RIGHT_TILEOFFSET 128
+#define VERSION_BANNER_LEFT_X 54
+#define VERSION_BANNER_MID_X 118
+#define VERSION_BANNER_RIGHT_X 182
+#else
 #define VERSION_BANNER_RIGHT_TILEOFFSET 64
 #define VERSION_BANNER_LEFT_X 98
 #define VERSION_BANNER_RIGHT_X 162
+#endif
 #define VERSION_BANNER_Y 2
 #if IS_HNS
 #define VERSION_BANNER_Y_GOAL 58
@@ -156,6 +165,14 @@ static const union AnimCmd sVersionBannerLeftAnimSequence[] =
     ANIMCMD_END,
 };
 
+#if IS_HNS
+static const union AnimCmd sVersionBannerMidAnimSequence[] =
+{
+    ANIMCMD_FRAME(VERSION_BANNER_MID_TILEOFFSET, 30),
+    ANIMCMD_END,
+};
+#endif
+
 static const union AnimCmd sVersionBannerRightAnimSequence[] =
 {
     ANIMCMD_FRAME(VERSION_BANNER_RIGHT_TILEOFFSET, 30),
@@ -166,6 +183,13 @@ static const union AnimCmd *const sVersionBannerLeftAnimTable[] =
 {
     sVersionBannerLeftAnimSequence,
 };
+
+#if IS_HNS
+static const union AnimCmd *const sVersionBannerMidAnimTable[] =
+{
+    sVersionBannerMidAnimSequence,
+};
+#endif
 
 static const union AnimCmd *const sVersionBannerRightAnimTable[] =
 {
@@ -181,6 +205,17 @@ static const struct SpriteTemplate sVersionBannerLeftSpriteTemplate =
     .callback = SpriteCB_VersionBannerLeft,
 };
 
+#if IS_HNS
+static const struct SpriteTemplate sVersionBannerMidSpriteTemplate =
+{
+    .tileTag = TAG_VERSION,
+    .paletteTag = TAG_VERSION,
+    .oam = &sVersionBannerRightOamData,
+    .anims = sVersionBannerMidAnimTable,
+    .callback = SpriteCB_VersionBannerRight,
+};
+#endif
+
 static const struct SpriteTemplate sVersionBannerRightSpriteTemplate =
 {
     .tileTag = TAG_VERSION,
@@ -194,7 +229,11 @@ static const struct CompressedSpriteSheet sSpriteSheet_EmeraldVersion[] =
 {
     {
         .data = gTitleScreenEmeraldVersionGfx,
+#if IS_HNS
+        .size = 0x1800,
+#else
         .size = 0x1000,
+#endif
         .tag = TAG_VERSION
     },
     {},
@@ -736,6 +775,12 @@ static void Task_TitleScreenPhase1(u8 taskId)
         gSprites[spriteId].sAlphaBlendIdx = ARRAY_COUNT(gTitleScreenAlphaBlend);
         gSprites[spriteId].sParentTaskId = taskId;
 
+#if IS_HNS
+        // Create the middle of the version banner
+        spriteId = CreateSprite(&sVersionBannerMidSpriteTemplate, VERSION_BANNER_MID_X, VERSION_BANNER_Y, 0);
+        gSprites[spriteId].sParentTaskId = taskId;
+
+#endif
         // Create right side of version banner
         spriteId = CreateSprite(&sVersionBannerRightSpriteTemplate, VERSION_BANNER_RIGHT_X, VERSION_BANNER_Y, 0);
         gSprites[spriteId].sParentTaskId = taskId;

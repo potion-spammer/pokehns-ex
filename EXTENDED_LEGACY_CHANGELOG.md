@@ -5,6 +5,9 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 
 ## 2027-01-01
 
+### Title screen
+- The title banner now reads "HEART & SOUL EXTENDED" (three 64x32 sprites instead of two; the art is in `graphics/title_screen/hns/emerald_version.png`, laid out as three stacked 64x32 blocks). The credits heading matches. Design & Direction stays Potion_Spammer; Code & Writing stays Claude AI.
+
 ### Story consistency (partner/rival/Wally audit)
 - Shelly's recognition line at the Weather Institute no longer says the player moved into the Littleroot house with the partner when the partner was declined; that path has its own line.
 - Wally's parents no longer say Wally "stood beside you" in the finale (he is not an ally). They now say he heard what you did and cheered from the road.
