@@ -5,6 +5,10 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 
 ## 2027-01-01
 
+### Story consistency (partner/rival/Wally audit)
+- Shelly's recognition line at the Weather Institute no longer says the player moved into the Littleroot house with the partner when the partner was declined; that path has its own line.
+- Wally's parents no longer say Wally "stood beside you" in the finale (he is not an ally). They now say he heard what you did and cheered from the road.
+
 ### PokeGear and naming fixes
 - Only one PROF. ELM on the PokeGear: Elm now registers through his own entry (`FLAG_POKEGEAR_ELM`). The old Birch slot, which had been renamed "PROF. ELM" (and showed a garbled {PKMN} glyph in its description), is now "PROF. BIRCH" and stays hidden until Littleroot has been visited, so old saves lose the duplicate too.
 - Silver's name is "???" until the player names him. Reaching Goldenrod (where the news asks for his name) gives him the default SILVER if the player has not named him yet, so later scenes never show "???".

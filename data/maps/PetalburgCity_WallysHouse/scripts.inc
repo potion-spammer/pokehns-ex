@@ -146,8 +146,8 @@ PetalburgCity_WallysHouse_EventScript_AfterFinaleSolo::
 
 PetalburgCity_WallysHouse_Text_AfterFinale:
 	.string "WALLY sent us a letter from the\n"
-	.string "road. He wrote that he stood\l"
-	.string "beside you when HOENN needed it.\p"
+	.string "road. He heard what you did for\l"
+	.string "HOENN, and he cheered the whole way.\p"
 	.string "He has grown so much. Strong, kind,\n"
 	.string "and healthy as can be.\p"
 	.string "Thank you for believing in him\n"

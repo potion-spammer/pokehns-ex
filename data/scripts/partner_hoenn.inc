@@ -117,7 +117,9 @@ PartnerHoenn_EventScript_WeatherInstWon::
 	@ The villains finally get a good look at who they're fighting.
 	applymovement LOCALID_WEATHER_INSTITUTE_2F_SHELLY, Common_Movement_FaceRight
 	waitmovement 0
+	goto_if_set FLAG_PARTNER_DECLINED, PartnerHoenn_EventScript_ShellyRecognizesSolo
 	msgbox PartnerHoenn_Text_ShellyRecognizes, MSGBOX_DEFAULT
+PartnerHoenn_EventScript_ShellyRecognizesDone::
 	closemessage
 	playse SE_PIN
 	applymovement LOCALID_WEATHER_INSTITUTE_2F_SHELLY, Common_Movement_ExclamationMark
@@ -161,6 +163,10 @@ PartnerHoenn_Text_PickYourTeam:
 	.string "{PARTNER}: Pick two POKéMON.\n"
 	.string "I'll keep up.$"
 
+PartnerHoenn_EventScript_ShellyRecognizesSolo::
+	msgbox PartnerHoenn_Text_ShellyRecognizesSolo, MSGBOX_DEFAULT
+	goto PartnerHoenn_EventScript_ShellyRecognizesDone
+
 PartnerHoenn_Text_ShellyRecognizes:
 	.string "SHELLY: Ahaha… that stance.\n"
 	.string "That blue-eyed glare. I know you.\p"
@@ -169,6 +175,16 @@ PartnerHoenn_Text_ShellyRecognizes:
 	.string "The HOENN CHAMPION!\p"
 	.string "And you must be the one they moved\n"
 	.string "into that LITTLEROOT house with.\l"
+	.string "The whole coast has been gossiping.$"
+
+PartnerHoenn_Text_ShellyRecognizesSolo:
+	.string "SHELLY: Ahaha… that stance.\n"
+	.string "That blue-eyed glare. I know you.\p"
+	.string "You… you're {PARTNER}!\p"
+	.string "The kid who sank our ship!\n"
+	.string "The HOENN CHAMPION!\p"
+	.string "And you're the trainer who keeps\n"
+	.string "turning up wherever we are.\l"
 	.string "The whole coast has been gossiping.$"
 
 PartnerHoenn_Text_GruntPanics:
