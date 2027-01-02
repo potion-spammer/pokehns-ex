@@ -271,7 +271,10 @@ Route101_EventScript_BirchsBag::
 	call Common_EventScript_GiftMon
 	fadescreen FADE_FROM_BLACK
 	special SetBirchTyrantrumBattle
+	@ A stakeless fight: if the team is ever beaten the scene carries on as if the TYRANTRUM had been defeated.
+	setflag FLAG_FINAL_REPLAY
 	dowildbattle
+	clearflag FLAG_FINAL_REPLAY
 	specialvar VAR_RESULT, GetBattleOutcome
 	fadescreen FADE_TO_BLACK
 	removeobject LOCALID_ROUTE101_ZIGZAGOON

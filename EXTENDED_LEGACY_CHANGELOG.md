@@ -5,6 +5,9 @@ Design and direction: Potion_Spammer. Code and writing: Claude AI. Everything be
 
 ## 2027-01-01
 
+### Route 101 Tyrantrum: stakeless fight
+- Birch's Tyrantrum fight can no longer white you out. If the whole team is beaten, the scene carries on exactly as if the Tyrantrum had been defeated (the fossil-park truck hauls it away, Birch thanks you, the party is healed). Uses `B_FLAG_NO_WHITEOUT` (`FLAG_FINAL_REPLAY`), now also honoured by scripted wild battles (`CB2_EndScriptedWildBattle`).
+
 ### Title screen
 - The title banner now reads "HEART & SOUL EXTENDED" (three 64x32 sprites instead of two; the art is in `graphics/title_screen/hns/emerald_version.png`, laid out as three stacked 64x32 blocks). The credits heading matches. Design & Direction stays Potion_Spammer; Code & Writing stays Claude AI.
 
